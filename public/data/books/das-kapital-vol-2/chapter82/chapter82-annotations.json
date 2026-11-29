@@ -1,18 +1,42 @@
 [
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-1-of-2-ann-1",
     "targetText": "The commodities exist without it, and it itself remains what it is (or becomes even less by depreciation) whether in one turnover or in ten.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Money used to circulate commodities does not create value or alter the physical mass of goods, regardless of its turnover speed.",
+    "explanation": "Marx emphasizes that money is purely a facilitator of exchange, not a source of real wealth. Whether the same coins turn over once or ten times in a year, the physical quantity and value of commodities produced remain unchanged. Accumulation depends on reinvesting surplus-value into real means of production and labor-power, not on multiplying circulating cash.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (Accumulation and Reproduction on an Expanded Scale (part 1 of 2)), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-1-of-2-ann-2",
     "targetText": "Before we resolve this seeming difficulty we must distinguish between the accumulation in department I (production of means of production) and in department II (production of articles of consumption).",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Understanding capital accumulation requires separating expansion in Department I (means of production) from Department II (consumer goods).",
+    "explanation": "Marx applies his two-department framework to extended reproduction. In Volume 1, accumulation was analyzed for a single firm assuming it could always buy extra machines and workers' goods on the market. In Volume 2, Marx shows that social accumulation is only possible if Department I produces enough extra means of production and Department II produces enough extra consumer goods in the right proportions.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (Accumulation and Reproduction on an Expanded Scale (part 1 of 2)), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-1-of-2-ann-3",
     "targetText": "Before we resolve this seeming difficulty we must distinguish between the accumulation in department I (production of means of production) and in department II (production of articles of consumption).",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Understanding capital accumulation requires separating expansion in Department I (means of production) from Department II (consumer goods).",
+    "explanation": "Marx applies his two-department framework to extended reproduction. In Volume 1, accumulation was analyzed for a single firm assuming it could always buy extra machines and workers' goods on the market. In Volume 2, Marx shows that social accumulation is only possible if Department I produces enough extra means of production and Department II produces enough extra consumer goods in the right proportions.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (Accumulation and Reproduction on an Expanded Scale (part 1 of 2)), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-1-of-2-ann-4",
     "targetText": "Chapter 21: Accumulation and Reproduction on an Extended Scale Part 1 It has been shown in Book I how accumulation works in the case of the individual capitalist.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Chapter 21 shifts from simple reproduction to expanded reproduction, showing how surplus-value is capitalized into growth.",
+    "explanation": "Marx begins the culminating chapter of Volume 2 by asking how total social capital grows over time. Unlike Volume 1, which focused on an individual capitalist reinvesting profit, Volume 2 examines the macroeconomic coordination required for all capitalists to expand together. Hoarding money-capital and maintaining proportionality between Departments I and II are essential for sustained accumulation.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (Accumulation and Reproduction on an Expanded Scale (part 1 of 2)), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -2,12 +2,23 @@
   {
     "id": "das-kapital-vol-1-constant-capital-and-variable-capital-ann-1",
     "targetText": "By our explanation of the different parts played by the various\nfactors of the labour-process in the formation of the product's value,\nwe have, in fact, disclosed the characters of the different\nfunctions allotted to the different elements of capital in the process\nof expanding its own value. The surplus of the total value of the product,\nover the sum of the values of its constituent factors, is the surplus of\nthe expanded capital over the capital originally advanced. The means of\nproduction on the one hand, labour-power on the other, are merely the different\nmodes of existence which the value of the original capital assumed when\nfrom being money it was transformed into the various factors of the labour-process.\nThat part of capital then, which is represented by the means of production,\nby the raw material, auxiliary material and the instruments of labour does\nnot, in the process of production, undergo any quantitative alteration\nof value. I therefore call it the constant part of capital, or, more shortly,\nconstant capital.",
-    "explanation": "Constant Capital (c) includes raw materials, machinery, and equipment. They transfer their existing value into the final product without creating additional new value."
+    "summary": "Constant capital (c) consists of means of production whose existing value merely transfers into the product without expanding.",
+    "explanation": "Constant capital (c) includes raw materials, auxiliary supplies, machinery, and buildings. While these physical inputs are essential for production, they cannot create new value on their own; they simply transfer their already embodied labour-value bit by bit into the finished commodity.",
+    "context": "Part III, Chapter 8: Constant Capital and Variable Capital",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-constant-capital-and-variable-capital-ann-2",
     "targetText": "On the other hand, that part of capital, represented by labour-power,\ndoes, in the process of production, undergo an alteration of value. It\nboth reproduces the equivalent of its own value, and also produces an excess,\na surplus-value, which may itself vary, may be more or less according to\ncircumstances. This part of capital is continually being transformed from\na constant into a variable magnitude. I therefore call it the variable\npart of capital, or, shortly, variable capital. The same elements\nof capital which, from the point of view of the labour-process, present\nthemselves respectively as the objective and subjective factors, as means\nof production and labour-power, present themselves, from the point of view\nof the process of creating surplus-value, as constant and variable capital.",
-    "explanation": "Variable Capital (v) is human labor-power. It is variable because it reproduces its own cost (wages) plus an additional surplus value (s) for the owner."
+    "summary": "Variable capital (v) is capital invested in living labour-power, the only component that expands value and creates surplus-value.",
+    "explanation": "Variable capital (v) is the portion of capital spent on wages to purchase human labour-power. Unlike machinery or raw materials, living labour reproduces the equivalent of its own wage and generates an additional surplus-value (s) for the capitalist. Distinguishing c from v exposes how classical economists obscured exploitation by lumping all capital costs together.",
+    "context": "Part III, Chapter 8: Constant Capital and Variable Capital",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
     "id": "das-kapital-vol-1-chapter10-ext-3",

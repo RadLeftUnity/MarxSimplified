@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-adam-smith-resolves-exchange-value-into-v-s-ann-1",
     "targetText": "After Adam Smith has thus shown that the value of a product in manufacture is equal to v + s (s standing for the profit of the capitalist), he tells us that in agriculture the labourers besides \"the reproduction of a value equal to their own consumption, or to the [variable] capital which employs them, together with its owners' profits .",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Smith extends his v + s formula from manufacturing to agriculture by treating both profit and rent as surplus-value.",
+    "explanation": "Marx traces how Smith arrives at his flawed conclusion across both industry and agriculture. In manufacturing, Smith sees value as wages plus profit; in agriculture, he adds ground-rent on top. Because both profit and rent are unpaid surplus-value produced by laborers, Smith effectively reduces the value of all commodities to v + s, completely erasing constant capital (c).",
+    "context": "In Part III's critique of classical political economy (Adam Smith Resolves Exchange-Value into v+s), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-adam-smith-resolves-exchange-value-into-v-s-ann-2",
+    "targetText": "Rent as well as profit are therefore, according to Adam Smith himself, but component parts of surplus-value and these the productive labourer reproduces continually together with his own wages, i.e., with the value of the variable capital.",
+    "summary": "Both rent and profit are portions of surplus-value created by productive wage-laborers alongside their own wages.",
+    "explanation": "Marx demonstrates that even within Adam Smith's own framework, ground-rent and industrial profit are not independent sources of value, but divisions of the unpaid surplus-value extracted from wage-laborers. Before a landlord can collect rent, the capitalist farmer must first appropriate that value from agricultural workers. Grouping profit and rent together as surplus-value (s) exposes the basic class division between workers (v) and exploiting property owners (s).",
+    "context": "In Part III's critique of Adam Smith, Marx reduces Smith's triad of wages, profit, and rent to v + s to highlight Smith's fatal omission of constant capital (c).",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-adam-smith-resolves-exchange-value-into-v-s-ann-3",
+    "targetText": "after thus deriving the revenues from the value, he proceeds in the opposite direction ; and this remains the predominant conception with him ; and turns the revenues from \"component parts\" into \"original sources of all exchangeable value,\" thereby throwing the doors wide open to vulgar economy.",
+    "summary": "Smith reverses cause and effect by treating wages, profit, and rent as the original creators of value rather than shares of already produced value.",
+    "explanation": "Marx pinpoints the exact theoretical slip that opened the door to bourgeois apologetics: after initially recognizing that labor creates value which is then divided into revenues, Smith flips the relationship upside down. By claiming that wages, profit, and rent are the original sources of exchangeable value, Smith implies that capitalists and landowners create value merely by owning capital or land. This inversion obscures exploitation and becomes the foundation of vulgar political economy.",
+    "context": "This critique in Chapter 19 shows how Smith's confusion between value creation and revenue distribution undermines classical political economy's analysis of social reproduction.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

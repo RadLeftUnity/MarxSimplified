@@ -1,0 +1,33 @@
+{
+  "id": "the-tasks-of-the-youth-leagues",
+  "title": "The Tasks of the Youth Leagues",
+  "author": "V.I. Lenin",
+  "year": "1920",
+  "difficulty": "Easy",
+  "readingTime": "34 mins",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "subject": "Education, Culture and Socialist Construction",
+  "tags": [
+    "Education",
+    "Socialist Transition",
+    "Class Struggle",
+    "Lenin"
+  ],
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1920/oct/02.htm",
+  "context": "Delivered on October 2, 1920, at the Third All-Russia Congress of the Russian Young Communist League (Komsomol) as Soviet Russia emerged from the Civil War, this speech by V.I. Lenin outlines how a new generation should study Marxism and build socialism. Lenin warns against treating communism as rote memorization of slogans, arguing instead for critical mastery of human science and culture combined with practical, collective labor.",
+  "relatesToToday": "Speaks directly to anyone learning political theory today: reading books or repeating slogans means little unless ideas are tested in real-world organizing, community solidarity, and practical problem-solving.",
+  "keyTakeaways": [
+    "Learning communism does not mean memorizing slogans from pamphlets; it requires critically mastering the best scientific, technical, and cultural knowledge humanity has produced.",
+    "Proletarian culture cannot be invented out of thin air; it must grow out of transforming the store of knowledge accumulated across human history.",
+    "Theory must be united with everyday practice: young people become genuine socialists by linking study with collective labor, literacy campaigns, and community solidarity."
+  ],
+  "chapters": [
+    {
+      "id": "the-tasks-of-the-youth-leagues",
+      "title": "The Tasks of the Youth Leagues",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

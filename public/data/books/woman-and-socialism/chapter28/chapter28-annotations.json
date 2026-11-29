@@ -2,12 +2,72 @@
   {
     "id": "bebel-ws-ch28-ann-1",
     "targetText": "Man should be given an opportunity for perfect development. That is the purpose of human association.",
-    "summary": "Bebel depicts everyday life in socialist society: public kitchens, mechanized central laundries, and communal dining halls liberate women from household drudgery, enabling complete individual freedom, travel, intellectual growth, and harmonious social life.",
-    "explanation": "Bebel depicts everyday life in socialist society: public kitchens, mechanized central laundries, and communal dining halls liberate women from household drudgery, enabling complete individual freedom, travel, intellectual growth, and harmonious social life.",
+    "summary": "Bebel states the guiding principle of socialist society: human association exists to guarantee every individual's full physical, intellectual, and social development.",
+    "explanation": "Far from subordinating the individual to a bureaucratic collective, Bebel grounds socialism in the free mobility, travel, and personal growth of every human being. Modern communications and democratically planned working hours will allow people to experience the world firsthand and vary their occupations across seasons and interests.",
+    "context": "This formulation parallels Marx and Engels's Communist Manifesto vision of an association in which the free development of each is the condition for the free development of all.",
     "topics": [
-      "Socialized Production",
+      "Individualism",
+      "Human Nature",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch28-ann-2",
+    "targetText": "As society provides for the young, so also will it provide for the old, the sick and invalid. If any one has, by some misfortune, become incapacitated for work, society will provide for him. This will not be an act of charity, but a simple performance of duty.",
+    "summary": "Bebel argues that socialist care for the elderly, sick, and disabled is a collective social right that abolishes both demeaning charity and family inheritance conflicts.",
+    "explanation": "Contrasting socialist social security with the humiliating poor relief and scanty pensions of capitalism, Bebel shows that guaranteed dignity in old age frees both elders and their children. Eliminating private inheritance removes the material incentives behind family resentment, legacy-hunting, and financial dependency.",
+    "context": "Bismarck introduced Germany's Old Age and Disability Insurance Law in 1889 to undercut socialist support, yet Bebel notes in his footnotes that its meager payouts left workers far worse off than civil servants.",
+    "topics": [
+      "Socialist Transition",
+      "Stages of Socialism and Communism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch28-ann-3",
+    "targetText": "Vegetarianism, that is, the doctrine of an exclusive vegetable diet, found its chief supporters among the persons who are so comfortably situated that they are able to choose between a vegetable and an animal diet. But the great majority of persons have no choice.",
+    "summary": "Bebel critiques middle-class vegetarian moralizing from a materialist standpoint, pointing out that working-class diets are dictated by poverty rather than choice.",
+    "explanation": "Citing physiological research by Ivan Pavlov and nutritional studies of poor European workers, Bebel shows that underpaid laborers already subsist on monotonous potato and grain diets out of necessity. He links human physiology to class conditions, arguing that stressful factory labor impairs digestion and that rational nutrition requires ending poverty rather than preaching dietary asceticism.",
+    "context": "In late nineteenth-century Germany, middle-class Lebensreform (life reform) movements promoted vegetarianism as a moral cure-all, prompting socialists to analyze nutrition through class and physiological science.",
+    "topics": [
+      "Political Economy",
       "Class Struggle",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch28-ann-4",
+    "targetText": "To millions of women the private kitchen is an institution that is extravagant in its methods, entailing endless drudgery and waste of time, robbing them of their health and good spirits, and an object of daily worry, especially when the means are scanty, as is the case with most families. The abolition of the private kitchen will come as a liberation to countless women.",
+    "summary": "Bebel identifies the isolated private kitchen as a wasteful relic of small-scale production whose socialization will liberate millions of women from domestic drudgery.",
+    "explanation": "Applying Marxist political economy to household labor, Bebel compares the private kitchen to the obsolete artisan workshop: both squander labor, fuel, and time on tiny, inefficient scales. Mechanized, electrically powered communal kitchens will transform food preparation into a scientific, collective industry, freeing women's time for public life and personal growth.",
+    "context": "Electrification in the 1890s and 1900s was rapidly transforming urban industry and luxury apartments in Berlin and Chicago, inspiring socialist proposals for cooperative housekeeping.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch28-ann-5",
+    "targetText": "As the kitchen, so our entire domestic life will be revolutionized, and countless tasks that must be performed to-day will become superfluous. As the central kitchen will do away with the private kitchen, so central heating and electric lighting plants will do away with all the trouble connected with stoves and lamps.",
+    "summary": "Bebel explains how central heating, electric utilities, and communal laundries will industrialize housework and eliminate exhausting domestic chores.",
+    "explanation": "Observing early centralized apartment amenities in Berlin, London, and Chicago, Bebel demonstrates that capitalism itself creates the technological germs of socialized domesticity, though only for wealthy elites. Socialism generalizes these labor-saving infrastructures to the entire working class, turning private household toil into efficient municipal services.",
+    "context": "Bebel cites 1908 housing statistics from Wilmersdorf (a Berlin suburb) showing high adoption of central heating, hot water, electric light, and elevators in newly built dwellings.",
+    "topics": [
+      "Political Economy",
+      "Family and Gender",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch28-ann-6",
+    "targetText": "Here again we have an illustration of how bourgeois society paves the way for the revolutionizing of domestic life, though only for its chosen few. But when domestic life will be generally transformed in the manner we have pointed out, then the domestic servant, this \"slave to all whims of the mistress,\" will disappear. But the \"lady of the house\" will disappear also.",
+    "summary": "Bebel argues that socializing domestic labor abolishes both the exploited domestic servant and the idle bourgeois mistress.",
+    "explanation": "Mocking nationalist historian Heinrich von Treitschke's claim that civilization requires servants, Bebel likens this prejudice to Aristotle's defense of chattel slavery. Just as automated shoe-polishing machines and shared civic duties refute Eugen Richter's mockery, collective domestic technology eliminates servile class relations inside the home.",
+    "context": "Heinrich von Treitschke was a prominent conservative Prussian historian, and domestic service remained one of the largest, most unregulated sectors of female employment in Imperial Germany.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Stages of Socialism and Communism"
     ]
   }
 ]

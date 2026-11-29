@@ -1,6 +1,12 @@
 [
   {
+    "id": "das-kapital-vol-2-accumulation-in-department-i-ann-1",
     "targetText": "Accumulation in Department I",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Marx introduces the analysis of how Department I converts its surplus-value into expanded constant and variable capital.",
+    "explanation": "This section opens Marx's step-by-step breakdown of extended reproduction in Department I. Before physical expansion can occur, capitalists in Department I must accumulate money hoards by selling surplus-product without immediately buying back equivalent inputs. Marx then traces how this potential money-capital turns into additional machinery, materials, and labor-power.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (Accumulation in Department I), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

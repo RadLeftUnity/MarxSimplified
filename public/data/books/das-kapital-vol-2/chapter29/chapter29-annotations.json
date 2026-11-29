@@ -1,18 +1,42 @@
 [
   {
+    "id": "das-kapital-vol-2-distinctions-of-form-ann-1",
     "targetText": "Its turnover is not interrupted, as is that of fixed capital, but passes uninterruptedly through the entire circuit of its forms, so that these elements of productive capital are continually renewed in kind.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Circulating capital turns over completely in each production cycle and must be continuously replaced in kind.",
+    "explanation": "Raw materials, auxiliary inputs like fuel, and variable capital spent on wages pass their entire value into each batch of commodities. Once those commodities are sold, the capitalist must immediately buy fresh materials and pay wages again to keep production running.",
+    "context": "In Chapter 8's analysis of distinctions of form, Marx contrasts the continuous physical renewal of circulating capital with the gradual depreciation of fixed capital.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-distinctions-of-form-ann-2",
     "targetText": "[21] The peculiar circulation of fixed capital results in a peculiar turnover.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Because fixed capital transfers value piecemeal, its value turns over gradually while its physical body stays in production.",
+    "explanation": "While circulating capital completes its turnover every time a batch of products is sold, fixed capital requires many production cycles before its full advanced value returns in money form. This creates a divergence between the turnover of value and the physical replacement of machinery.",
+    "context": "Marx explains how the dual circulation of fixed capital complicates aggregate turnover calculations in Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-distinctions-of-form-ann-3",
     "targetText": "It is this peculiarity which gives to this portion of constant capital the form of fixed capital.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Only constant capital invested in durable instruments of labour takes the form of fixed capital; variable capital is always circulating.",
+    "explanation": "Variable capital spent on labour-power is consumed and replaced in every cycle alongside raw materials, making it part of circulating capital. The fixed-versus-circulating division therefore cuts across constant capital and obscures the crucial distinction between constant and variable capital.",
+    "context": "This insight in Chapter 8 prepares for Marx's critique of Adam Smith and David Ricardo's theories of capital in later chapters.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-distinctions-of-form-ann-4",
     "targetText": "But its reconversion from the money-form into a use-form proceeds separately from the reconversion of the commodities into other elements of their production and is determined rather by its own period of reproduction, that is, by the time during which the instrument of labour wears out and must be replaced by another of the same kind.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Fixed capital's money depreciation accumulates over years until the worn-out machine is physically replaced.",
+    "explanation": "Each sale returns a small fraction of fixed capital's value as money, which sits in a depreciation reserve fund until the machine reaches the end of its useful life. This separation between annual money reflux and periodic physical replacement is a major source of cyclical instability in capitalism.",
+    "context": "Marx highlights the temporal mismatch in fixed capital replacement, a theme central to both Part II's turnover analysis and Part III's crisis theory.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

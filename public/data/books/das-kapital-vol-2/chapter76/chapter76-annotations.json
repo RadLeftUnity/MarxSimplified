@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-replacement-of-the-wear-and-tear-portion-of-the-value-in-the-form-of-money-ann-1",
     "targetText": "But the commodity-value of 2,000, in which the latter exists, contains an element making good the depreciation in value of the fixed capital, which is not to be replaced immediately in kind but converted into money, which gradually accumulates into a sum total until the time for the renewal of the fixed capital in its bodily form arrives.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Part of Department II's 2,000c represents fixed capital depreciation that must be held as money until the equipment expires.",
+    "explanation": "Marx isolates the fixed-capital component inside Department II's 2,000c. Unlike raw materials that are replaced every cycle, the depreciation portion of fixed capital cannot be spent immediately on partial machines; it must be converted into money and hoarded over several years. This creates a temporary one-sided sale by Department II without a matching immediate purchase from Department I.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Replacement of the Wear and Tear Portion of the Value in the Form of Money), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-the-wear-and-tear-portion-of-the-value-in-the-form-of-money-ann-2",
     "targetText": "But the money paying for this element of wear and tear incorporated in the commodity-value 2,000 IIc can come only from department I, since II cannot pay for itself but effects payment precisely by selling its goods, and since presumably I(v + s) buys the whole of the commodities 2,000 IIc.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Department II can only convert its fixed capital depreciation into a money hoard by selling consumer goods to Department I.",
+    "explanation": "Marx traces the monetary source of Department II's depreciation fund. Capitalists in Department II cannot print money themselves; to turn the wear-and-tear value embedded in their consumer goods into cash reserves, they must sell those goods to Department I's workers and capitalists. Department I thus supplies the money that Department II hoards for future machinery replacement.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Replacement of the Wear and Tear Portion of the Value in the Form of Money), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-the-wear-and-tear-portion-of-the-value-in-the-form-of-money-ann-3",
     "targetText": "On examining annual reproduction, even on a simple scale, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Even simple reproduction requires a delicate balance between fixed capital worn down to money and fixed capital replaced in kind.",
+    "explanation": "Marx emphasizes that simple reproduction is not an automatic, frictionless equilibrium. If Department II hoards more depreciation money than it spends on new machines in a given year, Department I cannot sell its full output of machinery. Only when the annual depreciation hoards of one set of capitalists equal the annual replacement purchases of another set can simple reproduction proceed smoothly.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Replacement of the Wear and Tear Portion of the Value in the Form of Money), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

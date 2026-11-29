@@ -1,6 +1,12 @@
 [
   {
+    "id": "das-kapital-vol-2-adam-smith-ann-1",
     "targetText": "II. Adam Smith",
-    "explanation": "Marx begins his critique of Adam Smith's analysis of fixed vs. circulating capital and the resolution of social product value into revenue."
+    "summary": "Marx introduces his systematic critique of Adam Smith's views on capital, revenue, and the value of the annual product.",
+    "explanation": "This section opens Marx's detailed examination of Adam Smith's Wealth of Nations in Part III. Marx shows that Smith's confusion between individual revenue and total social product prevented classical political economy from understanding how constant capital is reproduced. Clearing away Smith's errors is the necessary prelude to Marx's own two-department reproduction schemas.",
+    "context": "In Part III (Adam Smith), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -2,6 +2,23 @@
   {
     "id": "das-kapital-vol-2-ch43-1",
     "targetText": "Let us assume a circulating capital of &pound;2,500, four-fifths of which,\nor &pound;2,000, are constant capital (materials of production) and one-fifth,\nor &pound;500, is variable capital invested in wages.",
-    "explanation": "Marx analyzes how the turnover rate of variable capital (wages) affects the annual rate of surplus value. Faster turnover means the same amount of wage-capital can exploit more total labor over a year."
+    "summary": "Marx isolates the variable-capital portion of circulating capital to measure how turnover speed multiplies annual surplus-value.",
+    "explanation": "By splitting circulating capital into constant materials and variable wage-capital, Marx shows that only the variable portion generates surplus-value in each cycle. Faster turnover allows the same advanced wage-fund to set more total labour in motion over the course of a year.",
+    "context": "Chapter 16 opens with this numerical example to investigate the specific effect of variable capital's turnover on annual profitability.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-turnover-of-variable-capital-ann-2",
+    "targetText": "The ratio of the\ntotal surplus-value produced during one year to the sum of value of the\nadvanced variable capital is what we call the annual rate of surplus-value.",
+    "summary": "The annual rate of surplus-value equals the single-period rate of exploitation multiplied by the number of annual turnovers.",
+    "explanation": "If 500 pounds of advanced variable capital turns over ten times a year at a 100 percent rate of surplus-value per cycle, it yields 5,000 pounds in annual surplus-value, or an annual rate of 1,000 percent. This formula explains why faster-turning capitals appear far more profitable without altering the hourly exploitation of workers.",
+    "context": "This definition in Chapter 16 resolves the apparent paradox of how two capitals with identical exploitation rates can yield vastly different annual returns.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "to-the-rural-poor-ch3-ann-1",
+    "targetText": "One thousand families own as much land as is owned by two million peasant families.",
+    "summary": "Extreme concentration of land ownership left millions of peasant households starving while a tiny elite controlled vast estates.",
+    "explanation": "Lenin uses concrete land statistics to prove that rural hunger is rooted in class monopoly rather than natural scarcity or peasant laziness. As long as a handful of aristocratic landlords and the imperial family control the best arable land, the state itself will serve their interests against the rural poor.",
+    "context": "Lenin draws on 1877 to 1878 Tsarist land surveys because the autocracy rarely published updated figures that would expose the scale of agrarian inequality.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "to-the-rural-poor-ch3-ann-2",
+    "targetText": "The village commune, however, is not a voluntary union; it is enforced by the state.",
+    "summary": "The traditional Russian peasant commune was a state-controlled institution dominated by wealthy villagers, not a socialist organization.",
+    "explanation": "Many populist thinkers idealized the village commune (mir) as a ready-made foundation for socialism. Lenin dismantles this myth by showing that capitalist money relations had already split the commune from within, allowing rich peasants to dominate communal decisions and exclude outsiders needed for a genuine class-based union.",
+    "context": "The Socialist-Revolutionary Party and earlier Narodniks argued that the mir proved Russia could bypass capitalism, a view Lenin challenged throughout his early writings.",
+    "topics": [
+      "Historical Materialism",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "to-the-rural-poor-ch3-ann-3",
+    "targetText": "in the great struggle between the propertied class and the class of the propertyless, between masters and workers, between the bourgeoisie and the proletariat, the rich peasants will take the side of the property-owners against the working class.",
+    "summary": "Wealthy peasants who hire labourers and sell grain for profit belong to the rural bourgeoisie and oppose the working class.",
+    "explanation": "Lenin applies class analysis to shatter the illusion that 'the peasantry' is a single unified group. Because rich peasants (kulaks) accumulate capital by renting land, buying machinery, and paying low wages to desperate farm-hands, their material class interests align with the landlords and capitalists.",
+    "context": "In Tsarist Russia, rich peasants increasingly bought land from impoverished nobles and leased allotments from ruined neighbours, forming a growing rural capitalist class.",
+    "topics": [
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "to-the-rural-poor-ch3-ann-4",
+    "targetText": "It means that the peasant who owns one horse has half ceased to be an independent farmer and has become a hireling, a proletarian. That is why such peasants are called semi proletarians.",
+    "summary": "Peasants with too little land or livestock to survive on farming alone must sell their labour for wages, making them semi-proletarians.",
+    "explanation": "Lenin defines the semi-proletariat as a transitional class position typical of developing capitalism in the countryside. Though these peasants still hold a tiny plot or one horse, taxes and hunger force them into wage-labour on railways, timber camps, and big estates, making them natural allies of urban factory workers.",
+    "context": "Around 1900, eight to nine million internal passports were issued annually in European Russia to migratory peasant workers seeking seasonal wage-labour.",
+    "topics": [
+      "Class Struggle",
+      "Petty Bourgeoisie"
+    ]
+  },
+  {
+    "id": "to-the-rural-poor-ch3-ann-5",
+    "targetText": "Wherever a struggle begins between the rich and the poor, between the property-owners and the workers, the middle peasant remains in between, not knowing which side to take.",
+    "summary": "Middle peasants occupy an unstable position between capitalists and workers, causing them to waver in class struggles.",
+    "explanation": "In Marxist class analysis, the middle peasant is a classic petty-bourgeois figure: an independent small producer who owns a pair of horses and basic tools, hoping to rise into the ranks of the rich while constantly threatened by debt and ruin. Winning the middle peasant away from bourgeois illusions is a central task of revolutionary strategy.",
+    "context": "Lenin estimated roughly two million middle peasant households in Russia, who were frequently trapped in debt bondage to landlords for pasture, winter loans, and cut-off lands.",
+    "topics": [
+      "Petty Bourgeoisie",
+      "Revolutionary Strategy and Party"
+    ]
+  }
+]

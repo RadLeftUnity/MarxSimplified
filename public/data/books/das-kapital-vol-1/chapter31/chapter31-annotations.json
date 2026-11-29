@@ -10,5 +10,29 @@
       "Political Economy",
       "Class Struggle"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter31-ann-2",
+    "targetText": "In England the first form of the farmer is the bailiff, himself a serf. His position is similar to that of the old Roman villicus, only in a more limited sphere of action. During the second half of the 14th century he is replaced by a farmer, whom the landlord provided with seed, cattle and implements. His condition is not very different from that of the peasant. Only he exploits more wage labour. Soon he becomes a metayer, a half-farmer. He advances one part of the agricultural stock, the landlord the other. The two divide the total product in proportions determined by contract. This form quickly disappears in England, to give the place to the farmer proper, who makes his own capital breed by employing wage labourers, and pays a part of the surplus-product, in money or in kind, to the landlord as rent.",
+    "summary": "The capitalist farmer evolved through distinct transitional stages from feudal serf-bailiff to sharecropper and finally to employer of wage-labour.",
+    "explanation": "Marx traces the historical genesis of the agrarian capitalist across centuries of changing class relations. Rather than appearing fully formed, the capitalist farmer emerged gradually out of feudal estate management, passing through sharecropping (metayage) until he owned his own agricultural capital, hired landless wage-labourers, and paid ground-rent out of the surplus-product.",
+    "context": "Part VIII, Chapter 29: Genesis of the Capitalist Farmer. Marx answers how a class of agrarian capitalists originated alongside the expropriated peasantry.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter31-ann-3",
+    "targetText": "The agricultural revolution which commenced in the last third of the 15th century, and continued during almost the whole of the 16th (excepting, however, its last decade), enriched him just as speedily as it impoverished the mass of the agricultural people. [1] The usurpation of the common lands allowed him to augment greatly his stock of cattle, almost without cost, whilst they yielded him a richer supply of manure for the tillage of the soil.",
+    "summary": "The enclosure of common lands enriched emerging capitalist farmers at the direct expense of the rural population.",
+    "explanation": "The enrichment of the capitalist farmer and the impoverishment of the peasantry were two sides of the exact same historical process. By seizing communal pastures, large farmers expanded their livestock and improved soil fertility at virtually no cost, while small peasants lost the common resources that had kept them independent of wage-labour.",
+    "context": "Part VIII, Chapter 29: Genesis of the Capitalist Farmer. Marx connects the theft of common lands directly to the initial capital accumulation of English tenant farmers.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

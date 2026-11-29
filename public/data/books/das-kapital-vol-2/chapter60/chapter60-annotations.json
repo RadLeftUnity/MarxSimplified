@@ -1,6 +1,35 @@
 [
   {
+    "id": "das-kapital-vol-2-recapitulation-ann-1",
     "targetText": "Within this process there is realised the distinction between the mere conservation of value (of the constant capital-value), the actual reproduction of advanced value (equivalent of labour-power), and the production of surplus-value, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "The capitalist production process simultaneously preserves constant capital, reproduces variable capital, and creates new surplus-value.",
+    "explanation": "Marx summarizes the three distinct value processes occurring inside production. The value of consumed machinery and raw materials (c) is merely conserved and transferred; the value of labor-power (v) is reproduced anew; and unpaid surplus-labor creates surplus-value (s) for which the capitalist pays nothing. Keeping these three components separate resolves Adam Smith's confusion between capital and revenue.",
+    "context": "In Part III's critique of classical political economy (Recapitulation), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-recapitulation-ann-2",
+    "targetText": "The introductory act, which constitutes an act of circulation ; the purchase and sale of labour-power ; itself rests on a distribution of the elements of production which preceded and presupposed the distribution of the social products, namely on the separation of labour-power as a commodity of the labourer from the means of production as the property of non-labourers.",
+    "summary": "Wage-labor presupposes a historical class monopoly where workers own only their labor-power and capitalists own the means of production.",
+    "explanation": "Marx grounds the circulation of capital in its historical and material class preconditions. Before any wage contract can be signed in the market, the producers must already be separated from land, tools, and raw materials, which are concentrated as private property in the hands of a non-working class. Capitalist production therefore continuously reproduces not only commodities and surplus-value, but this fundamental class separation itself.",
+    "context": "In this recapitulation of Part III's critique of Adam Smith, Marx connects the mechanics of circulation back to the historical-materialist foundations established in Volume 1.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-recapitulation-ann-3",
+    "targetText": "Adam Smith identifies the production of commodities in general with capitalist commodity production; the means of production are to him from the outset \"capital,\" labour is from the outset wage-labour",
+    "summary": "Adam Smith mistakenly treats capitalist property relations as eternal features of all commodity production.",
+    "explanation": "Marx identifies the ahistorical bias at the root of classical political economy: Smith projects capitalist social relations onto human production in general. Means of production are only capital when they confront propertyless wage-laborers as an instrument of exploitation, not in every historical society. Naturalizing capitalism prevents bourgeois economists from seeing how value, capital, and revenue are historically specific social forms.",
+    "context": "Closing his critique of Smith in Chapter 19, Marx shows how Smith's ahistorical assumptions led him to conflate commodity value with capitalist revenue.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-theories-of-fixed-and-circulating-capital-ann-1",
     "targetText": "On the one hand Adam Smith has the distinction of the physiocrats in mind, on the other the different forms assumed by capital-value in its circuit.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Adam Smith confused the Physiocratic distinction of agricultural capital with the functional forms capital takes in its circuit.",
+    "explanation": "Smith borrowed the terms fixed and circulating capital from Quesnay and the Physiocrats, who applied them only to agriculture, and tried to generalize them to all industry. By mixing up physical mobility with how value circulates, Smith obscured the difference between constant and variable capital.",
+    "context": "In Chapter 10, Marx critiques classical political economy's confused theories of fixed and circulating capital.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-theories-of-fixed-and-circulating-capital-ann-2",
     "targetText": "This also accounts for the annual period of turnover of one part of the capital, and the more than annual (decennial) period of the other part.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Physiocratic and early classical economists noticed annual versus multi-year turnovers but lacked a scientific value theory to explain them.",
+    "explanation": "Quesnay observed that annual agricultural advances (seeds, wages) turn over each harvest while original advances (plows, buildings) last roughly ten years. Marx credits the Physiocrats for spotting this temporal contrast, even though they confined it to farming rather than industrial capital as a whole.",
+    "context": "Marx traces the historical roots of turnover theory from the Physiocrats through Adam Smith in Part II.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

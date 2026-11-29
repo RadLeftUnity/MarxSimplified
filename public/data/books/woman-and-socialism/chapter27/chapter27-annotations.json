@@ -2,12 +2,48 @@
   {
     "id": "bebel-ws-ch27-ann-1",
     "targetText": "When, in the new society, the young generation has come of age, the further education will be every person's own concern.",
-    "summary": "Freed from commercial patronage and the capitalist division of labor, art, literature, theater, and scientific research in socialist society will flourish on an unprecedented scale as every individual enjoys abundant leisure to cultivate their creative and intellectual talents.",
-    "explanation": "Freed from commercial patronage and the capitalist division of labor, art, literature, theater, and scientific research in socialist society will flourish on an unprecedented scale as every individual enjoys abundant leisure to cultivate their creative and intellectual talents.",
+    "summary": "Bebel envisions socialist adulthood as an era of self-directed lifelong learning freed from the rigid capitalist division of labor.",
+    "explanation": "Once basic polytechnical education ends, individuals choose their scientific, historical, or artistic pursuits according to genuine inclination rather than market demand. By abolishing the narrow caste of professionalized specialists, socialism unlocks vast reservoirs of creative and scientific talent previously stifled by wage labor.",
+    "context": "This vision echoes Marx and Engels's argument in The German Ideology that communist society ends the lifelong subordination of individuals to a single exclusive sphere of activity.",
     "topics": [
-      "Socialized Production",
-      "Class Struggle",
-      "Historical Materialism"
+      "Socialist Transition",
+      "Individualism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch27-ann-2",
+    "targetText": "When, for the free human beings of the future, it will no longer be the purpose of life to obtain the means of subsistence, but, as a result of a new belief, or rather, knowledge, they will be certain of obtaining the means of subsistence in return for an appropriate natural activity, when, in short, industry will no longer be our mistress, but our servant, the true purpose of life will become the enjoyment of life, and by education we will endeavor to make our children capable of its real enjoyment.",
+    "summary": "Quoting Richard Wagner, Bebel shows that liberating humanity from economic anxiety turns industry into a servant of creative human enjoyment.",
+    "explanation": "Bebel adopts Wagner's 1850 revolutionary formulation to illustrate how socialism transforms the relationship between necessity and freedom. When automated, collectively organized production secures everyone's livelihood with minimal toil, artistic creation and cultural life cease to be luxuries for the rich and become the everyday birthright of all.",
+    "context": "Composer Richard Wagner wrote Art and Revolution in 1850 while in exile after participating in the 1849 Dresden May Uprising alongside Mikhail Bakunin and German democrats.",
+    "topics": [
+      "Stages of Socialism and Communism",
+      "Human Nature",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch27-ann-3",
+    "targetText": "Moreover, the newspapers, as well as a majority of the magazines, have a very unworthy mission in their advertising sections, and their reports of the money-market serve the same interests on a different field. The material interest of the publishers determines the contents.",
+    "summary": "Bebel critiques the capitalist press as a commercial enterprise whose editorial content is dictated by advertisers, financial markets, and class interests.",
+    "explanation": "Beneath the myth of a free bourgeois press, Bebel identifies structural censorship driven by private ownership, advertising revenue, and criminal press laws. Journalists and writers are reduced to wage-earners who must flatter ruling-class prejudices or face economic ruin, degrading public culture into superficial entertainment and market propaganda.",
+    "context": "In Imperial Germany, strict press laws and lèse-majesté statutes routinely resulted in fines and prison sentences for socialist editors, including Bebel himself.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch27-ann-4",
+    "targetText": "The naive conception, that a difference of opinions would be suppressed in a Socialistic community, can be maintained only by those who consider the bourgeois world a perfect state of society, and, out of hostility to Socialism, seek to slander and belittle it. A society founded upon perfect, democratic equality, will bear no oppression.",
+    "summary": "Bebel argues that genuine freedom of thought and artistic debate can only thrive under socialist democracy, free from publisher monopolies and state censorship.",
+    "explanation": "Turning the bourgeois accusation of socialist censorship on its head, Bebel contends that uninterrupted scientific and cultural progress requires open conflict of opinions. When publishing and cultural venues are democratically organized by the community rather than private proprietors, writers answer to impartial peers and the public rather than profit margins.",
+    "context": "Bebel's defense of intellectual pluralism countered conservative and liberal propaganda during the 1890s and 1900s that portrayed Social Democracy as hostile to artistic freedom.",
+    "topics": [
+      "Socialist Transition",
+      "Democracy and Elections",
+      "Individualism"
     ]
   }
 ]

@@ -1,14 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-effect-of-turnover-time-on-magnitude-of-advanced-capital-ann-1",
     "targetText": "Thus the turnover at the end of the year is as follows: &pound;600 have completed their circuit eight times, making &pound;4,800.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Faster turnover lets a smaller advanced capital accomplish the same annual production volume as a much larger slow-turning capital.",
+    "explanation": "If a firm turns over 600 pounds eight times a year, it sets 4,800 pounds of value in motion over twelve months. Turnover velocity therefore directly determines how much money-capital a capitalist must advance upfront to sustain continuous production.",
+    "context": "In Chapter 15, Marx begins calculating how the relationship between working period and circulation period dictates the total capital advance.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-effect-of-turnover-time-on-magnitude-of-advanced-capital-ann-2",
     "targetText": "Chapter 15: Effect of the Time of Turnover on the Magnitude of Advanced Capital In this chapter and in the next, the sixteenth, we shall treat of the influence of the time of turnover on the self-expansion of capital.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Chapters 15 and 16 demonstrate how turnover time governs both the size of capital required and the rate of surplus-value expansion.",
+    "explanation": "Unless a capitalist pauses production every time finished goods are waiting to be sold, additional capital must be advanced to bridge the circulation period. Marx sets up this quantitative model to show how production and circulation schedules interact to lock up or release money-capital.",
+    "context": "This introductory passage frames the mathematical turnover models that occupy the remainder of Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-effect-of-turnover-time-on-magnitude-of-advanced-capital-ann-3",
     "targetText": "Let us, for the time being, leave aside that portion of the value of the product which is added to it by the average wear and tear of the fixed capital, and also the surplus-value added to the product during the process of production.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Marx abstracts from fixed-capital depreciation and surplus-value to isolate the pure turnover mechanics of circulating capital.",
+    "explanation": "By holding fixed capital wear and surplus-value aside temporarily, Marx makes the cash-flow timing of wages and raw materials crystal clear. Once the core rhythm of circulating capital advances is established, those omitted elements can be reintroduced without confusion.",
+    "context": "This simplifying assumption in Chapter 15 mirrors Marx's dialectical method of moving from pure cases to concrete complexity.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

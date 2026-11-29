@@ -1,6 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-first-illustration-ann-1",
     "targetText": "Scheme of Simple Reproduction I.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Marx contrasts the baseline scheme of simple reproduction (I: 6,000, II: 3,000) with a modified initial scheme for expanded reproduction.",
+    "explanation": "Marx begins his First Illustration by placing the simple reproduction table (where I(v + s) = 2,000 equals IIc = 2,000) side by side with an accumulation table where I(v + s) = 2,000 exceeds IIc = 1,500. That 500 gap in means of production is the physical surplus available for net capital accumulation. Without I(v + s) > IIc, society cannot expand its productive apparatus.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (First Illustration), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-first-illustration-ann-2",
+    "targetText": "If things are to proceed normally, accumulation in II must take place more rapidly than in I, because otherwise the portion I(v + s) which must be converted into commodities II will grow more rapidly than IIc, for which alone it can be exchanged.",
+    "summary": "For expanded reproduction to stay balanced, Department II must accumulate fast enough to absorb the growing demand from Department I.",
+    "explanation": "In his First Illustration of expanded reproduction, Marx uncovers a strict proportionality constraint on capitalist growth. As Department I accumulates and hires more workers (increasing Iv) while capitalists also consume part of Is, the demand for consumer goods I(v + consumed s) expands. Department II must therefore convert enough of its own surplus-value into constant capital (IIc) to match Department I's growing consumption demand, or else equilibrium breaks down.",
+    "context": "In Chapter 21, Section III.1, Marx constructs his first numerical schema of extended reproduction to test the equilibrium conditions between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-first-illustration-ann-3",
+    "targetText": "If reproduction really starts on an extended scale, then the 100 of variable money-capital I flow back through the hands of its working-class to II, while II transfers 100s in commodity-supply to I and at the same time 50 in commodity-supply to its own working-class.",
+    "summary": "Expanded reproduction requires Department II to supply additional consumer goods for both its own new workers and Department I's new workers.",
+    "explanation": "Marx traces how money and real goods move when accumulation begins. Capitalists in Department I advance additional money-wages (100v) to hire new workers, who immediately spend that money on food and clothing from Department II. Department II thus realizes part of its surplus-value in cash and uses it to buy additional means of production from Department I, linking the growth of both sectors.",
+    "context": "This numerical example in Chapter 21's First Illustration demonstrates how accumulation in Department I depends on corresponding material adjustments in Department II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -1,18 +1,44 @@
 [
   {
+    "id": "das-kapital-vol-3-ch11-1",
     "targetText": "Equalisation of the General Rate of Profit Through Competition.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Competition among capitals is the real-world mechanism that equalizes profit rates across industries.",
+    "explanation": "While Chapter 9 showed the arithmetic of the average rate of profit, Chapter 10 explains the actual market process that brings it about. Capitalists withdraw investment from low-profit branches and rush into high-profit ones, shifting supply and demand until prices settle around prices of production.",
+    "context": "Chapter 10 moves from the structural transformation of values into prices of production to the competitive dynamics of market-values and market-prices.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch11-2",
     "targetText": "Now, if the commodities are sold at their values, then, as we have shown, very different rates of profit arise in the various spheres of production, depending on the different organic composition of the masses of capital invested in them.",
-    "explanation": "The organic composition of capital ($c/v$) reflects the ratio of dead labor (machinery and materials) to living labor-power employed in production."
+    "summary": "Selling commodities strictly at their labor values would leave industries with wildly unequal profit rates.",
+    "explanation": "Because industries differ in their organic composition of capital (c/v), selling goods at their direct labor values yields high profit rates where living labor is plentiful and low profit rates where machinery dominates. Capital cannot tolerate such permanent disparities, so competition forces prices away from individual values toward prices of production.",
+    "context": "Marx restates the starting contradiction of Part II in Chapter 10 to show why capital mobility necessarily transforms commodity values into prices of production.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch11-3",
     "targetText": "Between the spheres more or less approximating the average there is again a tendency toward equalization, seeking the ideal average, i.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Capital mobility continually pulls divergent industry profit rates toward a shifting social average.",
+    "explanation": "Equalization is never a finished state but a continuous gravitational pull. As capital flows toward higher-return sectors and away from lower-return ones, market prices oscillate around prices of production, tending toward an ideal average profit rate that is constantly disrupted by technical change.",
+    "context": "Within Chapter 10's discussion of competition, this clarifies how the general rate of profit operates dynamically rather than as a static equilibrium.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch11-4",
     "targetText": "But even in other, less developed, modes of production that which is produced in relatively small quantities as a common product by small-scale, even if numerous, producers, is concentrated in large quantities ; at least in the case of the vital commodities ; in the hands of relatively few merchants.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Even before full capitalism, merchants concentrated scattered small-scale production into wholesale trade.",
+    "explanation": "Commercial or merchant capital does not create new surplus-value directly, but collects a share of total social profit by speeding up the circulation and sale of goods. Historically, merchants bridged scattered peasant and artisan producers to wider markets, laying early groundwork for exchange at values before capitalist prices of production emerged.",
+    "context": "In Chapter 10's historical digression on how values preceded prices of production, Marx notes how merchant concentration shaped early commodity exchange.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

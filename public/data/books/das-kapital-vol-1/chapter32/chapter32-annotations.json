@@ -9,5 +9,39 @@
       "Historical Materialism",
       "Political Economy"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter32-ann-2",
+    "targetText": "With the setting free of a part of the agricultural population, therefore, their former means of nourishment were also set free. They were now transformed into material elements of variable capital. The peasant, expropriated and cast adrift, must buy their value in the form of wages, from his new master, the industrial capitalist. That which holds good of the means of subsistence holds with the raw materials of industry dependent upon home agriculture. They were transformed into an element of constant capital.",
+    "summary": "Expropriating peasants simultaneously converts their former food and raw materials into variable and constant capital for industry.",
+    "explanation": "Expelling peasants from the land did not reduce agricultural output; rather, it severed the direct producers from the food and raw materials they once produced for themselves. Foodstuffs became wage-goods (variable capital) that displaced workers had to buy back with wages, while crops like flax and wool became industrial raw materials (constant capital) concentrated in capitalist factories.",
+    "context": "Part VIII, Chapter 30: Reaction of the Agricultural Revolution on Industry. Marx explains how agrarian expropriation supplies both labour-power and the material elements of industrial capital.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter32-ann-3",
+    "targetText": "The spindles and looms, formerly scattered over the face of the country, are now crowded together in a few great labour-barracks, together with the labourers and the raw material. And spindles, looms, raw material, are now transformed from means of independent existence for the spinners and weavers, into means for commanding them and sucking out of them unpaid labour.",
+    "summary": "Concentrating scattered tools into factories transforms instruments of independent livelihood into instruments for extracting unpaid labour.",
+    "explanation": "Marx highlights the social transformation underlying industrialization: the physical flax, spindles, and looms did not change their material nature, yet their social role inverted. Once owned by scattered peasant families for self-directed production, they were concentrated under capitalist ownership to command wage-workers and extract surplus-value.",
+    "context": "Part VIII, Chapter 30: Reaction of the Agricultural Revolution on Industry. Marx illustrates this transformation with the fate of Westphalian flax-spinning peasants.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter32-ann-4",
+    "targetText": "Modern Industry alone, and finally, supplies, in machinery, the lasting basis of capitalistic agriculture, expropriates radically the enormous majority of the agricultural population, and completes the separation between agriculture and rural domestic industry, whose roots ; spinning and weaving ; it tears up. [7] It therefore also, for the first time, conquers for industrial capital the entire home market.",
+    "summary": "Mechanized modern industry completes the separation of agriculture from domestic manufacture and conquers the entire national home market.",
+    "explanation": "Early manufacture still relied on rural handicrafts for preparatory work and could not fully eradicate peasant self-sufficiency. Only mechanized modern industry, by undercutting hand-spinning and hand-weaving and introducing agricultural machinery, permanently tore apart farming and domestic craft, securing the entire domestic market for industrial capital.",
+    "context": "Part VIII, Chapter 30: Reaction of the Agricultural Revolution on Industry. Marx concludes the chapter by contrasting early manufacture with mechanized modern industry.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

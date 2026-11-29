@@ -1,14 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-3-ch46-1",
     "targetText": "Conversely, the existence and concept of price of production and general rate of profit, which it implies, rest upon the fact that individual commodities are not sold at their value.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Commodities can have values above their prices of production without generating rent, because competition normally equalizes profits.",
+    "explanation": "In manufacturing spheres with low organic composition of capital, commodities contain more surplus value than the average profit their capitals receive. Yet free competition transfers that excess surplus value into the general profit pool rather than allowing manufacturers to pocket it as surplus profit or rent.",
+    "context": "In Chapter 46 (Absolute Ground-Rent), Marx explains why even the worst cultivated land can yield rent, solving a puzzle Ricardo could not explain.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch46-2",
     "targetText": "The relation of the price of production of a commodity to its value is determined solely by the ratio of the variable part of the capital with which the commodity is produced to its constant part, or by the organic composition of the capital producing it.",
-    "explanation": "The organic composition of capital ($c/v$) reflects the ratio of dead labor (machinery and materials) to living labor-power employed in production."
+    "summary": "Whether a commodity's value exceeds its price of production depends on its organic composition of capital compared to the social average.",
+    "explanation": "Because agriculture historically employs more living labor relative to constant capital (a lower organic composition) than average industry, agricultural commodities contain more surplus value than corresponds to the average profit. This excess of value over price of production provides the material source from which absolute ground rent is drawn.",
+    "context": "This core step in Chapter 46 links Marx's Volume 3 transformation of values into prices of production directly to the theory of absolute rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch46-3",
     "targetText": "It is the perpetual tendency of capitals to bring about through competition this equalisation in the distribution of surplus-value produced by the total capital, and to overcome all obstacles to this equalisation.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Capitalist competition constantly strives to equalize surplus value across sectors, but landed property blocks that equalization in agriculture.",
+    "explanation": "Normally, capital flows freely to equalize profit rates across all branches of production. In agriculture, however, private land monopoly acts as a barrier: landlords refuse to allow capital onto even the worst unused soil unless they are paid rent, forcing agricultural prices above prices of production toward their full values.",
+    "context": "Chapter 46 shows that absolute ground rent is the direct economic product of private landed property obstructing the free movement of capital.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-the-constant-capital-in-both-departments-ann-1",
     "targetText": "The machine-manufacturer must therefore sell 12 of the 18 machines in order to replace his expended constant capital, which he requires for the reproduction of 18 new machines.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "An individual machine-maker sells 12 of 18 machines to replace his own constant capital, illustrating how Ic is replaced in kind.",
+    "explanation": "Marx uses a concrete example of an individual capitalist producing 18 machines worth 9,000 (6,000c + 1,500v + 1,500s) to demystify constant capital replacement. Just as the machine-maker sells 12 machines to buy iron, coal, and parts from other Department I firms, Department I as a whole exchanges its 4,000c internally across mining, steel, and engineering firms. The mystery disappears once individual and social perspectives are compared.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (The Constant Capital in Both Departments), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-constant-capital-in-both-departments-ann-2",
+    "targetText": "The difficulty, then, does not consist in the analysis of the value of the social product itself. It arises in the comparison of the component parts of the value of the social product with its material constituents.",
+    "summary": "The real puzzle of social reproduction lies in matching the value components (c, v, s) with their physical commodity forms.",
+    "explanation": "Marx explains why earlier economists were baffled by aggregate reproduction. In value terms, the annual product is simply 6,000c + 1,500v + 1,500s = 9,000. The paradox appears when comparing value to physical goods: the year's new labor (3,000 v + s) seems to equal the entire output of consumer goods (Department II), making it look as if society spent zero living labor on the 6,000 of means of production (Department I). Resolving this requires tracking the inter-departmental exchange I(v + s) = IIc.",
+    "context": "In Chapter 20, Section VIII, Marx solves the paradox that led Adam Smith to omit constant capital by showing how value and use-value align across Departments I and II.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-constant-capital-in-both-departments-ann-3",
+    "targetText": "The total value of the articles of consumption of II is therefore equal to the sum of the new value-product of I and II, or II(c + v + s) equal to I(v + s) + II(v + s), hence equal to the sum of the new values produced by the year's labour in the form of v plus s.",
+    "summary": "Under simple reproduction, the total value of annual consumer goods equals all new living labor value (v + s) added across both departments.",
+    "explanation": "Marx demonstrates the mathematical identity that both explains and corrects Adam Smith's illusion. Because I(v + s) equals IIc, the total output of Department II equals I(v + s) + II(v + s), meaning society's annual consumer goods absorb the entire year's newly added value. However, two-thirds of that value was actually created in Department I and exchanged for Department II's constant capital, proving that constant capital c does not vanish from total social value.",
+    "context": "This equation in Chapter 20 proves that while annual consumption equals annual new value (v + s), constant capital (6,000c) remains an indispensable component of total social production.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

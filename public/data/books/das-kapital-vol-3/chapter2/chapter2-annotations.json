@@ -2,6 +2,32 @@
   {
     "id": "das-kapital-vol-3-cost-price-and-profit-ann-1",
     "targetText": "The value of every commodity produced in the capitalist way is represented\nin the formula: C = c + v + s. If we subtract surplus-values from this value of the\nproduct there remains a bare equivalent or a substitute value in goods, for the\ncapital-value c + v expended in the elements of production.",
-    "explanation": "Total commodity value equals constant capital (c) + variable capital (v) + surplus value (s). Capitalists measure cost price as (c + v) and view surplus value (s) as profit on their entire outlay."
+    "summary": "Commodity value splits into the capital outlay replaced by the cost-price (c + v) and the unpaid surplus-value (s).",
+    "explanation": "Total commodity value equals constant capital (c) plus variable capital (v) plus surplus-value (s). Capitalists group constant and variable capital together as the cost-price (c + v) because both represent money they advanced, while treating surplus-value (s) as profit yielded by that total outlay.",
+    "context": "Marx opens Volume 3 by bridging the abstract production and circulation analyses of Volumes 1 and 2 to the concrete surface forms of capitalist competition, beginning with how cost-price conceals the origin of surplus-value.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-cost-price-and-profit-ann-2",
+    "targetText": "What the commodity costs the capitalist and its actual production cost are\ntwo quite different magnitudes. That portion of the commodity-value making up\nthe surplus-value does not cost the capitalist anything simply because it costs\nthe labourer unpaid labour.",
+    "summary": "The capitalist's monetary cost-price excludes surplus-value, which costs the worker unpaid labor.",
+    "explanation": "Marx distinguishes between what a commodity costs the capitalist (c + v) and its true labor cost (c + v + s). Because the capitalist pays only for labor-power and not for the entire working day, surplus-value costs the capitalist nothing while costing the worker unpaid labor-time. This gap allows profit to appear as a markup on advanced capital rather than extracted labor.",
+    "context": "Within Chapter 1 on cost-price and profit, this passage exposes the ideological illusion embedded in capitalist bookkeeping, where living labor's unpaid contribution vanishes behind cost accounting.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-cost-price-and-profit-ann-3",
+    "targetText": "The two elements of the cost-price, in the present case 400c + 100v, have only this in common that they are both parts of the commodity-value that replace advanced capital.",
+    "summary": "Constant and variable capital play completely different roles in value creation even though both enter cost-price.",
+    "explanation": "Constant capital (means of production) merely transfers its pre-existing value to the new product, whereas variable capital (wages) hires living labor-power that creates brand-new value, including surplus-value. Lumping both together into cost-price erases this qualitative distinction and makes wages look just like another raw material expense.",
+    "context": "Marx concludes the core argument of Chapter 1 by showing how the category of cost-price sets the stage for the mystification of profit in Chapter 2.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

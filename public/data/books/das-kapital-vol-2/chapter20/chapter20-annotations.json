@@ -1,6 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-time-of-purchase-and-sale-ann-1",
     "targetText": "Just as the time of circulation of capital is a necessary segment of its time of reproduction, so the time in which the capitalist buys and sells and scours the market is a necessary part of the time in which he functions as a capitalist, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Time spent buying and selling is an unavoidable part of the capitalist's business cycle, even though it creates no value.",
+    "explanation": "Scouring markets for buyers and suppliers is essential for capital to complete its metamorphoses, so it counts as part of the capitalist's necessary operating time. However, unlike time in production, this circulation activity yields no surplus-value and acts as a drag on accumulation.",
+    "context": "In this subsection of Chapter 6, Marx examines how the time devoted to purchase and sale affects capital's overall reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-time-of-purchase-and-sale-ann-2",
+    "targetText": "At all events the time consumed for this purpose constitutes one\nof the costs of circulation which adds nothing to the converted values.\nIt is the cost of converting them from the commodity-form into the money-form.",
+    "summary": "Time spent converting commodities into money is an unproductive overhead cost of market exchange.",
+    "explanation": "Whether performed by an independent producer or a large capitalist firm, the labour-time spent on market transactions adds zero value to the goods being traded. It represents a deduction from society's productive capacity required solely to mediate private commodity exchange.",
+    "context": "Marx reiterates this core principle of Chapter 6 to distinguish pure exchange time from value-creating transport and storage.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-conclusions-ann-1",
     "targetText": "But, apart from the greater spoilage of the fixed capital during the idle 16 weeks and apart from the appreciation of labour, which must be paid during the entire year, even if employed only during a part of it, such a regular interruption of the process of production is altogether irreconcilable with the operations of modern big industry.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Modern large-scale industry requires continuous production, forcing capitalists to advance supplemental capital rather than pause during circulation.",
+    "explanation": "Stopping a factory for weeks while waiting for goods to sell would cause machinery to rust and workers to disperse, destroying productive continuity. Capitalists therefore keep supplemental circulating capital in reserve to maintain uninterrupted output, even though this periodically releases idle money-capital.",
+    "context": "In the conclusion to Chapter 15, Marx summarizes why continuous production in modern industry requires supplemental capital advances.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-conclusions-ann-2",
+    "targetText": "It follows that for the aggregate social capital, so\nfar as its circulating part is concerned, the release of capital must be\nthe rule, while the mere alternation of portions of capital functioning\nsuccessively in the production process must be the exception.",
+    "summary": "Across the whole economy, the periodic release of idle money-capital through turnover asymmetry is the normal rule.",
+    "explanation": "Because working periods and circulation periods rarely match in exact whole-number ratios, almost every industrial capital periodically frees up a portion of its circulating capital as money. This structural release of money-capital feeds the banking system and credit markets.",
+    "context": "Marx generalizes his turnover arithmetic from individual firms to aggregate social capital at the close of Chapter 15.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-conclusions-ann-3",
+    "targetText": "The capital released in\nthe form of money-capital must therefore be at least equal to the variable\nportion of capital invested in wages.",
+    "summary": "Because labour-power cannot be stockpiled in advance, the wage-fund portion of released capital always takes liquid money form.",
+    "explanation": "While a capitalist may choose to hold raw-material reserves in physical inventory when market prices are favourable, labour-power must be paid in money each week. Consequently, at least the variable-capital share of released capital always re-emerges as free money-capital.",
+    "context": "This insight bridges Chapter 15's general turnover conclusions with Chapter 16's focused study of variable capital turnover.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { HelpCircle, Search, BookOpen, Tag, Check, Link as LinkIcon, ArrowRight, BookMarked, ListFilter, Globe, FileText, ExternalLink } from 'lucide-react';
 import { FAQ_ITEMS, FAQ_CATEGORIES } from '../data/faq/faqData';
@@ -36,6 +36,7 @@ export const FAQ: React.FC<FAQProps> = ({
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const detailBodyRef = useRef<HTMLDivElement>(null);
 
   // Initialize selected question from URL or default to first question
   const [selectedQuestionId, setSelectedQuestionId] = useState<string>(() => {
@@ -43,6 +44,13 @@ export const FAQ: React.FC<FAQProps> = ({
     const matched = FAQ_ITEMS.find((item) => item.id === urlTarget);
     return matched ? matched.id : FAQ_ITEMS[0].id;
   });
+
+  // Reset scroll position of the answer body when question changes
+  useEffect(() => {
+    if (detailBodyRef.current) {
+      detailBodyRef.current.scrollTop = 0;
+    }
+  }, [selectedQuestionId]);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -293,7 +301,9 @@ export const FAQ: React.FC<FAQProps> = ({
                 </button>
               </div>
 
-              {/* Quick Summary / Analysis Box */}
+              {/* Scrollable Answer Body */}
+              <div ref={detailBodyRef} className="faq-detail-body vertical-scroll">
+                {/* Quick Summary / Analysis Box */}
               <div className="faq-short-answer-box">
                 <div className="short-answer-heading">
                   <HelpCircle className="icon-small text-gold" />
@@ -509,6 +519,7 @@ export const FAQ: React.FC<FAQProps> = ({
                   </div>
                 </div>
               )}
+              </div>
             </article>
           ) : (
             <div className="faq-empty-state glass-panel">

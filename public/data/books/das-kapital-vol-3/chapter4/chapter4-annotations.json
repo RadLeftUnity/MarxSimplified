@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-3-ch4-1",
     "targetText": "III Part I The Conversion of Surplus-Value into Profit and of the Rate of Surplus-Value into the Rate of Profit Chapter 3.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "This chapter analyzes the exact mathematical relationship between the rate of profit and the rate of surplus-value.",
+    "explanation": "The rate of profit (p' = s/C) measures surplus-value relative to total invested capital (constant plus variable), whereas the rate of surplus-value (s' = s/v) measures exploitation relative to variable capital alone. Marx uses this distinction to investigate how changes in constant capital, variable capital, and wages alter profitability.",
+    "context": "Following the definition of the rate of profit in Chapter 2, Chapter 3 examines the algebraic ratios governing how p' and s' move relative to one another before introducing turnover or competition.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch4-2",
+    "targetText": "the rate of profit is related to the rate of surplus-value as the variable capital is to the total capital.",
+    "summary": "The rate of profit is strictly smaller than the rate of surplus-value in proportion to the share of wages in total capital.",
+    "explanation": "From p' = s'(v/C), Marx shows that the rate of profit is always a fraction of the rate of surplus-value determined by the ratio v/(c + v). Whenever constant capital grows relative to variable capital, the rate of profit falls even if the rate of exploitation stays constant. Only in the impossible case of zero constant capital could p' equal s'.",
+    "context": "This proportion is the core formula of Chapter 3 and lays the mathematical groundwork for the tendency of the rate of profit to fall later in Part III.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch4-3",
+    "targetText": "Hence, we see that a prolonged working-day (or a corresponding increase in the intensity of labour) and a fall in wages both increase the amount, and thus the rate, of surplus-value. Conversely, a rise in wages, other things being equal, would lower the rate of surplus-value.",
+    "summary": "Longer hours, faster work, or lower wages raise both surplus-value and the rate of profit, while higher wages reduce them.",
+    "explanation": "Marx demonstrates that class struggle over the length of the working day, work intensity, and wage levels directly governs both s' and p'. A rise in wages does not increase total value created; it only shifts the split between paid labor (v) and unpaid surplus-labor (s), compressing profitability. Conversely, extending hours or cutting wages expands s at the expense of the worker.",
+    "context": "Here Marx connects the abstract ratios of Chapter 3 back to the concrete class conflict over wages and the working day analyzed in Volume 1.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

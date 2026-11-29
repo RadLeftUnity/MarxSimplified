@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-3-ch6-1",
     "targetText": "III Part I The Conversion of Surplus-Value into Profit and of the Rate of Surplus-Value into the Rate of Profit Chapter 5.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "This chapter analyzes how capitalists raise the rate of profit by economizing on constant capital.",
+    "explanation": "Given a fixed rate of surplus-value, capitalists can boost the rate of profit (s/[c+v]) by reducing the denominator c, the cost of machinery, buildings, and raw materials. Marx shows that these savings are achieved through longer working hours, large-scale cooperation, industrial waste recycling, and worker-endangering cost-cutting.",
+    "context": "Having examined turnover in Chapter 4, Marx turns in Chapter 5 to the ways capitalists manipulate constant capital itself to defend or increase profitability.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch6-2",
+    "targetText": "This total economy, arising as it does from the concentration of means of production and their use en masse, imperatively requires, however, the accumulation and co-operation of labourers, i.e., a social combination of labour. Hence, it originates quite as much from the social nature of labour, just as surplus-value originates from the surplus-labour of the individual labourer considered singly.",
+    "summary": "Economies of scale in buildings, power, and machinery stem from the social combination of workers, not from capital itself.",
+    "explanation": "Centralizing workers in a large factory allows one central engine, shared lighting, and shared storage to serve many laborers at far lower cost per unit than scattered workshops. Marx argues that this efficiency is a product of collective social labor, yet capital appropriates the resulting cost savings as its own profit.",
+    "context": "In Section I of Chapter 5, Marx extends his Volume 1 analysis of cooperation to show how socialized labor reduces constant capital outlays per worker.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch6-3",
+    "targetText": "If the surplus-value is given, the rate of profit can be increased only by reducing the value of the constant capital required for commodity-production.",
+    "summary": "When surplus-value is fixed, cheaper constant capital is the only way to raise the rate of profit.",
+    "explanation": "Because the rate of profit is s/(c + v), holding s and v constant means profit rates can rise only if c shrinks in value. Capitalists achieve this both through productivity gains in machine-making and raw-material industries and by ruthlessly skimping on workplace safety, ventilation, and factory conditions at the expense of workers' health.",
+    "context": "This principle underpins Chapter 5's extensive documentation of industrial cost-cutting and later becomes a key counteracting tendency against the falling rate of profit in Part III.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

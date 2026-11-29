@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-working-period-greater-than-the-period-of-circulation-ann-1",
     "targetText": "Thus the turnover at the end of the year is as follows: &pound;600 have completed their circuit eight times, making &pound;4,800.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "When the working period exceeds the circulation period, returning money-capital arrives before the current working period ends.",
+    "explanation": "Because capital I returns from circulation while capital II is still mid-production, part of the total advanced capital is periodically set free as idle money. The total annual turnover of 4,800 pounds demonstrates how overlapping cycles generate temporary cash surpluses.",
+    "context": "In Section II of Chapter 15, Marx examines how a longer working period alters the cash-flow rhythm of advanced capital.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-working-period-greater-than-the-period-of-circulation-ann-2",
     "targetText": "The Working Period Greater than the Period of Circulation The working and turnover periods of capitals I and II cross one another instead of relieving one another.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Asymmetrical working and circulation periods cause capital portions to cross paths and periodically release idle money-capital.",
+    "explanation": "Unlike the symmetrical case where capitals cleanly trade places, a shorter circulation period means money returns early and cannot be immediately absorbed into the ongoing working period. This released money-capital either sits in bank deposits or enters the credit system.",
+    "context": "Marx shows how the technical timing of turnover naturally generates pools of loanable money-capital in the credit system.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

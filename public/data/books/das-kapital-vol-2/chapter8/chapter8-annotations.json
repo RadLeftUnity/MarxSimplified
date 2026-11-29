@@ -2,6 +2,22 @@
   {
     "id": "das-kapital-vol-2-the-circuit-of-productive-capital-ann-1",
     "targetText": "The circuit of productive capital has the general formula P ... C' ; M' ; C\n... P. It signifies the periodical renewal of the functioning of productive\ncapital, hence its reproduction, or its process of production as a process\nof reproduction aiming at the self-expansion of value; not only production\nbut a periodical reproduction of surplus-value; the function of industrial\ncapital in its productive form, and this function performed not once but\nperiodically repeated, so that the renewal is determined by the starting-point.\nA portion of C' may (in certain cases, in various branches of industrial\ncapital) re-enter directly as means of production into the same labour-process\nout of which it came in the shape of a commodity. This merely saves the\ntransformation of the value of this portion into real money or token-money\nor else the commodity finds an independent expression only as money of\naccount. This part of value does not enter into the circulation. Thus values\nenter into the process of production which do not enter into the process\nof circulation. The same is true of that part of C' which is consumed by\nthe capitalist in kind as part of the surplus-product. But this is insignificant\nfor capitalist production. It deserves consideration, if at all, only in\nagriculture.",
-    "explanation": "The circuit P...C'...M'...P emphasizes production. Productive capital creates goods, sells them for money, and reinvests in production elements."
+    "summary": "The circuit of productive capital highlights continuous reproduction, where production is periodically renewed through circulation.",
+    "explanation": "The formula P...C'-M'-C...P shifts perspective from money-making to the recurring renewal of production itself. Productive capital creates commodities, sells them for money, and uses that money to repurchase labour-power and means of production so the cycle can repeat.",
+    "context": "Marx introduces the second of the three circuits of industrial capital in Part I, showing how production appears as the starting and ending point of reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-circuit-of-productive-capital-ann-2",
+    "targetText": "Circulation\nproper appears but as an instrument promoting the periodically renewed\nreproduction, rendered continuous by the renewal.",
+    "summary": "From the standpoint of productive capital, market circulation serves merely as a bridge between recurring cycles of production.",
+    "explanation": "Whereas the money-capital circuit treated production as a brief interruption in money's expansion, the productive-capital circuit reveals circulation as the mediating link that enables production to continue. This shift in perspective exposes the illusion that profit originates in buying and selling.",
+    "context": "Marx contrasts the circuit of productive capital with the circuit of money-capital to prepare for his critique of classical political economy's focus on production alone.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-variable-capital-and-surplus-value-in-both-departments-ann-1",
     "targetText": "They are equal because the constant capital-value re-appearing in II is equal to the value newly produced by I (value of variable capital plus surplus-value); therefore I(v + s) can buy the part of the product of II which represents the constant capital-value for its producers (in department II).",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Department II's constant capital (IIc) can be replaced only because it matches the new value I(v + s) created in Department I.",
+    "explanation": "Marx views the equilibrium condition I(v + s) = IIc from the standpoint of Department II. Although IIc represents past labor transferred into consumer goods, it is realized in money and replaced in kind by trading with Department I's newly produced value. This cross-department equality allows both sectors to renew their production on the same scale.",
+    "context": "In Chapter 20 on Simple Reproduction (Variable Capital and Surplus-Value in Both Departments), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-variable-capital-and-surplus-value-in-both-departments-ann-2",
     "targetText": "They are equal because the constant capital-value re-appearing in II is equal to the value newly produced by I (value of variable capital plus surplus-value); therefore I(v + s) can buy the part of the product of II which represents the constant capital-value for its producers (in department II).",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Department II's constant capital (IIc) can be replaced only because it matches the new value I(v + s) created in Department I.",
+    "explanation": "Marx views the equilibrium condition I(v + s) = IIc from the standpoint of Department II. Although IIc represents past labor transferred into consumer goods, it is realized in money and replaced in kind by trading with Department I's newly produced value. This cross-department equality allows both sectors to renew their production on the same scale.",
+    "context": "In Chapter 20 on Simple Reproduction (Variable Capital and Surplus-Value in Both Departments), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-variable-capital-and-surplus-value-in-both-departments-ann-3",
     "targetText": "On the assumption of simple reproduction the total value of the annually produced articles of consumption is therefore equal to the annual value-product, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Under simple reproduction, the total value of annual consumer goods equals the entire year's newly added value (v + s).",
+    "explanation": "Marx demonstrates why Adam Smith's error had a superficial plausibility. Because IIc equals I(v + s), the total value of Department II's consumer goods equals II(v + s) + I(v + s), which is the sum of all wages and surplus-value created in society that year. However, this does not mean constant capital vanished; it means two-thirds of the year's new labor went into producing means of production in Department I.",
+    "context": "In Chapter 20 on Simple Reproduction (Variable Capital and Surplus-Value in Both Departments), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

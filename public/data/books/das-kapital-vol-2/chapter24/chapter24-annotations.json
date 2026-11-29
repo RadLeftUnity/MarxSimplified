@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-formation-of-supply-in-general-ann-1",
     "targetText": "But the flow of the process of production and reproduction requires that a certain mass of commodities (means of production) should always be in the market, should therefore form a supply.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Continuous production requires a standing market supply of raw materials, tools, and subsistence goods ready for purchase.",
+    "explanation": "If producers had to wait for inputs to be manufactured on order, the circuit of capital would constantly stall. A standing commodity supply in the market is therefore a material condition for uninterrupted reproduction, even though holding inventory ties up capital.",
+    "context": "In Chapter 6's analysis of supply formation, Marx explains the tension between rapid capital turnover and the need for market inventories.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-formation-of-supply-in-general-ann-2",
+    "targetText": "Thus the existence of capital in its form of commodity-capital\nand hence of commodity-supply gives rise to costs which must be classed\nas costs of circulation, since they do not come within the sphere of production.",
+    "summary": "Holding commodities in warehouses requires buildings, equipment, and labour that count as circulation costs.",
+    "explanation": "Storing goods between production and sale demands constant capital for warehouses and variable capital for workers who guard and maintain the stock. While these outlays help preserve use-value against decay, they remain circulation costs outside the direct production process.",
+    "context": "Marx categorizes warehousing expenses within Chapter 6's broader taxonomy of circulation costs.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-formation-of-supply-in-general-ann-3",
+    "targetText": "As a matter of fact, supplies exist in three forms: in the form\nof productive capital, in the form a fund for individual consumption, and\nin the form of a commodity-supply or commodity-capital.",
+    "summary": "Every society holds reserves across production inputs, consumer goods, and market commodities, though capitalism shifts their proportions.",
+    "explanation": "Marx refutes Adam Smith's claim that supply formation is unique to capitalism by showing that pre-capitalist societies also kept reserves as consumption funds and production stocks. Capitalism simply converts an ever-larger share of social reserves into commodity-capital waiting to be sold.",
+    "context": "This historical comparison separates universal material requirements of reproduction from their specifically capitalist commodity form.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

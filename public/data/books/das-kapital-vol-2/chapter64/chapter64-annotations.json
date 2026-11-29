@@ -2,6 +2,31 @@
   {
     "id": "das-kapital-vol-2-the-two-departments-of-social-production-ann-1",
     "targetText": "The total product, and therefore the total production, of society may\nbe divided into two major departments:",
-    "explanation": "Marx divides the economy into Department I (producing means of production, like machinery) and Department II (producing consumer goods, like food and clothes)."
+    "summary": "Marx divides all social production into Department I (means of production) and Department II (articles of consumption).",
+    "explanation": "This two-department division is the analytical backbone of Volume 2's reproduction schemas. Department I encompasses all industries producing machinery, raw materials, and equipment destined for productive consumption, while Department II encompasses all industries producing goods for individual consumption by workers and capitalists. Separating these two material roles solves the puzzle of how society replaces its capital stock.",
+    "context": "In this section on later economists, Marx traces how Ricardo, Say, Storch, and Ramsay inherited or struggled with Adam Smith's omission of constant capital.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-two-departments-of-social-production-ann-2",
+    "targetText": "And just as the value of every individual commodity, that of the entire annual product of each department consists of c + v + s.",
+    "summary": "The total annual output of both Department I and Department II breaks down into constant capital (c), variable capital (v), and surplus-value (s).",
+    "explanation": "Unlike Adam Smith, who dropped constant capital from the social product, Marx applies his complete value formula c + v + s to the aggregate output of both major sectors. Portion c represents the past labor embodied in consumed machinery and raw materials, while v + s represents the new value added by living labor during the year. Keeping all three components intact is essential for tracking how society replaces both its consumed means of production and its means of subsistence.",
+    "context": "In Chapter 20's foundational section on the two departments of social production, Marx sets up the mathematical framework for his reproduction schemas.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-two-departments-of-social-production-ann-3",
+    "targetText": "Consequently the wages and surplus-value of department II are exchanged within this department for products of this same department.",
+    "summary": "Workers and capitalists in the consumer goods sector buy their consumption items from within Department II itself.",
+    "explanation": "Marx traces the internal circulation of Department II (articles of consumption). Since Department II produces food, clothing, and other consumer goods, its workers spend their wages (IIv) and its capitalists spend their surplus-value (IIs) on goods already physically produced inside their own sector. This internal exchange clears II(v + s) without requiring any trade with Department I.",
+    "context": "This is the first of Marx's three foundational points for simple reproduction, isolating what stays within Department II from what must cross between departments.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

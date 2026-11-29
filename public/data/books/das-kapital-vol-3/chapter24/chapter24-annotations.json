@@ -1,24 +1,48 @@
 [
   {
+    "id": "das-kapital-vol-3-ch24-1",
     "targetText": "If the general rate of profit is given, this latter portion is determined by the rate of interest; and if the rate of interest is given, then by the general rate of profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Profit of enterprise and interest are inverse shares of gross profit: when one rises, the other falls.",
+    "explanation": "Gross profit is divided quantitatively into interest (paid for owning capital) and profit of enterprise (retained for deploying capital in production or trade). Once the general rate of profit is set, any rise in interest directly squeezes profit of enterprise, turning what was a quantitative split into a qualitative illusion where interest appears to come from property and enterprise profit from \"management.\"",
+    "context": "Chapter 23 examines how the split between interest and profit of enterprise creates ideological illusions about the source of capitalist income.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch24-2",
     "targetText": "Stock companies in general ; developed with the credit system ; have an increasing tendency to separate this work of management as a function from the ownership of capital, be it self-owned or borrowed.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Joint-stock corporations sever day-to-day management from capital ownership, proving capitalists are superfluous to production.",
+    "explanation": "Capitalists often justify profit of enterprise as a \"wage of superintendence\" for managing production. Marx points out that joint-stock companies hire salaried managers to run factories while shareholders collect dividends passively, exposing capitalist ownership as parasitic rather than productive.",
+    "context": "In Chapter 23, Marx uses the rise of joint-stock companies to dismantle the bourgeois apology that profit is a reward for managerial labor.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch24-3",
     "targetText": ", of the surplus-value, which the functioning capitalist, industrialist or merchant has to pay to the owner and lender of money-capital whenever he uses loaned capital instead of his own.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Interest is a slice of surplus-value transferred by the active capitalist to the money-lender for using borrowed capital.",
+    "explanation": "Whether a capitalist operates with borrowed money or personal funds, the total profit still comes from unpaid surplus-labor extracted in production. When operating on credit, the active industrialist or merchant simply hands over the interest portion of that surplus-value to the lender.",
+    "context": "Marx reiterates this foundation at the start of Chapter 23 before analyzing how active capitalists come to view their remaining profit as earned wages of management.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
     "id": "das-kapital-vol-3-ch24-4",
     "targetText": "\"Now, gentlemen,\" he said amid thunderous applause, \"to that\ncondition of bondage the Negro is assigned by Nature... He has strength, and\nhas the power to labour; but the Nature which created the power denied to him\neither the intellect to govern, or willingness to work.\" (Applause.)",
     "summary": "Marx exposes how slaveholders fabricate racist pseudoscience (\"assigned by Nature\") to justify forced labor and exploitation.",
-    "explanation": "Citing US pro-slavery lawyer Charles O'Conor, Marx demonstrates how ruling classes invent natural and biological hierarchies to justify both racial chattel slavery and the despotic rule of capitalists over wage workers.",
+    "explanation": "Citing US pro-slavery lawyer Charles O'Conor, Marx demonstrates how ruling classes invent natural and biological hierarchies to justify both racial chattel slavery and the despotic rule of capitalists over wage workers. Just as slaveholders claimed enslaved people lacked the intellect to govern themselves, industrialists claim workers need capitalist supervision to justify appropriating profit of enterprise.",
+    "context": "In Chapter 23, Marx draws this sharp parallel to show that the capitalist's \"work of supervision\" is an ideological cover for class domination, just like pro-slavery apologetics.",
     "topics": [
-      "Racial Equality",
-      "Capitalist Exploitation"
+      "Imperialism and Colonialism",
+      "Political Economy",
+      "Class Struggle"
     ]
   }
 ]

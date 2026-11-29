@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-3-ch51-1",
     "targetText": "Let us assume that a capital of the same organic composition, that is, the same proportion between employed living labour-power and constant capital set in motion, is compelled to pay �150 instead of �100 for the same labour-power which sets in motion the constant capital of 400.",
-    "explanation": "The organic composition of capital ($c/v$) reflects the ratio of dead labor (machinery and materials) to living labor-power employed in production."
+    "summary": "Even if capitalists are forced to pay higher wages for the same labor-power, the total newly created value remains unchanged.",
+    "explanation": "Marx uses a numerical example to prove that a wage increase from 100 to 150 pounds does not raise the total value of the commodity; it only shifts the division of new value between wages and surplus value. This directly refutes the bourgeois myth that higher wages automatically cause general price inflation.",
+    "context": "In Chapter 51 (Illusions Created by Competition), Marx exposes how everyday market appearances invert the real laws of value and surplus value.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch51-2",
     "targetText": "But to the industrialists, merchants and bankers, and to the vulgar economists, this appears quite different.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "To practical capitalists and vulgar economists, wages, profit, and rent appear to determine value rather than being derived from it.",
+    "explanation": "Because individual capitalists experience wages, interest, and rent as given costs that must be added together to set a selling price, competition creates the illusion that revenues compose commodity value. Marx shows that this inverted appearance hides the fact that living labor creates the total new value first.",
+    "context": "Chapter 51 explains why bourgeois ideology arises spontaneously from the surface experience of market competition.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

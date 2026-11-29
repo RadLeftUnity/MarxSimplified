@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-annual-rate-of-surplus-value-ann-1",
     "targetText": "Let the period of turnover be 5 weeks: the working period 4 weeks, the period of circulation 1 week.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "A 5-week turnover period yields 10 turnovers in a 50-week year, multiplying the annual mass of surplus-value.",
+    "explanation": "In this model, each 5-week cycle reproduces the 500 pounds of advanced variable capital plus 500 pounds of surplus-value. Repeating that cycle ten times per year generates 5,000 pounds of surplus-value from an initial wage advance of only 500 pounds.",
+    "context": "Marx uses this 5-week example in Chapter 16 to demonstrate how turnover velocity magnifies the annual rate of surplus-value.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-annual-rate-of-surplus-value-ann-2",
     "targetText": "What these two portions ; the variable and the constant part of the circulating capital ; have in common and what distinguishes them from the fixed capital is not that the value transferred from them to the product is circulated by the commodity-capital, i.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Both constant and variable circulating capital must be replaced in full each cycle, unlike fixed capital which wears out slowly.",
+    "explanation": "Fixed capital transfers only a fraction of its value per cycle while staying in the factory, whereas both raw materials and wages must be completely renewed from the proceeds of every sale. Yet once sold, the constant portion buys new materials while the variable portion returns as a money-fund to pay workers again.",
+    "context": "Marx clarifies why variable capital can be analyzed alongside constant circulating capital in turnover timing, yet remains uniquely responsible for surplus-value.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -2,13 +2,20 @@
   {
     "id": "das-kapital-vol-1-the-buying-and-selling-of-labour-power-ann-1",
     "targetText": "The change of value that occurs in the case\nof money intended to be converted into capital, cannot take place in the\nmoney itself, since in its function of means of purchase and of payment,\nit does no more than realise the price of the commodity it buys or pays\nfor; and, as hard cash, it is value petrified, never varying. [1] Just as little can it originate in the second act of circulation, the re-sale of the commodity, which does no more than transform the article from its\nbodily form back again into its money-form. The change must, therefore,\ntake place in the commodity bought by the first act, M-C, but not in its\nvalue, for equivalents are exchanged, and the commodity is paid for at\nits full value. We are, therefore, forced to the conclusion that the change\noriginates in the use-value, as such, of the commodity, i.e., in its consumption.\nIn order to be able to extract value from the consumption of a commodity,\nour friend, Moneybags, must be so lucky as to find, within the sphere of\ncirculation, in the market, a commodity, whose use-value possesses the\npeculiar property of being a source of value, whose actual consumption,\ntherefore, is itself an embodiment of labour, and, consequently, a creation\nof value. The possessor of money does find on the market such a special\ncommodity in capacity for labour or labour-power.",
-    "explanation": "Marx reveals the secret of profit: labor-power is the unique commodity whose actual use (working) creates entirely new value greater than its cost (wages)."
+    "summary": "Capitalist profit originates in buying and consuming a unique commodity: human labour-power, whose use creates new value.",
+    "explanation": "Marx reveals the secret of surplus-value without violating the law of equivalent exchange. Even when the capitalist pays the full market value for labour-power, consuming that commodity (putting the worker to work) creates entirely new value greater than the wage paid for it. Labour-power is thus the sole commodity whose consumption generates more value than it costs.",
+    "context": "Part II, Chapter 6: The Buying and Selling of Labour-Power (resolving the contradiction in the general formula of capital)",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
     "id": "das-kapital-vol-1-the-buying-and-selling-of-labour-power-ann-2",
     "targetText": "The value of labour-power is determined, as in the case of every\nother commodity, by the labour-time necessary for the production, and consequently\nalso the reproduction, of this special article.",
-    "explanation": "Wages reflect the cost of reproducing labor-power: the food, housing, training, and healthcare required for the worker to return to work tomorrow and raise children.",
-    "summary": "The value of labor-power: determined by the labor-time necessary for the production and reproduction of the worker's means of subsistence.",
+    "summary": "The value of labour-power is determined by the labour-time necessary for the production and reproduction of the worker's means of subsistence.",
+    "explanation": "Wages reflect the socially necessary cost of reproducing labour-power: the food, housing, clothing, training, and healthcare required for the worker to return to work tomorrow and raise the next generation of workers. Unlike other commodities, however, the value of labour-power also contains a historical and moral element shaped by class struggle and living standards.",
+    "context": "Part II, Chapter 6: The Buying and Selling of Labour-Power",
     "topics": [
       "Political Economy",
       "Class Struggle"

@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-costs-of-transportation-ann-1",
     "targetText": "Within the circuit of capital and the metamorphosis of commodities, which forms a part of the circuit, an interchange of matter takes place in social labour.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Moving goods physically to where they can be consumed is a continuation of production inside the sphere of circulation.",
+    "explanation": "Unlike buying, selling, or bookkeeping, transportation alters the spatial location of a commodity, which is necessary to realize its use-value. Therefore, transport labour is productive labour that transfers constant capital value and adds new value and surplus-value to the commodities moved.",
+    "context": "In the final section of Part I, Marx explains why the transport industry is an exception among circulation-sphere activities.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-costs-of-transportation-ann-2",
     "targetText": "In India, for instance, \"the disposition to hoard largely the grain for which little could be got in years of abundance\" was observed until very recent times.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Cheap, abundant goods often suffer higher relative transport costs, encouraging local hoarding when transport is underdeveloped.",
+    "explanation": "Because transport costs add value in proportion to weight and distance rather than a good's intrinsic value, bulky staples become disproportionately expensive to ship when prices are low. Developed capitalist transport reduces unit shipping costs, pulling previously isolated regions into the world market.",
+    "context": "Marx illustrates how transport infrastructure and shipping costs shape commodity circulation and regional market integration.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

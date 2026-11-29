@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch16-ann-1",
     "targetText": "The social dependence of a race, class, or sex, always finds expression in the laws and political conditions of the country in question.",
-    "summary": "Reviewing the discriminatory civil and political laws of European states, Bebel shows how legal codes reflect ruling-class and patriarchal interests, and explains why working-class women join forces with Social Democracy to win universal suffrage and civic equality.",
-    "explanation": "Reviewing the discriminatory civil and political laws of European states, Bebel shows how legal codes reflect ruling-class and patriarchal interests, and explains why working-class women join forces with Social Democracy to win universal suffrage and civic equality.",
+    "summary": "Legal codes and political institutions codify the dominance of the ruling class and patriarchal authority rather than neutral justice.",
+    "explanation": "Bebel applies the Marxist theory of the state and law as superstructure to women's legal status across Europe. Rooted in Roman property law, modern civil codes like the Napoleonic Code Civil and the German Civil Code subordinate wives to their husbands in property management, parental authority, and divorce. Even where reforms grant married women control over their wages, bourgeois law continues to reflect male and propertied class privileges.",
+    "context": "Across nineteenth-century Europe, legal systems varied from English common law coverture (reformed in 1870-1893) and the restrictive French Code Civil to the 1900 German Civil Code and Switzerland's 1907 code.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "The State and Dictatorship of the Proletariat",
+      "Family and Gender",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch16-ann-2",
+    "targetText": "The ruling classes were far more willing to abandon the patriarchial superiority of the common man over his working wife, than that of the man from their own ranks over his propertied wife.",
+    "summary": "Legal reforms granting women control over their own wages were driven by working-class realities and bourgeois reluctance to cede family property.",
+    "explanation": "Quoting Marianne Weber, Bebel highlights the class dynamics behind married women's property reforms in Britain, Scandinavia, and Germany. As millions of working-class women entered wage labor, ruling-class legislators found it easier to let working wives keep their modest earnings than to alter inheritance and property control within wealthy families. Legal equality thus remained partial and skewed toward preserving bourgeois wealth.",
+    "context": "In 1907, sociologist Marianne Weber published Wife and Mother in the Evolution of Law, analyzing how industrial wage labor reshaped European marital property legislation.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch16-ann-3",
+    "targetText": "When the assembly proclaimed \"the rights of man\" (les droits de l'homme), in 1793, she promptly recognized that they were only rights of men. In opposition to these, Olympe de Gouges, together with Rose Lacombe and others, wrote \"The rights of Women,\" in seventeen articles.",
+    "summary": "Women played a vital role in the French Revolution, yet bourgeois revolutionaries suppressed women's political clubs and denied them equal citizenship.",
+    "explanation": "Bebel honors the revolutionary women of 1789-1793, including Olympe de Gouges and Rose Lacombe, as well as early advocates like Condorcet and Mary Wollstonecraft, who exposed the gender hypocrisy of bourgeois universalism. Although working women stormed the Bastille and marched on Versailles, male revolutionaries barred women from political clubs and executed de Gouges on the scaffold. Bebel critiques Jacobin leader Chaumette's speech confining women to the cradle as pure male egotism disguised as nature.",
+    "context": "In October 1793, the French National Convention outlawed all women's political clubs, and Olympe de Gouges, author of the 1791 Declaration of the Rights of Woman, was guillotined in November 1793.",
+    "topics": [
+      "Family and Gender",
+      "Democracy and Elections",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch16-ann-4",
+    "targetText": "But political education is not obtained by withholding political rights from the masses. It is obtained only by the practice of political rights. Practice alone makes perfect.",
+    "summary": "Political maturity comes from exercising democratic rights in struggle, not from waiting passively while excluded by the ruling class.",
+    "explanation": "Bebel refutes the conservative objection that women are too ignorant or clerical-minded to vote, noting that the same argument was used against universal manhood suffrage in the 1860s. Even if many workers and women initially vote against their own interests due to lack of political education, disenfranchisement only perpetuates that ignorance. Ruling classes withhold the ballot not out of fear of mass ignorance, but out of fear that the masses will learn to act independently.",
+    "context": "Bebel notes that he himself had briefly opposed universal manhood suffrage in 1863 before embracing it, winning election to the North German Reichstag in 1867.",
+    "topics": [
+      "Democracy and Elections",
+      "Class Struggle",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch16-ann-5",
+    "targetText": "The above-quoted instances show that suffrage in Germany and Austria is determined, almost without exception, not by the person, but by property. Politically, human beings are mere ciphers if they have no money and no possessions.",
+    "summary": "Property-based voting laws in Germany and Austria disenfranchise working-class women while granting proxy votes to wealthy female landowners.",
+    "explanation": "Surveying suffrage laws from Wyoming, New Zealand, and Finland (where the 1905 Russian Revolution and general strike won universal suffrage and 19 women MPs) to Britain, Germany, and Austria, Bebel exposes the class character of bourgeois democracy. Where limited female suffrage existed in Prussia or Austria, it belonged only to large landowners and taxpayers, while 250,000 proletarian women in Norway or millions in Germany remained excluded. Furthermore, Bebel points out that women risk their lives in childbirth far more frequently than men do in war, demolishing military service as a pretext for male-only voting.",
+    "context": "Following the October 1905 general strike in the Russian Empire, Finland became the first European country to grant universal suffrage and eligibility to women in 1906, electing 19 women to parliament in 1907.",
+    "topics": [
+      "Democracy and Elections",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch16-ann-6",
+    "targetText": "Woman, in order to attain her aim more quickly, must look about for allies, and she naturally finds such allies in the proletarian movement. The class-conscious proletariat has long since commenced to storm the fortress of the state that is founded on class rule, which includes the rule of one sex over the other.",
+    "summary": "Women's liberation requires a strategic alliance with the class-conscious proletariat to overthrow the capitalist class state.",
+    "explanation": "In the chapter's concluding synthesis, Bebel unites the struggle for women's legal and political equality with the socialist labor movement. Because the capitalist state upholds both class exploitation and patriarchal domination, women cannot win full emancipation through isolated legal petitions alone. Supported by natural science, statistics, and growing defections within the ruling class's own ranks, the proletariat and women's movement together batter down the old order.",
+    "context": "This conclusion leads directly into the third major part of Woman and Socialism, which analyzes the decay of bourgeois state and society and outlines the socialist future.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Class Struggle",
+      "Family and Gender"
     ]
   }
 ]

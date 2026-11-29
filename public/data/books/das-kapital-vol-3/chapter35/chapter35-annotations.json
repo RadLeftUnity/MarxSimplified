@@ -1,10 +1,25 @@
 [
   {
+    "id": "das-kapital-vol-3-ch35-1",
     "targetText": "1 \n 10,603,000 \n 2�% \n 2 \n 13 \n -\n\n 1843, June 1 \n 11,566,000 \n 2�% \n 1 \n 14 \n -\n\nPrice changes on 15 major items\n\nII.",
-    "explanation": "Key theoretical concept in The Currency Principle and the English Bank Legislation of 1844: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Historical Bank of England reserve and discount rate tables reveal how the 1844 Bank Act failed to prevent financial panics.",
+    "explanation": "Marx uses empirical data on bullion reserves, interest rates, and commodity prices from the 1840s to test the Currency Principle. The figures show that tying note issuance rigidly to gold reserves did not stabilize prices or prevent sudden credit contractions when gold drained abroad.",
+    "context": "In Chapter 35, Marx critiques Lord Overstone's Currency Principle and the English Bank Charter Act of 1844, which artificially split the Bank of England into Issue and Banking departments.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch35-2",
     "targetText": "Let us now listen to a private banker, Twells, an\nassociate of Spooner, Attwood & Co.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Testimony from private bankers like Twells exposes how the 1844 Bank Act worsened credit crunches during bullion drains.",
+    "explanation": "Marx quotes practical bankers to demonstrate that restricting banknote issuance during a gold outflow artificially choked domestic credit even when trade was sound. The legislation forced interest rates sky-high and triggered avoidable bankruptcies to protect the gold convertibility of notes.",
+    "context": "This passage in Chapter 35 contrasts the lived experience of working bankers with the dogmatic monetary illusions of the Currency School.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
   }
 ]

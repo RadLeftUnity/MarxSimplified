@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-a-retrospect-to-adam-smith-storch-and-ramsay-ann-1",
     "targetText": ", plus that part of the value which the fixed capital, such as buildings, agricultural implements, etc.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Annual commodity value includes the depreciation portion transferred from buildings, machinery, and other fixed capital.",
+    "explanation": "Marx emphasizes that even though buildings and machines remain physically intact over multiple years, their worn-down value enters into the annual product. Every year's commodities carry a fraction of fixed capital's value alongside consumed raw materials and new labor. Ignoring this depreciation component distorts the accounting of constant capital in social reproduction.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (A Retrospect to Adam Smith, Storch and Ramsay), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-a-retrospect-to-adam-smith-storch-and-ramsay-ann-2",
     "targetText": "In the second place the constant capital of department I is replaced in kind, partly by exchange among capitalists I, partly by replacement in kind in each individual business.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Department I replaces its constant capital partly by trade among its own firms and partly by using its own output directly.",
+    "explanation": "Marx explains the two ways Department I renews its 4,000c of means of production. Coal mines burn some of their own coal and machine-builders use some of their own tools directly without market exchange, while different branches (steel, timber, machinery) buy and sell inputs among each other. Either way, this constant capital never enters individual consumption and never resolves into revenue.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (A Retrospect to Adam Smith, Storch and Ramsay), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -2,12 +2,61 @@
   {
     "id": "bebel-ws-ch9-ann-1",
     "targetText": "\"Marriage and the family are the foundations of the state. Whoever, therefore, attacks marriage and the family, is attacking society and the state and undermining both.",
-    "summary": "Bebel exposes modern bourgeois marriage as a pecuniary contract rooted in private property rather than free mutual love.",
-    "explanation": "Bebel exposes modern bourgeois marriage as a pecuniary contract rooted in private property rather than free mutual love. For thepropertied classes, marriage is a business transaction; for the proletariat, poverty, long working hours, and housing misery corrode family life.",
+    "summary": "Bebel challenges the conservative claim that modern marriage is a timeless moral pillar, arguing instead that it is a historically specific institution shaped by bourgeois property relations.",
+    "explanation": "Bebel quotes the standard conservative defense of the family only to invert it using historical materialism. He argues that monogamic marriage in its current form is not an eternal natural law, but an institution born out of private property and the bourgeois system of gain. Because it rests on economic compulsion rather than free mutual affection, it systematically fails to meet genuine human physical and intellectual needs.",
+    "context": "In late nineteenth-century Germany, conservative politicians, churches, and the anti-socialist press routinely accused the Social Democratic Party of seeking to abolish marriage and destroy family morality.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Family and Gender",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch9-ann-2",
+    "targetText": "To the great majority of women, marriage is a means of livelihood that they must obtain at any cost. On the other hand, a great many men regard marriage from a purely commercial point of view, weighing and considering its material advantages and disadvantages.",
+    "summary": "Under capitalism, women are forced to treat marriage as economic survival while men treat it as a financial calculation.",
+    "explanation": "Bebel exposes the material inequality underlying modern courtship and marriage. Denied equal access to education, independent trades, and living wages, most women must secure a husband simply to survive, while men evaluate prospective brides through the lens of dowries, business capital, and household costs. Even when couples marry out of genuine affection, chronic economic insecurity and the struggle for existence steadily erode their domestic happiness.",
+    "context": "Under nineteenth-century European property and civil laws, unmarried women faced severe restrictions in employment and property ownership, making economic dependence on a husband the norm.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch9-ann-3",
+    "targetText": "We may say then that both marriages and births are controlled by economic conditions.",
+    "summary": "Demographic trends such as declining birthrates are governed by material economic pressures rather than abstract moral choices.",
+    "explanation": "Applying historical materialism to population statistics across France, Germany, and industrial Europe, Bebel refutes moralizing complaints about falling birthrates. In rural regions with fragmented smallholdings, additional children threaten family solvency; in industrial cities, low wages and high living costs make raising children a severe financial burden. Thus, capitalism itself turns human reproduction into an economic liability for working families.",
+    "context": "Around 1900, European statesmen and bourgeois economists were alarmed by declining birthrates in France and Germany, fearing a shortage of both industrial laborers and military recruits.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch9-ann-4",
+    "targetText": "The class-conscious workingman knows that present industrial conditions compel woman to enter into competition with man. He also knows, that an attempt to exclude woman from industry would be as futile as an attempt to forbid the use of machinery. Therefore he endeavors to instruct woman in regard to her position in society and to enlist her aid in the struggle for freedom of the proletariat against capitalism.",
+    "summary": "Class-conscious workers reject the exclusion of women from industry and instead unite with working women against capitalism.",
+    "explanation": "Bebel contrasts bourgeois male hostility toward female professional competition with the strategic solidarity of the organized proletariat. Just as Luddite attempts to smash machines could not halt capitalist industrialization, trying to bar women from wage labor is reactionary and futile. Instead, the socialist labor movement recognizes women as fellow exploited workers whose emancipation is inseparable from the collective struggle to overthrow capitalism.",
+    "context": "At the 1876 French workingmen's congress and subsequent international socialist congresses, proposals to ban women from industrial labor were defeated in favor of organizing women and demanding equal rights.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch9-ann-5",
+    "targetText": "But never before was the marriage market as openly and cynically displayed as to-day; never before was marriage regarded in the same degree as a simple speculation, a mere financial transaction.",
+    "summary": "Bourgeois society reduces upper-class marriage to an open commercial market where wealth and social rank are bartered.",
+    "explanation": "Bebel documents how capitalist competition and aristocratic decline turn marriage into an explicit business transaction comparable to stock speculation. Indebted nobles and struggling businessmen trade titles or social standing for the fortunes of bourgeois and American heiresses, aided by matrimonial agencies and newspaper advertisements. He concludes that society's loudest defenders of the sanctity of marriage are its most shameless hypocrites.",
+    "context": "During the late nineteenth century, transatlantic marriages between impoverished European aristocrats and the daughters of wealthy American industrialists became a prominent social phenomenon widely reported in the press.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
+      "Class Struggle"
     ]
   }
 ]

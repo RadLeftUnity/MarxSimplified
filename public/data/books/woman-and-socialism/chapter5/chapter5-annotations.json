@@ -1,13 +1,74 @@
 [
   {
     "id": "bebel-ws-ch5-ann-1",
-    "targetText": "The robust, physically healthy, coarse but unsophisticated peoples that during the first centuries after Christ came from the North and East, flooding like mighty ocean waves the enervated Roman empire in which Christianity had gradually co",
-    "summary": "Bebel surveys the social position of women in medieval Europe, from early Germanic tribal customs through feudalism, serfdom (including the lord's jus primae noctis), monasticism, and the rise of medieval towns and craft guilds.",
-    "explanation": "Bebel surveys the social position of women in medieval Europe, from early Germanic tribal customs through feudalism, serfdom (including the lord's jus primae noctis), monasticism, and the rise of medieval towns and craft guilds.",
+    "targetText": "The robust, physically healthy, coarse but unsophisticated peoples that during the first centuries after Christ came from the North and East, flooding like mighty ocean waves the enervated Roman empire in which Christianity had gradually come into power, vehemently resisted the ascetic teachings of the Christian preachers, who were obliged to make allowances for these healthy natures.",
+    "summary": "Early Germanic tribes resisted Christian asceticism and retained remnants of gentile respect for women before feudalism eroded their freedom.",
+    "explanation": "Bebel examines Tacitus's account of the ancient Germans through a materialist lens, showing that their high regard for women and sacred avuncular ties (between mother's brother and nephew) were living survivals of the recently superseded matriarchal gens. Only as private property, hereditary nobility, and the feudal state developed did women lose their voice in tribal councils and their right to inherit land under Salic law.",
+    "context": "Drawing on Friedrich Engels's analysis of the Germanic gens and the mark community, Bebel counters nineteenth-century German nationalists who idealized medieval and ancient Germanic patriarchy.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Historical Materialism",
+      "Family and Gender",
+      "Religion"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch5-ann-2",
+    "targetText": "As in Greece and Rome, the German gens perished by the rise of private property, the development of industry and commerce, and intermarriage with members of foreign tribes and nations. The gens was replaced by the mark community, a democratic organization of free peasants that constituted a firm bulwark against the encroachments of church and nobility for many centuries, and did not quite disappear even then when the feudal state had come into power and the free peasants had been forced into a condition of servitude.",
+    "summary": "Private property dissolved the Germanic gens into the mark community, where patriarchal family heads excluded women from village councils.",
+    "explanation": "Bebel traces the structural transition from egalitarian kinship clans to the peasant mark community, demonstrating how property relations reshaped gender and political power. Although the mark community defended common land against feudal lords for centuries, its shift to male household representation and Salic inheritance laws systematically stripped women of civic and economic equality.",
+    "context": "The mark community (Markgenossenschaft) was studied extensively by Georg Ludwig von Maurer and Friedrich Engels as a key transitional form between primitive communism and European feudalism.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch5-ann-3",
+    "targetText": "Having once come into this dependent position, it was not long before the peasants were deprived of their personal liberty as well. Bondage and serfdom expanded more and more. The feudal lord held almost unrestricted sway over his serfs.",
+    "summary": "Peasant impoverishment under continuous warfare forced free commoners into feudal serfdom, subjecting both men and women to the lord's arbitrary rule.",
+    "explanation": "Bebel explains how feudalism arose from the seizure of common lands by military chiefs and the Church, turning independent peasants into dependent tenants. Once economically subordinated, serfs lost personal freedom as well: feudal lords dictated whom and when serfs could marry and asserted sexual dominion over female serfs through the jus primae noctis.",
+    "context": "Bebel documents how the right of the first night (jus primae noctis) evolved from ancient clan customs into a feudal prerogative and later a cash tax collected by secular and ecclesiastical lords across medieval Europe.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch5-ann-4",
+    "targetText": "As every trade in those days was organized into guilds and submitted to definite regulations, so also was prostitution. In all the larger cities brothels were maintained that were municipal, state or church property and whose profits went to fill these respective treasuries.",
+    "summary": "Medieval towns organized prostitution into regulated, revenue-generating guilds while brutally punishing impoverished women who fell outside official protection.",
+    "explanation": "Bebel exposes the class and gender hypocrisy of medieval urban society: municipal councils, princes, and bishops profited directly from licensed brothels justified as 'protecting' respectable wives, yet flogged or executed desperate unmarried women for infanticide or unsanctioned sex. Restrictive guild barriers against newcomers and rising economic inequality created both the supply of impoverished women and the demand among unmarried journeymen.",
+    "context": "This analysis drew on historians such as Karl Bucher and Johannes Scherr to show that state-sanctioned prostitution was a systemic feature of medieval Christian Europe, not a modern anomaly.",
+    "topics": [
+      "Political Economy",
+      "Family and Gender",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch5-ann-5",
+    "targetText": "Phantastic writers of romance and scheming persons have endeavored to depict the mediaeval age as an especially virtuous one, and as one imbued with a profound veneration of women.",
+    "summary": "Romanticizing medieval chivalry as an era of reverence for women conceals the brute-force violence and class privilege of the feudal nobility.",
+    "explanation": "Bebel debunks the nineteenth-century romantic myth of courtly love and the minnesingers by pointing out that knights were a tiny, violent ruling minority who monopolized municipal and rural courts. Far from elevating women, aristocratic courtship idealized elite mistresses at the expense of wives while leaving peasant and working women exposed to noble predation without legal recourse.",
+    "context": "German Romanticism and conservative historians in the 1800s glorified medieval chivalry as a moral counterweight to modern industrialism and socialism.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch5-ann-6",
+    "targetText": "The oppressed needs some one to animate and inspire him, because he lacks the initiative for independence. It was thus in the present day movement of the proletariat, and it is the same in the struggle for the emancipation of women. Even the bourgeoisie, that enjoyed a relatively more favorable position in its struggle for independence, found its leaders and spokesmen among the nobility and clergy.",
+    "summary": "Long-standing oppression conditions the subjugated to accept their lot, making conscious leadership and theoretical enlightenment essential for emancipation.",
+    "explanation": "Reflecting on why medieval women internalized patriarchal norms and why Prussian serfs once petitioned against their own emancipation, Bebel draws a strategic lesson for both the labor movement and women's liberation. Because ideological hegemony habituates oppressed groups to servitude, revolutionary consciousness and organized leadership are indispensable to awaken independent struggle.",
+    "context": "This insight anticipates later Marxist theories of hegemony and class consciousness, echoing Marx and Engels's observation in the Communist Manifesto that sections of the ruling classes often join and help educate the rising revolutionary class.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party",
+      "Family and Gender"
     ]
   }
 ]

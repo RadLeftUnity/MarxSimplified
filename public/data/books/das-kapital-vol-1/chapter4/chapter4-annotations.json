@@ -20,5 +20,27 @@
       "Political Economy",
       "Dialectics and Philosophy"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-ch4-3",
+    "targetText": "All commodities are non-use-values for their owners, and use-values for their non-owners. Consequently, they must all change hands. But this change of hands is what constitutes their exchange, and the latter puts them in relation with each other as values, and realises them as values. Hence commodities must be realised as values before they can be realised as use-values.",
+    "summary": "Commodity owners must realize their goods as exchange-values in the market before buyers can consume them as use-values.",
+    "explanation": "A producer who brings boots or cloth to market has no personal use for hundreds of identical items; to the seller, the commodity is merely a bearer of exchange-value. Only by changing hands through sale is the commodity's value realized in money, which then allows it to reach a buyer who needs its physical use-value.",
+    "context": "Part I, Chapter 2: Exchange (analyzing the contradiction between private and social aspects of exchange)",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-ch4-4",
+    "targetText": "Money is a crystal formed of necessity in the course of the exchanges, whereby different products of labour are practically equated to one another and thus by practice converted into commodities.",
+    "summary": "Money emerges organically from the practical expansion of exchange rather than by state decree or social contract.",
+    "explanation": "Rejecting 18th-century theories that money was invented by arbitrary convention, Marx shows that money is a necessary historical product of commodity exchange itself. As barter expands across communities, the contradiction between use-value and value forces one special commodity to become the universal equivalent.",
+    "context": "Part I, Chapter 2: Exchange (tracing the historical genesis of money from barter)",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

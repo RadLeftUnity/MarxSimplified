@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-3-ch18-1",
     "targetText": "But why was it assumed that the industrial capitalist sells his commodities to the merchant at their prices of production? Or rather, what was taken for granted in that assumption? It was that merchant's capital did not go into forming the general rate of profit (we are dealing with it as yet only in its capacity of commercial capital).",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Including merchant capital in profit equalization lowers the general rate of profit and sets wholesale prices below retail prices of production.",
+    "explanation": "In Part II, Marx provisionally assumed industrialists kept all surplus-value. Once merchant capital is included in total advanced social capital, the same mass of industrial surplus-value is spread over a larger capital base, lowering the general rate of profit; industrialists therefore sell goods to merchants below their final price of production so merchants realize the average profit upon resale.",
+    "context": "Chapter 17 resolves how commercial profit is actually carved out of industrial surplus-value through the gap between wholesale purchase price and final retail price.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch18-2",
     "targetText": "III Part IV Conversion of Commodity-Capital and Money-Capital into Commercial Capital and Money-Dealing Capital (Merchant's Capital) Chapter 17.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "This chapter derives commercial profit and explains how commercial workers are exploited without creating value.",
+    "explanation": "Commercial capital earns the average rate of profit without producing surplus-value, because it forces commercial wage-workers to perform unpaid labor in the sphere of circulation. Although their buying, selling, and bookkeeping do not add value to commodities, their unpaid labor enables the merchant to appropriate a larger share of surplus-value at lower wage cost.",
+    "context": "Chapter 17 deepens Part IV by showing both how merchant profit lowers the general profit rate and how commercial employees face capitalist exploitation.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

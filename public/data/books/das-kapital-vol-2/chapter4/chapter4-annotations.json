@@ -1,6 +1,35 @@
 [
   {
+    "id": "das-kapital-vol-2-first-stage-m-c-ann-1",
     "targetText": "What renders this act of the general circulation of commodities simultaneously a functionally definite section in independent circuit of some individual capital is primarily not the form of the act but its material content, the specific use-character of the commodities which change places with the money.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Buying commodities becomes a capital function only because of what is bought: means of production and labour-power.",
+    "explanation": "In form, M-C looks like any ordinary market purchase, but its material content makes it the opening phase of capital's circuit. By purchasing both means of production and labour-power, the capitalist assembles the objective and subjective elements needed to generate surplus-value.",
+    "context": "In analyzing the first stage of the money-capital circuit, Marx distinguishes ordinary commodity circulation from the specific class relation embedded in M-C.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-first-stage-m-c-ann-2",
+    "targetText": "M ; L is the characteristic moment in the transformation of money-capital\ninto productive capital, because it is the essential condition for the\nreal transformation of value advanced in the form of money into capital,\ninto a value producing surplus-value.",
+    "summary": "Hiring wage-labour is the decisive step that turns money into self-expanding capital.",
+    "explanation": "Purchasing machines and raw materials alone cannot create new value; only living labour-power purchased in M-L can produce surplus-value. This transaction presupposes the historical separation of workers from the means of production.",
+    "context": "Marx highlights M-L within the first stage of the circuit to connect Volume 2's circulation analysis directly to Volume 1's theory of surplus-value and class exploitation.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-first-stage-m-c-ann-3",
+    "targetText": "The quantity and the volume\nof the means of production to be purchased must be sufficient for the utilisation\nof this mass of labour.",
+    "summary": "Capitalists must buy means of production in strict proportion to the labour-power they hire.",
+    "explanation": "The division of money-capital between labour-power and means of production is not arbitrary; it is governed by technical ratios and the rate of exploitation. If means of production are insufficient, paid labour-power goes to waste, and if labour is insufficient, machinery sits idle.",
+    "context": "This proportionality requirement in the first stage of the circuit foreshadows the department-level equilibrium conditions Marx develops later in Part III.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

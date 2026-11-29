@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-3-ch47-1",
     "targetText": "If the composition of the capital remains the same, and similarly the rate of surplus-value, the rate of profit remains unaltered, so that the mass of profit is doubled when the capital is doubled.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Expanding capital across new mines or quarries doubles total rent when profit rates and surplus-value rates stay constant.",
+    "explanation": "Marx contrasts extensive expansion onto additional plots or mines with intensive investment on the same plot. When capital of uniform composition is duplicated across equal areas, the mass of profit and the mass of rent both scale proportionally, leaving the rate of profit and rate of rent per unit of capital unchanged.",
+    "context": "In Chapter 47 (Building Site Rent, Rent in Mining, Price of Land), Marx extends ground-rent theory from agriculture to urban real estate and extractive industries.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch47-2",
+    "targetText": "That it is the ground-rent, and not the house, which forms the actual object\nof building speculation in rapidly growing cities, especially where\nconstruction is carried on as an industry, e.g., in London, has already been\nillustrated in Book II, Chapter XII, in the testimony of a big building\nspeculator in London, Edward Capps, given before the Select Committee on Bank\nActs of 1857. He stated there, No.5435:",
+    "summary": "In rapidly growing cities, real estate speculators target rising urban ground rent rather than the physical buildings themselves.",
+    "explanation": "Marx highlights how urban construction and housing speculation are driven by the capture of location-based ground rent as cities expand. Builders and landlords profit primarily from escalating land values and monopoly rents on urban sites rather than from the manufacturing profit on bricks and mortar.",
+    "context": "This passage in Chapter 47 explains modern urban housing crises and real estate speculation as expressions of capitalist ground rent.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch47-3",
+    "targetText": "In the following analysis of the price of land we leave out of consideration\nall fluctuations of competition, all land speculation, and also small landed\nproperty, in which land forms the principal instrument of producers and must,\ntherefore, be bought by them at any price.",
+    "summary": "To analyze the basic price of land, Marx sets aside speculation and peasant distress purchases to focus on capitalized rent.",
+    "explanation": "Under capitalism, land has no labor value because it is not a product of human labor, yet it acquires a market price equal to its annual rent capitalized at the prevailing rate of interest. Marx isolates this core mechanism from speculative bubbles and the desperate land hunger of small peasants.",
+    "context": "Chapter 47 demystifies the price of land as nothing more than capitalized ground rent, explaining why land prices rise whenever interest rates fall.",
+    "topics": [
+      "Political Economy",
+      "Petty Bourgeoisie"
+    ]
   }
 ]

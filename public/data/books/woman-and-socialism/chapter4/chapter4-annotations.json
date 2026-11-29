@@ -2,11 +2,60 @@
   {
     "id": "bebel-ws-ch4-ann-1",
     "targetText": "While in the Roman empire the marriage and birthrate were permitted to decline more and more, the Jews maintained far different customs.",
-    "summary": "Examining family and gender relations from ancient Judea and Rome into early Christianity, Bebel demonstrates how Christian asceticism disparaged sexuality and codified female submission to patriarchal authority, failing to emancipate women from social and domestic servitude.",
-    "explanation": "Examining family and gender relations from ancient Judea and Rome into early Christianity, Bebel demonstrates how Christian asceticism disparaged sexuality and codified female submission to patriarchal authority, failing to emancipate women from social and domestic servitude.",
+    "summary": "Contrasting Roman demographic decay with Jewish family solidarity, Bebel sets the stage for analyzing how early Christianity inherited patriarchal views of women.",
+    "explanation": "Bebel begins his examination of Christianity by comparing late Roman decadence with Jewish familial cohesion under Roman rule. While Jewish communities preserved strict patriarchal authority alongside strong population growth and mutual aid, the collapse of the Roman Empire created deep social misery that fueled both extreme asceticism and messianic hopes for liberation.",
+    "context": "Written during the height of German Kulturkampf debates and rising anti-Semitism in Imperial Germany, Bebel treats ancient Jewish customs sociologically rather than racially, linking them to persecution and survival.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Religion",
+      "Family and Gender",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch4-ann-2",
+    "targetText": "Woman, hoping for liberation and redemption from her position like all the other unfortunates, gladly and eagerly embraced the new faith.",
+    "summary": "Oppressed women embraced early Christianity in the hope of social and spiritual liberation, only to be subordinated by its patriarchal doctrines.",
+    "explanation": "Bebel highlights the tragic irony of women's role in the rise of Christianity: enslaved and disenfranchised women served as its most devoted converts and martyrs because it promised universal redemption against Roman cruelty. Yet because early Christianity grew out of patriarchal traditions, it rewarded women's devotion by codifying their obedience to husbands.",
+    "context": "Historians of late antiquity confirm that women played a major role in early Christian house churches before institutionalization excluded them from clerical authority.",
+    "topics": [
+      "Religion",
+      "Family and Gender",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch4-ann-3",
+    "targetText": "This hatred of flesh is the hatred of woman, but also the fear of woman, who is represented as man's seducer. In this spirit the apostles and fathers of the church preached; in this same spirit the church used its influence during the entire middle ages, by establishing monasteries and introducing celibacy of priests, and it is still using its influence in the same direction.",
+    "summary": "Early Christian asceticism equated bodily desire with sin, casting woman as a dangerous temptress and institutionalizing hostility toward human sexuality.",
+    "explanation": "Bebel analyzes how the Church Fathers' reaction against Roman aristocratic debauchery swung to the opposite extreme of body-hatred, blaming women for sin. By elevating celibacy above marriage and treating sexual desire as inherently corrupt, ecclesiastical ideology shaped centuries of repressive laws and social attitudes toward women.",
+    "context": "Bebel quotes Church Fathers such as Tertullian, Jerome, and Augustine to counter nineteenth-century Christian apologists who claimed the Church had always elevated women.",
+    "topics": [
+      "Religion",
+      "Family and Gender",
+      "Human Nature"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch4-ann-4",
+    "targetText": "Every condition of oppression entails the degradation of the oppressed. The oppression of woman has been maintained until this day; but among the Oriental peoples, whose social development has been retarded, it has been maintained more rigorously than among the Christian nations. Yet the factor that made for improvement in the position of women among Christian nations was not Christianity itself, but the civilization of the Western countries attained in the struggles against the Christian conception.",
+    "summary": "Improvements in women's status in Europe resulted from secular social and economic struggles against Church dogma, not from Christianity itself.",
+    "explanation": "Bebel refutes the bourgeois-Christian claim that Christianity liberated women by applying a materialist lens to European history. Every system of oppression generates an ideology that degrades its victims, and any progress women achieved in the West was won through material development, scientific inquiry, and political struggles that directly challenged ecclesiastical authority.",
+    "context": "This argument directly challenged conservative German clerical parties (such as the Catholic Centre Party) that opposed women's suffrage and secular education in the name of Christian civilization.",
+    "topics": [
+      "Religion",
+      "Historical Materialism",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch4-ann-5",
+    "targetText": "By introducing the cult of the Virgin Mary, the Catholic Church, with wise calculation, merely put this cult in place of the cult of the ancient goddesses, that existed among all the peoples who were converted to Christianity at that time.",
+    "summary": "The Catholic veneration of the Virgin Mary was a strategic adaptation of pagan goddess cults rather than a genuine elevation of real women.",
+    "explanation": "Bebel exposes the contradiction between Marian devotion and the Church's actual treatment of women, pointing out that the same institution that venerated Mary also debated whether women had souls and enforced clerical celibacy to consolidate church wealth. Rather than empowering women, the Virgin cult absorbed pre-Christian matriarchal traditions into a spiritualized ideal divorced from earthly equality.",
+    "context": "Bebel references the sixth-century Synod of Macon and Pope Gregory VII's eleventh-century enforcement of clerical celibacy to demonstrate how institutional church power shaped gender doctrine.",
+    "topics": [
+      "Religion",
+      "Family and Gender",
       "Historical Materialism"
     ]
   }

@@ -1,0 +1,54 @@
+{
+  "id": "three-sources-and-three-component-parts-of-marxism",
+  "title": "The Three Sources and Three Component Parts of Marxism",
+  "author": "V.I. Lenin",
+  "year": "1913",
+  "difficulty": "Easy",
+  "readingTime": "11 mins",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "subject": "Foundations of Marxism",
+  "tags": [
+    "Historical Materialism",
+    "Political Economy",
+    "Scientific Socialism",
+    "Lenin"
+  ],
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1913/mar/x01.htm",
+  "context": "Published in March 1913 in the legal Bolshevik monthly Prosveshcheniye (Enlightenment) on the thirtieth anniversary of Karl Marx's death, this short essay by V.I. Lenin provides one of the clearest introductions to Marxism ever written. Rather than presenting Marxism as an isolated dogma, Lenin demonstrates how Marx synthesized and advanced the three highest intellectual traditions of nineteenth-century Europe: German classical philosophy, English political economy, and French socialism.",
+  "relatesToToday": "Offers a concise roadmap for understanding how philosophy, economics, and politics fit together in Marxist thought, helping new readers see why modern struggles over wages, corporate monopolies, and political power are rooted in the structure of capitalist society.",
+  "keyTakeaways": [
+    "Marxism is not a closed sect but the direct continuation and scientific synthesis of German philosophy, English political economy, and French socialism.",
+    "Marxist philosophy (dialectical and historical materialism) explains how economic foundations shape political institutions, laws, and ideas.",
+    "The theory of surplus-value reveals how capitalists profit from unpaid labor, while the doctrine of class struggle identifies the organized working class as the force capable of transforming society."
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "i",
+      "title": "I",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "ii",
+      "title": "II",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "iii",
+      "title": "III",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    }
+  ]
+}

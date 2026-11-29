@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-3-ch54-1",
     "targetText": "But this was not how I conceived my task.",
-    "explanation": "Key theoretical concept in Introduction: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Engels explains that his supplement to Volume 3 is meant to clarify key theoretical disputes rather than rewrite Marx's text.",
+    "explanation": "Writing shortly before his death in 1895, Engels notes that he resisted pressure to publish a heavily altered version of Marx's manuscripts or immediately release raw notebooks. Instead, he wrote targeted supplementary essays to address bourgeois critics who misunderstood the transformation problem and the historical role of the stock exchange.",
+    "context": "Chapter 54 is Engels' brief Introduction to his Supplement to Capital Volume 3, published posthumously in Die Neue Zeit.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch54-2",
     "targetText": "The original text would have had to be\nreferred to at the first controversy, and at the second and third its\npublication in extenso would have become quite unavoidable.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Engels warns that premature controversies over an incomplete first draft require careful textual fidelity rather than hasty polemics.",
+    "explanation": "Because Volume 3 was assembled from Marx's unfinished 1864 to 1865 manuscripts, academic economists immediately attacked apparent gaps without grasping the whole argument. Engels defends his editorial approach of preserving Marx's original text while providing historical context to resolve misunderstandings.",
+    "context": "This passage in Chapter 54 highlights the editorial care Engels took to safeguard Marx's scientific legacy against early revisionist and bourgeois distortions.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

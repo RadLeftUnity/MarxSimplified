@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-the-time-of-production-ann-1",
     "targetText": "Consequently the length of the turnover period increases in proportion to the length of the production time that does not consist of working time.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Production time often exceeds active working time due to natural processes, lengthening turnover without adding value.",
+    "explanation": "In industries like agriculture, forestry, wine-making, or tanning, goods must sit undergoing natural chemical or biological changes while no human labour is applied. Because value is created only during active working time, these idle production intervals slow turnover and reduce annual profit rates.",
+    "context": "Chapter 13 distinguishes total production time from the active working period within Part II's turnover analysis.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-time-of-production-ann-2",
     "targetText": "It is here not a question of interruptions of the labour-process necessitated by natural limitations of the labour-power itself, although we have seen to what extent the mere circumstance that fixed capital ; factory buildings, machinery, etc.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Capitalists push for shift-work and continuous operation so fixed capital does not sit idle while workers rest.",
+    "explanation": "Because machinery depreciates morally and physically even when idle, capitalists strive to eliminate non-working intervals by running factories day and night with rotating shifts. Here Marx notes the difference between natural maturation delays and idle-plant intervals caused by workers' physical need for sleep.",
+    "context": "Marx connects technological attempts to compress production time in Part II to the class struggle over night work and shift systems.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

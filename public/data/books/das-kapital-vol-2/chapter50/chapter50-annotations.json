@@ -1,22 +1,53 @@
 [
   {
+    "id": "das-kapital-vol-2-introduction-ann-1",
     "targetText": ", the entire circuit which, as a periodic process ; a process which constantly repeats itself in definite periods ; constitutes the turnover of capital.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "The circuit of capital is a continuous, repeating cycle of value through money, production, and commodities.",
+    "explanation": "Marx recaps the core finding of Parts I and II: industrial capital must continually pass through money-capital (M), productive capital (P), and commodity-capital (C'). When this circuit repeats periodically, it constitutes the turnover of capital. Part III builds on this foundation to ask how all individual capitals interlock into one social reproduction process.",
+    "context": "In Part III (Introduction), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-introduction-ann-2",
     "targetText": ", the entire circuit which, as a periodic process ; a process which constantly repeats itself in definite periods ; constitutes the turnover of capital.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "The circuit of capital is a continuous, repeating cycle of value through money, production, and commodities.",
+    "explanation": "Marx recaps the core finding of Parts I and II: industrial capital must continually pass through money-capital (M), productive capital (P), and commodity-capital (C'). When this circuit repeats periodically, it constitutes the turnover of capital. Part III builds on this foundation to ask how all individual capitals interlock into one social reproduction process.",
+    "context": "In Part III (Introduction), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-introduction-ann-3",
     "targetText": "The same instruments of labour, and thus the same fixed capital, can be used more effectively by an extension of the time they are daily used and by a greater intensity of employment, without an additional outlay of money for fixed capital.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Capitalists can expand output without buying new fixed capital by extending workdays or intensifying labor.",
+    "explanation": "Marx notes that existing machinery and factory buildings can process larger quantities of raw materials if workers are forced to work longer shifts or at a faster pace. This increases the mass of surplus-value and speeds up the return of fixed capital's value without requiring new outlays on equipment. However, it also accelerates physical wear and tear on the machinery and intensifies the exploitation of labor.",
+    "context": "In Part III (Introduction), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-introduction-ann-4",
     "targetText": "But as for the money-value which functions partly as a medium of circulation, partly as a hoard, it is simply there, acquired, present alongside the labour-power, the produced means of production, and the natural sources of wealth.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Money functioning in circulation and hoards must already exist alongside labor-power and means of production for reproduction to run.",
+    "explanation": "Marx emphasizes that money is an indispensable precondition of capitalist reproduction, standing beside workers and physical means of production. Part of society's money supply actively circulates commodities and wages, while another part sits in reserve hoards waiting to replace worn-out fixed capital or fund expansion. Without these monetary reserves, the physical circuits of production would stall.",
+    "context": "In Part III (Introduction), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-introduction-ann-5",
     "targetText": "Part III: The Reproduction and Circulation of the Aggregate Social Capital Chapter 18: Introduction I.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Part III shifts from individual capital circuits to how total social capital reproduces itself as an interconnected whole.",
+    "explanation": "Marx marks the major theoretical transition of Volume 2. Whereas Parts I and II examined an isolated capital assuming it could always find buyers and inputs on the market, Part III drops that assumption and studies the entire capitalist economy at once. Every sale by one capitalist must simultaneously be a purchase by another capitalist or a worker.",
+    "context": "In Part III (Introduction), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

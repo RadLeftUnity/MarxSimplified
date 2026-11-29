@@ -2,12 +2,57 @@
   {
     "id": "bebel-ws-ch32-ann-1",
     "targetText": "We have shown, in the course of our argumentation, that the realization of Socialism does not imply arbitrary destruction and construction, but a process of historical evolution.",
-    "summary": "In his conclusion, Bebel emphasizes that socialism is the necessary outcome of historical evolution rather than arbitrary utopian invention, calling upon working women and men to unite in the struggle to emancipate humanity from class and sex slavery.",
-    "explanation": "In his conclusion, Bebel emphasizes that socialism is the necessary outcome of historical evolution rather than arbitrary utopian invention, calling upon working women and men to unite in the struggle to emancipate humanity from class and sex slavery.",
+    "summary": "In his conclusion, Bebel affirms that socialism emerges through objective historical laws rather than arbitrary utopian blueprints.",
+    "explanation": "Summarizing the materialist method of the entire book, Bebel argues that neither statesmen nor agitators can manufacture social transformations at will; they act within conditions forged by economic development. Capitalism's own contradictions: crises of overproduction, concentration of capital, and mass proletarianization: mature the material and human forces for socialist transformation.",
+    "context": "This concluding framing reflects the core distinction of scientific socialism articulated by Marx and Engels against earlier utopian socialists and conservative conspiracy theories.",
     "topics": [
-      "Socialized Production",
+      "Historical Materialism",
+      "Stages of Socialism and Communism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch32-ann-2",
+    "targetText": "Bismarck grasped the situation, and made use of it in his way to reconcile the interests of the bourgeoisie with the interests of the Prussian monarchy, toward which the bourgeoisie had never been hostile, as it feared the revolution and the masses,",
+    "summary": "Bebel analyzes how German political fragmentation delayed bourgeois rule until Bismarck forged a compromise between industrial capital and the Prussian monarchy.",
+    "explanation": "Tracing Germany's distinctive path from scattered principalities to rapid industrial unification, Bebel explains why the German bourgeoisie feared working-class revolution more than autocracy and therefore accepted Junker-monarchical leadership. Yet unifying the national market unleashed unbridled capitalist competition, ruining small artisans and peasants and widening the gulf between propertied and propertyless classes.",
+    "context": "After the 1848 revolutions and the 1871 unification of Germany under Otto von Bismarck, Germany rapidly industrialized into Europe's second-largest industrial power, outpacing older artisan protections.",
+    "topics": [
       "Class Struggle",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch32-ann-3",
+    "targetText": "As a result of all these circumstances, the proletariat of scholars and artists and of the so-called liberal professions, is more numerous in Germany than in any other country. This proletariat is constantly increasing, and is bearing the fermentation and dissatisfaction with existing conditions into the highest strata of society.",
+    "summary": "Bebel shows that capitalist overproduction of university graduates creates an intellectual proletariat that spreads socialist critique and strengthens the workers' movement.",
+    "explanation": "As ruined petty-bourgeois families push their children into overcrowded universities and civil service posts, educated youth face precarity and disillusionment. Bebel credits this alliance of democratized science, radicalized intellectuals, and an organized working class with making German Social Democracy (led by Marx, Engels, and Lassalle) the vanguard of international socialist thought.",
+    "context": "Germany's decentralized network of state universities produced a large educated stratum in the late nineteenth century, many of whom faced underemployment during the Long Depression after 1873.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch32-ann-4",
+    "targetText": "The exceptional laws enacted against the Social Democrats (from 1878 to 1890) have in no wise changed this. They merely hemmed in the movement to some extent, and slackened its pace. But they also helped to make the movement more profound, and to arouse much bitterness against the ruling classes and the powers of the state.",
+    "summary": "Bebel notes that twelve years of anti-socialist repression failed to crush German Social Democracy and instead deepened its class consciousness.",
+    "explanation": "Far from destroying the party, Bismarck's Anti-Socialist Laws forced socialists to organize underground, sharpen their theoretical education, and expose the class character of the imperial state. Upon their repeal in 1890, Social Democracy emerged stronger than ever, part of an unstoppable international movement spanning Europe and the world.",
+    "context": "Under the Anti-Socialist Laws (1878 to 1890), socialist newspapers and organizations were banned and activists imprisoned or exiled, yet the SPD's parliamentary vote tripled before the laws were repealed.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch32-ann-5",
+    "targetText": "Woman, too, and especially the proletarian woman, has been called upon, not to lag behind in this struggle that is being fought for her liberation and redemption also. It is up to her to prove that she has recognized her true position in the movement, and in the struggle of the present for a better future, and that she is determined to participate.",
+    "summary": "Bebel issues a closing call to proletarian women and men to unite in the collective struggle that will win the future for both the worker and woman.",
+    "explanation": "Closing the book with an urgent appeal to political agency, Bebel insists that every individual contribution matters in the struggle against class and gender oppression. Ending with his famous thesis that the future belongs to socialism, the worker, and woman, he unites feminist emancipation and proletarian revolution into a single historic mission.",
+    "context": "This final call inspired Clara Zetkin and the German socialist women's movement, which built mass working-class women's organizations and launched International Women's Day in 1910.",
+    "topics": [
+      "Family and Gender",
+      "Revolutionary Strategy and Party"
     ]
   }
 ]

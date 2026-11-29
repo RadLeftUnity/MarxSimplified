@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-the-additional-variable-capital-ann-1",
     "targetText": "Now we must direct our attention to a consideration of the additional\nvariable capital.",
-    "explanation": "Key theoretical concept in The Additional Variable Capital: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Expanding production requires not only more machines and materials, but also additional variable capital to hire more workers.",
+    "explanation": "Marx turns from additional constant capital to the labor side of accumulation. Hiring additional wage-laborers requires capitalists to advance extra money-wages, which workers will spend on additional food, clothing, and housing. Consequently, accumulation in Department I depends on Department II having produced extra consumer goods in advance.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (The Additional Variable Capital), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-additional-variable-capital-ann-2",
     "targetText": "But in the latter case he must find at\nhand the material elements of his constant capital.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "A capitalist can only convert hoarded money into real accumulation if the physical machines and raw materials already exist on the market.",
+    "explanation": "Marx stresses that money alone cannot build a factory. When a capitalist finally spends a money hoard to expand operations, the physical means of production (steel, tools, fuel) must already have been produced by Department I. If those material elements are missing, the money-capital cannot be productively invested.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (The Additional Variable Capital), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

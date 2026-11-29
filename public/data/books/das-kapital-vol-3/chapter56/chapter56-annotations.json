@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-3-ch56-1",
     "targetText": "Law of Value and Rate of Profit It was to be expected that the solution of the apparent contradiction between these two factors would lead to debates just as much after, as before, the publication of Marx's text.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Engels responds to critics of the apparent contradiction between the law of value and the general rate of profit.",
+    "explanation": "In this text (which mirrors Engels' supplement on the law of value and rate of profit), Engels explains why bourgeois economists were disappointed by Marx's sober, materialist solution to the transformation problem. Rather than abandoning labor value, prices of production redistribute total social surplus value according to capital advanced.",
+    "context": "Part of Engels' 1895 Supplement to Volume 3, addressing how value and profit equalization operate across capitalist development.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch56-2",
     "targetText": "At the beginning, this barter takes places directly, without the medium of the merchant, on the cities' market days, when the peasant sells and makes his purchases.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Direct peasant and artisan exchange at local markets illustrates how labor time governed prices prior to capitalist competition.",
+    "explanation": "Engels describes early market-day exchanges where peasants and artisans, familiar with one another's working hours and tools, traded products directly without merchant intermediaries. Under such simple commodity production, prices hovered close to actual labor values.",
+    "context": "This historical illustration in the Volume 3 Supplement bridges simple commodity production and mature capitalist markets.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
   }
 ]

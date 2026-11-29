@@ -1,6 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-working-period-equal-to-the-circulation-period-ann-1",
     "targetText": "With the exception of the first period, either of the two capitals is therefore advanced only for its own period of turnover.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "When working and circulation periods are equal, two alternating capitals keep production continuous without overlapping.",
+    "explanation": "In this baseline case, capital I finishes production and enters circulation just as supplemental capital II finishes its circulation and enters production. Because they relieve one another cleanly, neither capital sits idle as released money-capital at the end of a turnover.",
+    "context": "Marx uses this symmetrical baseline in Chapter 15 to contrast with more complex, asymmetrical turnover ratios.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-working-period-equal-to-the-circulation-period-ann-2",
+    "targetText": "The two capitals (capital I advanced for the first working period,\nand supplemental capital II, which functions during the circulation period\nof capital I) relieve one another in their movements without crossing.",
+    "summary": "Supplemental capital II exists solely to keep the factory running while capital I is tied up in market circulation.",
+    "explanation": "Without supplemental capital II, workers and machines would sit idle every time a batch of goods enters the market to be sold. Thus, circulation time forces the capitalist class to tie up extra capital merely to maintain uninterrupted production.",
+    "context": "This model in Chapter 15 reveals the hidden capital cost imposed by market circulation delays.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

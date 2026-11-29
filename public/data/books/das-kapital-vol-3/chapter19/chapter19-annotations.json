@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-3-ch19-1",
     "targetText": "If he buys and sells this quantity in the course of the year, and if the average annual rate of profit is 15%, he would add �15 to the �100, and 3s.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "A merchant's markup per transaction shrinks as annual turnover frequency increases, keeping annual profit at the general rate.",
+    "explanation": "If a merchant turns over 100 pounds once a year at a 15% average profit rate, the markup on those goods is 15%. If the merchant turns over the same 100 pounds five times a year, each individual sale carries only a 3% markup so that total annual profit still equals 15% on the advanced capital.",
+    "context": "In Chapter 18, Marx shows how the turnover speed of merchant's capital regulates retail markups and commodity prices without changing the general rate of profit.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch19-2",
     "targetText": "If, under otherwise equal circumstances and particularly the same organic composition, the same industrial capital is turned over four times a year instead of twice, it produces twice as much surplus-value and, consequently, profit.",
-    "explanation": "The organic composition of capital ($c/v$) reflects the ratio of dead labor (machinery and materials) to living labor-power employed in production."
+    "summary": "Faster turnover in industrial capital directly multiplies annual surplus-value by putting variable capital to work more often.",
+    "explanation": "Marx contrasts industrial turnover with commercial turnover. In industry, doubling the number of annual turnovers doubles the annual mass of surplus-value because living labor-power is exploited twice as many times with the same advanced variable capital. In commerce, by contrast, faster turnover does not create extra surplus-value; it merely spreads the same annual average profit across more sales.",
+    "context": "This contrast in Chapter 18 clarifies why commercial turnover lowers per-unit markups rather than multiplying total social profit.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch19-3",
     "targetText": "III Part IV Conversion of Commodity-Capital and Money-Capital into Commercial Capital and Money-Dealing Capital (Merchant's Capital) Chapter 18.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "This chapter contrasts how turnover affects industrial profit versus merchant's profit.",
+    "explanation": "While faster industrial turnover increases the total mass of surplus-value generated in a year, faster merchant turnover cannot create new value and instead reduces the price markup added to each batch of goods. This explains why high-volume, rapid-turnover retailers can sell at thin margins while still earning the average rate of profit.",
+    "context": "Chapter 18 extends Volume 3's analysis of turnover from industrial capital in Chapter 4 to commercial capital in Part IV.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

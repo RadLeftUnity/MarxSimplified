@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-the-working-period-ann-1",
     "targetText": "He can therefore repeat the same circuit anew with the same capital.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Short working periods allow a capitalist to complete production quickly, sell, and restart the circuit with the same advanced capital.",
+    "explanation": "In industries like cotton spinning, a batch of yarn is finished every week, allowing the capitalist to recover circulating outlays rapidly and repeat production without tying up huge reserves. By contrast, building a locomotive or ship takes months, locking up capital continuously before any product can be sold.",
+    "context": "Chapter 12 begins analyzing how the technical duration of the working period governs the amount of capital a firm must advance.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-working-period-ann-2",
     "targetText": "The difference in the duration of the productive act must evidently give rise to a difference in the velocity of the turnover, if invested capitals are equal, in other words, must make a difference in the time for which a certain capital is advanced.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Longer working periods slow down capital turnover and force capitalists to advance larger sums for longer stretches.",
+    "explanation": "Even when two industries employ the same daily amount of labour and materials, the industry with a longer working period must continuously pour in wages and inputs before a single commodity is ready for market. This extends turnover time and increases the minimum capital required to operate.",
+    "context": "Marx isolates the working period as the first major component of production time affecting turnover velocity in Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-working-period-ann-3",
     "targetText": "At the end of the week, on delivery of the finished yarn, the spinning-mill owner recovers his outlay for circulating capital (leaving the surplus-value out of consideration), likewise the fixed capital's wear and tear incorporated in the value of the yarn.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Weekly product delivery lets the spinning-mill owner recover circulating costs and fixed depreciation every seven days.",
+    "explanation": "Through this concrete example, Marx shows how a short working period synchronizes cash inflows with ongoing wage and raw-material expenses. Both the full circulating outlay and a small fraction of fixed capital wear and tear return in money form each week.",
+    "context": "Marx contrasts short-cycle manufacturing like spinning with long-cycle projects like railway construction in Chapter 12.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

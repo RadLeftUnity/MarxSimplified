@@ -160,6 +160,24 @@
       ]
     },
     {
+      "id": "combat-liberalism",
+      "title": "Combat Liberalism",
+      "author": "Mao Zedong",
+      "year": "1937",
+      "difficulty": "Easy",
+      "readingTime": "5 mins",
+      "shortDescription": "Written by Mao Zedong on September 7, 1937, at the outset of the War of Resistance Against Japan and later studied during the Yan'an Rectification Campaign, Combat Liberalism addresses everyday habits that weaken revolutionary organizations from within. Here, Mao uses 'liberalism' not for free-market political philosophy, but for petty-bourgeois individualism, conflict avoidance, backroom gossip, and slack discipline inside a collective movement.",
+      "coverColor": "#8b0000",
+      "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+      "subject": "Party Organization and Revolutionary Ethics",
+      "tags": [
+        "Maoism",
+        "Vanguard Party",
+        "Individualism",
+        "Criticism and Self-Criticism"
+      ]
+    },
+    {
       "id": "communism-and-the-family",
       "title": "Communism and the Family",
       "author": "Alexandra Kollontai",
@@ -267,6 +285,24 @@
         "Fictitious Capital",
         "Ground Rent",
         "Karl Marx"
+      ]
+    },
+    {
+      "id": "fascism-what-it-is-and-how-to-fight-it",
+      "title": "Fascism: What It Is and How to Fight It",
+      "author": "Leon Trotsky",
+      "year": "1944",
+      "difficulty": "Medium",
+      "readingTime": "1.2 hours",
+      "shortDescription": "Compiled in 1944 from Leon Trotsky's 1931-1934 writings on Italy, Germany, France, and the United States, this pamphlet analyzes fascism as a counter-revolutionary mass movement of the ruined petty bourgeoisie mobilized by monopoly capital to crush organized labor, advocating a proletarian united front and workers' self-defense.",
+      "coverColor": "#4b1d2e",
+      "coverGradient": "linear-gradient(135deg, #4b1d2e 0%, #1c0910 100%)",
+      "subject": "Fascism Analysis and United Front",
+      "tags": [
+        "Fascism Analysis",
+        "Trotskyism",
+        "United Front",
+        "Class Struggle"
       ]
     },
     {
@@ -979,6 +1015,24 @@
       ]
     },
     {
+      "id": "strategy-for-the-liberation-of-palestine",
+      "title": "Strategy for the Liberation of Palestine",
+      "author": "Ghassan Kanafani",
+      "year": "1969",
+      "difficulty": "Medium",
+      "readingTime": "2.8 hours",
+      "shortDescription": "Adopted at the February 1969 Congress of the Popular Front for the Liberation of Palestine (PFLP) and drafted with leading contributions by PFLP spokesperson Ghassan Kanafani, this foundational political and organizational document applies Marxism-Leninism to the Palestinian national liberation struggle. It systematically identifies the enemy camp (Zionism, world imperialism, and Arab reaction), analyzes Palestinian class forces, and outlines how to transform a broad nationalist movement into a disciplined revolutionary vanguard party.",
+      "coverColor": "#2d5a27",
+      "coverGradient": "linear-gradient(135deg, #2d5a27 0%, #11240e 100%)",
+      "subject": "Anti-Colonialism and National Liberation",
+      "tags": [
+        "Anti-Colonial Socialism",
+        "Marxism-Leninism",
+        "National Liberation",
+        "PFLP"
+      ]
+    },
+    {
       "id": "summary-of-dialectics",
       "title": "Summary of Dialectics",
       "author": "V.I. Lenin",
@@ -1169,6 +1223,24 @@
       ]
     },
     {
+      "id": "the-tasks-of-the-youth-leagues",
+      "title": "The Tasks of the Youth Leagues",
+      "author": "V.I. Lenin",
+      "year": "1920",
+      "difficulty": "Easy",
+      "readingTime": "34 mins",
+      "shortDescription": "Delivered on October 2, 1920, at the Third All-Russia Congress of the Russian Young Communist League (Komsomol) as Soviet Russia emerged from the Civil War, this speech by V.I. Lenin outlines how a new generation should study Marxism and build socialism. Lenin warns against treating communism as rote memorization of slogans, arguing instead for critical mastery of human science and culture combined with practical, collective labor.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Education, Culture and Socialist Construction",
+      "tags": [
+        "Education",
+        "Socialist Transition",
+        "Class Struggle",
+        "Lenin"
+      ]
+    },
+    {
       "id": "the-tax-in-kind",
       "title": "The Tax in Kind",
       "author": "V.I. Lenin",
@@ -1236,6 +1308,42 @@
       "tags": [
         "Theory",
         "Philosophy"
+      ]
+    },
+    {
+      "id": "three-sources-and-three-component-parts-of-marxism",
+      "title": "The Three Sources and Three Component Parts of Marxism",
+      "author": "V.I. Lenin",
+      "year": "1913",
+      "difficulty": "Easy",
+      "readingTime": "11 mins",
+      "shortDescription": "Published in March 1913 in the legal Bolshevik monthly Prosveshcheniye (Enlightenment) on the thirtieth anniversary of Karl Marx's death, this short essay by V.I. Lenin provides one of the clearest introductions to Marxism ever written. Rather than presenting Marxism as an isolated dogma, Lenin demonstrates how Marx synthesized and advanced the three highest intellectual traditions of nineteenth-century Europe: German classical philosophy, English political economy, and French socialism.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Foundations of Marxism",
+      "tags": [
+        "Historical Materialism",
+        "Political Economy",
+        "Scientific Socialism",
+        "Lenin"
+      ]
+    },
+    {
+      "id": "to-the-rural-poor",
+      "title": "To the Rural Poor",
+      "author": "V.I. Lenin",
+      "year": "1903",
+      "difficulty": "Easy",
+      "readingTime": "2.3 hours",
+      "shortDescription": "Written by V.I. Lenin in March 1903 and published in Geneva by the League of Russian Social-Democracy Abroad, To the Rural Poor was crafted in clear, everyday language to explain socialism to Russian peasants. Bridging the divide between city factories and the countryside, Lenin breaks down rural class divisions among landlords, rich peasant proprietors (kulaks), middle peasants, and landless rural laborers, showing why smallholders and agricultural workers must ally with the urban working class.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Class Struggle and Agrarian Politics",
+      "tags": [
+        "Class Struggle",
+        "Peasantry",
+        "Socialism",
+        "Lenin"
       ]
     },
     {

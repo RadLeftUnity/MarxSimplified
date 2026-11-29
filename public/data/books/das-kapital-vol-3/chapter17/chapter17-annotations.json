@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-3-ch17-1",
     "targetText": "If the annual average rate of profit = 10% and he makes an annual profit of 10% after deducting all incidental expenses, then by the end of the year he has converted his �3,000 into �3,300.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "A merchant earns the same general rate of profit on advanced commercial capital as an industrialist earns in production.",
+    "explanation": "Even though buying and selling commodities does not create new value, the merchant who advances 3,000 in commercial capital still receives the 10% average rate of profit, ending the year with 3,300. This happens because commercial capital enters into the economy-wide equalization of profit rates, claiming a share of total social surplus-value produced by industrial labor.",
+    "context": "In Chapter 16, Marx introduces commercial capital as a specialized offshoot of commodity-capital and demonstrates how it participates in the general rate of profit.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch17-2",
     "targetText": "Conversion of Commodity-Capital and Money-Capital into Commercial Capital and Money-Dealing Capital (Merchant's Capital) Chapter 16.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Part IV explains how merchant capital specializes in circulation and claims a share of industrial surplus-value.",
+    "explanation": "Commercial or merchant capital does not create new surplus-value directly, because mere exchange only changes the form of value from commodity to money. Instead, by taking over the specialized task of selling goods, merchant capital shortens circulation time for industrialists and collects an average profit deducted from total social surplus-value.",
+    "context": "Chapter 16 opens Part IV of Volume 3 by separating the circulation functions of industrial capital into independent commercial capital.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

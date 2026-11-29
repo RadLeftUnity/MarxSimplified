@@ -1,6 +1,37 @@
 [
   {
+    "id": "das-kapital-vol-3-ch28-1",
     "targetText": "What the speculating wholesale merchant risks is social property, not his own.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Credit lets speculators gamble with society's pooled wealth rather than their own private capital.",
+    "explanation": "Through the credit system, a wholesale merchant or financial promoter leverages other people's deposits and borrowed funds to control vast quantities of commodities and social labor. Success centralizes wealth into fewer hands, while failure wipes out creditors and savers, socializing the risk while privatizing the gains.",
+    "context": "In Chapter 27, Marx shows how credit transforms capitalist competition into high-stakes speculation using centralized social capital.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch28-2",
+    "targetText": "It is the abolition of capital as private property within the framework of capitalist production itself.",
+    "summary": "Joint-stock companies turn capital into collective social property of associated shareholders while remaining inside capitalism.",
+    "explanation": "By pooling vast sums of capital beyond any single family fortune, stock companies enable massive infrastructure and industrial enterprises. Marx notes that this socializes capital ownership and separates it from individual private proprietors, yet still operates under capitalist exploitation and profit-seeking.",
+    "context": "This landmark thesis in Chapter 27 identifies joint-stock corporations as an internal negation of private property that points beyond capitalism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch28-3",
+    "targetText": "This is the abolition of the capitalist mode of production within the capitalist mode of production itself, and hence a self-dissolving contradiction, which prima facie represents a mere phase of transition to a new form of production.",
+    "summary": "Monopoly corporations and financial speculation expose capitalism as a transitional system ripening for socialized ownership.",
+    "explanation": "Because joint-stock monopolies breed a parasitic financial aristocracy, stock-market swindles, and state intervention while proving that private owners are unnecessary to run production, they represent a living contradiction. Marx sees this concentration of socialized production under private financial control as a direct transitional phase toward socialism.",
+    "context": "Chapter 27's conclusion links credit and corporate monopoly to historical materialism, laying the theoretical basis for later Marxist analyses of finance capital and imperialism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

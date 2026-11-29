@@ -2,12 +2,22 @@
   {
     "id": "das-kapital-vol-1-the-general-formula-for-capital-ann-1",
     "targetText": "The simplest form of the circulation of commodities is C; M; C,\nthe transformation of commodities into money, and the change of the money\nback again into commodities; or selling in order to buy. But alongside\nof this form we find another specifically different form: M; C; M, the transformation\nof money into commodities, and the change of commodities back again into\nmoney; or buying in order to sell. Money that circulates in the latter\nmanner is thereby transformed into, becomes capital, and is already potentially\ncapital.",
-    "explanation": "C-M-C (Commodity-Money-Commodity) is ordinary selling to buy. A worker sells their labor (C) for wages (M) to buy necessities (C) for consumption."
+    "summary": "Simple commodity circulation (C-M-C) means selling one good in order to buy another for use.",
+    "explanation": "C-M-C (Commodity-Money-Commodity) is ordinary selling in order to buy. A producer or worker sells their commodity or labor-power (C) for wages or money (M) in order to purchase necessities (C) for consumption. The goal of this circuit is qualitative use-value, so it naturally ends once the needed good is consumed.",
+    "context": "Part II, Chapter 4: The General Formula for Capital (contrasting simple circulation with capital)",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-the-general-formula-for-capital-ann-2",
     "targetText": "The simplest form of the circulation of commodities is C; M; C,\nthe transformation of commodities into money, and the change of the money\nback again into commodities; or selling in order to buy. But alongside\nof this form we find another specifically different form: M; C; M, the transformation\nof money into commodities, and the change of commodities back again into\nmoney; or buying in order to sell. Money that circulates in the latter\nmanner is thereby transformed into, becomes capital, and is already potentially\ncapital.",
-    "explanation": "M-C-M (Money-Commodity-Money) is the capitalist circuit. The capitalist starts with money, buys commodities, and resells them to end up with more money (M-C-M')."
+    "summary": "Capitalist circulation (M-C-M) means advancing money to buy commodities in order to sell them for more money.",
+    "explanation": "M-C-M (Money-Commodity-Money) is the defining circuit of capital. Unlike C-M-C, the capitalist begins with money, purchases commodities, and resells them to end up with a larger sum of money (M-C-M'). Because money has no qualitative limit, this circuit is endless self-expansion of value.",
+    "context": "Part II, Chapter 4: The General Formula for Capital (defining money transformed into capital)",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-chapter6-ext-3",

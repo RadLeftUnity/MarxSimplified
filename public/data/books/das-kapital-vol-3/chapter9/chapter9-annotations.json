@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-3-ch9-1",
     "targetText": "What we want to show in this part is precisely the way in which a general rate of profit takes shape in any given country.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Part II explains how competition across industries produces a single general rate of profit.",
+    "explanation": "In Volume 1, Marx assumed commodities sell at their values, which would mean labor-intensive industries earn higher profit rates than capital-intensive ones. Here in Part II, he bridges that abstraction to real-world competition, showing how capital flows equalize differing industry profit rates into a general average rate of profit.",
+    "context": "Chapter 8 opens Part II of Volume 3 by posing the apparent paradox that equal capitals earn equal average profits despite employing unequal proportions of living labor.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch9-2",
     "targetText": "In these circumstances we shall have to analyze: 1) the difference in the organic composition of capitals, and 2) the difference in their period of turnover.",
-    "explanation": "The organic composition of capital ($c/v$) reflects the ratio of dead labor (machinery and materials) to living labor-power employed in production."
+    "summary": "Different profit rates across industries stem from variations in organic composition and turnover speed.",
+    "explanation": "The organic composition of capital (c/v) reflects the ratio of dead labor (machinery and materials) to living labor-power employed in production, while turnover period governs how often that capital completes its circuit each year. Before competition equalizes profits, these two structural differences generate vastly unequal rates of profit across branches of industry.",
+    "context": "Marx sets the analytical agenda for Chapter 8 and Part II by isolating the two material factors that create divergent profit rates prior to market equalization.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

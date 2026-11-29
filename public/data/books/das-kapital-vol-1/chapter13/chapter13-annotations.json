@@ -18,5 +18,16 @@
     "topics": [
       "Political Economy"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter13-ann-3",
+    "targetText": "Here, as in natural science, is shown the correctness of the law discovered by Hegel (in his \"Logic\"), that merely quantitative differences beyond a certain point pass into qualitative changes.",
+    "summary": "Expanding the scale of money capital beyond a quantitative threshold transforms a small master into a true capitalist.",
+    "explanation": "Marx applies Hegel's dialectical law of quantity transforming into quality to political economy. A small producer with minimal capital must still work alongside a few apprentices, but once accumulated money crosses a critical minimum threshold, the owner steps back from manual work entirely to command and exploit others' labour full-time.",
+    "context": "Part III, Chapter 11: Rate and Mass of Surplus-Value (discussing the minimum capital required to become a capitalist)",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

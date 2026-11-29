@@ -1,22 +1,52 @@
 [
   {
+    "id": "das-kapital-vol-2-the-circulation-of-surplus-value-ann-1",
     "targetText": "Let us consider the circuit, or turnover, of the capital invested in the production of precious metals first in the form of M ; C .",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Gold and silver producers inject new money directly into circulation to pay wages and buy inputs without first selling a commodity.",
+    "explanation": "Unlike ordinary capitalists who must sell goods to obtain money, gold miners produce the money-material itself. By tracing their circuit, Marx resolves the puzzle of where the extra money comes from to circulate an expanding mass of surplus-value.",
+    "context": "In Chapter 17, Marx investigates how the total surplus-value produced across society is realized in money form.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-circulation-of-surplus-value-ann-2",
     "targetText": "We have just seen that a difference in the period of turnover causes a difference in the annual rate of surplus-value, even if the mass of the annually produced surplus-value is the same.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Equal annual masses of surplus-value yield different annual rates depending on how fast the underlying variable capital turns over.",
+    "explanation": "Because the annual rate measures total surplus-value against the capital advanced at any one time, a firm that turns over its wage-fund ten times needs far less upfront money than one turning over once. This turnover effect creates the illusion that circulation itself generates profit.",
+    "context": "Marx recaps Chapter 16's finding at the start of Chapter 17 to separate the production of surplus-value from its monetary realization.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-circulation-of-surplus-value-ann-3",
     "targetText": "One portion of the productive capital, which it is difficult to classify namely the additional capital required for the repair and maintenance of the fixed capital, is now likewise seen in a new light.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Ongoing repair and maintenance outlays behave like circulating capital even though they preserve fixed capital.",
+    "explanation": "Unlike the original lump-sum purchase of a machine, day-to-day repairs and spare parts are consumed and replaced continuously alongside raw materials. Classifying them properly clarifies how surplus-value and replacement funds circulate through the economy.",
+    "context": "Marx refines his accounting of capital components in Chapter 17 to prepare for the aggregate reproduction models of Part III.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-circulation-of-surplus-value-ann-4",
     "targetText": "The simplest form in which the additional latent money-capital may be represented is that of a hoard.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Before surplus-value can fund expanded production, it often accumulates as a money hoard.",
+    "explanation": "Capitalists do not immediately spend every pound of realized surplus-value on new factories; they accumulate money reserves until sufficient capital is gathered for expansion. This hoarding process temporarily withdraws money from circulation and requires a corresponding monetary balance elsewhere in the economy.",
+    "context": "In Chapter 17's analysis of expanded reproduction, Marx examines how money hoarding interacts with total monetary circulation.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-circulation-of-surplus-value-ann-5",
     "targetText": "] that accumulation, the conversion of surplus-value into capital, is essentially a process of reproduction on a progressively increasing scale, whether this expansion is expressed extensively in the form of an addition of new factories to the old, or intensively by the enlargement of the existing scale of operation.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Capital accumulation means expanding reproduction either by building new plants or enlarging existing capacity.",
+    "explanation": "Whether growth happens extensively through new enterprises or intensively through upgrading current ones, converting surplus-value into capital requires both real material inputs and money to circulate them. Marx shows that capitalists themselves throw the money into circulation as buyers and investors to realize their own surplus-value.",
+    "context": "This passage closes Part II's investigation of surplus-value circulation and sets the stage for Part III's reproduction schemes.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

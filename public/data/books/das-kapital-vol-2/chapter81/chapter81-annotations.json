@@ -1,14 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-destutt-de-tracy-s-theory-of-reproduction-ann-1",
     "targetText": "And the capitalist has absolutely gained £20, because he actually paid for the labour-power 20 per cent less than its value, or cut nominal wages 20 per cent by a circuitous route.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Marx critiques Destutt de Tracy's claim that capitalists profit by overcharging workers, showing this only amounts to a disguised wage cut.",
+    "explanation": "Marx dismantles Destutt de Tracy's absurd theory that industrial capitalists earn profit by selling consumer goods to workers above their value. If a capitalist pays 100 in wages and sells the worker 80 worth of goods for 100, the capitalist has simply paid 20 percent less than the value of labor-power. Profit does not arise from cheating in circulation, but from unpaid surplus-labor in production.",
+    "context": "In Chapter 20's examination of fixed capital (Destutt de Tracy's Theory of Reproduction), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-destutt-de-tracy-s-theory-of-reproduction-ann-2",
     "targetText": "The study of the exchange of newly produced gold within the constant capital of department I is not contained in the manuscript.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Engels notes that Marx's manuscript breaks off before detailing how newly mined gold exchanges within Department I's constant capital.",
+    "explanation": "This editorial note by Friedrich Engels reminds readers that Volume 2 was assembled from unfinished manuscripts left at Marx's death. While Marx worked out how gold mines replace their variable capital and surplus-value by buying consumer goods from Department II, the corresponding analysis of how gold producers replace their own constant capital within Department I remained unwritten.",
+    "context": "In Chapter 20's examination of fixed capital (Destutt de Tracy's Theory of Reproduction), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-destutt-de-tracy-s-theory-of-reproduction-ann-3",
     "targetText": "Destutt De Tracy's Theory of Reproduction Let us illustrate the confused and at the same time boastful thoughtlessness of political economists analysing social reproduction, with the example of the great logician Destutt de Tracy (Vol.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Marx critiques Destutt de Tracy as a prime example of bourgeois confusion about where capitalist profit originates.",
+    "explanation": "Marx dissects the French philosopher-economist Destutt de Tracy, who claimed that industrialists earn profits by selling goods dearer than they buy them. Marx shows that if every capitalist simply marked up prices to every other capitalist, no net surplus-value could ever be created in society. Profit can only come from the exploitation of wage-labor in production, never from mutual overcharging in trade.",
+    "context": "In Chapter 20's examination of fixed capital (Destutt de Tracy's Theory of Reproduction), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

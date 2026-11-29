@@ -1,26 +1,52 @@
 [
   {
+    "id": "das-kapital-vol-2-schematic-presentation-of-accumulation-ann-1",
     "targetText": "This constant repetition of departure from and return to the starting-point, the pocket of the capitalist, does not add in any way to the money roving over this circuit.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
-  },
-  {
-    "targetText": "Or a part of II represented by necessities of life is directly converted into new variable capital within department II.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
-  },
-  {
-    "targetText": "Or a part of II represented by necessities of life is directly converted into new variable capital within department II.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
-  },
-  {
-    "targetText": "Where in II is the source of the money for this? It would rather seem that II is a very unprofitable field for the formation of new money-capital which accompanies actual accumulation and necessitates it under capitalist production, and which at first actually presents itself as simple hoarding.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
-  },
-  {
-    "targetText": "Schematic Presentation of Accumulation We shall now study reproduction according to the following scheme.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods.",
+    "summary": "The continuous departure and return of money in capital circuits does not increase the total quantity of circulating money.",
+    "explanation": "Marx reiterates a key monetary principle as he prepares his numerical tables of expanded reproduction. Because money advanced by capitalists returns to their pockets when commodities are sold, the same money supply can mediate larger volumes of trade as long as turnover and credit adapt. Capitalist growth is driven by reinvesting surplus-value, not by printing money.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Schematic Presentation of Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
     "topics": [
-      "Political Economy",
-      "Reproduction Schema"
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-schematic-presentation-of-accumulation-ann-2",
+    "targetText": "Or a part of II represented by necessities of life is directly converted into new variable capital within department II.",
+    "summary": "While Department I expands its constant capital directly, Department II converts necessities directly into new variable capital for hiring workers.",
+    "explanation": "Marx contrasts how the two departments accumulate physically. Department I can retain part of its own surplus-product (iron, machines) as additional constant capital, while Department II can retain part of its own surplus-product (food, clothing) to feed additional workers. However, each department must still trade with the other to acquire the remaining half of its expansion inputs.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Schematic Presentation of Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-schematic-presentation-of-accumulation-ann-3",
+    "targetText": "Or a part of II represented by necessities of life is directly converted into new variable capital within department II.",
+    "summary": "Department II can convert part of its surplus-product of necessities directly into wages for newly hired workers within Department II.",
+    "explanation": "Marx explains how Department II expands its variable capital. Because Department II produces basic means of subsistence, its capitalists can use part of their surplus-product to support additional workers in their own sector. To expand their machinery and raw materials, however, they must still trade with Department I.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Schematic Presentation of Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-schematic-presentation-of-accumulation-ann-4",
+    "targetText": "Where in II is the source of the money for this? It would rather seem that II is a very unprofitable field for the formation of new money-capital which accompanies actual accumulation and necessitates it under capitalist production, and which at first actually presents itself as simple hoarding.",
+    "summary": "Marx asks how Department II acquires the money-capital needed to fund expansion when it sells consumer goods.",
+    "explanation": "Marx poses the puzzle of money hoarding for accumulation in Department II. Unlike Department I, which sells means of production to Department II, Department II seems at first glance to face a barrier in accumulating cash reserves. Marx resolves this by showing that money-capital comes from capitalists' existing reserves and credit, returning through balanced inter-departmental trade.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Schematic Presentation of Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-schematic-presentation-of-accumulation-ann-5",
+    "targetText": "Schematic Presentation of Accumulation We shall now study reproduction according to the following scheme.",
+    "summary": "Marx introduces his numerical reproduction tables to model how Departments I and II expand year after year.",
+    "explanation": "Marx transitions from qualitative theory to quantitative illustration. By setting concrete figures for constant capital, variable capital, and surplus-value in both departments, he tracks how surplus-value is split between capitalist consumption and new capital investment. These schemas became the foundation for all subsequent Marxist theories of growth and economic crisis.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Schematic Presentation of Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
     ]
   }
 ]

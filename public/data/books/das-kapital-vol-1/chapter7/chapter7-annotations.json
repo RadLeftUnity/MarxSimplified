@@ -2,7 +2,12 @@
   {
     "id": "das-kapital-vol-1-ch7-1",
     "targetText": "Turn and twist then as we may, the fact remains unaltered. If\nequivalents are exchanged, no surplus-value results, and if non-equivalents are\nexchanged, still no surplus-value. [18] Circulation,\nor the exchange of commodities, begets no value. [19]",
-    "explanation": "Marx proves that trade alone cannot create net new value across society. If everyone buys low and sells high, gains and losses cancel out. Surplus value must therefore originate in production, not exchange."
+    "summary": "Market exchange alone cannot create net new value, whether goods trade at fair value or through cheating.",
+    "explanation": "Marx proves that trade alone cannot create net new value across society. If everyone buys low and sells high, individual gains and losses simply cancel each other out without increasing total social wealth. Surplus value must therefore originate in production, not in the sphere of exchange.",
+    "context": "Part II, Chapter 5: Contradictions in the General Formula of Capital (refuting mercantilist and vulgar theories of profit from trade)",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-chapter7-ext-2",
@@ -13,6 +18,16 @@
     "topics": [
       "Political Economy",
       "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-ch7-3",
+    "targetText": "Hence, we see that behind all attempts to represent the circulation of commodities as a source of surplus-value, there lurks a quid pro quo, a mixing up of use-value and exchange-value.",
+    "summary": "Theories claiming trade creates surplus-value confuse subjective use-value gains with objective exchange-value.",
+    "explanation": "Responding to economists like Condillac, Marx shows that while both parties to a trade gain in subjective utility (use-value), the total exchange-value in circulation remains unchanged. Confusing personal satisfaction with value creation is a classic bourgeois error used to obscure where profit actually comes from.",
+    "context": "Part II, Chapter 5: Contradictions in the General Formula of Capital (critique of Condillac and vulgar political economy)",
+    "topics": [
+      "Political Economy"
     ]
   }
 ]

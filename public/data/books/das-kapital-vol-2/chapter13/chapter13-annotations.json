@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-circuit-of-commodity-capital-ann-1",
     "targetText": "Chapter 3: The Circuit of Commodity-Capital The general formula for the circuit of commodity-capital is: C' ; M' ; C .",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "The circuit of commodity-capital begins and ends with commodities, foregrounding market realization and total social reproduction.",
+    "explanation": "Unlike the money or productive circuits, C'...M'-C...P...C' starts with a mass of finished commodities already carrying surplus-value. This perspective forces analysis of how every individual capital's output depends on the consumption and purchases of other capitals and workers.",
+    "context": "Marx introduces the third circuit form in Part I, which later becomes the analytical foundation for the social reproduction schemes in Part III.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-circuit-of-commodity-capital-ann-2",
     "targetText": "If reproduction takes place on an extended scale, then the final C' is greater than the initial C' and should therefore be designated here as C''.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Under expanded reproduction, the commodity output at the end of the circuit exceeds the starting commodity-capital.",
+    "explanation": "When surplus-value is reinvested rather than consumed, the next cycle produces an even larger mass of commodity-capital (C''). This notation captures how accumulation requires expanding markets to absorb ever-greater quantities of goods.",
+    "context": "Marx shows how the commodity-capital circuit naturally expresses the macroeconomic problem of realizing an expanding social product.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

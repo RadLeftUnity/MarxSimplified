@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-3-ch41-1",
     "targetText": "On the other hand, this decreasing yield of the second investment of capital in D would have no influence on the rate of profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "An additional capital investment yielding only the average profit on better soil acts like cultivating new worst-quality land.",
+    "explanation": "When a capitalist farmer invests a second dose of capital on fertile soil D and obtains only the output typical of the worst soil A, that second investment yields average profit but zero surplus profit. Consequently, it generates no new differential rent and leaves the regulating market price and rents on other soils unchanged.",
+    "context": "In Chapter 41 (Differential Rent II), Marx shifts from comparing different plots side by side to analyzing successive capital investments on the same plot of land.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch41-2",
+    "targetText": "First, its basis and point of departure, not just historically, but\nalso in so far as concerns its movements at any given period of time, is\ndifferential rent I, that is, the simultaneous cultivation side by side of\nsoils of unequal fertility and location; in other words, the simultaneous\napplication, side by side, of unequal portions of the total agricultural\ncapital upon plots of land of unequal quality.",
+    "summary": "Differential rent II (intensive capital investment) always rests upon the foundation of differential rent I (unequal soils).",
+    "explanation": "Marx clarifies that intensive farming through successive capital outlays does not operate in a vacuum. The regulating market price and baseline differentials established by simultaneous cultivation of unequal soils (Differential Rent I) always govern how intensive investments (Differential Rent II) translate into surplus profit and rent.",
+    "context": "This opening principle of Chapter 41 links the extensive and intensive margins of capitalist agriculture into a single unified theory.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch41-3",
+    "targetText": "This circumstance enables the actual capitalist tenants to appropriate a\nportion of surplus-profit ; a fact which would not obtain, at least so\nfar as this point is concerned, if the capitalist mode of production were as\nevenly developed in agriculture as in manufacture.",
+    "summary": "Long-term leases and uneven agricultural development allow capitalist tenant farmers to temporarily pocket surplus profit before landlords raise rent.",
+    "explanation": "Because lease contracts fix rent for several years, a capitalist farmer who invests additional capital to boost productivity can retain the resulting extra surplus profit until the lease expires. Once the lease is renewed, however, the landlord captures this surplus profit as higher ground rent.",
+    "context": "In Chapter 41, Marx highlights the real class friction between capitalist tenant farmers and landowners over who appropriates productivity gains.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-3-ch45-1",
     "targetText": "Assuming the rate of profit remains the same, the farmer can buy less grain with his profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Even if the worst soil yields rent and grain prices rise, the rate of profit can stay unchanged if real wages fall or other wage-goods cheapen.",
+    "explanation": "Marx shows that rising grain costs do not automatically reduce the capitalist's rate of profit in the way Ricardo assumed. Capitalists can preserve their rate of profit either by pushing workers' wages below the value of labor-power or by cheapening manufactured consumption goods to offset dearer food.",
+    "context": "In Chapter 45 (Differential Rent Also on the Worst Cultivated Soil), Marx explains how even the worst cultivated land can yield differential rent without invoking absolute rent.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch45-2",
+    "targetText": "We have thus considered the first method by which rent may arise on the\nhitherto worst soil A without taking still worse soil under cultivation; that\nis, rent may arise from the difference between its individual, hitherto\nregulating, price of production and the new, higher price of production,\nwhereby the last additional capital employed under conditions of\nunder-productiveness upon the better soil supplies the necessary additional\nproduce.",
+    "summary": "The worst soil can begin yielding differential rent if an unproductive second investment on better soil forces the market price up.",
+    "explanation": "If society needs more grain and obtains it from a less productive additional investment on already cultivated better land, that least productive investment sets a new, higher regulating price of production. Consequently, the original worst soil A now produces below that new regulating price and earns a differential rent.",
+    "context": "Chapter 45 refines differential rent theory by showing that rent on the worst soil can emerge purely from intensive capital margins.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch45-3",
+    "targetText": "This rent too, which may be resolved into interest, becomes pure\ndifferential rent as soon as the invested capital is amortised. Otherwise, one\nand the same capital would have to exist twice as capital.",
+    "summary": "Once capital invested in land improvements is paid off, any ongoing return from those permanent improvements becomes pure ground rent.",
+    "explanation": "Marx points out that capital sunk into soil drainage or clearing initially yields interest for the tenant or owner until its value is recovered. After amortization, however, the permanently improved land continues to yield higher output, which the landlord captures as differential rent rather than as a return on existing capital.",
+    "context": "This insight in Chapter 45 exposes how landowners appropriate the lasting fruits of past labor and capital improvements as permanent rent.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

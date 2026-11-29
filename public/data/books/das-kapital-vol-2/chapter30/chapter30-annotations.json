@@ -1,18 +1,43 @@
 [
   {
+    "id": "das-kapital-vol-2-components-replacement-repair-and-accumulation-of-the-fixed-capital-ann-1",
     "targetText": "Components, Replacements, Repairs and Accumulation of Fixed Capital In any investment of capital the separate elements of the fixed capital have different lifetimes, and therefore different turnover times.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Different parts of a firm's fixed capital wear out at different rates and turn over on separate schedules.",
+    "explanation": "A factory does not replace all its fixed assets at once; buildings last decades, heavy engines last years, and smaller machine parts wear out in months. Capitalists must therefore manage overlapping replacement and depreciation schedules across all fixed components.",
+    "context": "In Section 2 of Chapter 8, Marx moves from abstract definitions to the concrete lifecycle of fixed capital components.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-components-replacement-repair-and-accumulation-of-the-fixed-capital-ann-2",
     "targetText": "Components, Replacements, Repairs and Accumulation of Fixed Capital In any investment of capital the separate elements of the fixed capital have different lifetimes, and therefore different turnover times.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Maintenance, partial repairs, and depreciation reserves are distinct mechanisms for keeping fixed capital functioning.",
+    "explanation": "Routine cleaning and repairs preserve the working capacity of machinery without constituting brand-new investment, whereas depreciation funds accumulate money for eventual full replacement. Sometimes these accumulated depreciation funds can even be used temporarily to expand production before the old machine is retired.",
+    "context": "Marx analyzes how repair costs and depreciation reserves affect the real turnover of fixed capital in Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-components-replacement-repair-and-accumulation-of-the-fixed-capital-ann-3",
     "targetText": "] that the proportion in which the aggregate mass of money is distributed over a hoard and means of circulation varies steadily, if one part of the money available in society constantly lies fallow as a hoard, while another performs the functions of a medium of circulation or of an immediate reserve fund of the directly circulating money.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Depreciation reserves create shifting money hoards across society as some firms save cash while others replace equipment.",
+    "explanation": "Because fixed capital wears out gradually and is replaced only periodically, firms continuously pull money out of circulation into depreciation hoards while other firms spend their accumulated hoards on new machinery. Imbalances between these two flows can disrupt aggregate demand.",
+    "context": "Marx connects fixed capital depreciation in Chapter 8 to the macroeconomic circulation of money across society.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-components-replacement-repair-and-accumulation-of-the-fixed-capital-ann-4",
     "targetText": "In a railway, for instance, the rails, sleepers, earthworks, terminals, bridges, tunnels, locomotives, and carriages have different functional periods and times of reproduction, hence the capital advanced for them has different times of turnover.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Large infrastructure like railways illustrates how fixed capital combines assets with vastly different lifespans.",
+    "explanation": "Locomotives and rails wear out relatively quickly and require frequent replacement, while tunnels, bridges, and earthworks endure for generations. This concrete example shows why aggregate capital turnover is a weighted average of many distinct replacement cycles.",
+    "context": "Marx uses the railway industry, the leading fixed-capital enterprise of his era, to ground Part II's turnover analysis.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

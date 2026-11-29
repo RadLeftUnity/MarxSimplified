@@ -1,22 +1,57 @@
 [
   {
+    "id": "das-kapital-vol-1-chapter37-ann-1",
     "targetText": "Capital Preface', WIDTH, 250, ABOVE, true, OFFSETX, 1, BGCOLOR, '#F5FFC5', FONTSIZE, '9pt', FONTFACE, 'sans-serif', BORDERCOLOR, '#000030', SHADOW, true, SHADOWWIDTH, 3)\" onMouseOut=\"UnTip()\">",
-    "explanation": "Marx analyzes how invested capital transforms through production and circulation, expanding through the exploitation of surplus labor."
+    "summary": "The Preface frames Capital as a scientific critique of the capitalist mode of production as a whole.",
+    "explanation": "In the Preface to Volume 1, Marx sets out the scientific method and scope of Capital, investigating how invested capital moves through production and circulation. He emphasizes that the capitalist mode of production is governed by objective economic laws that operate independently of individual intentions.",
+    "context": "Appendix, The Structure of Marx's Capital. This outline situates the Preface within the overall architecture of all three volumes of Capital.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   },
   {
+    "id": "das-kapital-vol-1-chapter37-ann-2",
     "targetText": "i.e., according to the labour-time required to produce the commodity', WIDTH, 250, ABOVE, true, OFFSETX, 1, BGCOLOR, '#F5FFC5', FONTSIZE, '9pt', FONTFACE, 'sans-serif', BORDERCOLOR, '#000030', SHADOW, true, SHADOWWIDTH, 3)\" onMouseOut=\"UnTip()\">",
-    "explanation": "Labor-power is the unique commodity capable of creating greater economic value than it costs to maintain."
+    "summary": "In simple commodity exchange, commodities trade according to the socially necessary labour-time required to produce them.",
+    "explanation": "Socially necessary labour-time is the average time required to produce a commodity under normal conditions of skill and technology. Marx begins his analysis with this law of value in simple commodity exchange before showing how capitalist production modifies it through the unique commodity labour-power, which creates more value than it costs to reproduce.",
+    "context": "Appendix, The Structure of Marx's Capital. This entry summarizes the starting point of Marx's dialectical presentation of value.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   },
   {
+    "id": "das-kapital-vol-1-chapter37-ann-3",
     "targetText": "Immediate Production of Capital Capital is withdrawn from circulation and commodities put back into circulation.",
-    "explanation": "Circulation time represents the period during which capital is converted between commodity form and money form."
+    "summary": "Volume 1 analyzes the immediate production of capital, where money buys inputs, labour creates surplus-value, and new commodities enter circulation.",
+    "explanation": "Focusing on the immediate process of production allows Marx to isolate the origin of surplus-value in the factory without yet considering how capitals compete or circulate as a whole. Each individual capital withdraws money and commodities from the market, sets labour-power to work, and returns commodities of greater value back into circulation.",
+    "context": "Appendix, The Structure of Marx's Capital. This section outlines the specific domain of Volume 1 in relation to Volumes 2 and 3.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   },
   {
+    "id": "das-kapital-vol-1-chapter37-ann-4",
     "targetText": "Finance Capitalism Finance capitalists lend money at interest, without relinquishing ownership of the capital loaned', WIDTH, 250, ABOVE, true, OFFSETX, 1, BGCOLOR, '#F5FFC5', FONTSIZE, '9pt', FONTFACE, 'sans-serif', BORDERCOLOR, '#000030', SHADOW, true, SHADOWWIDTH, 3)\" onMouseOut=\"UnTip()\">",
-    "explanation": "Money acts as the universal equivalent, facilitating commodity exchange while enabling capital hoarding and financial credit."
+    "summary": "Finance capitalists lend money-capital at interest while retaining ownership, claiming a share of surplus-value produced by industrial workers.",
+    "explanation": "In Volume 3 of Capital, Marx explains how total surplus-value extracted in production is divided among industrial profit, commercial profit, interest, and ground-rent. Interest-bearing capital allows finance capitalists to appropriate a portion of surplus-value simply by lending money-capital without directly organizing production.",
+    "context": "Appendix, The Structure of Marx's Capital. This entry summarizes the role of finance capital in the complete three-volume structure of Capital.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-1-chapter37-ann-5",
     "targetText": "Bourgeois Society Independent producers exchange Commodities at value.",
-    "explanation": "Exchange value represents the socially necessary labor-time embedded within a commodity."
+    "summary": "Marx begins Capital with simple commodity exchange among independent producers as the abstract starting point for understanding capitalist exploitation.",
+    "explanation": "Exchange-value appears on the surface of bourgeois society as an equal exchange of equivalents determined by socially necessary labour-time. By starting from this abstract sphere of simple commodity circulation, Marx demonstrates that even when all commodities (including labour-power) are bought and sold at their full value, surplus-value still arises in production.",
+    "context": "Appendix, The Structure of Marx's Capital. This entry marks the foundational premise from which Marx unfolds the categories of Capital.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

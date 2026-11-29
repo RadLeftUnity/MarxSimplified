@@ -2,12 +2,59 @@
   {
     "id": "bebel-ws-ch19-ann-1",
     "targetText": "The crisis arises because no standard exists whereby the real demand for a commodity may at any time be measured and ascertained.",
-    "summary": "Analyzing periodic capitalist crises of overproduction, Bebel explains how the anarchy of capitalist commodity production and the restricted purchasing power of the working class cause recurring economic depressions alongside massive waste in middleman commerce.",
-    "explanation": "Analyzing periodic capitalist crises of overproduction, Bebel explains how the anarchy of capitalist commodity production and the restricted purchasing power of the working class cause recurring economic depressions alongside massive waste in middleman commerce.",
+    "summary": "The anarchy of capitalist production prevents coordination between output and social demand, making periodic economic crises inevitable.",
+    "explanation": "Bebel explains that because private producers compete blindly without knowledge of total market demand or rivals' capacity, every boom tempts all capitalists to overexpand simultaneously. Once the market saturates, prices collapse, factories cut production, and mass layoffs slash workers' purchasing power, spreading depression across interconnected industries. Crises are therefore not accidental disruptions, but built-in mechanisms of capitalist reproduction.",
+    "context": "Bebel draws on Friedrich Engels's 'Socialism: Utopian and Scientific' and Marx's crisis theory, illustrating the cycle with the German and British recessions of 1901 and 1907 to 1908.",
     "topics": [
-      "Socialized Production",
-      "Class Struggle",
-      "Historical Materialism"
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch19-ann-2",
+    "targetText": "Meanwhile goods and supplies are stored away in masses, but countless human beings who wish to consume but are unable to buy, stiffer hunger and privation.",
+    "summary": "Capitalist crises produce the absurdity of poverty amid plenty, where warehouses overflow while workers who lack money go hungry.",
+    "explanation": "This passage captures the central contradiction of capitalist crises: overproduction is never absolute overproduction relative to human need, but overproduction relative to capitalist profit and effective demand. Because workers receive only a fraction of the value they create, they cannot buy back the commodities piling up on the market. Society suffers deprivation precisely because it has produced too much for private profit to realize.",
+    "context": "Note that 'stiffer' reflects an original OCR/typesetting error for 'suffer' in the English translation; the contradiction of 'poverty in the midst of plenty' was a staple of classical Marxist crisis analysis.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch19-ann-3",
+    "targetText": "The trust goes further still. Here not only does the individual manufacturer cease to be an independent person, the stock company too becomes a mere link in a chain that is controlled by a board of capitalists whose main purpose is to plunder the public. A hand full of monopolists become the masters of society; these dictate the prices to be paid by the consumers for commodities, and to the workers their wages and standard of living.",
+    "summary": "Industrial trusts fail to eliminate economic crises and instead concentrate despotic power over prices and wages in a handful of monopolists.",
+    "explanation": "Bebel refutes the bourgeois and revisionist belief that cartels and trusts can plan away capitalist crises through price-fixing and output quotas. While trusts temporarily boost profits by squeezing consumers with monopoly prices and crushing unions to lower wages, they cannot overcome global market anarchy or the 1907 crash. At the same time, trusts inadvertently prove that individual capitalist initiative is obsolete and that society-wide planned production is feasible.",
+    "context": "In the early 1900s, revisionists in the SPD argued that cartels were stabilizing capitalism and softening crises, a view Bebel and Rosa Luxemburg sharply contested.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch19-ann-4",
+    "targetText": "Competition drives the capitalist around the globe, as the \"Communist Manifesto\" expresses it. He is constantly seeking new markets, that is, countries and nations where he can dispose of his goods and create new demands.",
+    "summary": "Capitalist overproduction compels European powers to seize colonies and compete for global markets, heightening imperialist war dangers.",
+    "explanation": "Quoting Marx and Engels, Bebel links domestic crises of overproduction directly to colonial expansion and interimperialist rivalry among Germany, Britain, and the United States. He also notes that exporting capitalist industry to East and South Asia will eventually turn former markets into formidable industrial competitors with low wage costs. Thus, global expansion intensifies international contradictions and drives massive naval armaments.",
+    "context": "Written as Germany pursued Weltpolitik and naval expansion while Japan's 1905 victory over Russia signaled the rise of non-Western capitalist powers.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch19-ann-5",
+    "targetText": "These cooperative stores prove that the scattering methods of intermediate trade are superfluous.",
+    "summary": "The proliferation of middlemen inflates living costs and fosters fraud, while workers' cooperatives demonstrate that commercial intermediaries are unnecessary.",
+    "explanation": "Bebel analyzes how ruined artisans and small producers crowd into retail trade, creating a vast layer of unproductive intermediaries whose markups double or triple food prices and encourage adulteration and short-weighting. While workers' cooperative stores cannot by themselves abolish capitalism or transform class relations, their success in Hamburg, Leipzig, and Vienna proves that direct distribution is viable. Socialism will eliminate commercial middlemen altogether, organizing distribution directly for social need.",
+    "context": "Consumer cooperatives grew rapidly in Germany after 1890, sparking debates within the SPD over their value as practical training versus their inability to replace political struggle.",
+    "topics": [
+      "Political Economy",
+      "Socialist Transition",
+      "Petty Bourgeoisie"
     ]
   }
 ]

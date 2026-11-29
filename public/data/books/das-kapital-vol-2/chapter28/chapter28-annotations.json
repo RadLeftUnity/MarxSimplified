@@ -2,6 +2,32 @@
   {
     "id": "das-kapital-vol-2-fixed-capital-and-circulating-capital-ann-1",
     "targetText": "The mere fixation of a means of production for a considerable\nlength of time in repeated labour-processes, which however are connected,\ncontinuous, and therefore form a production period ; i.e., the entire\ntime of production required to finish a certain product ; obliges the\ncapitalist, just as fixed capital does, to make his advances for a longer\nor shorter term, but this does not make his capital fixed capital. Seeds\nfor instance are not fixed capital, but only raw material which is held\nfor about a year in the process of production. All capital is held in the\nprocess of production so long as it functions as productive capital, and\nso are therefore all elements of productive capital, whatever their material\nforms, their functions and the modes of circulation of their values. Whether\nthis period of fixation lasts a long or a short time ; a matter depending\non the kind of process of production involved or the useful effect aimed\nat ; this does not effect the distinction between fixed and circulating\ncapital.[20]",
-    "explanation": "Fixed capital consists of durable assets (buildings, machinery) that transfer value gradually over years. Circulating capital (raw materials, wages) is consumed completely in one production cycle."
+    "summary": "Long production duration alone does not make an input fixed capital; fixed capital is defined by how its value circulates piecemeal.",
+    "explanation": "Fixed capital consists of durable instruments of labour such as buildings and machinery that retain their physical form across many cycles while transferring value gradually. Circulating capital, including raw materials, seeds, and wages, transfers its entire value into a single product cycle even if that cycle lasts a year.",
+    "context": "In Chapter 8, Marx begins Part II's analysis of how different material components of productive capital turn over at different speeds.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-fixed-capital-and-circulating-capital-ann-2",
+    "targetText": "But the instruments of labour never leave\nthe sphere of production, once they have entered it. Their function holds\nthem there.",
+    "summary": "Instruments of labour remain physically anchored in the production process while only their value circulates piecemeal.",
+    "explanation": "Unlike finished goods or raw materials that enter the market or get consumed in one product, machines and factory buildings stay inside the workplace until they wear out. Only their worn-down value is carried into circulation inside the commodities they help produce.",
+    "context": "Marx pinpoints the physical immobility of instruments of labour as the basis for the split between fixed and circulating capital.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-fixed-capital-and-circulating-capital-ann-3",
+    "targetText": "What determines that a portion of the capital-value invested in\nmeans of production is endowed with the character of fixed capital is exclusively\nthe peculiar manner in which this value circulates.",
+    "summary": "The distinction between fixed and circulating capital is a question of value circulation, not physical immobility or durability alone.",
+    "explanation": "The same physical object can be fixed capital in one role and circulating capital in another, such as an ox used for plowing versus an ox raised for beef. What makes capital fixed is that its value circulates bit by bit over multiple production cycles while its use-form remains in production.",
+    "context": "This principle in Chapter 8 corrects classical political economy's confusion between material properties and economic forms.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

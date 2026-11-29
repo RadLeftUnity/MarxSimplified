@@ -1,18 +1,42 @@
 [
   {
+    "id": "das-kapital-vol-2-replacement-of-fixed-capital-in-kind-ann-1",
     "targetText": "Replacement of Fixed Capital in Kind Having disposed of the hypothesis considered above, only such possibilities remain as, besides replacing the wear-and-tear portion in money, include also the replacement in kind of the wholly defunct fixed capital.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Simple reproduction works only when the money hoarded for depreciation in one part of Department II equals the replacement purchases in another.",
+    "explanation": "Marx shows how fixed capital replacement is resolved in kind across the capitalist class as a whole. While an individual firm hoards depreciation for years before buying a new machine, across society different firms are at different stages of equipment life. As long as the annual cash set aside by firms with aging machines matches the cash spent by firms whose machines have just expired, Department I sells all its equipment.",
+    "context": "In Chapter 20's examination of fixed capital (Replacement of Fixed Capital in Kind), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-fixed-capital-in-kind-ann-2",
     "targetText": "So far as the 200 in money are concerned, section 1 confronts department I only as buyer, but not later on as seller.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Section 1 of Department II acts solely as a buyer of new machinery from Department I when renewing its expired fixed capital.",
+    "explanation": "Marx tracks the 200 in money that section 1 of Department II spends to replace worn-out machines. In this transaction, section 1 enters Department I's market purely as a buyer using its previously hoarded depreciation fund, without simultaneously selling goods to Department I. That 200 then enables Department I to buy consumer goods from section 2 of Department II, which in turn hoards the cash.",
+    "context": "In Chapter 20's examination of fixed capital (Replacement of Fixed Capital in Kind), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-fixed-capital-in-kind-ann-3",
     "targetText": "This money, then, flows back to it (section 1 of department II) because it acts as a vendor of commodities directly after having acted as a buyer.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Money spent by one group of Department II capitalists to buy new machines flows back when they sell consumer goods to Department I.",
+    "explanation": "Marx divides Department II into two groups: section 1 (capitalists whose machines have expired and who must buy new ones now) and section 2 (capitalists who are still hoarding depreciation money). When section 1 buys 200 in new machines from Department I, Department I spends that 200 on consumer goods from section 1 and section 2, keeping money circulating. Smooth reproduction requires section 1's purchases in kind to balance section 2's money hoarding.",
+    "context": "In Chapter 20's examination of fixed capital (Replacement of Fixed Capital in Kind), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-fixed-capital-in-kind-ann-4",
     "targetText": "Class II consists of capitalists whose fixed capital is in the most diverse stages of its reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Because capitalists in Department II own machines of varying ages, some are hoarding depreciation while others are buying replacements.",
+    "explanation": "Marx explains how the staggered lifespans of industrial equipment stabilize social reproduction on average. In any given year, newer factories are merely setting aside depreciation cash, while older factories are spending their accumulated reserves on new machinery. This staggered age distribution allows Department I to sell a steady annual output of fixed capital goods.",
+    "context": "In Chapter 20's examination of fixed capital (Replacement of Fixed Capital in Kind), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

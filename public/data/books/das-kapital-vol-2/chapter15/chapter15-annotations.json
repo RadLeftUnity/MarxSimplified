@@ -1,6 +1,37 @@
 [
   {
+    "id": "das-kapital-vol-2-natural-money-and-credit-economy-ann-1",
     "targetText": "But it is so and becomes so more and more in the course of its development only because labour itself appears here as a commodity, because the labourer sells his labour, that is, the function of his labour-power, and our assumption is that he sells it at its value, determined by its cost of reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Capitalist commodity production becomes universal only when human labour-power itself is bought and sold as a commodity.",
+    "explanation": "Money and trade existed long before capitalism, but generalized commodity production arises only when workers are dispossessed and must sell their labour-power for wages. When labour-power becomes a commodity, both the inputs and outputs of production must pass through the market.",
+    "context": "In Part I's critique of bourgeois economic classifications, Marx grounds market exchange in the historical emergence of wage-labour.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-natural-money-and-credit-economy-ann-2",
+    "targetText": "In the first place these three forms do not represent equivalent\nphases of development. The so-called credit-economy is merely a form of\nthe money-economy, since both terms express functions or modes of exchange\namong the producers themselves.",
+    "summary": "Credit economy is not a separate historical stage above money economy, but a developed form of money exchange.",
+    "explanation": "Bourgeois economists often treat natural, money, and credit economies as three independent evolutionary stages. Marx points out that credit remains anchored in money as a measure of value and means of final payment, making it an outgrowth of the money-economy rather than its replacement.",
+    "context": "Marx dismantles superficial stage theories of exchange in Chapter 4 to keep focus on the underlying relations of production.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-natural-money-and-credit-economy-ann-3",
+    "targetText": "It is, however, quite in keeping with the bourgeois horizon,\neveryone being engrossed in the transaction of shady business, not to see\nin the character of the mode of production the basis of the mode of exchange\ncorresponding to it, but vice versa.",
+    "summary": "Bourgeois thinkers invert reality by treating forms of market exchange as the cause of the production system rather than its result.",
+    "explanation": "Because capitalists are preoccupied with buying, selling, and credit, they mistake circulation mechanisms for the foundation of economic life. Historical materialism demonstrates the opposite: the social relations of production determine the corresponding forms of exchange.",
+    "context": "This methodological critique concludes Chapter 4's comparison of natural, money, and credit economies.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

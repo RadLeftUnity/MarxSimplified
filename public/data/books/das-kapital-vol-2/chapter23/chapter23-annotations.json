@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-costs-of-storage-ann-1",
     "targetText": "The costs of circulation which we shall consider now are of a different\nnature.",
-    "explanation": "Key theoretical concept in Costs of Storage: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Unlike pure exchange costs, storage costs can preserve use-value and enter into the value of commodities.",
+    "explanation": "Marx transitions from genuine circulation costs (buying, selling, bookkeeping) to storage costs, which involve physical preservation of goods. Because storage requires real labour and means of production to prevent spoilage, it differs analytically from mere changes in title or form.",
+    "context": "This opening marks the second major division of Chapter 6, examining circulation costs tied to physical supply and warehousing.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-costs-of-storage-ann-2",
     "targetText": "On the other hand, as this addition to the price of the commodity merely\ndistributes these costs of circulation equally, they do not thereby cease\nto be unproductive in character.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Even when storage costs raise commodity prices, they remain unproductive deductions from total social wealth.",
+    "explanation": "Warehousing and guarding unsold goods may preserve their existing value and add to their selling price, yet they do not create new use-values. Capital and labour tied up in storage are withdrawn from direct production, reducing society's overall productive efficiency.",
+    "context": "Marx clarifies the contradictory status of storage costs within Volume 2's analysis of circulation.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

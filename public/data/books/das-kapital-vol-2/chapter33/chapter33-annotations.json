@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-theories-of-fixed-and-circulating-capital-ricardo-ann-1",
     "targetText": "] Ricardo furthermore identifies the differences which arise in the turnover from other causes than the distinction between fixed and circulating capital with this distinction: \"It is also to be observed that the circulating capital may circulate, or be returned to its employer, in very unequal times.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Ricardo conflated differences in general turnover speed with the structural distinction between fixed and circulating capital.",
+    "explanation": "David Ricardo noticed that raw materials or inventories can take longer or shorter times to return to the capitalist, and he mistakenly treated this as part of the fixed-versus-circulating divide. Marx shows that turnover duration varies even within circulating capital itself and must not be confused with piecemeal value transfer.",
+    "context": "In Chapter 11, Marx continues his critique of classical political economy by examining Ricardo's treatment of capital turnover.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-theories-of-fixed-and-circulating-capital-ricardo-ann-2",
     "targetText": "] But the original lack of clarity is apparent at the outset in the following immaterial juxtaposition: \"This difference in the degree of durability of fixed capital, and this variety in the proportions in which the two sorts of capital may be combined.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Ricardo's focus on asset durability hid the crucial distinction between constant capital and surplus-producing variable capital.",
+    "explanation": "By grouping wages together with raw materials under circulating capital and contrasting them only with durable fixed capital, Ricardo erased the unique role of variable capital in creating surplus-value. This conceptual confusion prevented classical economists from explaining how equal capitals with different compositions yield an average rate of profit.",
+    "context": "Marx's critique of Ricardo in Chapter 11 prepares the conceptual ground for Volume 3's transformation of values into prices of production.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

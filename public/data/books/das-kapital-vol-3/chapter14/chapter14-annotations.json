@@ -2,10 +2,33 @@
   {
     "id": "das-kapital-vol-3-the-law-as-such-ann-1",
     "targetText": "it follows that the portion of living labour, unpaid and\ncongealed in surplus-value, must also be continually on the decrease compared\nto the amount of value represented by the invested total capital. Since the\nratio of the mass of surplus-value to the value of the invested total capital\nforms the rate of profit, this rate must constantly fall.",
-    "explanation": "The Tendency of the Rate of Profit to Fall (TRPF): As technology advances, capitalists spend more on machinery (c) relative to human labor (v). Because only labor creates surplus value, profit rates tend to decline over time.",
-    "summary": "The Tendency of the Rate of Profit to Fall (TRPF): As technology advances, capitalists spend more on machinery (c) relative to human labor (v). Because only labor creates surplus value, profit rates tend to decline over time.",
+    "summary": "Rising investment in machinery relative to living labor causes the general rate of profit to fall over time.",
+    "explanation": "This states the core logic of the Tendency of the Rate of Profit to Fall (TRPF). As capitalist competition drives technological innovation, capitalists spend proportionally more on constant capital (machinery and materials, c) than on variable capital (living labor, v). Because only living labor creates surplus-value, the ratio of surplus-value to total invested capital must tend to decline.",
+    "context": "Chapter 13 opens Part III of Volume 3 by deriving the tendential fall in the general rate of profit directly from the rising organic composition of capital.",
     "topics": [
       "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-the-law-as-such-ann-2",
+    "targetText": "This continual relative decrease of the variable capital vis-a-vis the constant, and consequently the total capital, is identical with the progressively higher organic composition of the social capital in its average.",
+    "summary": "The relative decline of wages compared to machinery defines a rising average organic composition of social capital.",
+    "explanation": "Marx equates two sides of the same historical process: fewer workers setting in motion ever-larger masses of machinery and raw materials means variable capital shrinks relative to constant capital. This rising organic composition of social capital is the structural expression of growing labor productivity under capitalism.",
+    "context": "In Chapter 13, this links the technical progress of capitalist industry directly to the macroeconomic decline in profitability.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-the-law-as-such-ann-3",
+    "targetText": "The progressive tendency of the general rate of profit to fall is, therefore, just an expression peculiar to the capitalist mode of production of the progressive development of the social productivity of labour.",
+    "summary": "Under capitalism, rising social labor productivity paradoxically expresses itself as a falling rate of profit.",
+    "explanation": "In a rational society, making goods with less labor would simply mean more wealth and leisure for all. Under capitalism, because profit depends on extracting unpaid labor, the very success of mechanization in reducing labor per unit of output undermines the profit rate, revealing a built-in historical contradiction of the capitalist mode of production.",
+    "context": "This key thesis of Chapter 13 frames the falling rate of profit not as an external accident, but as capitalism's specific expression of advancing productive forces.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
     ]
   }
 ]

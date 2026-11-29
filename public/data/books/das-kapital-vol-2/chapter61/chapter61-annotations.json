@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-later-economists-ann-1",
     "targetText": ") By fixed capital Ramsay means the same thing that I mean by constant capital: \"Fixed capital exists in a form in which, though assisting to raise the future commodity, it does not maintain labourers.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "George Ramsay recognized that classical economics forgot constant capital, though he mislabeled it as fixed capital.",
+    "explanation": "Marx credits Ramsay for spotting Ricardo's and Smith's omission of the non-wage portion of capital. However, Ramsay conflated constant capital with fixed capital, failing to see that raw materials and auxiliary inputs are circulating constant capital rather than fixed capital. Without separating value-creation categories (c and v) from turnover categories (fixed and circulating), Ramsay could not solve social reproduction.",
+    "context": "In Part III's critique of classical political economy (Later Economists), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-later-economists-ann-2",
+    "targetText": "In fact Ricardo fully accepted the theory of Adam Smith concerning the resolution of the price of commodities into wages and surplus-value (or variable capital and surplus-value).",
+    "summary": "David Ricardo inherited Adam Smith's flawed assumption that commodity prices resolve entirely into wages and surplus-value.",
+    "explanation": "While Ricardo improved on Smith by consistently treating total value as prior to its division into wages and profit, he never escaped Smith's central blind spot regarding constant capital. By omitting the value of consumed raw materials and machinery from the annual product's resolution, Ricardo could not explain how society replaces its physical means of production. This shared theoretical gap left classical political economy unable to construct a coherent model of social reproduction.",
+    "context": "In the final section of Chapter 19, Marx surveys post-Smithian economists to show why none of them solved the problem of constant capital in aggregate reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-later-economists-ann-3",
+    "targetText": "They founder because they pose the problem one-sidedly from the outset by failing to make clear the distinction between constant and variable capital-value and between fixed and circulating capital.",
+    "summary": "Later economists failed to explain social reproduction because they confused constant versus variable capital with fixed versus circulating capital.",
+    "explanation": "Marx diagnoses why economists like Barton, Ramsay, and Cherbuliez hit a theoretical dead end. Constant versus variable capital concerns how value is preserved or newly created in production, whereas fixed versus circulating capital concerns how capital turns over in circulation. Conflating these two distinct pairs of categories makes it impossible to trace how both value and material inputs are replaced across society.",
+    "context": "This concluding critique prepares the ground for Chapter 20, where Marx uses his own distinction between Department I and Department II to solve the reproduction problem.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

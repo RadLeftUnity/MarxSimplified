@@ -2,7 +2,13 @@
   {
     "id": "das-kapital-vol-1-ch14-1",
     "targetText": "The surplus-value produced by prolongation of the working day,\nI call absolute surplus-value. On the other hand, the surplus-value\narising from the curtailment of the necessary labour-time, and from the\ncorresponding alteration in the respective lengths of the two components\nof the working day, I call relative surplus-value.",
-    "explanation": "Marx defines two ways to increase exploitation. Absolute surplus value extends the working day itself. Relative surplus value keeps the working day the same but cheapens worker goods through technology, shrinking necessary labor time and expanding surplus labor time."
+    "summary": "Absolute surplus-value lengthens the total working day, whereas relative surplus-value shrinks the paid portion of a fixed day.",
+    "explanation": "Marx defines two distinct methods by which capital increases exploitation. Absolute surplus-value extends the total duration of the working day beyond necessary labour-time. Relative surplus-value keeps the working day fixed but cheapens workers' consumer goods through higher productivity, shrinking necessary labour-time and expanding unpaid surplus labour-time.",
+    "context": "Part IV, Chapter 12: The Concept of Relative Surplus-Value",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
     "id": "das-kapital-vol-1-chapter14-ext-2",
@@ -13,6 +19,16 @@
     "topics": [
       "Political Economy",
       "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-ch14-3",
+    "targetText": "The real value of a commodity is, however, not its individual value, but its social value; that is to say, the real value is not measured by the labour-time that the article in each individual case costs the producer, but by the labour-time socially required for its production.",
+    "summary": "An innovating capitalist captures extra surplus-value because market value is set by average social labour-time, not individual cost.",
+    "explanation": "When an individual capitalist adopts a new labour-saving technique, their goods cost less labour-time than the industry average, yet they can sell them near the higher social value and pocket extra surplus-value. Once competitors adopt the same technology under the coercive pressure of competition, the social value falls and this temporary bonus vanishes.",
+    "context": "Part IV, Chapter 12: The Concept of Relative Surplus-Value (explaining how competition drives technological innovation)",
+    "topics": [
+      "Political Economy"
     ]
   }
 ]

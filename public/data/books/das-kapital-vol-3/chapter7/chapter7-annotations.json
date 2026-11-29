@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-3-ch7-1",
     "targetText": "III Part I The Conversion of Surplus-Value into Profit and of the Rate of Surplus-Value into the Rate of Profit Chapter 6.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "This chapter investigates how price fluctuations in raw materials and fixed capital alter the rate of profit.",
+    "explanation": "Changes in the market prices of raw materials and machinery directly affect the value of constant capital (c) and therefore alter the rate of profit (s/[c+v]) even when surplus-value and wages remain unchanged. Marx examines how appreciation and depreciation of existing capital assets create windfall gains or sudden losses.",
+    "context": "In Chapter 6, Marx moves from deliberate economies in constant capital to involuntary market price shocks, showing how price swings in raw materials transmit instability across capitalist industry.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch7-2",
     "targetText": "Owing to this falling tendency, the other portion of the value representing raw material increases proportionally, unless this increase is counterbalanced by a proportionate decrease in the value of the raw material arising from the growing productivity of the labour employed in its own production.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "As rising productivity shrinks the living labor per unit of output, raw material costs form a larger share of commodity value unless raw materials also cheapen.",
+    "explanation": "When industrial machinery makes workers process far more raw material per hour, the living labor added to each item drops while the raw material value transferred to it grows proportionally. Consequently, fluctuations in raw material prices exert an increasingly powerful impact on the rate of profit, unless productivity in agriculture and mining lowers raw material values at the same pace.",
+    "context": "Marx connects rising labor productivity in manufacturing to heightened vulnerability to raw-material supply shocks, a dynamic he illustrates in this chapter with the 1861 to 1865 Cotton Famine.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

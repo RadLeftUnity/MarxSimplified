@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch22-ann-1",
     "targetText": "As soon as society has become the owner of all means of production, the duty to work of all able-bodied persons, regardless of sex, becomes a fundamental law of socialized society.",
-    "summary": "In the first chapter of 'The Socialisation of Society', Bebel outlines the fundamental laws of socialist society: the universal duty of all able-bodied persons to work, democratic workplace administration, the replacement of money and commodity trade with labor certificates, and the drastic reduction of the working day through advanced technology and the abolition of parasitic labor.",
-    "explanation": "In the first chapter of 'The Socialisation of Society', Bebel outlines the fundamental laws of socialist society: the universal duty of all able-bodied persons to work, democratic workplace administration, the replacement of money and commodity trade with labor certificates, and the drastic reduction of the working day through advanced technology and the abolition of parasitic labor.",
+    "summary": "Socialism establishes the universal duty of all able-bodied adults, regardless of sex, to perform socially useful labor while guaranteeing everyone a high standard of living.",
+    "explanation": "Opening his blueprint for the socialist future, Bebel refutes the bourgeois slander that socialists wish to abolish work; rather, socialism abolishes idle parasitism. With all able-bodied men and women contributing to production, society can shorten the working day, make labor varied and safe, and raise productivity to secure abundance for all. Crucially, socialism aims not to generalize proletarian poverty, but to elevate every member to full material and cultural well-being.",
+    "context": "This chapter represents the most widely read Marxist account of post-capitalist economic organization in the Second International, directly engaging critics like Eugen Richter.",
     "topics": [
-      "Socialized Production",
-      "Class Struggle",
+      "Socialist Transition",
+      "Stages of Socialism and Communism",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch22-ann-2",
+    "targetText": "At the head o all local bodies there will be a central administration. This : let it be noted will not be a government with ruling powers, but an executive board of managers.",
+    "summary": "Socialist society replaces hierarchical state government with recallable, elected administrative boards grounded in local municipalities and statistical planning.",
+    "explanation": "Bebel outlines a thoroughly democratic model of economic coordination built from local municipalities up to a central executive board. Elected by all adults regardless of sex, administrators hold temporary positions of trust with no special privileges, higher pay, or bureaucratic permanence, and can be recalled at any time. Using comprehensive statistics on resources, capacity, and social demand, these bodies coordinate production transparently in the public interest.",
+    "context": "Bebel's model reflects the democratic principles of the 1871 Paris Commune as analyzed by Marx in 'The Civil War in France.'",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Democracy and Elections",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch22-ann-3",
+    "targetText": "In Socialistic society the conflict of interests will be removed. Everyone will develop his abilities to serve himself and will thereby serve society. At present, satisfaction of personal egotism and service of society usually are extremes that exclude each other. In the new society these extremes will not exist.",
+    "summary": "Socialism harmonizes individual self-interest with the common good, turning technological innovation from a threat to jobs into a shared benefit.",
+    "explanation": "Under capitalism, workers rightly fear new machinery because it brings layoffs and speedup while enriching employers. Once private profit is abolished, every labor-saving invention reduces everyone's working hours and increases collective wealth, inspiring widespread creativity and enthusiasm. Drawing on Austrian economist Theodor Hertzka's calculations, Bebel shows that rationalizing production in large, modern facilities could meet society's needs in just a few hours of daily labor.",
+    "context": "Bebel directly counters liberal claims about 'human nature' and 'egotism' by citing both classical economists like John Stuart Mill and empirical industrial data from Massachusetts.",
+    "topics": [
+      "Human Nature",
+      "Individualism",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch22-ann-4",
+    "targetText": "A far-reaching appliance of motor-power, and of the most perfect machines and tools, a detailed division of labor and a skillful combination of the various forces will so heighten the productivity of labor that the necessary quantities of all commodities can be produced, notwithstanding a considerable shortening of the hours of work.",
+    "summary": "Electrification, renewable energy, and scientific automation will vastly multiply labor productivity and eliminate dangerous, exhausting work.",
+    "explanation": "Bebel surveys cutting-edge science of his day, including hydroelectricity, solar energy, electric railways, steam turbines, and synthetic organic chemistry, to show how technology can liberate humanity from toil. In capitalist factories, safety and pollution controls are neglected whenever they cut into profits; under socialism, human welfare is the sole criterion, making mines and workshops clean, airy, and safe. Combined with polytechnical education, rotating tasks will overcome the division between mental and manual labor.",
+    "context": "Bebel draws on contemporary physicists and chemists such as Friedrich Kohlrausch, Emil Fischer, and Marcellin Berthelot to ground socialist abundance in real scientific trends.",
+    "topics": [
+      "Political Economy",
+      "Stages of Socialism and Communism",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch22-ann-5",
+    "targetText": "In the new society this contradiction will be removed. The new society will not produce \"goods\" to be \"bought\" and \"sold,\" it will produce commodities for consumption, not for any other purpose.",
+    "summary": "Socialism abolishes market exchange and money by producing directly for social use and measuring distribution by socially necessary labor time.",
+    "explanation": "Bebel explains that economic crises disappear when production is no longer governed by profit and limited by workers' meager purchasing power. Instead of commodities produced for sale, society produces use-values calculated directly in hours of average social labor, issuing labor certificates that entitle workers to an equivalent share of social output without exploitation. Equal educational opportunities and the elimination of piecework also erase the artificial hierarchy between 'skilled' and 'unskilled' labor.",
+    "context": "This section closely parallels Marx's 'Critique of the Gotha Program' (1875) on the lower phase of communism and Engels's 'Anti-Dühring' (1878) on direct labor-time accounting.",
+    "topics": [
+      "Stages of Socialism and Communism",
+      "Socialist Transition",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch22-ann-6",
+    "targetText": "But these state-owned institutions are not socialistic institutions, as is erroneously assumed. These institutions are exploited by the state, according to the same capitalistic principles as if they were privately owned.",
+    "summary": "State-owned enterprises under a capitalist government are state capitalism rather than socialism, since they still exploit workers for profit.",
+    "explanation": "Addressing the German Empire's state-run railways, postal service, and telegraph, Bebel warns socialists against mistaking state ownership for socialism. Because the capitalist state acts as an employer enforcing discriminatory hiring rules and capitalist profit principles, workers gain no emancipation from state-run monopolies. True socialism requires abolishing class rule, eliminating parasitic commercial middlemen, and reorganizing transport and distribution under democratic social control.",
+    "context": "This critique was aimed at Bismarck's 'state socialism' and reformist theories that equated nationalization under the Kaiser's government with gradual socialism.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Socialist Transition",
+      "Reform and Revisionism"
     ]
   }
 ]

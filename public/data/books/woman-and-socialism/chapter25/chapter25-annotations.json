@@ -2,11 +2,48 @@
   {
     "id": "bebel-ws-ch25-ann-1",
     "targetText": "As with the state, so it will be with religion. It will not be \"abolished,\" God will not be \"dethroned,\" people will not be \"robbed of their faith,\" as all the foolish arguments are worded that are directed against atheistic Socialists.",
-    "summary": "Bebel explains that socialism will neither forcibly prohibit religion nor persecute believers; instead, as material security, scientific education, and social solidarity replace the misery and helplessness of capitalism, religious institutions and superstitions will naturally wither away.",
-    "explanation": "Bebel explains that socialism will neither forcibly prohibit religion nor persecute believers; instead, as material security, scientific education, and social solidarity replace the misery and helplessness of capitalism, religious institutions and superstitions will naturally wither away.",
+    "summary": "Bebel argues that socialism will not forcibly outlaw religion or persecute believers, because religious institutions will naturally fade away as social misery is overcome.",
+    "explanation": "Drawing directly on historical materialism, Bebel rejects the bourgeois caricature that socialists seek to ban faith by state decree, contrasting scientific socialism with the coercive anticlerical campaigns of French Revolution idealists. Just as the proletarian state withers away once class antagonisms disappear, religion loses its social root when material insecurity, exploitation, and ignorance are replaced by planned abundance and universal scientific education.",
+    "context": "Written during the aftermath of Bismarck's Kulturkampf (1871 to 1878) and the Anti-Socialist Laws (1878 to 1890), this passage directly answers conservative and clerical charges that German Social Democracy aimed to destroy Christianity by police force.",
     "topics": [
       "Religion",
-      "Idealism"
+      "The State and Dictatorship of the Proletariat",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch25-ann-2",
+    "targetText": "Religion is the transcendental reflection of the social condition of every age. In the measure in which human development progresses and society is transformed, religion is transformed likewise.",
+    "summary": "Bebel defines religion as an ideological reflection of prevailing material and social conditions that evolves alongside human society.",
+    "explanation": "Applying Marx's critique of Hegel's philosophy of law, Bebel traces religious forms from primitive fetishism through polytheism to monotheism as mirror images of changing productive relations and social hierarchies. Because human beings create gods in their own social image rather than vice versa, transforming the earthly conditions that necessitate illusions will dissolve religious alienation from below.",
+    "context": "This materialist sociology of religion built on Karl Marx's 1844 Critique of Hegel's Philosophy of Right and Ludwig Feuerbach's critique of religious projection, which shaped German socialist freethought in the late nineteenth century.",
+    "topics": [
+      "Religion",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch25-ann-3",
+    "targetText": "The ruling class, seeing its existence threatened, clings to religion, the support of all authority, as every ruling class has done.[2] The bourgeoisie itself does not believe, and by its entire development and by modern science that sprang from its lap, it has destroyed the faith in religion and in all authority.",
+    "summary": "Bebel exposes the hypocrisy of the modern bourgeoisie, which privately abandons religious dogma through science while preserving the church to pacify the working class.",
+    "explanation": "Bebel highlights a core contradiction of bourgeois ideology: capitalist industry and natural science have undermined traditional theology, yet the capitalist class props up ecclesiastical authority as an instrument of social discipline. The maxim that religion must be preserved for the people reveals how faith functions in class society as an ideological bulwark for property and state power.",
+    "context": "In Wilhelmine Germany, industrialists and liberal politicians frequently allied with conservative Protestant and Catholic churches against the growing Social Democratic Party, despite their own secularism.",
+    "topics": [
+      "Religion",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch25-ann-4",
+    "targetText": "Ethics and morality exist even without religion. Only fools or hypocrites would assert the contrary. Ethics and morality are the expression of conceptions that regulate the actions and mutual relations of men, while religion comprises the relations of men to supernatural beings. But, like religion, our moral conceptions, too, arise from prevailing social conditions.[3]",
+    "summary": "Bebel separates morality from supernatural belief and demonstrates that ethical norms are historically rooted in each mode of production.",
+    "explanation": "Refuting the claim that secular socialism destroys morality, Bebel distinguishes social ethics from theological dogma and shows that moral codes shift across historical epochs: from ancient slavery and feudal serfdom to capitalist wage labor. Only a classless socialist society, eliminating exploitation of workers and women, can realize a genuinely universal human ethic based on freedom and equality.",
+    "context": "Bebel cites Karl Kautsky's 1905 Ethics and the Materialistic Interpretation of History, part of a major Second International debate countering Neo-Kantian efforts to ground socialism in abstract moral imperatives rather than historical materialism.",
+    "topics": [
+      "Religion",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
     ]
   }
 ]

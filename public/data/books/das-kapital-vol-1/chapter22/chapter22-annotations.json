@@ -9,5 +9,38 @@
       "Political Economy",
       "Class Struggle"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter22-ann-2",
+    "targetText": "The connection between the paid and the unpaid labour is destroyed. The capitalist can now wring from the labourer a certain quantity of surplus-labour without allowing him the labour-time necessary for his own subsistence. He can annihilate all regularity of employment, and according to his own convenience, caprice, and the interest of the moment, make the most enormous overwork alternate with relative or absolute cessation of work.",
+    "summary": "Hourly pay without guaranteed hours lets capitalists extract surplus-labour while denying workers enough hours for subsistence.",
+    "explanation": "When capitalists pay strictly by the hour without guaranteeing a full working day or week, they break the link between the daily value of labour-power and the hours actually paid. Employers can then alternate between exhausting overwork during peak demand and sudden underemployment or layoffs, shifting all market instability onto the worker while still extracting surplus-value during every hour worked.",
+    "context": "Part VI, Chapter 20: Time-Wages. Marx analyzes how piece-meal hourly employment in trades like construction enables capitalists to bypass subsistence obligations.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter22-ann-3",
+    "targetText": "From the law, \"the price of labour being given, the daily or weekly wage depends on the quantity of labour expended,\" it follows, first of all, that the lower the price of labour, the greater must be the quantity of labour, or the longer must be the working-day for the labourer to secure even a miserable average wage. The lowness of the price of labour acts here as a stimulus to the extension of the labour-time.",
+    "summary": "Low hourly wage rates compel workers to accept longer working days just to earn a basic subsistence.",
+    "explanation": "Capitalists do not always need physical coercion to lengthen the working day; depressing the hourly price of labour accomplishes it automatically. Because workers must earn enough to survive, a falling hourly rate forces them to work overtime or take on extra shifts, which in turn increases competition among workers and drives the hourly price of labour down even further.",
+    "context": "Part VI, Chapter 20: Time-Wages. Marx explains the self-reinforcing spiral between falling hourly wages and lengthening working hours.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter22-ann-4",
+    "targetText": "The capitalist does not know that the normal price of labour also includes a definite quantity of unpaid labour, and that this very unpaid labour is the normal source of his gain. The category of surplus labour-time does not exist at all for him, since it is included in the normal working-day, which he thinks he has paid for in the day's wages.",
+    "summary": "Because surplus-labour is hidden inside the normal working day, the capitalist genuinely believes daily wages pay for all hours worked.",
+    "explanation": "The time-wage form shapes bourgeois ideology as well as working-class illusions. Since the capitalist pays a set rate for each hour of the normal working day, the category of unpaid surplus-labour vanishes from his consciousness, leading him to view profit as a markup on costs or a reward for enterprise rather than appropriated unpaid labour-time.",
+    "context": "Part VI, Chapter 20: Time-Wages. Marx concludes the chapter by examining how the wage-form distorts the capitalist's own understanding of profit.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

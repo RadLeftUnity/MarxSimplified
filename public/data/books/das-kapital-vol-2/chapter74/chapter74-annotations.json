@@ -1,18 +1,42 @@
 [
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-3-of-4-ann-1",
     "targetText": "Replacement of the Fixed Capital In the analysis of the exchanges of the annual reproduction the following presents great difficulty.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Asymmetrical fixed capital replacement threatens the balance between Department I and Department II under simple reproduction.",
+    "explanation": "Marx explains why fixed capital depreciation disrupts the neat annual equation I(v + s) = IIc. If some Department II capitalists only hoard depreciation money while others buy new machines in kind, the flow of money and commodities between Department I and Department II can fall out of sync. Maintaining equilibrium requires that total annual money hoarded for depreciation equals total fixed capital replaced in kind.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Simple Reproduction (Part 3 of 4)), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-3-of-4-ann-2",
     "targetText": "But the money paying for this element of wear and tear incorporated in the commodity-value 2,000 IIc can come only from department I, since II cannot pay for itself but effects payment precisely by selling its goods, and since presumably I(v + s) buys the whole of the commodities 2,000 IIc.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Department II can only convert its fixed capital depreciation into a money hoard by selling consumer goods to Department I.",
+    "explanation": "Marx traces the monetary source of Department II's depreciation fund. Capitalists in Department II cannot print money themselves; to turn the wear-and-tear value embedded in their consumer goods into cash reserves, they must sell those goods to Department I's workers and capitalists. Department I thus supplies the money that Department II hoards for future machinery replacement.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Simple Reproduction (Part 3 of 4)), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-3-of-4-ann-3",
     "targetText": "This money, then, flows back to it (section 1 of department II) because it acts as a vendor of commodities directly after having acted as a buyer.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Money spent by one group of Department II capitalists to buy new machines flows back when they sell consumer goods to Department I.",
+    "explanation": "Marx divides Department II into two groups: section 1 (capitalists whose machines have expired and who must buy new ones now) and section 2 (capitalists who are still hoarding depreciation money). When section 1 buys 200 in new machines from Department I, Department I spends that 200 on consumer goods from section 1 and section 2, keeping money circulating. Smooth reproduction requires section 1's purchases in kind to balance section 2's money hoarding.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Simple Reproduction (Part 3 of 4)), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-3-of-4-ann-4",
     "targetText": "Chapter 20: Simple Reproduction Part 3 XI.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Part 3 of Chapter 20 investigates how fixed capital wear-and-tear hoarding and physical replacement balance in simple reproduction.",
+    "explanation": "Marx tackles the problem of fixed capital turnover at the macroeconomic level. Because machines wear out over many years, society's capitalists are split between those accumulating cash depreciation funds and those purchasing replacement equipment. Marx proves that even simple reproduction becomes unstable and crisis-prone if the proportion of expiring fixed capital fluctuates from year to year.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Simple Reproduction (Part 3 of 4)), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

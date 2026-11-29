@@ -2,12 +2,69 @@
   {
     "id": "bebel-ws-ch26-ann-1",
     "targetText": "The late member of the German diet, Dr. Lasker, delivered a lecture in Berlin, during the seventies, in which he arrived at the conclusion that it is possible for all members of society to have an equal standard of education.",
-    "summary": "Describing the socialist education system, Bebel envisions universal, secular, co-educational schooling that combines physical development, scientific instruction, and practical polytechnical training from early childhood, freeing parents from financial burdens.",
-    "explanation": "Describing the socialist education system, Bebel envisions universal, secular, co-educational schooling that combines physical development, scientific instruction, and practical polytechnical training from early childhood, freeing parents from financial burdens.",
+    "summary": "Bebel opens his critique of bourgeois schooling by noting that liberal promises of equal education remain impossible while capitalism makes learning a commodity.",
+    "explanation": "Using liberal politician Eduard Lasker's lecture as a foil, Bebel demonstrates that formal equality of educational opportunity cannot exist in a class society where access to advanced schooling depends on private wealth. Working-class children are barred from intellectual development not by lack of talent, but by poverty, child labor, and economic dependence.",
+    "context": "Eduard Lasker was a prominent National Liberal member of the German Reichstag in the 1870s who championed moderate bourgeois reforms while opposing Social Democracy.",
     "topics": [
-      "Socialized Production",
       "Class Struggle",
+      "Political Economy",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch26-ann-2",
+    "targetText": "In the new society the conditions of existence will be the same for all. The requirements and inclinations will differ and will always continue to differ, since these differences are rooted in the nature of man. But each individual will be able to develop under conditions equally favorable to all. The uniform equality, imputed to Socialism, is like so many other imputations, sheer nonsense.",
+    "summary": "Bebel refutes the anti-socialist myth of forced uniformity, explaining that equal material conditions enable diverse individual talents to flourish.",
+    "explanation": "Responding directly to liberal critics like Eugen Richter, Bebel clarifies the Marxist distinction between equal social conditions and mechanical sameness. Socialism abolishes class privilege so that every person has the material and educational foundation to pursue their distinct inclinations, harmonizing collective equality with rich individual development.",
+    "context": "Eugen Richter's 1891 anti-socialist satire Pictures of the Socialistic Future (and his polemic False Doctrines) popularized the caricature of socialism as a regimented barracks state.",
+    "topics": [
+      "Stages of Socialism and Communism",
+      "Human Nature",
+      "Individualism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch26-ann-3",
+    "targetText": "A proper education of the young must be one of the chief tasks of the new society. Every child that is born will be a welcome addition to society. In the child society beholds the possibility of its own continuity, its own further development. Therefore it will also recognize the duty of amply providing for the new being. The first object of its care must, accordingly, be the child-bearing woman, the mother.",
+    "summary": "Bebel places maternal care and child welfare at the center of socialist social responsibility, treating them as collective rights rather than private burdens.",
+    "explanation": "Connecting women's liberation directly to socialized childcare and healthcare, Bebel contrasts socialist maternity institutions with the neglect suffered by four-fifths of working-class mothers under capitalism. By guaranteeing high-quality medical care, rest, and nourishment for mothers and infants, society removes the economic penalties attached to childbearing.",
+    "context": "In late nineteenth-century Germany, working-class mothers had minimal maternity protections, and impoverished rural women from regions like the Spreewald often hired themselves out as wet-nurses to wealthy Berlin families.",
+    "topics": [
+      "Family and Gender",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch26-ann-4",
+    "targetText": "Step by step the children will be initiated into the various practical activities, horticulture, agriculture, manufacture, the technics of the process of production. Mental education in the various realms of knowledge will not be neglected.",
+    "summary": "Bebel outlines a polytechnical education that unites intellectual study, physical culture, and practical training in modern production.",
+    "explanation": "Following Marx's concept of polytechnical education in Capital, Bebel envisions schooling that overcomes the capitalist split between mental and manual labor. Combining science, gymnastics, and hands-on familiarity with agriculture and industry prepares young people to become versatile, all-round producers rather than narrow appendages of a single machine.",
+    "context": "Socialist pedagogy drew on Enlightenment reformers like Condorcet and Rousseau, utopian socialists like Charles Fourier, and the First International's 1866 Geneva resolution on polytechnic instruction.",
+    "topics": [
+      "Socialist Transition",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch26-ann-5",
+    "targetText": "Education must be the same for both sexes and must be given in common to both. Separation of the sexes is justifiable only in cases where the differences of sex make it absolutely necessary.",
+    "summary": "Bebel advocates universal co-education for girls and boys to dismantle gender hierarchy from childhood.",
+    "explanation": "Rejecting the bourgeois division between rigorous academic training for boys and domestic finishing schools for girls, Bebel argues that shared intellectual and physical education is essential for true equality. Co-education eliminates artificial mystification between the sexes and prepares women to participate in every sphere of public and productive life.",
+    "context": "At the time Bebel wrote, German universities were only beginning to admit women, while Bebel pointed to co-educational public schools and universities in the United States as a partial model.",
+    "topics": [
+      "Family and Gender",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch26-ann-6",
+    "targetText": "In regard to the lower classes, efforts are being made to further diminish their standard of education. The fear prevails that the proletarian might become too wise, that he might tire of his subjection and rebel against his earthly gods. The more ignorant the masses are, the more easily can they be governed and controlled.",
+    "summary": "Bebel argues that ruling classes deliberately restrict working-class education because an enlightened proletariat threatens class rule.",
+    "explanation": "Bebel exposes the political motive behind underfunded working-class schools and religious indoctrination: ignorance is a tool of class domination. While upper-class youth are corrupted by privilege and militarism, workers are fed obedience and abstinence, confirming that genuine universal enlightenment requires overthrowing bourgeois class rule.",
+    "context": "East Elbian Prussian Junker landlords openly opposed expanding rural schooling, fearing that educated agricultural laborers would migrate to cities or join the Social Democratic movement.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
     ]
   }
 ]

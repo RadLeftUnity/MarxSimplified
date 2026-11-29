@@ -1,6 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-second-illustration-ann-1",
     "targetText": "The exchange of 1,500 I(v + &frac12;s) for 1,500 IIc is a process of simple reproduction, and nothing further need be said about it.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Even inside expanded reproduction, the baseline exchange of 1,500 I(v + 1/2 s) for 1,500 IIc operates just like simple reproduction.",
+    "explanation": "Marx shows that expanded reproduction contains simple reproduction as its core foundation. The portion of Department I's output consumed by its workers and capitalists (1,500) still exchanges directly against Department II's existing constant capital (1,500 IIc). Growth occurs on top of this baseline through the remaining capitalized surplus-value of both departments.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Second Illustration), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-second-illustration-ann-2",
+    "targetText": "In production on the basis of increasing capital, I(v + s) must be equal to IIc plus that portion of the surplus-product which is re-incorporated as capital, plus the additional portion of constant capital required for the expansion of the production in II",
+    "summary": "Under expanded reproduction, Department I's variable capital and surplus-value must exceed Department II's existing constant capital to fund new growth.",
+    "explanation": "Marx states the fundamental mathematical condition distinguishing expanded reproduction from simple reproduction. Whereas simple reproduction requires I(v + s) = IIc, growth requires I(v + s) > IIc so that Department I produces a surplus of machinery and raw materials available for both sectors to expand their constant capital. Without this physical surplus of means of production, net capital accumulation cannot occur.",
+    "context": "In Chapter 21's Second Illustration (assuming a higher organic composition of capital, 5:1), Marx formulates the core equilibrium equation for capitalist growth.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-second-illustration-ann-3",
+    "targetText": "A reduction of wages and long hours of labour ; that is the essence of the rational and healthful processes which are to uplift the labourer to the dignity of a rational consumer, so that \"they make a market for things showered upon them\" by culture and growth of invention.",
+    "summary": "Capitalist appeals to \"educate\" workers into better consumers mask the drive to lengthen hours and cut wages.",
+    "explanation": "Marx exposes the hypocrisy of bourgeois commentators who complain that workers fail to consume \"cultured\" goods while simultaneously demanding longer workdays and lower pay. Capitalists want workers to buy more commodities, yet competition forces each employer to drive down labor costs to beat rivals. This contradiction between suppressing wages and needing consumer demand is a core source of capitalist overproduction.",
+    "context": "In Chapter 21's Second Illustration, Marx pauses his numerical tables to critique British embassy reports that blame workers' consumption habits for market gluts.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

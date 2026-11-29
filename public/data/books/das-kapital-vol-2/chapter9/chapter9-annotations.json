@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-simple-reproduction-ann-1",
     "targetText": "The function of commodity-capital C' ; M' (the realisation of the capital-value contained in it equals P, which now exists as the constituent part C of C', as well as of the surplus-value contained in it, which exists as a constituent part of the same quantity of commodities and has the value c) was examined in the first form of the circuit.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Selling commodity-capital simultaneously converts both original capital-value and newly created surplus-value into money.",
+    "explanation": "In the circuit of productive capital, C'-M' opens the circulation phase and forces a division between the original capital-value (C) and the surplus-value (c). Whether that surplus-value is spent on the capitalist's personal consumption or reinvested determines whether the circuit represents simple or expanded reproduction.",
+    "context": "Marx begins analyzing simple reproduction within the circuit of productive capital in Part I of Volume 2.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-ann-2",
     "targetText": "The money therefore exists temporarily in the form of a supply, or hoard, destined for current consumption, since money whose circulation has been interrupted assumes the form of a hoard.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Surplus-value awaiting personal consumption by the capitalist temporarily sits idle as a money hoard.",
+    "explanation": "When capitalists spend surplus-value piecemeal on consumer goods and services, the unspent portion drops out of active capital circulation and rests as a temporary hoard. This money is spent as revenue rather than advanced as capital, marking a key distinction between individual consumption and capital accumulation.",
+    "context": "Within Part I's analysis of simple reproduction, Marx traces how money hoards naturally arise whenever circulation pauses.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-ann-3",
     "targetText": "Simple Reproduction Let us first consider the process C' ; M' ; C, which takes place in the sphere of circulation between the two extremes P .",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Simple reproduction occurs when all surplus-value is consumed by the capitalist and production repeats at the same scale.",
+    "explanation": "By isolating C'-M'-C between two identical productive poles P...P, Marx examines a baseline economy where capital neither grows nor shrinks. This abstraction clarifies how capital-value and surplus-value separate in circulation before examining expanded accumulation.",
+    "context": "This section sets up the analytical baseline of simple reproduction in Part I, which Marx later expands to the entire social economy in Part III.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

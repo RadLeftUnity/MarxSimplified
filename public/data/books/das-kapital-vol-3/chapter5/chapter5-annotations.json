@@ -1,6 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-3-ch5-1",
     "targetText": "III Part I The Conversion of Surplus-Value into Profit and of the Rate of Surplus-Value into the Rate of Profit Chapter 4.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "This chapter examines how the speed of capital turnover raises or lowers the annual rate of profit.",
+    "explanation": "While the rate of profit (s/C) measures surplus-value against total invested capital, the annual rate of profit depends on how many times variable capital turns over in a year. Faster production and circulation let the same advanced capital generate surplus-value more times within twelve months.",
+    "context": "After holding turnover constant in Chapter 3, Marx (with Engels's editorial additions) reintroduces circulation time from Volume 2 to show how turnover speed alters annual profitability.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch5-2",
+    "targetText": "The shorter the period of turnover, the smaller this idle portion of capital as compared with the whole, and the larger, therefore, the appropriated surplus-value, provided other conditions remain the same.",
+    "summary": "Faster turnover minimizes idle capital in circulation and increases the mass of surplus-value appropriated.",
+    "explanation": "Because capital must pass through money, commodity, and inventory stages, part of it always sits idle outside active production. Shortening production time through new technology or circulation time through railways, steamships, and telegraphs frees up idle capital to actively employ labor and generate surplus-value.",
+    "context": "This opens Chapter 4 by linking Volume 2's analysis of circulation time directly to the annual rate of profit in Volume 3.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch5-3",
+    "targetText": "We find, then, that for capitals with an equal per cent composition, with equal rates of surplus-value and equal working-days, the rates of profit of the two capitals are related inversely as their periods of turnover.",
+    "summary": "With all else equal, a capital that turns over twice as fast earns twice the annual rate of profit.",
+    "explanation": "If capital A turns over twice a year while capital B of the same composition turns over once, capital A uses half as much advanced capital to produce the same annual surplus-value, doubling its annual rate of profit. Marx emphasizes that this higher return reflects repeated cycles of variable capital turning over, not any value-creating power of circulation itself.",
+    "context": "This result explains why capitalists obsessively accelerate supply chains and transport, and prepares the ground for comparing capitals with different turnover times under competition in Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

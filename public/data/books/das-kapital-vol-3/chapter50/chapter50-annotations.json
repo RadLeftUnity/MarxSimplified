@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-3-ch50-1",
     "targetText": "All newly added labour is represented in the value newly created during the\nyear, and this in turn is divided into the three revenues: wages, profit and\nrent.",
-    "explanation": "Key theoretical concept in Concerning the Analysis of the Process of Production: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "All newly added living labor in a year creates the new value that is subsequently divided into wages, profit, and rent.",
+    "explanation": "Marx refutes Adam Smith's famous dogma that commodity value resolves entirely into wages, profit, and rent. While newly added living labor does split into those three revenue streams, the total product also contains constant capital (machinery and raw materials) carried over from past production.",
+    "context": "In Chapter 50 (Concerning the Analysis of the Process of Production), Marx clears up confusion over how annual value-product and constant capital reproduce side by side.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch50-2",
     "targetText": "It is, therefore, evident that the annually added labour\ncreates capital as well as revenue; as becomes evident in the process of\naccumulation.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Annual living labor reproduces not only personal consumption revenues but also the constant capital needed for accumulation.",
+    "explanation": "Because society cannot consume its entire gross product as wages, profit, and rent without halting future production, part of the annual product must replace worn-out constant capital and expand productive capacity. Recognizing this distinction prevents double-counting national income and exposes how surplus labor fuels capital accumulation.",
+    "context": "This passage in Chapter 50 connects Volume 2's reproduction schemas to Volume 3's analysis of class revenues.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

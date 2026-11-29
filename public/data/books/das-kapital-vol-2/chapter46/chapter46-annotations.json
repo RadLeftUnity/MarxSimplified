@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-2-the-turnover-of-variable-capital-from-the-social-point-of-view-ann-1",
     "targetText": "The Turnover of the Variable Capital from the Social Point of View Let us look at this matter for a moment from the point of view of society.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "From society's perspective, workers in slow-turning industries still consume wage goods weekly, even though their products take months to sell.",
+    "explanation": "While a fast-turning bakery puts bread on the market every week, a slow-turning railway project pays wages all year without adding any consumer goods to the market. Society as a whole must therefore supply consumer goods produced elsewhere to feed workers in long-term projects.",
+    "context": "In Section III of Chapter 16, Marx shifts from an individual firm's cash flow to the aggregate social impact of uneven variable capital turnovers.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-turnover-of-variable-capital-from-the-social-point-of-view-ann-2",
     "targetText": "If the magnitude of the advanced capital is given, the scale of production grows; hence, if the rate of surplus-value is given, the absolute quantity of surplus-value created in one period of turnover likewise grows, simultaneously with the rise in the annual rate of surplus-value effected by the shortening of the periods of reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Shortening turnover periods expands both the scale of production and the annual mass of surplus-value from a given capital.",
+    "explanation": "At the social level, uneven turnover times explain why massive long-term infrastructure investments can trigger inflation or shortages: they pump wage-money into circulation without immediately returning purchasable commodities. Marx notes that only conscious social planning under communism could proportion long-term and short-term projects without crises.",
+    "context": "This passage links Part II's turnover analysis directly to the macroeconomic balance problems examined in Part III.",
+    "topics": [
+      "Political Economy",
+      "Socialist Transition"
+    ]
   }
 ]

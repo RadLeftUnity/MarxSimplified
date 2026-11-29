@@ -1,14 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-the-subject-investigated-ann-1",
     "targetText": ", the entire circuit which, as a periodic process ; a process which constantly repeats itself in definite periods ; constitutes the turnover of capital.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "The circuit of capital is a continuous, repeating cycle of value through money, production, and commodities.",
+    "explanation": "Marx recaps the core finding of Parts I and II: industrial capital must continually pass through money-capital (M), productive capital (P), and commodity-capital (C'). When this circuit repeats periodically, it constitutes the turnover of capital. Part III builds on this foundation to ask how all individual capitals interlock into one social reproduction process.",
+    "context": "In Part III (The Subject Investigated), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-subject-investigated-ann-2",
     "targetText": ", the entire circuit which, as a periodic process ; a process which constantly repeats itself in definite periods ; constitutes the turnover of capital.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "The circuit of capital is a continuous, repeating cycle of value through money, production, and commodities.",
+    "explanation": "Marx recaps the core finding of Parts I and II: industrial capital must continually pass through money-capital (M), productive capital (P), and commodity-capital (C'). When this circuit repeats periodically, it constitutes the turnover of capital. Part III builds on this foundation to ask how all individual capitals interlock into one social reproduction process.",
+    "context": "In Part III (The Subject Investigated), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-subject-investigated-ann-3",
     "targetText": "The process of reproduction of capital comprises this direct process of production as well as the two phases of the circulation process proper, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Social reproduction unites the direct production of value with the two circulation phases of buying inputs and selling outputs.",
+    "explanation": "Marx defines reproduction as an integrated unity of production and circulation. Capital cannot reproduce itself inside the factory alone; it must also buy labor-power and means of production (M-C) and realize the finished commodities in money (C'-M'). Studying aggregate social capital requires tracing how all these production and circulation acts interlock across society.",
+    "context": "In Part III (The Subject Investigated), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

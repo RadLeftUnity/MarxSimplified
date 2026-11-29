@@ -310,5 +310,25 @@ export const authorsData: AuthorProfile[] = [
       'Democratic and Secular Anti-Zionism',
     ],
   },
+  {
+    id: 'leon-trotsky',
+    name: 'Leon Trotsky',
+    years: '1879 - 1940',
+    role: 'Revolutionary Theorist, Organizer of the Red Army and Founder of the Fourth International',
+    framework: 'Trotskyism',
+    coverGradient: 'linear-gradient(135deg, #4b1d2e 0%, #1c0910 100%)',
+    avatarColor: '#4b1d2e',
+    initials: 'LT',
+    imageUrl: '/images/authors/trotsky.jpg',
+    blurb:
+      'Leon Trotsky (Lev Davidovich Bronstein) was a Russian Marxist revolutionary, theorist, and key organizer of the 1917 October Revolution and the Soviet Red Army. Following his expulsion from the Soviet Communist Party and exile, he led the Left Opposition and founded the Fourth International, writing extensively on permanent revolution, combined and uneven development, the class nature of fascism, and the proletarian united front.',
+    keyConcepts: [
+      'Permanent Revolution',
+      'Uneven and Combined Development',
+      'Fascism Analysis',
+      'Proletarian United Front',
+      'Transitional Program',
+    ],
+  },
 ];
 

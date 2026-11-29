@@ -1,0 +1,43 @@
+[
+  {
+    "id": "three-sources-ch2-ann-1",
+    "targetText": "The philosophy of Marxism is materialism.",
+    "summary": "Marxism begins from the premise that the material world exists objectively and shapes human thought.",
+    "explanation": "Philosophical materialism holds that matter, nature, and physical reality are primary, while consciousness and ideas are reflections of that reality. Lenin contrasts this with philosophical idealism, which treats mind, spirit, or abstract ideas as the ultimate basis of the world.",
+    "context": "In the 1900s, Lenin also defended philosophical materialism against neo-Kantian and empirio-critical trends inside Russian socialism.",
+    "topics": [
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "three-sources-ch2-ann-2",
+    "targetText": "The main achievement was dialectics, i.e., the doctrine of development in its fullest, deepest and most comprehensive form, the doctrine of the relativity of the human knowledge that provides us with a reflection of eternally developing matter.",
+    "summary": "Marx combined materialism with dialectics, viewing nature and society as constantly changing through internal contradictions.",
+    "explanation": "Earlier eighteenth-century materialism was mechanical and treated things as fixed. By rescuing dialectics from Hegel's idealist philosophy, Marx and Engels showed that everything is in motion, human knowledge deepens over time, and new forms emerge out of the contradictions of old ones.",
+    "context": "Engels detailed this synthesis in Ludwig Feuerbach and the End of Classical German Philosophy and Anti-Duhring.",
+    "topics": [
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "three-sources-ch2-ann-3",
+    "targetText": "His historical materialism was a great achievement in scientific thinking. The chaos and arbitrariness that had previously reigned in views on history and politics were replaced by a strikingly integral and harmonious scientific theory, which shows how, in consequence of the growth of productive forces, out of one system of social life another and higher system develops: how capitalism, for instance, grows out of feudalism.",
+    "summary": "Historical materialism applies materialist science to human history, explaining social change through the growth of productive forces.",
+    "explanation": "Before Marx, history was often explained as the whims of kings, great individuals, or divine providence. Historical materialism reveals lawful patterns: as tools, technology, and human productive capacities develop, they eventually clash with outdated property relations, driving the transition from one mode of production to another.",
+    "context": "Marx first summarized this base-and-superstructure framework in the 1859 Preface to A Contribution to the Critique of Political Economy.",
+    "topics": [
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "three-sources-ch2-ann-4",
+    "targetText": "Political institutions are a superstructure on the economic foundation. We see, for example, that the various political forms of the modern European states serve to strengthen the domination of the bourgeoisie over the proletariat.",
+    "summary": "Laws, governments, and political institutions rest on the economic system and protect the ruling class.",
+    "explanation": "Whether a capitalist country is a constitutional monarchy or a parliamentary republic, its state apparatus rests on private ownership of the means of production. While political forms vary, their underlying function is to preserve bourgeois property relations and class rule.",
+    "context": "Lenin later expanded this analysis of the state as an instrument of class rule in The State and Revolution (1917).",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

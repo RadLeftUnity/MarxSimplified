@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-genuine-costs-of-circulation-ann-1",
     "targetText": "Genuine Costs of Circulation",
-    "explanation": "Circulation and transport costs affect overall production dynamics by altering the time capital remains tied up before sale."
+    "summary": "Genuine circulation costs are expenses incurred purely in changing value from commodity form to money form and back.",
+    "explanation": "Marx classifies buying, selling, bookkeeping, and money maintenance as pure costs of circulation because they arise solely from the social form of commodity exchange. Unlike transport or productive storage, these costs add no new value to the product and must be deducted from total surplus-value.",
+    "context": "This section of Chapter 6 separates unproductive market expenses from productive processes that happen to occur within distribution.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-genuine-costs-of-circulation-ann-2",
     "targetText": "Genuine Costs of Circulation",
-    "explanation": "Circulation time represents the period during which capital is converted between commodity form and money form."
+    "summary": "Pure circulation expenses represent a necessary overhead of capitalist exchange that reduces the net rate of accumulation.",
+    "explanation": "Because capital must spend time and labour-power on market transactions and accounting, less social labour is available for direct production. Capitalists constantly seek to minimize these genuine circulation costs through division of labour and commercial specialization.",
+    "context": "Marx frames genuine circulation costs in Part I as a structural deduction from social wealth inherent to commodity production.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

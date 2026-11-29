@@ -2,6 +2,34 @@
   {
     "id": "das-kapital-vol-3-credit-and-fictitious-capital-ann-1",
     "targetText": "I have shown earlier (Buch I, Kap. III, 3, b [English edition: Ch. III, 3,\nb. ; Ed.]) how the function of money as a means of payment, and\ntherewith a relation of creditor and debtor between the producer and trader of\ncommodities, develop from the simple circulation of commodities. With the\ndevelopment of commerce and of the capitalist mode of production, which produces\nsolely with an eye to circulation, this natural basis of the credit system is\nextended, generalised, and worked out. Money serves here, by and large, merely\nas a means of payment, i.e., commodities are not sold for money, but for\na written promise to pay for them at a certain date. For brevity's sake, we may\nput all these promissory notes under the general head of bills of exchange. Such\nbills of exchange, in their turn, circulate as means of payment until the day on\nwhich they fall due; and they form the actual commercial money. Inasmuch as they\nultimately neutralise one another through the balancing of claims and debts,\nthey act absolutely as money, although there is no eventual transformation into\nactual money. Just as these mutual advances of producers and merchants make up\nthe real foundation of credit, so does the instrument of their circulation, the\nbill of exchange, form the basis of credit-money proper, of bank-notes, etc.\nThese do not rest upon the circulation of money, be it metallic or\ngovernment-issued paper money, but rather upon the circulation of bills of\nexchange.",
-    "explanation": "Fictitious capital and credit money develop when commodities are traded on promises to pay (debt/bills of exchange), creating financial instruments that circulate independently of physical cash."
+    "summary": "Commercial credit and credit-money grow out of promises to pay (bills of exchange) that cancel each other out without physical cash.",
+    "explanation": "Fictitious capital and credit-money develop when commodities are traded on promises to pay at a future date rather than immediate cash. Bills of exchange circulate among businesses as commercial money, offsetting mutual debts through clearing houses and forming the real foundation for banknotes and modern bank credit.",
+    "context": "Chapter 25 opens Marx's analysis of the credit system and fictitious capital by grounding commercial credit in the everyday debtor-creditor relations of commodity circulation.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-credit-and-fictitious-capital-ann-2",
+    "targetText": "It is impossible to decide what part arises out of real bonâ fide transactions, such as actual bargain and sale, or what part is fictitious and mere accommodation paper, that is, where one bill of exchange is drawn to take up another running, in order to raise a fictitious capital, by creating so much currency.",
+    "summary": "In booming credit markets, genuine trade credit blurs seamlessly into fictitious paper drawn purely to roll over debt.",
+    "explanation": "Citing Yorkshire banker W. Leatham, Marx highlights an inherent vulnerability of the credit system: bills backed by real commodity sales look identical to speculative \"accommodation paper\" issued just to pay off maturing debts. During cheap-money booms, fictitious credit expands wildly on a narrow base of gold or central bank reserves, setting up sudden financial crashes.",
+    "context": "In Chapter 25, this passage explains how fictitious capital emerges directly inside commercial banking and why credit booms inevitably breed fragility.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-credit-and-fictitious-capital-ann-3",
+    "targetText": "A bank represents a centralisation of money-capital, of the lenders, on the one hand, and on the other a centralisation of the borrowers. Its profit is generally made by borrowing at a lower rate of interest than it receives in loaning.",
+    "summary": "Banks centralize both lenders and borrowers, profiting from the spread between deposit and lending interest rates.",
+    "explanation": "Rather than individual savers lending directly to factories, banks gather idle reserves and small deposits from across society into a single concentrated money power. By acting as the universal intermediary for all borrowers and lenders, banks capture the interest-rate spread while transforming scattered cash into active loanable capital.",
+    "context": "This defines the structural role of banking in Chapter 25, bridging money-dealing from Part IV into the credit-driven accumulation analyzed in Chapters 26 and 27.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

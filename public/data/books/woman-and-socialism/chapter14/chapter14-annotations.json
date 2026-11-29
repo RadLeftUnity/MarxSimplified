@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch14-ann-1",
     "targetText": "The endeavor of women to earn their own living and to attain personal independence is, to some extent at least, regarded as a just one by bourgeois society.",
-    "summary": "Tracking the rapid influx of women into capitalist factories, sweatshops, and industrial trades, Bebel shows how machinery allows capitalists to replace male workers with lower-paid women and children, subjecting working women to intense exploitation while laying the material basis for their collective organization.",
-    "explanation": "Tracking the rapid influx of women into capitalist factories, sweatshops, and industrial trades, Bebel shows how machinery allows capitalists to replace male workers with lower-paid women and children, subjecting working women to intense exploitation while laying the material basis for their collective organization.",
+    "summary": "Capitalism welcomes women into the workforce not out of fairness, but because mechanized industry profits from cheap, abundant labor power.",
+    "explanation": "Bebel explains that bourgeois society's partial acceptance of women's wage labor is rooted in the material needs of capitalist accumulation. As machinery and the division of labor simplify production tasks, employers seek out female workers because they can be paid far less than men and are less likely to strike. Thus, women's entry into industry expands capitalist exploitation without automatically securing women's social or economic independence.",
+    "context": "By the 1907 German occupational census, nearly 9.5 million women were recorded as gainfully employed, representing over 30 percent of the female population.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Political Economy",
+      "Family and Gender",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch14-ann-2",
+    "targetText": "In the beginning of the capitalistic era only male workers competed with one another on the labor market. Now sex is arrayed against sex, and age against age. Women displace men, and women in turn are displaced by young people and children. That is the \"moral regime\" of modern industry.",
+    "summary": "Capitalist mechanization pits men, women, and children against one another in a race to the bottom on wages.",
+    "explanation": "Drawing directly on Marx's theory of the reserve army of labor and machinery in Capital, Bebel shows how employers use lower-paid women to undercut male wages, which in turn forces displaced men to accept lower pay and drives wages down further for everyone. Each time workers win slightly higher pay, capitalists introduce automated machinery to replace human labor altogether. Far from liberating the working class, capitalist competition turns technological progress into a weapon against workers of every sex and age.",
+    "context": "In late nineteenth-century Germany and Britain, rapid mechanization in textiles, electrical manufacturing, and metalworking led to widespread substitution of female and juvenile labor for adult male artisans.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch14-ann-3",
+    "targetText": "This state of affairs would eventually become unbearable if the workers, by organization in their trade unions, would not counteract it with all their might. To the working woman, too, it is becoming a sheer necessity to join these industrial organizations, for as an individual she has still far less power of resistance than the working man.",
+    "summary": "Trade union organization is essential for working women to resist employer exploitation and unite with male workers.",
+    "explanation": "Bebel emphasizes that isolated female workers have virtually no bargaining power against employers, which is why unorganized industries like textiles suffer the longest workdays. Only by joining trade unions alongside male workers can women defend their wages, shorten working hours, and overcome employer attempts to use them as strikebreakers. He cites the rapid rise of female union membership in Germany from 4,355 in 1892 to 138,443 in 1908 as proof of growing proletarian class consciousness.",
+    "context": "Despite legal restrictions on women's political associations in Germany prior to 1908, socialist trade unions actively recruited women workers, raising female union share from 1.8 percent in 1892 to 7.6 percent in 1908.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch14-ann-4",
+    "targetText": "Wages are lowest in the domestic industries for both men and women, but especially for women, and the hours of work are unlimited. Also domestic industry frequently implies the so-called sweating system.",
+    "summary": "Home-based piecework and the sweating system subject working women to endless hours and starvation wages.",
+    "explanation": "Bebel refutes romanticized bourgeois praise of domestic industry by documenting the brutal reality of Berlin garment and underwear seamstresses. Subcontractors pocket a large share of the pay while women toil from dawn until late at night for a fraction of the minimum wage needed to survive. Because these starvation wages fall far below basic subsistence costs, the sweating system directly forces many working girls into part-time prostitution.",
+    "context": "Official Berlin factory inspection inquiries and parliamentary investigations in the 1880s and 1890s exposed widespread sweating in ready-made clothing, shirt-making, and millinery.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch14-ann-5",
+    "targetText": "Only after the international convention at Bern on September 26, 1906, determined on a night's rest of eleven hours for factory workers, and after Socialists for many years energetically demanded the prohibition of night work for women and the establishment of an eight-hour day, the government and the bourgeois parties are yielding at last.",
+    "summary": "Sustained socialist pressure and international labor agreements forced the German state to enact limited protections for women factory workers.",
+    "explanation": "Bebel traces the history of German factory legislation from 1891 to the December 1908 law, which capped women's factory work at ten hours and banned employment for eight weeks around childbirth. While welcoming these reforms as tangible progress that even curbs employers from sending extra piecework home, he stresses that bourgeois governments only conceded them under relentless socialist agitation and international pressure. Moreover, loopholes such as 50 annual overtime days show the limits of capitalist labor reform.",
+    "context": "The 1906 Bern Convention was the first multilateral labor treaty restricting night work for women in industry, prompting Germany's 1908 amendment to the Industrial Code (Gewerbeordnung).",
+    "topics": [
+      "Reform and Revisionism",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch14-ann-6",
+    "targetText": "We must therefore seek to bring about a state of society in which all will enjoy equal rights regardless of sex. That will be possible when the means of production become the property of society, when labor has attained its highest degree of fruitfulness by employing all scientific and technical improvements and advantages",
+    "summary": "Socialist ownership of the means of production will transform industrial technology from a source of exploitation into the basis for universal gender equality.",
+    "explanation": "Bebel concludes with a dialectical assessment of women's industrial labor: although capitalism makes it a source of toxic hazards, infant mortality, and wage cuts, trying to turn back the clock to medieval guilds or domestic confinement is reactionary. Instead, the socialization of industry provides the material foundation for women's economic independence. Once the means of production are collectively owned, scientific and technical advances will shorten the workday and allow women to participate as free and equal members of society.",
+    "context": "This argument reflects classical Marxist dialectics, viewing capitalist large-scale industry as both a destructive force under private ownership and the historical precondition for socialist emancipation.",
+    "topics": [
+      "Socialist Transition",
+      "Dialectics and Philosophy",
+      "Family and Gender"
     ]
   }
 ]
