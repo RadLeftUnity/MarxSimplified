@@ -2,12 +2,20 @@
   {
     "id": "das-kapital-vol-1-ch16-1",
     "targetText": "That co-operation which is based on division of labour,\nassumes its typical form in manufacture, and is the prevalent characteristic\nform of the capitalist process of production throughout the manufacturing\nperiod properly so called. That period, roughly speaking, extends from\nthe middle of the 16th to the last third of the 18th century.",
-    "explanation": "The manufacturing period (roughly 1550s to 1770s) organized production by splitting crafts into narrow specialized tasks under one roof, foreshadowing the factory system."
+    "summary": "Manufacture (mid-16th to late-18th century) organized capitalist production around a systematic division of labour.",
+    "explanation": "The manufacturing period (roughly 1550s to 1770s) bridged medieval guilds and modern mechanized factories. Capitalists gathered artisans under one roof and split formerly unified crafts into narrow, repetitive tasks, dramatically increasing output per worker while still relying on human hand-tools and skill.",
+    "context": "Part IV, Chapter 14: Division of Labour and Manufacture (Section 1: Twofold Origin of Manufacture)",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
     "id": "das-kapital-vol-1-ch16-2",
     "targetText": "Formerly the individual work of a Nuremberg\nartificer, the watch has been transformed into the social product of an\nimmense number of detail labourers",
-    "explanation": "Under manufacture, each worker performs only one tiny fraction of the total production process. This \"detail laborer\" becomes extremely skilled at their single task but loses the ability to produce a complete product independently.",
+    "summary": "Under manufacture, a whole craft product like a watch becomes the collective output of many specialized detail labourers.",
+    "explanation": "Under manufacture, each worker performs only one tiny fraction of the total production process. This detail labourer becomes extraordinarily fast at their single task, but loses the ability to produce a complete product independently, making workers wholly dependent on the capitalist's workshop.",
+    "context": "Part IV, Chapter 14: Division of Labour and Manufacture (Section 1: Twofold Origin of Manufacture)",
     "topics": [
       "Political Economy",
       "Class Struggle"

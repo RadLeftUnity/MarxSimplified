@@ -1,6 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-money-ann-1",
     "targetText": "But the fact that certain commodities like gold and silver function as money and as such reside exclusively in the process of circulation (even in the form of hoards, reserve funds, etc.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Precious metals functioning as money are locked inside the sphere of circulation and cannot be productively or individually consumed.",
+    "explanation": "Under commodity production, gold and silver are withdrawn from useful production and consumption to serve purely as circulating medium and reserve funds. The more social wealth takes commodity form, the more social labour must be tied up in maintaining the money-material.",
+    "context": "In Chapter 6's subsection on money, Marx classifies the physical money-commodity itself as a pure cost of circulation.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-money-ann-2",
+    "targetText": "Gold and silver as money-commodities mean circulation costs to society\nwhich arise solely out of the social form of production. They are faux\nfrais of commodity production in general, and they increase with the\ndevelopment of this production, especially of capitalist production.",
+    "summary": "The resources spent mining and replacing money-commodities are pure overhead costs arising from commodity production itself.",
+    "explanation": "Gold and silver coins wear down in circulation and must be continually replaced by new social labour. Marx calls these expenses faux frais, or incidental unproductive costs, because they are required solely by private market exchange rather than material production.",
+    "context": "This conclusion completes Marx's survey of genuine circulation costs in Chapter 6 before turning to storage and transportation.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

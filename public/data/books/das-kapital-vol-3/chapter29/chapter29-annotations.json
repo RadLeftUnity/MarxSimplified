@@ -1,6 +1,35 @@
 [
   {
+    "id": "das-kapital-vol-3-ch29-1",
     "targetText": "[1] Currency circulates on the one hand as coin (money), so far as it promotes the expenditure of revenue, hence the traffic between the individual consumers and the retail merchants, to which category belong all merchants who sell to the consumers ; to the individual consumers as distinct from productive consumers or producers.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Money acts as coin when consumers spend wages and profits in retail trade, rather than transferring capital.",
+    "explanation": "Marx clarifies the distinction made by Banking School theorists like Thomas Tooke: in retail trade, money circulates household revenue (wages and profits) between consumers and shopkeepers. Yet even here, the same coins and notes also replace the retailer's advanced capital and return to the bank as capital deposits.",
+    "context": "Chapter 28 critiques Tooke and Fullarton's confusion between \"currency\" and \"capital\" to clarify how money actually circulates across consumer and business spheres.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch29-2",
+    "targetText": "The difference, then, is in fact that between the money-form of revenue and the money-form of capital, but not that between currency and capital, for a certain quantity of money circulates in the transactions between dealers as well as in the transactions between consumers and dealers.",
+    "summary": "The real distinction is between money spending revenue and money transferring capital, not between currency and capital.",
+    "explanation": "Tooke mistakenly treated retail money as \"currency\" and business-to-business money as \"capital.\" Marx shows that the very same five-pound note passes back and forth between both spheres, functioning as a medium of circulation (currency) in both while serving either as revenue for consumers or capital for businesses.",
+    "context": "In Chapter 28, this correction prevents monetary theorists from mistaking institutional payment habits for separate economic laws of money.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch29-3",
+    "targetText": "In times of prosperity the reflux of money proceeds smoothly for the industrial capitalists, and thus the need for money accommodation does not increase because more wages have to be paid and more money is required for the circulation of their variable capital.",
+    "summary": "During economic booms, rapid sales return cash quickly to firms, so higher wage bills do not automatically trigger tight credit.",
+    "explanation": "When business is booming, workers spend their wages in retail stores and that cash flows right back through banks to industrialists within days. Because money returns smoothly, capitalists do not face a cash crunch from paying higher total wages; credit demand only spikes when sales stall and payments break down in a crisis.",
+    "context": "Marx uses this business-cycle insight in Chapter 28 to explain why credit panics erupt during downturns rather than during healthy wage growth.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

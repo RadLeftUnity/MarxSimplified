@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-the-aggregate-turnover-of-the-capital-advanced-cycles-of-turnover-ann-1",
     "targetText": "the different constituents of the fixed capital of a business have different periods of turnover, depending on their different durabilities and therefore on their different times of reproduction.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "A firm's fixed capital is composed of diverse assets whose varying lifespans produce distinct turnover periods.",
+    "explanation": "Buildings, heavy machinery, and hand tools wear out at completely different speeds and must be replaced on separate schedules. Because each component turns over its value at a different pace, total fixed capital never completes a single uniform turnover at one moment.",
+    "context": "In Chapter 9, Marx moves from individual fixed assets to calculating the aggregate turnover of an entire advanced capital.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-aggregate-turnover-of-the-capital-advanced-cycles-of-turnover-ann-2",
     "targetText": "on their different times of reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "The physical reproduction cycle of industrial equipment sets the rhythm for multi-year investment waves and economic cycles.",
+    "explanation": "Because major fixed capital investments such as machinery last around ten years on average, their periodic mass replacement creates recurring surges in industrial demand. Marx links these overlapping reproduction cycles of fixed capital to the material basis of periodic commercial crises.",
+    "context": "This passage in Chapter 9 connects the differing lifespans of fixed capital to the ten-year industrial cycle observed in nineteenth-century capitalism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

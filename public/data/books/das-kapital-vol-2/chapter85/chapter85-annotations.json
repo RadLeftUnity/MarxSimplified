@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-additional-constant-capital-ann-1",
     "targetText": "In order that the transition from simple to extended reproduction may take place, production in department I must be in a position to fabricate fewer elements of constant capital for II and so many the more for I.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "To shift from simple to expanded reproduction, Department I must redirect part of its output from Department II toward its own expansion.",
+    "explanation": "Marx identifies the structural prerequisite for economic growth. Under simple reproduction, Department I supplies just enough means of production to replace Department II's constant capital (IIc). To grow, Department I must produce a surplus of machinery and raw materials beyond IIc so that both Department I and Department II can expand their productive capacity.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (The Additional Constant Capital), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-additional-constant-capital-ann-2",
     "targetText": "By the successive sale of this surplus-product they form a hoard, additional potential money-capital.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Selling surplus-product without immediately buying inputs allows capitalists to build up a money hoard as potential new capital.",
+    "explanation": "Marx describes how individual capitalists accumulate the financial means for expansion. By selling their surplus-product year after year and holding the proceeds in cash or bank deposits, they form virtual money-capital. Once this hoard reaches the necessary threshold, it is thrown back into circulation to purchase additional constant and variable capital.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (The Additional Constant Capital), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -1,22 +1,53 @@
 [
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-4-of-4-ann-1",
     "targetText": "And the capitalist has absolutely gained £20, because he actually paid for the labour-power 20 per cent less than its value, or cut nominal wages 20 per cent by a circuitous route.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Marx critiques Destutt de Tracy's claim that capitalists profit by overcharging workers, showing this only amounts to a disguised wage cut.",
+    "explanation": "Marx dismantles Destutt de Tracy's absurd theory that industrial capitalists earn profit by selling consumer goods to workers above their value. If a capitalist pays 100 in wages and sells the worker 80 worth of goods for 100, the capitalist has simply paid 20 percent less than the value of labor-power. Profit does not arise from cheating in circulation, but from unpaid surplus-labor in production.",
+    "context": "In Chapter 20's examination of fixed capital (Simple Reproduction (Part 4 of 4)), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-4-of-4-ann-2",
     "targetText": "It is repeated every year for a certain number of enterprises whose fixed capital is to be renewed in kind.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Just like industrial fixed capital, gold and silver coins wear out gradually and must be replaced annually by new mining output.",
+    "explanation": "Marx applies the same logic of fixed capital replacement to the money material itself. Gold and silver coins suffer physical abrasion as they circulate every year, requiring a steady annual output from gold and silver mines to replace lost bullion. Thus, gold production belongs to Department I as a supplier of society's circulating medium and reserve hoards.",
+    "context": "In Chapter 20's examination of fixed capital (Simple Reproduction (Part 4 of 4)), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-4-of-4-ann-3",
     "targetText": "The study of the exchange of newly produced gold within the constant capital of department I is not contained in the manuscript.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Engels notes that Marx's manuscript breaks off before detailing how newly mined gold exchanges within Department I's constant capital.",
+    "explanation": "This editorial note by Friedrich Engels reminds readers that Volume 2 was assembled from unfinished manuscripts left at Marx's death. While Marx worked out how gold mines replace their variable capital and surplus-value by buying consumer goods from Department II, the corresponding analysis of how gold producers replace their own constant capital within Department I remained unwritten.",
+    "context": "In Chapter 20's examination of fixed capital (Simple Reproduction (Part 4 of 4)), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-4-of-4-ann-4",
     "targetText": "The 3 remain in its hands as a gold hoard.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Gold producers retain their surplus-value directly in bullion form as a hoard without needing to sell it for money.",
+    "explanation": "Marx highlights a unique feature of gold production under a metallic monetary standard. Whereas ordinary capitalists must sell their commodities to convert surplus-value into money, gold-mining capitalists extract the money material itself. Any portion of their output not spent on inputs or consumption remains directly in their hands as a new gold hoard.",
+    "context": "In Chapter 20's examination of fixed capital (Simple Reproduction (Part 4 of 4)), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-4-of-4-ann-5",
     "targetText": "Chapter 20: Simple Reproduction Part 4 XII.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Part 4 of Chapter 20 concludes simple reproduction by analyzing gold production and refuting Destutt de Tracy's circulation theory of profit.",
+    "explanation": "Marx wraps up his analysis of simple reproduction by integrating two remaining threads: how the economy reproduces its metallic money material (gold and silver) and why bourgeois theories that locate profit in circulation fail. By showing that gold mining obeys the same two-department proportionality laws, Marx closes his proof of simple reproduction before turning to capital accumulation.",
+    "context": "In Chapter 20's examination of fixed capital (Simple Reproduction (Part 4 of 4)), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

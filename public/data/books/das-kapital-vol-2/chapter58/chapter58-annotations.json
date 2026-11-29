@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-the-constant-part-of-capital-ann-1",
     "targetText": "But, he\nsays, the prices of all these means of production resolve themselves\ninto v + s, the same as the price of corn.",
-    "explanation": "Key theoretical concept in The Constant Part of Capital: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Smith tries to dodge constant capital by claiming that the price of tools and materials also resolves into wages, profit, and rent.",
+    "explanation": "Marx exposes Smith's infinite regress fallacy. When confronted with the constant capital (tools, seed, raw materials) used to grow corn, Smith claims their prices simply break down into the wages, profit, and rent of the toolmakers. Yet those toolmakers also used constant capital (iron, coal, machinery), so pushing the problem backward never eliminates constant capital from the annual social product.",
+    "context": "In Part III's critique of classical political economy (The Constant Part of Capital), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-constant-part-of-capital-ann-2",
     "targetText": "The labourer therefore produces a value in\nthe form of a commodity.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Living labor creates new value in commodities while simultaneously transferring the existing value of consumed means of production.",
+    "explanation": "Marx distinguishes the dual role of labor in production: concrete labor preserves and transfers the value of constant capital into the new product, while abstract labor adds new value (v + s). Smith saw only the newly added value and ignored the transferred constant capital. Recognizing this dual character of labor is essential to understanding how total social value is conserved and expanded.",
+    "context": "In Part III's critique of classical political economy (The Constant Part of Capital), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

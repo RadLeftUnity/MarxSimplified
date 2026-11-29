@@ -1525,12 +1525,12 @@ export const antiColonialTerms: GlossaryTerm[] = [
   {
     "term": "War of Position",
     "pattern": "war of position|war of position vs war of manoeuvre",
-    "definition": "Gramsci's strategic distinction: 'War of Manoeuvre' is a direct frontal assault on state power, while 'War of Position' is a long-term cultural and political struggle to build counter-hegemonic institutions, unions, and revolutionary culture within civil society before taking state power.",
-    "misconception": "That revolution is a single sudden event. In advanced capitalist states with dense civil societies, revolutionaries must win the War of Position to build class consciousness over time.",
-    "example": "Building independent working-class media outlets, community centers, and worker education programs to challenge corporate media narrative dominance.",
+    "definition": "A Neo-Marxist and Western Marxist strategic concept from Antonio Gramsci's Prison Notebooks distinguishing 'War of Manoeuvre' (a direct frontal assault on state power) from 'War of Position' (a long-term cultural and political struggle to build counter-hegemonic institutions within civil society before taking state power).",
+    "misconception": "That the War of Position is a Marxist-Leninist strategy for revolution. While working-class parties build unions and political consciousness, Marxist-Leninists critique how Gramscian Neo-Marxists and Eurocommunists used the 'War of Position' to indefinitely postpone confronting bourgeois state power, substituting gradual cultural and parliamentary accommodation for the revolutionary seizure of state power.",
+    "example": "Eurocommunist and Neo-Marxist parties in Western Europe treating long-term electoral and cultural presence inside capitalist civil society as a substitute for revolutionary organization.",
     "theoryTags": [
-      "Classical Marxism",
-      "Marxism-Leninism"
+      "Neo-Marxism",
+      "Western Marxism"
     ]
   },
   {

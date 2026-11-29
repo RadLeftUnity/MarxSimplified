@@ -2,6 +2,35 @@
   {
     "id": "das-kapital-vol-3-ch22-1",
     "targetText": "Money ; here taken as the independent expression of a certain amount of\nvalue existing either actually as money or as commodities ; may be converted\ninto capital on the basis of capitalist production, and may thereby be\ntransformed from a given value to a self-expanding, or increasing, value. It\nproduces profit, i.e., it enables the capitalist to extract a certain\nquantity of unpaid labour, surplus-product and surplus-value from the labourers,\nand to appropriate it. In this way, aside from its use-value as money, it\nacquires an additional use-value, namely that of serving as capital. Its\nuse-value then consists precisely in the profit it produces when converted into\ncapital. In this capacity of potential capital, as a means of producing profit,\nit becomes a commodity, but a commodity sui generis. Or, what amounts to\nthe same, capital as capital becomes a commodity.[1]",
-    "explanation": "Money-capital itself becomes a commodity that is lent and borrowed. The lender sells the \"use-value\" of money (its ability to generate profit), and the interest paid is the price for borrowing this profit-making capacity."
+    "summary": "Under capitalism, money acquires a special use-value as potential capital, turning capital itself into a lendable commodity.",
+    "explanation": "Money-capital itself becomes a unique commodity that is lent and borrowed rather than sold outright. The lender transfers the use-value of money (its social power to command unpaid labor and generate average profit), and the interest paid by the borrower is the price of that temporary profit-making capacity.",
+    "context": "Chapter 21 opens Part V of Volume 3 by explaining how interest-bearing capital arises on the foundation of capitalist production.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch22-2",
+    "targetText": "The part of the profit paid to the owner is called interest, which is just another name, or special term, for a part of the profit given up by capital in the process of functioning to the owner of the capital, instead of putting it into its own pocket.",
+    "summary": "Interest is simply a portion of industrial or commercial profit paid by the functioning capitalist to the money-owner.",
+    "explanation": "Marx demystifies interest by showing it is not an independent source of wealth created by money itself. Rather, gross profit generated in production and circulation is split between two fractions of the capitalist class: the active industrial or commercial capitalist and the passive money-capitalist who lent the funds.",
+    "context": "This definition in Chapter 21 establishes the central thesis of Part V: interest is a derivative slice of surplus-value, bounded by the rate of profit.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch22-3",
+    "targetText": "The juristic forms in which these economic transactions appear as wilful acts of the parties concerned, as expressions of their common will and as contracts that may be enforced by law against some individual party, cannot, being mere forms, determine this content. They merely express it.",
+    "summary": "Legal contracts and notions of fairness reflect underlying production relations rather than creating or governing them.",
+    "explanation": "Rejecting moralistic debates over whether interest is \"just\" or \"unjust,\" Marx applies historical materialism to law. Credit contracts and property rights appear as free agreements between equals, yet their real content is dictated by the capitalist mode of production; a transaction is deemed \"just\" simply when it conforms to that mode's economic requirements.",
+    "context": "In Chapter 21, this methodological aside connects Marx's critique of finance to historical materialism's view of law and ideology.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

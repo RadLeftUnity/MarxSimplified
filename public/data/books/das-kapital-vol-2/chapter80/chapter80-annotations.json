@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-the-reproduction-of-the-money-material-ann-1",
     "targetText": "It is repeated every year for a certain number of enterprises whose fixed capital is to be renewed in kind.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Just like industrial fixed capital, gold and silver coins wear out gradually and must be replaced annually by new mining output.",
+    "explanation": "Marx applies the same logic of fixed capital replacement to the money material itself. Gold and silver coins suffer physical abrasion as they circulate every year, requiring a steady annual output from gold and silver mines to replace lost bullion. Thus, gold production belongs to Department I as a supplier of society's circulating medium and reserve hoards.",
+    "context": "In Chapter 20's examination of fixed capital (The Reproduction of the Money Material), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-reproduction-of-the-money-material-ann-2",
     "targetText": "The 3 remain in its hands as a gold hoard.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Gold producers retain their surplus-value directly in bullion form as a hoard without needing to sell it for money.",
+    "explanation": "Marx highlights a unique feature of gold production under a metallic monetary standard. Whereas ordinary capitalists must sell their commodities to convert surplus-value into money, gold-mining capitalists extract the money material itself. Any portion of their output not spent on inputs or consumption remains directly in their hands as a new gold hoard.",
+    "context": "In Chapter 20's examination of fixed capital (The Reproduction of the Money Material), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-reproduction-of-the-money-material-ann-3",
     "targetText": "The Reproduction of the Money Material One factor has so far been entirely disregarded, namely the annual reproduction of gold and silver.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Annual reproduction must also account for the gold and silver mined each year to replace worn coins and expand money reserves.",
+    "explanation": "Marx introduces the reproduction of money material into his two-department schema. Because gold and silver are produced by capitalist mining enterprises, their output requires constant capital, variable capital, and surplus-value just like any other industry. Unlike other commodities, however, newly mined gold enters circulation directly as money rather than needing to be sold first.",
+    "context": "In Chapter 20's examination of fixed capital (The Reproduction of the Money Material), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

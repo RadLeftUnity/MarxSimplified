@@ -1,14 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-exchange-within-department-ii-necessities-of-life-and-articles-of-luxury-ann-1",
     "targetText": "Exchange within Department II.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Exchange within Department II balances the production of worker necessities against capitalist luxury goods.",
+    "explanation": "Marx analyzes how workers' wages and capitalists' surplus-value circulate inside Department II. Workers in the luxury sector (IIb) spend their wages on basic necessities from sector IIa, while capitalists in sector IIa spend part of their surplus-value on luxury goods from sector IIb. Thus, even luxury production depends on proportional exchange with the producers of basic wage-goods.",
+    "context": "In Chapter 20 on Simple Reproduction (Exchange Within Department II. Necessities of Life and Articles of Luxury), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-exchange-within-department-ii-necessities-of-life-and-articles-of-luxury-ann-2",
     "targetText": "Exchange within Department II.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Exchange within Department II balances the production of worker necessities against capitalist luxury goods.",
+    "explanation": "Marx analyzes how workers' wages and capitalists' surplus-value circulate inside Department II. Workers in the luxury sector (IIb) spend their wages on basic necessities from sector IIa, while capitalists in sector IIa spend part of their surplus-value on luxury goods from sector IIb. Thus, even luxury production depends on proportional exchange with the producers of basic wage-goods.",
+    "context": "In Chapter 20 on Simple Reproduction (Exchange Within Department II. Necessities of Life and Articles of Luxury), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-exchange-within-department-ii-necessities-of-life-and-articles-of-luxury-ann-3",
     "targetText": "This question finds its answers on the one hand in the exchange of I(v + s) for IIc, and on the other hand in the investigation, to be made later, of the reproduction of I in the annual product of I.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Explaining how consumer goods realize their value leads directly to the inter-departmental exchange I(v + s) = IIc and the internal replacement of Ic.",
+    "explanation": "Marx links the internal circulation of Department II to the broader reproduction of social capital. Once II(v + s) is accounted for within Department II, the remaining 2,000 IIc must be exchanged against I(v + s), and then the 4,000 Ic within Department I must be analyzed. Each partial exchange is governed by the need to replace both value and physical use-value.",
+    "context": "In Chapter 20 on Simple Reproduction (Exchange Within Department II. Necessities of Life and Articles of Luxury), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-capital-and-revenue-in-adam-smith-ann-1",
     "targetText": ", is reproduced ; hence a reproduction, or new production, of advanced capital-value ; the labourer spends the value, or price, of his sold labour-power on means of subsistence, on means for the reproduction of his labour-power.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Workers spend their wages on consumer goods to reproduce their own labor-power, turning variable capital into worker revenue.",
+    "explanation": "Marx explains how the same value plays different roles for the two classes. For the capitalist, the money paid in wages is variable capital advanced to buy labor-power and extract surplus-value. For the worker, those wages are revenue spent on food, housing, and clothing merely to survive and return to work the next day.",
+    "context": "In Part III's critique of classical political economy (Capital and Revenue in Adam Smith), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-capital-and-revenue-in-adam-smith-ann-2",
+    "targetText": "Labour-power already supplied, in the form of commodities, the equivalent which is to be paid to the labourer, before it is paid by the capitalist to the labourer in money-form. Hence the labourer himself creates the fund out of which the capitalist pays him.",
+    "summary": "Workers produce the commodity value that pays their wages before they ever receive money from the capitalist.",
+    "explanation": "Marx refutes the capitalist myth that employers advance wages out of their own benevolent savings. Because workers are paid only after expending their labor-power in production, they have already created commodities containing the equivalent of their wages plus surplus-value. The variable capital returned as wages is therefore a portion of the value the working class itself has just produced.",
+    "context": "In Chapter 19, Marx untangles how variable capital functions simultaneously as capital in production and as worker revenue in circulation, correcting Adam Smith's confusion.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-capital-and-revenue-in-adam-smith-ann-3",
+    "targetText": "The various kinds of revenue form with him the \"component parts\" of the annually produced, newly created commodity-value, while, vice versa, the two parts into which this commodity-value resolves itself for the capitalist ; the equivalent of his variable capital advanced in the form of money when purchasing labour, and the other portion of the value, the surplus-\nvalue, which likewise belongs to him but did not cost him anything ; form sources of revenue.",
+    "summary": "Value created in production is later distributed as revenue, not constructed out of revenues.",
+    "explanation": "Marx clarifies that revenue is a category of distribution, not value formation. Once workers create new value (v + s), that value splits into wages for the worker and surplus-value for the capitalist, which then serve as their respective incomes. Treating these incomes as the building blocks of value hides the underlying labor process and the unpaid surplus-labor appropriated by capital.",
+    "context": "This passage summarizes Marx's correction of Adam Smith's category of revenue in Part III's investigation of annual social reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

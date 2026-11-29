@@ -10,5 +10,41 @@
       "Historical Materialism",
       "Imperialism and Colonialism"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter35-ann-2",
+    "targetText": "There the capitalist regime everywhere comes into collision with the resistance of the producer, who, as owner of his own conditions of labour, employs that labour to enrich himself, instead of the capitalist. The contradiction of these two diametrically opposed economic systems, manifests itself here practically in a struggle between them. Where the capitalist has at his back the power of the mother-country, he tries to clear out of his way by force the modes of production and appropriation based on the independent labour of the producer.",
+    "summary": "In the colonies, capitalism openly collides with independent producers and uses imperial state force to clear away non-capitalist modes of production.",
+    "explanation": "While bourgeois economists in Europe pretend that capitalist property is identical to property earned by one's own labour, colonial conditions expose their irreconcilable antagonism. Whenever independent producers can work for themselves, capital cannot extract surplus-value without using the armed power of the imperial state to forcibly dismantle self-sufficient production.",
+    "context": "Part VIII, Chapter 33: The Modern Theory of Colonisation. Marx contrasts European ideological illusions with the open class struggle in the colonies.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter35-ann-3",
+    "targetText": "We have seen that the expropriation of the mass of the people from the soil forms the basis of the capitalist mode of production. The essence of a free colony, on the contrary, consists in this ; that the bulk of the soil is still public property, and every settler on it therefore can turn part of it into his private property and individual means of production, without hindering the later settlers in the same operation.[10] This is the secret both of the prosperity of the colonies and of their inveterate vice ; opposition to the establishment of capital.",
+    "summary": "Cheap public land in colonies allows workers to become independent producers, blocking the formation of a captive wage-labour class.",
+    "explanation": "Marx identifies land access as the decisive barrier to capitalist accumulation in settler colonies. So long as labourers can acquire public land and work for themselves rather than for a boss, the wage-labour market remains understocked, wages stay high, and capitalists cannot establish normal exploitation.",
+    "context": "Part VIII, Chapter 33: The Modern Theory of Colonisation. Marx explains why colonial prosperity for settlers is experienced as an obstacle by capital.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter35-ann-4",
+    "targetText": "Let the Government put upon the virgin soil an artificial price, independent of the law of supply and demand, a price that compels the immigrant to work a long time for wages before he can earn enough money to buy land, and turn himself into an independent peasant.[20] The fund resulting from the sale of land at a price relatively prohibitory for the wage-workers, this fund of money extorted from the wages of labour by violation of the sacred law of supply and demand, the Government is to employ, on the other hand, in proportion as it grows; to import have-nothings from Europe into the colonies, and thus keep the wage labour market full for the capitalists.",
+    "summary": "Wakefield's systematic colonisation uses state-inflated land prices to force immigrants into wage-labour and subsidize the import of replacement workers.",
+    "explanation": "Wakefield's scheme exposes the artificial, state-enforced foundation of the capitalist labour market. By using government policy to price virgin land out of reach of newly arrived workers and recycling the proceeds to import fresh destitute labourers from Europe, the state manufactures the propertyless proletariat that capital requires to function.",
+    "context": "Part VIII, Chapter 33: The Modern Theory of Colonisation. Marx concludes Volume 1 by showing how Wakefield's colonial prescription reveals the true secret of primitive accumulation.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
   }
 ]

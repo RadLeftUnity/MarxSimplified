@@ -2,12 +2,60 @@
   {
     "id": "bebel-ws-ch21-ann-1",
     "targetText": "The tide rises and undermines the foundation of state and society. Every one feels that the pillars are swaying and that only powerful props can support them.",
-    "summary": "Outlining the necessity of the social revolution, Bebel shows that when capitalist private property becomes an intolerable fetter on socialized production, the organized working class must conquer political power and expropriate the means of production on behalf of society as a whole.",
-    "explanation": "Outlining the necessity of the social revolution, Bebel shows that when capitalist private property becomes an intolerable fetter on socialized production, the organized working class must conquer political power and expropriate the means of production on behalf of society as a whole.",
+    "summary": "Deepening class contradictions cannot be cured by ruling-class concessions, making a thoroughgoing social revolution necessary.",
+    "explanation": "Bebel argues that the ruling classes treat their privileges as natural and resist even modest labor protections whenever their profits are threatened. Parliamentary debates produce mountains of paper and minimal reforms, proving that piecemeal concessions cannot resolve the structural contradictions of capitalism. Only the abolition of all class privileges through socialist transformation can cure society's ills.",
+    "context": "Written during the period of Wilhelmine social legislation and SPD parliamentary growth, this chapter articulates the revolutionary wing's rejection of reformist illusions.",
     "topics": [
-      "Socialized Production",
+      "Revolutionary Strategy and Party",
       "Class Struggle",
-      "Historical Materialism"
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch21-ann-2",
+    "targetText": "As this perception grows and reaches ever widening circles, it finally conquers the vast majority of society, which is most directly interested in this transformation. But to the same extent in which this perception of the untenableness of existing conditions and the need of their transformation grows among the masses, the power of resistance of the ruling classes declines, since their power is founded upon the ignorance and the lack of understanding of the oppressed and exploited classes.",
+    "summary": "Growing proletarian class consciousness erodes the ideological authority of the ruling class and builds the majority force needed for revolution.",
+    "explanation": "Bebel identifies a dialectical relationship between capitalist crisis and revolutionary consciousness: as exploitation sharpens, workers increasingly recognize that the existing order opposes the welfare of the vast majority. Because minority rule ultimately rests on the political ignorance and division of the exploited, spreading socialist education directly weakens ruling-class resistance. Once social extremes mature and consciousness becomes general, transformation becomes irresistible.",
+    "context": "Bebel's emphasis on mass political education reflected the SPD's strategy of building workers' press, cultural associations, and party schools.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Class Struggle",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch21-ann-3",
+    "targetText": "The question of measures is a question of tactics to be observed in a struggle. The tactics are influenced by the opponent and also by the resources at the command of both parties. Means that are splendid to-day may be harmful to-morrow, because the circumstances that justified their employment may have changed.",
+    "summary": "Revolutionary tactics cannot be prescribed in advance as rigid dogma, but must adapt to changing historical conditions and the balance of forces.",
+    "explanation": "Refusing to issue utopian blueprints or commit the movement to a single predetermined method, Bebel distinguishes fixed socialist principles from flexible tactics. What measures are effective depends on the strength of the working class, the resistance of the ruling class, and concrete historical circumstances. This dialectical approach to strategy aligns closely with Marx and Engels's refusal to write 'recipes for the cook-shops of the future.'",
+    "context": "In the 1890s and 1900s, German socialists debated mass strikes, parliamentary action, and revolutionary preparedness in response to shifting political repression.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch21-ann-4",
+    "targetText": "Accordingly the most rapid and direct way would be to transform capitalistic property into common, or social property by a general expropriation. The production of commodities will be socialized; it will become a production for and by society.",
+    "summary": "Expropriating capitalist private property and socializing the means of production turns large-scale industry from a source of misery into shared abundance.",
+    "explanation": "Since all social evils stem from private ownership of land, mines, factories, and transport, Bebel concludes that the direct solution is general expropriation. Socializing production places modern technology and collective labor under democratic control for the benefit of all rather than private profit. Thus, the productive forces developed by capitalism become the material foundation for universal human development.",
+    "context": "This echoes Marx's famous formulation in 'Capital', Volume I, Chapter 32, on the 'expropriation of the expropriators.'",
+    "topics": [
+      "Socialist Transition",
+      "Political Economy",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch21-ann-5",
+    "targetText": "Thus the state is the indispensable organization of a society founded on class rule. As soon as class extremes have been removed by the abolition of private property, it becomes unnecessary and impossible.",
+    "summary": "Because the state exists to defend class rule and private property, abolishing class exploitation causes the state itself to disappear.",
+    "explanation": "Bebel summarizes the Marxist theory of the state: born out of the dissolution of primitive communism and the rise of class antagonisms, the state enforces property rights as 'sacred.' He also refutes bourgeois legal objections to expropriation by showing that ruling classes have always invoked 'the common welfare' to expropriate peasants, church lands, and slaveholders. When the majority reclaims society's productive wealth for all, it performs the highest moral act in history and eliminates the need for a coercive state.",
+    "context": "Drawing on Engels's 'The Origin of the Family, Private Property and the State' and historical examples from the French Revolution to U.S. slave emancipation, Bebel legitimizes socialist expropriation.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism",
+      "Class Struggle"
     ]
   }
 ]

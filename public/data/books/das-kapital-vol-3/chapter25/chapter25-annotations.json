@@ -1,10 +1,25 @@
 [
   {
+    "id": "das-kapital-vol-3-ch25-1",
     "targetText": "[2] 2) As demonstrated in Part III of this book, the rate of profit decreases in proportion to the mounting accumulation of capital and the correspondingly increasing productivity of social labour, which is expressed precisely in the relative and progressive decrease of the variable as compared to the constant portion of capital.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Because interest is bounded by the rate of profit, the long-run fall in profitability also constrains interest rates.",
+    "explanation": "In Chapter 24, Marx notes that as rising organic composition of capital drives down the general rate of profit, the total pool of surplus-value available to be split between interest and profit of enterprise narrows relative to total capital. Interest cannot permanently escape the underlying limits of production.",
+    "context": "In Chapter 24's critique of capital fetishism, Marx reminds readers that financial returns remain tethered to the real falling rate of profit analyzed in Part III.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch25-2",
     "targetText": "In merchant's capital, M ; C ; M', there is at least the general form of the capitalistic movement, although it confines itself solely to the sphere of circulation, so that profit appears merely as profit derived from alienation; but it is at least seen to be the product of a social relation, not the product of a mere thing.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Interest-bearing capital (M to M') achieves the purest form of capital fetishism, erasing all visible trace of labor or exchange.",
+    "explanation": "Unlike industrial capital or even merchant's capital (M to C to M'), interest-bearing capital appears as M to M', money magically breeding more money without passing through production or commodity circulation. Marx argues this represents the ultimate externalization and fetishism of capital, where a social relation of exploitation masquerades as an innate property of money itself.",
+    "context": "Chapter 24 culminates Marx's critique of interest-bearing capital by showing how finance completes the mystification of capitalist relations before Chapter 25 turns to credit and fictitious capital.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

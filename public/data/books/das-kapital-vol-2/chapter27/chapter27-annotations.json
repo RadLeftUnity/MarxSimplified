@@ -1,14 +1,33 @@
 [
   {
+    "id": "das-kapital-vol-2-the-turnover-time-and-number-of-turnovers-ann-1",
     "targetText": "Of the circuits I and II, the former is of service in a study primarily of the influence of the turnover on the formation of surplus-value and the latter in a study of its influence on the creation of the product.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "The money-capital circuit reveals how turnover affects surplus-value, while the productive-capital circuit reveals how it affects product output.",
+    "explanation": "Turnover examines capital's circuit not as a single isolated event, but as a periodically repeating process. Using M...M' highlights how faster turnover multiplies annual surplus-value, whereas P...P highlights the continuous physical renewal of production.",
+    "context": "At the opening of Part II of Volume 2, Marx frames the analytical tools he will use to study capital turnover.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-turnover-time-and-number-of-turnovers-ann-2",
     "targetText": "Part II: The Turnover of Capital Chapter 7: The Turnover Time and the Number of Turnovers We have seen that the entire time of turnover of a given capital is equal to the sum of its time of circulation and its time of production.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Turnover time equals production time plus circulation time, measuring the full period until advanced capital returns in its original form.",
+    "explanation": "A capital's turnover is complete only when the total advanced value has passed through production and circulation and returned to its starting point ready to begin anew. Dividing a year by this turnover time gives the number of turnovers per year, a key determinant of annual profitability.",
+    "context": "Chapter 7 establishes the core definition of turnover time that governs all of Part II of Volume 2.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-turnover-time-and-number-of-turnovers-ann-3",
     "targetText": "We have seen previously: \"If production be capitalistic in form, so, too, will be reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Under capitalism, the continuous repetition of the labour-process is simultaneously the reproduction of capitalist class relations.",
+    "explanation": "Because workers are paid wages only to survive and return to work, while surplus-value accrues to the capitalist, every turnover reproduces both the material product and the class divide between capital and wage-labour. Turnover is therefore a social as well as a temporal process.",
+    "context": "Marx links the technical study of turnover cycles in Part II to the broader reproduction of capitalist social relations.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

@@ -1,18 +1,43 @@
 [
   {
+    "id": "das-kapital-vol-2-the-meeting-of-demand-and-supply-ann-1",
     "targetText": "It still remains for us, incidentally, to investigate the problem of turnover.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Marx notes that the speed of capital's turnover directly shapes how supply and demand meet in the market.",
+    "explanation": "Whether goods and money appear in the market at the right time depends on how fast capital completes its production and circulation phases. Turnover speed thus bridges individual capital circuits and aggregate market equilibrium.",
+    "context": "Within Chapter 4's discussion of demand and supply, Marx signals the transition toward Part II's dedicated analysis of turnover.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-meeting-of-demand-and-supply-ann-2",
     "targetText": "Suppose his fixed capital has to be renewed in 10 years.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Long-lived fixed capital creates a gap between annual depreciation in money and periodic physical replacement.",
+    "explanation": "Fixed capital such as machinery wears out over many years, transferring value bit by bit into each year's products while remaining physically intact until replacement. This creates uneven surges in demand for new machinery across different years.",
+    "context": "Marx introduces the problem of fixed capital replacement here to show why supply and demand rarely balance automatically.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-meeting-of-demand-and-supply-ann-3",
     "targetText": "But this demand is equal to v and not one iota greater (if the labourer saves a part of his wages ; we necessarily discard here all credit relations ; he converts part of his wages into a hoard and to that extent does not act as a bidder, a purchaser).",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Workers' total consumer demand is strictly bounded by their wages, and any saving reduces immediate market demand.",
+    "explanation": "Because wage-labourers only receive variable capital (v) as wages, they can never buy back the full value of the commodities they produce, which also includes constant capital and surplus-value. Any portion of wages saved as a hoard further shrinks immediate effective demand.",
+    "context": "This passage highlights the class limits of consumption demand within Part I's analysis of market circulation.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-meeting-of-demand-and-supply-ann-4",
     "targetText": "We now come to reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Marx shifts focus from isolated market exchanges to the continuous reproduction of total social capital.",
+    "explanation": "Understanding how supply and demand meet requires looking beyond individual transactions to how the entire capitalist class replaces means of production and subsistence goods cycle after cycle. Without proportional exchange between sectors, reproduction breaks down.",
+    "context": "This transition anticipates Part III's systematic reproduction schemes by framing market demand as a problem of social reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

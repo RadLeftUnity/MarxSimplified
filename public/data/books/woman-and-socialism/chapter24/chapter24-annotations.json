@@ -2,11 +2,61 @@
   {
     "id": "bebel-ws-ch24-ann-1",
     "targetText": "When we review what has been set forth so far, we find that, with the abolition of the private ownership of the means of production, and their transformation into social property, those evils gradually disappear that bourgeois society prese",
-    "summary": "Explaining the withering away of the state, Bebel shows that once class rule and private property are abolished, the repressive apparatus of armies, police, courts, prisons, and ministries dissolves into a democratic administration of production and public affairs.",
-    "explanation": "Explaining the withering away of the state, Bebel shows that once class rule and private property are abolished, the repressive apparatus of armies, police, courts, prisons, and ministries dissolves into a democratic administration of production and public affairs.",
+    "summary": "Abolishing private ownership of the means of production and the wage system eliminates exploitation, fraud, and financial parasitism.",
+    "explanation": "In this culminating chapter on the socialization of society, Bebel synthesizes the systemic effects of socializing productive property. Once wage-labor and commodity speculation end, stocks, bonds, mortgages, and food adulteration vanish, and former capitalists are freed from the anxieties of property accumulation to join productive life. Class rule ceases because no individual can enrich themselves at another's expense.",
+    "context": "This chapter closes Part III ('The Socialisation of Society') of Bebel's book, bridging his economic blueprint to his concluding vision of internationalism and human emancipation.",
     "topics": [
-      "The State",
-      "Socialized Production"
+      "Socialist Transition",
+      "Stages of Socialism and Communism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch24-ann-2",
+    "targetText": "The first act wherein the state will appear as the true representative of the whole body social : the act of taking possession of the means of production in behalf of society : will at the same time be its last independent act as state. State interference with social relations will become superfluous in one domain after another and will finally fall into disuse. Instead of a government of persons, there will be an administration of things and a direction of the processes of production. The state will not be 'abolished,' it will die out.",
+    "summary": "Once the state socializes the means of production and eliminates class antagonisms, political rule over people withers away into economic administration.",
+    "explanation": "Quoting Friedrich Engels's classic passage from 'Anti-Dühring,' Bebel clarifies the Marxist theory of the state's 'dying out' in contrast to anarchist calls to 'abolish' the state overnight. The state emerged as an instrument of the dominant class, from ancient slaveowners to the modern bourgeoisie, to suppress exploited classes. When class divisions disappear, coercive state power loses its function and gives way to democratic coordination of production.",
+    "context": "This passage from Engels's 'Anti-Dühring' (1878) later became a central text in Lenin's 'The State and Revolution' (1917).",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Stages of Socialism and Communism",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch24-ann-3",
+    "targetText": "Together with the state will vanish its representatives: ministers, parliaments, standing armies, police, courts, lawyers and district attorneys, prison officials, collectors, of taxes and duty; in short, the entire political apparatus.",
+    "summary": "The repressive apparatus of armies, police, courts, and parliaments dissolves, freeing public buildings and personnel for productive and cultural work.",
+    "explanation": "Bebel concretizes the withering away of the state by listing the specific institutions of bourgeois class rule that will become obsolete. Armories, courthouses, and prisons will be repurposed, while hundreds of thousands of former officials, soldiers, and lawyers will redirect their talents to science, education, and industry. Contentious parliamentary speechifying will be replaced by practical administrative delegations objectively planning production and culture for the common good.",
+    "context": "Having personally endured imprisonment under Bismarck's Anti-Socialist Laws and imperial press prosecutions, Bebel spoke directly to workers' experience of courts and police.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Socialist Transition",
+      "Democracy and Elections"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch24-ann-4",
+    "targetText": "Neither political nor common crimes will be known in the future. Thieves will have disappeared, because private property will have disappeared, and in the new society everyone will be able to satisfy his wants easily and conveniently by work.",
+    "summary": "Eradicating private property and material deprivation removes the root causes of theft, vagrancy, fraud, and political crime.",
+    "explanation": "Returning to his materialist criminology from earlier chapters, Bebel argues that property crimes, embezzlement, counterfeiting, and vagabondage cannot exist where everyone's needs are met through cooperative labor and private capital no longer exists. Even interpersonal violence rooted in social hatred and desperation will recede once society removes the conditions that breed hostility. Coercive criminal law thus becomes unnecessary alongside the state itself.",
+    "context": "Classical Marxists viewed crime as a historical product of class society rather than innate human depravity, contrasting sharply with late-19th-century biological criminology.",
+    "topics": [
+      "Historical Materialism",
+      "Stages of Socialism and Communism",
+      "Human Nature"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch24-ann-5",
+    "targetText": "Thus all the fundamental principles of the present \"order\" become a myth. In later days parents will tell their children about them like about, legends of days gone by; and, when told of the persecutions to which men of the Pew ideas were subjected, they will be impressed by these accounts just as we are impressed by the accounts of the burnings of heretics and witches.",
+    "summary": "Future generations under socialism will look back on capitalist exploitation and the persecution of socialists as barbaric relics of human prehistory.",
+    "explanation": "Bebel concludes with a sweeping historical perspective: just as modern people regard witch trials and heresy burnings with astonishment, future citizens of socialist society will view capitalist property relations and political repression as dark legends of the past. The persecutors who were applauded for defending the 'order' will be forgotten except by historians. This reflects Marx's view that communism ends humanity's 'prehistory' and begins genuinely conscious human history.",
+    "context": "Note that 'Pew ideas' reflects an original OCR/typesetting error for 'new ideas' in the English edition; Bebel himself was jailed multiple times for his socialist convictions.",
+    "topics": [
+      "Historical Materialism",
+      "Stages of Socialism and Communism",
+      "Class Struggle"
     ]
   }
 ]

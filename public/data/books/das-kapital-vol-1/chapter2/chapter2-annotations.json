@@ -2,22 +2,44 @@
   {
     "id": "das-kapital-vol-1-commodities-ann-1",
     "targetText": "The wealth of those societies in which the capitalist mode of production prevails, presents itself as \"an immense accumulation of commodities,\"[1] its unit being a single commodity. Our investigation must therefore begin with the analysis of a commodity.",
-    "explanation": "Under capitalism, wealth takes the form of commodities: goods produced specifically to be bought and sold on the market rather than consumed directly by their producers."
+    "summary": "Capitalist wealth appears as a vast collection of commodities, so analyzing capitalism begins with the single commodity.",
+    "explanation": "Under capitalism, wealth takes the form of commodities: goods produced specifically to be bought and sold on the market rather than consumed directly by their producers. By starting with the commodity as the elementary cell-form of bourgeois wealth, Marx establishes a materialist starting point that reveals the hidden social relations behind market exchange.",
+    "context": "Part I, Chapter 1 (Section 1: The Two Factors of a Commodity: Use-Value and Value)",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
     "id": "das-kapital-vol-1-commodities-ann-2",
     "targetText": "A commodity is, in the first place, an object outside us, a thing that by its properties satisfies human wants of some sort or another. The nature of such wants, whether, for instance, they spring from the stomach or from fancy, makes no difference.[2] Neither are we here concerned to know how the object satisfies these wants, whether directly as means of subsistence, or indirectly as means of production.",
-    "explanation": "This defines a commodity's \"use-value\". To be sold, an item must satisfy some human need or desire (whether physical like food or mental like entertainment)."
+    "summary": "A commodity's use-value is its ability to satisfy any human want, whether physical or cultural.",
+    "explanation": "This defines a commodity's use-value: its material utility grounded in the physical properties of the object. Whether a good feeds a worker or serves as industrial machinery, its usefulness is a precondition for exchange, yet use-value alone cannot explain the quantitative ratios in which different goods trade.",
+    "context": "Part I, Chapter 1 (Section 1: The Two Factors of a Commodity: Use-Value and Value)",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-commodities-ann-3",
     "targetText": "We see then that that which determines the magnitude of the value of any article is the amount of labour socially necessary, or the labour time socially necessary for its production.[9] Each individual commodity, in this connexion, is to be considered as an average sample of its class.[10] Commodities, therefore, in which equal quantities of labour are embodied, or which can be produced in the same time, have the same value. The value of one commodity is to the value of any other, as the labour time necessary for the production of the one is to that necessary for the production of the other. \"As values, all commodities are only definite masses of congealed labour time.\"[11]",
-    "explanation": "Socially Necessary Labor Time (SNLT) is Marx's measure of value. A commodity's value is not set by an inefficient individual worker, but by the average labor time required across society using standard tools."
+    "summary": "A commodity's value is determined by the socially necessary labor time required to produce it under average conditions.",
+    "explanation": "Socially Necessary Labor Time (SNLT) is Marx's measure of value, refining the labor theory of value of Smith and Ricardo. A commodity's value is not set by an inefficient or lazy individual worker, but by the average labor time required across society using prevailing tools and normal skill. When productivity rises, SNLT falls and each unit's value drops.",
+    "context": "Part I, Chapter 1 (Section 1: The Two Factors of a Commodity: Use-Value and Value)",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-commodities-ann-4",
     "targetText": "A commodity appears, at first sight, a very trivial thing, and easily understood. Its analysis shows that it is, in reality, a very queer thing, abounding in metaphysical subtleties and theological niceties. So far as it is a value in use, there is nothing mysterious about it, whether we consider it from the point of view that by its properties it is capable of satisfying human wants, or from the point that those properties are the product of human labour. It is as clear as noon-day, that man, by his industry, changes the forms of the materials furnished by Nature, in such a way as to make them useful to him. The form of wood, for instance, is altered, by making a table out of it. Yet, for all that, the table continues to be that common, every-day thing, wood. But, so soon as it steps forth as a commodity, it is changed into something transcendent. It not only stands with its feet on the ground, but, in relation to all other commodities, it stands on its head, and evolves out of its wooden brain grotesque ideas, far more wonderful than \"table-turning\" ever was. [26a]",
-    "explanation": "Marx introduces \"Commodity Fetishism\": under capitalism, social relations between people performing labor appear as objective, quantitative relationships between things (money and prices) on the market."
+    "summary": "Commodity fetishism makes ordinary products appear to possess mysterious social powers of their own once they enter the market.",
+    "explanation": "Marx introduces commodity fetishism: under capitalism, social relations between people performing labor appear as objective, quantitative relationships between things (money and prices) on the market. Just as a wooden table is simple as a use-value, once it enters exchange it seems to dance and command value independently of the workers who made it.",
+    "context": "Part I, Chapter 1 (Section 4: The Fetishism of Commodities and the Secret Thereof)",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   },
   {
     "id": "das-kapital-vol-1-chapter2-ext-5",

@@ -2,11 +2,72 @@
   {
     "id": "bebel-ws-ch11-ann-1",
     "targetText": "When we consider the conditions enumerated above, it requires no further proof to recognize that a growing number of persons do not regard the wedded state as a desirable goal, but hesitate to enter into it.",
-    "summary": "Bebel analyzes statistical declines in marriage rates, delayed marriage due to economic insecurity, infanticide, and forced celibacy, proving that capitalism makes stable marriage increasingly unattainable for millions while treating marriage for women as a compulsive economic trade.",
-    "explanation": "Bebel analyzes statistical declines in marriage rates, delayed marriage due to economic insecurity, infanticide, and forced celibacy, proving that capitalism makes stable marriage increasingly unattainable for millions while treating marriage for women as a compulsive economic trade.",
+    "summary": "Declining and fluctuating marriage rates across industrial nations reflect economic crises and growing material insecurity rather than moral decay.",
+    "explanation": "Bebel links marriage statistics in the United States, France, and European states directly to business cycles, grain prices, and industrial crises. When wages fall or unemployment rises, working-class and middle-class men alike defer marriage because they cannot afford to support a household. What bourgeois moralists lament as a decline in family values is thus a direct symptom of capitalist economic instability.",
+    "context": "During the late nineteenth century, industrial depressions such as the 1893-1894 and 1904 downturns in the United States produced measurable drops in annual marriage totals.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Family and Gender",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch11-ann-2",
+    "targetText": "In France child exposure and infanticide have increased as a direct result of French civil law, according to which it is interdicted to investigate paternity.",
+    "summary": "Bourgeois civil codes shield seducers from financial responsibility while punishing impoverished women and illegitimate children.",
+    "explanation": "Bebel critiques the French Code Civil provision forbidding paternity suits alongside new German Civil Code rules that weakened earlier Prussian protections for unmarried mothers. By legally absolving fathers of responsibility and forcing mothers to bear the social stigma and economic burden alone, bourgeois law directly drives desperate women toward abortion, child abandonment, and infanticide. The state then hypocritically prosecutes the victims of its own class and gender legislation.",
+    "context": "Article 340 of the Napoleonic Code Civil (1804) prohibited paternity investigations (la recherche de la paternite est interdite), and the 1900 German Civil Code similarly curtailed maintenance rights for illegitimate children.",
+    "topics": [
+      "Family and Gender",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch11-ann-3",
+    "targetText": "This difference is bound to exist, since the mental status of woman is but what man, her master, has made it. The education of women has always been pitifully neglected, even more than the education of the proletariat, and even at the present time it is insufficient.",
+    "summary": "Any observed intellectual gap between men and women is the result of deliberate educational deprivation rather than natural inferiority.",
+    "explanation": "Bebel dismantles the bourgeois claim that women are naturally less rational or less capable of public affairs. While men are trained in reasoning, science, and civic life, upper-class women are confined to sentimental accomplishments and working-class women are denied schooling altogether. From a materialist perspective, character traits and intellectual capacities are shaped by social conditions and education, not fixed biological destiny.",
+    "context": "In nineteenth-century Europe, girls' secondary schools (Hochere Tochterschulen in Germany) emphasized music, etiquette, and needlework while excluding women from universities and scientific training.",
+    "topics": [
+      "Family and Gender",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch11-ann-4",
+    "targetText": "Among the proletariat the relation between husband and wife is more favorable, when both recognize that they must follow the same path, since one, and one only leads to a better future for them and their children: the complete reorganization of society that will make all men and women free.",
+    "summary": "Shared socialist class consciousness transforms proletarian marriage into an intellectual and political partnership despite material hardship.",
+    "explanation": "Bebel observes that while bourgeois marriage is often hollowed out by unequal education and separate spheres, working-class couples achieve genuine solidarity when both embrace the socialist struggle. Having a common goal in the revolutionary reorganization of society bridges the cultural gap between husband and wife and turns domestic life into a source of mutual encouragement. Political awakening thus lays the groundwork for egalitarian human relations even before capitalism is overthrown.",
+    "context": "Despite legal bans on women's political participation in Prussia and other German states until 1908, thousands of working-class women joined socialist reading circles and labor campaigns alongside their husbands.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch11-ann-5",
+    "targetText": "Women can no more rely upon the aid of men, than the workers can rely upon the aid of the bourgeoisie.",
+    "summary": "Just as workers must emancipate themselves, women must organize their own liberation rather than waiting for concessions from privileged men.",
+    "explanation": "Formulating a foundational principle of Marxist feminism, Bebel draws a direct parallel between gender oppression and class exploitation. Because men enjoy social, legal, and domestic privileges under patriarchy, most resist relinquishing their dominant position just as capitalists resist surrendering profit. Consequently, women's emancipation requires women's own active, organized struggle in alliance with the revolutionary labor movement.",
+    "context": "Bebel echoes the famous First International motto drafted by Marx: that the emancipation of the working classes must be conquered by the working classes themselves.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch11-ann-6",
+    "targetText": "The female organism requires special care in consideration of its special sexual functions. It requires good and sufficient nourishment and at certain periods it requires rest. For the great majority of women such care does not exist, nor can it be obtained under present-day conditions.",
+    "summary": "Capitalist poverty, poor nutrition, and patriarchal self-denial systematically undermine women's physical health.",
+    "explanation": "Bebel rejects purely moral or medical explanations for widespread female anemia, nervous exhaustion, and reproductive illness, tracing them instead to material deprivation. Working-class women routinely give the best food to their husbands and sons while overworking in factories or unventilated kitchens, and many wives suffer chronic illness transmitted by husbands who contracted venereal diseases before marriage. Only a society that guarantees adequate nutrition, rest, and medical care to all can end this physical degeneration.",
+    "context": "Late nineteenth-century German physicians and hygienists documented widespread chlorosis (iron-deficiency anemia) and pelvic infections among urban working-class women and brides.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
       "Historical Materialism"
     ]
   }

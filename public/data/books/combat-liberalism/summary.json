@@ -1,0 +1,33 @@
+{
+  "id": "combat-liberalism",
+  "title": "Combat Liberalism",
+  "author": "Mao Zedong",
+  "year": "1937",
+  "difficulty": "Easy",
+  "readingTime": "5 mins",
+  "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+  "subject": "Party Organization and Revolutionary Ethics",
+  "tags": [
+    "Maoism",
+    "Vanguard Party",
+    "Individualism",
+    "Criticism and Self-Criticism"
+  ],
+  "marxistsOrgUrl": "https://www.marxists.org/reference/archive/mao/selected-works/volume-2/mswv2_03.htm",
+  "context": "Written by Mao Zedong on September 7, 1937, at the outset of the War of Resistance Against Japan and later studied during the Yan'an Rectification Campaign, Combat Liberalism addresses everyday habits that weaken revolutionary organizations from within. Here, Mao uses 'liberalism' not for free-market political philosophy, but for petty-bourgeois individualism, conflict avoidance, backroom gossip, and slack discipline inside a collective movement.",
+  "relatesToToday": "Immediately recognizable to anyone active in unions, tenant associations, or community groups: avoiding honest disagreement to keep superficial peace, gossiping after meetings, or holding others to strict standards while excusing oneself quietly erodes collective solidarity.",
+  "keyTakeaways": [
+    "Principled ideological struggle strengthens unity within a movement, whereas unprincipled peace allows errors and cynicism to fester.",
+    "Mao catalogs eleven concrete habits of organizational liberalism, from backroom gossip and personal vendettas to apathy and refusing self-correction.",
+    "Liberalism stems from petty-bourgeois individualism and opportunism; overcoming it requires putting collective interests above personal ego and practicing Marxism consistently."
+  ],
+  "chapters": [
+    {
+      "id": "combat-liberalism",
+      "title": "Combat Liberalism",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

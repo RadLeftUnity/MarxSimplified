@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-results-ann-1",
     "targetText": "The opposite case, in which the reproduction of demises of fixed capital II in a certain year is less and on the contrary the depreciation part greater, needs no further discussion.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "When fewer machines expire than average in a year, Department I faces unsold machinery and an overproduction crisis.",
+    "explanation": "Marx points out that the reverse imbalance is equally disruptive to simple reproduction. If fewer factories in Department II need to replace expired machinery this year, Department II hoards more cash and buys less equipment from Department I. Department I is then left with unsaleable fixed capital goods, triggering production cuts and unemployment even without any drop in final consumer demand.",
+    "context": "In Chapter 20's examination of fixed capital (Results), Marx analyzes how gradual wear and tear is hoarded as money while worn-out machinery is replaced in kind between Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-results-ann-2",
+    "targetText": "There would be a crisis ; a crisis of over-production ; in spite of reproduction on an unchanging scale.",
+    "summary": "Even without economic growth, an imbalance between wearing-out and newly replaced fixed capital triggers an overproduction crisis.",
+    "explanation": "Marx reveals a structural source of capitalist crises inherent even in simple reproduction. If fewer machines expire in a given year than usual, Department II hoards more depreciation money and buys fewer machines from Department I, leaving Department I with unsaleable machinery and unemployed workers. Under capitalism, an unplanned physical mismatch in fixed capital renewal disrupts the proportionality between departments and erupts into crisis.",
+    "context": "In Chapter 20, Section XI.3 (Results), Marx shows how fixed capital depreciation and renewal create inherent instability in capitalist simple reproduction.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-results-ann-3",
+    "targetText": "There must be on the one hand a certain quantity of fixed capital produced in excess of that which is directly required; on the other hand, and particularly, there must be a supply of raw materials, etc., in excess of the direct annual requirements (this applies especially to means of subsistence). This sort of over-production is tantamount to control by society over the material means of its own reproduction. But within capitalist society it is an element of anarchy.",
+    "summary": "Reserve buffers of machinery and goods are rational social insurance under socialism, but cause chaotic crises under capitalism.",
+    "explanation": "Marx contrasts planned socialist production with capitalist anarchy. Any complex society faces year-to-year fluctuations in machine wear and harvests, requiring planned surpluses and material reserves to keep production smooth. Under collective social control, such buffers ensure stability; under private capitalist competition, unplanned surpluses cannot be sold profitably and instead trigger recessions and layoffs.",
+    "context": "This famous passage in Chapter 20's Results connects Marx's technical analysis of fixed capital to the broader case for planned socialist reproduction.",
+    "topics": [
+      "Political Economy",
+      "Socialist Transition"
+    ]
   }
 ]

@@ -1,6 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-3-ch39-1",
     "targetText": ") In other words, their selling prices are made up of the elements of their cost (the value of consumed constant and variable capital) plus a profit determined by the general rate of profit and calculated on the total advanced capital, whether consumed or not.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Surplus profit arises when an individual producer's cost of production is lower than the general market price of production.",
+    "explanation": "When all commodities in a sphere sell at the same market-regulated price of production, a capitalist who commands a superior natural force (such as a waterfall) produces at a lower individual cost. The gap between that lower individual price of production and the general price of production yields an extra surplus profit that the landowner can capture as rent.",
+    "context": "In Chapter 39 (Differential Rent: General Remarks), Marx introduces differential rent using the example of water-power versus steam-power in manufacturing before turning to agriculture.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch39-2",
+    "targetText": "First, it is evident that this rent is always a differential rent, for it does not enter as a determining factor into the general production price of commodities, but rather is based on it. It invariably arises from the difference between the individual production price of a particular capital having command over the monopolised natural force, on the one hand, and the general production price of the total capital invested in the sphere of production concerned, on the other.",
+    "summary": "Differential rent does not cause high market prices; rather, it results from the gap between individual and general production prices.",
+    "explanation": "Marx resolves a classic debate in political economy by proving that differential rent is an effect, not a cause, of the regulating price of production. Because the monopolized natural advantage lowers an individual firm's costs below the social average, the resulting surplus profit is appropriated as differential rent without raising the market price.",
+    "context": "This core thesis of Chapter 39 aligns with Ricardo's insight that differential rent is a consequence of price rather than its determinant, while grounding it in Marx's theory of value and price of production.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

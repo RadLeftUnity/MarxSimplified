@@ -2,6 +2,31 @@
   {
     "id": "das-kapital-vol-2-exchange-between-the-two-departments-i-v-s-against-iic-ann-1",
     "targetText": "III. Exchange between the Two Departments I(v + s) versus IIc",
-    "explanation": "For simple social reproduction to occur smoothly, Department I's output of wages and surplus value (I[v+s]) must equal Department II's demand for constant capital (IIc)."
+    "summary": "Simple reproduction requires the equilibrium condition I(v + s) = IIc between the two departments.",
+    "explanation": "Marx establishes the fundamental equation of simple reproduction. Department I's workers and capitalists need consumer goods equal to their wages and surplus-value, I(v + s), which they can only obtain from Department II. Meanwhile, Department II needs tools and raw materials equal to its consumed constant capital, IIc, which it can only obtain from Department I. Equality between these two magnitudes is mandatory for balanced reproduction.",
+    "context": "In Chapter 20 on Simple Reproduction (Exchange Between the Two Departments: I(v+s) against IIc), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-exchange-between-the-two-departments-i-v-s-against-iic-ann-2",
+    "targetText": "The capitalist class of II thereby reconverts its constant capital of 2,000 from the form of articles of consumption into that of means of production of articles of consumption, into a form in which it can once more function as a factor of the labour-process and for purposes of self-expansion of value as constant capital-value.",
+    "summary": "Through exchange with Department I, Department II turns its consumer goods into the machinery and materials needed for next year's production.",
+    "explanation": "Marx explains the dual requirement of social reproduction: replacement must occur in both value and physical use-value. Department II cannot feed machines with bread or weave cloth with shoes; it must sell 2,000 units of consumer goods to Department I's workers and capitalists in order to acquire 2,000 units of tools and raw materials. Only after this inter-departmental metamorphosis can Department II resume production.",
+    "context": "In Chapter 20's analysis of the great exchange I(v + s) against IIc, Marx demonstrates how the two departments depend on each other for material and value replacement.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-exchange-between-the-two-departments-i-v-s-against-iic-ann-3",
+    "targetText": "Of the money which the industrial capitalists throw into circulation to accomplish their own commodity circulation, whether at the expense of the constant part of the commodity-value or at the expense of the surplus-value existing in the commodities to the extent that it is laid out as revenue, as much returns into the hands of the respective capitalists as was advanced by them for the money-circulation.",
+    "summary": "Money advanced by capitalists merely to circulate commodities flows back to the class that advanced it.",
+    "explanation": "Marx resolves a classic puzzle of monetary circulation: where does the money come from to realize surplus-value and constant capital? Capitalists themselves must hold a reserve of money to initiate purchases, but because equivalent commodity values are exchanged between Department I and Department II, that money returns to its starting point. Money acts purely as a circulating medium here and does not enrich either department by itself.",
+    "context": "This conclusion in Chapter 20, Section III shows how money circulation mediates the proportional exchange between Department I and Department II under simple reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

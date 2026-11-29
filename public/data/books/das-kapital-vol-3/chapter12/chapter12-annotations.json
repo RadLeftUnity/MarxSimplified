@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-3-ch12-1",
     "targetText": "The profit of 15 on a capital of 105 is 14 2/7%, and this would be the new average rate of profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "A general 25% wage rise lowers the average rate of profit from 20% to 14 2/7% without raising average commodity prices.",
+    "explanation": "When wages rise across the economy from 20v to 25v, the same living labor still creates 40 in new value, so surplus-value drops from 20 to 15 while advanced capital rises to 105. Consequently, the general rate of profit falls, proving that capitalists cannot simply pass a general wage increase onto prices as a whole.",
+    "context": "In Chapter 11, Marx refutes the bourgeois claim (and corrects Ricardo's one-sided analysis) that higher wages uniformly raise all commodity prices.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch12-2",
+    "targetText": "A general increase of wages, all else remaining the same, is tantamount to a reduction in the rate of surplus-value.",
+    "summary": "Higher general wages directly reduce the rate of surplus-value by shifting new value from capital to labor.",
+    "explanation": "Because the total value created by a working day is fixed when productivity and hours are unchanged, a rise in wages (v) comes directly out of surplus-value (s). This inverse relation reveals the irreconcilable material conflict between wage-labor and capital over the division of the net product.",
+    "context": "This opening premise of Chapter 11 anchors Marx's demonstration of how wage fluctuations ripple differently through industries with different organic compositions.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch12-3",
+    "targetText": "1) the price of production of the commodities of a capital of average social composition does not change; \n\n2) the price of production of the commodities of a capital of lower composition rises, but not in proportion to the fall in profit; \n\n3) the price of production of the commodities of a capital of higher composition falls, but also not in the same proportion as profit.",
+    "summary": "A general wage rise leaves average-sector prices unchanged, raises labor-intensive prices, and lowers capital-intensive prices.",
+    "explanation": "To maintain the new lower average rate of profit across all sectors, prices of production must adjust in opposite directions depending on organic composition. Labor-intensive industries raise prices to cover higher wage bills, while machine-intensive industries lower prices because their wage bill rose less than the fall in the average profit rate, leaving aggregate social prices equal to aggregate values.",
+    "context": "This three-part summary in Chapter 11 completes Part II's proof that the transformation into prices of production preserves total value even under general wage shifts.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -1,13 +1,62 @@
 [
   {
     "id": "bebel-ws-ch8-ann-1",
-    "targetText": "In present-day bourgeois society woman holds the second place. Man leads; she follows.",
-    "summary": "Exploring human physiology and psychology, Bebel refutes reactionary claims that women are naturally inferior in intellect, arguing that centuries of social subordination and denial of education account for artificial disparities, and condemning the suppression of healthy human sexuality under bourgeois hypocrisy.",
-    "explanation": "Exploring human physiology and psychology, Bebel refutes reactionary claims that women are naturally inferior in intellect, arguing that centuries of social subordination and denial of education account for artificial disparities, and condemning the suppression of healthy human sexuality under bourgeois hypocrisy.",
+    "targetText": "In present-day bourgeois society woman holds the second place. Man leads; she follows. The present relation is diametrically opposite to that which prevailed during the matriarchal period. The evolution from primitive communism to the rule of private property has primarily brought about this transformation.",
+    "summary": "In capitalist society, woman occupies a subordinate position opposite to her standing in primitive communism, a reversal driven by private property.",
+    "explanation": "Opening the section on 'Woman as a Sex Being,' Bebel reiterates the historical-materialist foundation of gender inequality before examining its physiological and psychological consequences. Woman's second-class status is not rooted in biological inferiority, but in the historical triumph of private property over communal kinship society.",
+    "context": "This transition marks the shift in Woman and Socialism from historical survey ('Woman in the Past') to contemporary critique ('Woman in the Present').",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Family and Gender",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch8-ann-2",
+    "targetText": "Regardless of the question whether woman is oppressed as a proletarian, we must recognize that in this world of private property she is oppressed as a sex being. On all sides she is hemmed in by restrictions and obstacles unknown to the man. Many things a man may do she is prohibited from doing; many social rights and privileges enjoyed by him, are considered a fault or a crime in her case.",
+    "summary": "Beyond class exploitation, every woman in a private-property society suffers specific social, legal, and moral restrictions solely because of her sex.",
+    "explanation": "Bebel emphasizes that gender oppression cannot be reduced purely to workplace exploitation: even women outside the proletariat face double standards in law, custom, and sexual morality. By analyzing woman 'as a sex being,' Bebel insists that socialist theory must address bodily autonomy, reproductive health, and social double standards alongside class struggle.",
+    "context": "In late nineteenth-century Europe, double standards in divorce law, criminal adultery statutes, and social ostracism of unmarried mothers legally codified female subordination across all classes.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Human Nature"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch8-ann-3",
+    "targetText": "It follows furthermore that among both men and women knowledge of the physiology and anatomy of the various organs and their functions should be as widely diffused as any other branch of human knowledge. Endowed with an exact knowledge of his physical nature, man would take a different view of many circumstances.",
+    "summary": "Scientific education about human anatomy and sexuality is essential to dispel bourgeois prudery and promote physical and mental health.",
+    "explanation": "Bebel argues that physical and mental well-being are dialectically linked, making sexual ignorance a direct cause of personal suffering and social hypocrisy. Treating bodily functions as shameful secrets harms both sexes, whereas scientific sex education empowers people to understand their own nature and dismantle repressive moral taboos.",
+    "context": "Bebel's call for universal sex education was radical in Imperial Germany, where religious authorities and state censors suppressed public discussion of anatomy, contraception, and sexual health.",
+    "topics": [
+      "Human Nature",
+      "Family and Gender",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch8-ann-4",
+    "targetText": "Science, the views of the philosophers, and Luther's sound common sense, all are agreed that man is entitled to normal satisfaction of those desires that are part and parcel of his very life. If social institutions or prejudices make this impossible, his development is hampered thereby.",
+    "summary": "When social institutions and economic barriers prevent healthy sexual fulfillment, they warp human development and produce widespread psychological distress.",
+    "explanation": "Synthesizing physiology, philosophy, and historical testimony, Bebel contends that sexual impulse is a natural biological drive neither moral nor immoral in itself. When capitalism delays or prevents marriage through poverty, low wages, and rigid class expectations, society creates nervous disorders, neuroses, and family misery.",
+    "context": "Bebel cites contemporary medical authorities, including psychiatrist Richard von Krafft-Ebing and physician Elizabeth Blackwell, to ground his social critique in nineteenth-century medical science.",
+    "topics": [
+      "Human Nature",
+      "Family and Gender",
+      "Religion"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch8-ann-5",
+    "targetText": "Among the unmarried women who are driven to suicide between the 21st and 30th year, there are many who have been betrayed in love or have \"gone wrong.\" Statistics show that an increase of illegal births is generally accompanied by an increase of female suicides.",
+    "summary": "Demographic statistics reveal that bourgeois sexual hypocrisy and economic insecurity drive young unmarried women to disproportionately high rates of suicide and mental breakdown.",
+    "explanation": "Using European suicide tables, Bebel demonstrates that while men have higher overall suicide rates, women between ages 15 and 30 die by suicide at higher rates than men of the same age. He attributes this tragic disparity to social ostracism over out-of-wedlock pregnancy, betrayal by men shielded by double standards, and the denial of independent livelihoods to unmarried women.",
+    "context": "In the 1900s editions of Woman and Socialism, Bebel incorporated official German Imperial and European social statistics (such as those of Krose and Schnapper-Arndt) to give empirical weight to his critique.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Political Economy"
     ]
   }
 ]

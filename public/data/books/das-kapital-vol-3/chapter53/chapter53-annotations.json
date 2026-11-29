@@ -1,6 +1,37 @@
 [
   {
+    "id": "das-kapital-vol-3-ch53-1",
     "targetText": "We have seen that the continual tendency and law of development of the capitalist mode of production is more and more to divorce the means of production from labour, and more and more to concentrate the scattered means of production into large groups, thereby transforming labour into wage-labour and the means of production into capital.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Capitalist development continually separates producers from the means of production, concentrating property into capital and turning labor into wage-labor.",
+    "explanation": "In the opening of this unfinished final chapter, Marx summarizes the historical tendency of capitalism to polarize society by divorcing workers from land and tools. As scattered small-scale property is concentrated into large capitalist enterprises, the vast majority are compelled to sell their labor-power for wages.",
+    "context": "Chapter 53 (Classes) is the famous unfinished manuscript fragment at the end of Volume 3 where Marx begins to synthesize his theory of social classes.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch53-2",
+    "targetText": "The owners merely of labour-power, owners of capital, and land-owners, whose\nrespective sources of income are wages, profit and ground-rent, in other words,\nwage-labourers, capitalists and land-owners, constitute then three big classes\nof modern society based upon the capitalist mode of production.",
+    "summary": "Modern capitalist society is structured around three great classes: wage-laborers, capitalists, and landowners.",
+    "explanation": "Marx identifies the three foundational classes of mature capitalism based on their structural relationship to the means of production and their corresponding revenue forms. While intermediate strata like small peasants and petty proprietors persist, the core class dynamics of capitalist society revolve around labor, capital, and landed property.",
+    "context": "This passage in Chapter 53 links the entire economic architecture of Volumes 1 through 3 to the concrete class structure of modern society.",
+    "topics": [
+      "Class Struggle",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch53-3",
+    "targetText": "The first question to be answered is this: What constitutes a class? ; and\nthe reply to this follows naturally from the reply to another question, namely:\nWhat makes wage-labourers, capitalists and landlords constitute the three great\nsocial classes?",
+    "summary": "Marx poses the fundamental question of what defines a social class, noting that surface income categories alone are insufficient.",
+    "explanation": "Right before the manuscript breaks off, Marx rejects a naive definition of class based merely on similar income sources, which would absurdly turn doctors and officials into separate classes. Instead, class is rooted in one's objective position within the social relations of production and exploitation.",
+    "context": "These closing lines of Chapter 53 leave a vital methodological clue for Marxist class analysis, pointing beyond income brackets to production relations.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism"
+    ]
   }
 ]

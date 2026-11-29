@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-effect-of-change-of-prices-ann-1",
     "targetText": "Now let us suppose on the contrary an unaltered period of turnover and an unaltered scale of production, and on the other hand price changes, i.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Fluctuations in input or output prices alter the amount of money-capital needed to maintain the same physical scale of production.",
+    "explanation": "Even when production and circulation times remain constant, a drop in raw-material prices releases money-capital, whereas a price spike forces the capitalist to advance extra money-capital just to keep the factory running. Price changes thus mimic or offset the cash-flow effects of turnover speed.",
+    "context": "At the end of Chapter 15, Marx relaxes his constant-price assumption to show how market price movements affect capital advances.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-effect-of-change-of-prices-ann-2",
     "targetText": "On the other hand the scale of production (apart from fixed capital) might be doubled.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Cheaper raw materials or faster turnover allow capitalists to expand production using the money-capital set free.",
+    "explanation": "When falling input prices release liquid money-capital, firms can purchase more raw materials and hire additional workers without raising new external funds, provided existing machinery can handle the extra load. Conversely, rising input prices squeeze liquidity and can force contraction.",
+    "context": "Marx demonstrates how price shifts interact with turnover velocity to trigger expansion or liquidity stress in Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

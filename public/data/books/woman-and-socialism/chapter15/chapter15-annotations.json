@@ -2,11 +2,72 @@
   {
     "id": "bebel-ws-ch15-ann-1",
     "targetText": "Although the change in the position of women is obvious to all who go through life with open eyes, we still continue to hear the idle talk that the home and the family are woman's natural sphere.",
-    "summary": "Bebel chronicles women's struggle for higher education and entry into the professions (medicine, science, teaching, administration), alongside how industrial capitalism itself revolutionizes domestic life by replacing household production with commercial food processing and appliances.",
-    "explanation": "Bebel chronicles women's struggle for higher education and entry into the professions (medicine, science, teaching, administration), alongside how industrial capitalism itself revolutionizes domestic life by replacing household production with commercial food processing and appliances.",
+    "summary": "Conservative appeals to keep women in the home ignore how industrial capitalism has already revolutionized domestic life and public participation.",
+    "explanation": "Bebel opens by mocking the pseudo-scientific claim that women are naturally confined to housekeeping and child-rearing, comparing it to the claim that kingship is eternal. Historical development has already stripped the individual household of bread-baking, spinning, weaving, and candle-making, transferring them to large-scale industry. Just as past minorities fought persecution to advance new social ideas, women's struggle for education and public life represents an irreversible historical progression.",
+    "context": "In late nineteenth-century Germany, conservative academics and state officials resisted women's admission to universities and professions by invoking traditional domestic ideology.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Family and Gender",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch15-ann-2",
+    "targetText": "Nothing could be simpler than to combine a central laundry with a central kitchen : as has already been done in all large cities by wealthy private residents or speculators : and to make the institution general.",
+    "summary": "Industrialized central kitchens, laundries, and heating systems prove that private household drudgery can be socialized for everyone's benefit.",
+    "explanation": "Pointing to American apartment hotels, European military casinos, and district central-heating experiments, Bebel demonstrates that collective domestic services save immense labor, time, and expense. Under capitalism, however, these technical advances are monopolized by wealthy residents and public institutions while working-class women remain tied to inefficient individual stoves. Socialism will generalize these industrial innovations so that all women are freed from isolated household toil.",
+    "context": "Around 1890-1900, urban apartment hotels in the United States and district steam-heating systems in North American cities demonstrated the technical feasibility of centralized domestic infrastructure.",
+    "topics": [
+      "Political Economy",
+      "Socialist Transition",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch15-ann-3",
+    "targetText": "Woman has the same right as man to develop her abilities and to employ them freely.",
+    "summary": "Equal rights to intellectual and physical development belong to all human beings regardless of sex, class, or origin.",
+    "explanation": "Bebel refutes the excuse that women have produced fewer recognized geniuses, arguing that millennia of educational exclusion have artificially stunted female talent just as poverty stunts working-class children. He draws a direct parallel between male prejudice against women and aristocratic or bourgeois contempt for manual workers. Human progress consists in removing every social barrier that keeps one class, race, or sex subordinate to another.",
+    "context": "In Prussia and most German states, women were barred from regular university matriculation until the decree of August 18, 1908, though countries like Switzerland and the United States had admitted them decades earlier.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch15-ann-4",
+    "targetText": "It is established, then, that we cannot draw conclusions from the brainweight as to mental qualities, as little as we can draw conclusions from the size of the body as to physical strength.",
+    "summary": "Anthropological evidence disproves the claim that smaller average female brain weight implies intellectual inferiority.",
+    "explanation": "Reviewing anatomical studies by Karl Pearson, Raymond Pearl, W. Duckworth, and others, Bebel dismantles nineteenth-century craniometry. Relative to body weight, women's brains are slightly heavier than men's, and famous male thinkers like Gauss, Mommsen, Bunsen, and Leibnitz had average or below-average brain weights. Mental capacity depends on neural organization, nutrition, and educational exercise rather than raw skull volume.",
+    "context": "Late nineteenth-century anthropologists and physicians frequently cited absolute brain-weight averages to argue against admitting women to medical schools and universities.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Family and Gender",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch15-ann-5",
+    "targetText": "These, among our evolutionists, are ignorant of the economic laws which dominate bourgeois society. Otherwise they would know that the blind rule of these laws does not raise to social preeminence either the best or the ablest or the most competent, but frequently the worst and the most cunning",
+    "summary": "Bebel refutes aristocratic Social Darwinism, arguing that capitalism rewards ruthlessness rather than merit while socialism applies evolutionary science democratically.",
+    "explanation": "Engaging the debate between Rudolf Virchow and Ernst Haeckel over whether Darwinism leads to socialism, Bebel rejects Haeckel's claim that natural selection justifies bourgeois class rule. Under capitalism, wealth and unscrupulousness, not superior human qualities, determine social dominance. By understanding the laws of social development through class struggle, humanity can consciously reshape its environment under socialism so that all individuals, men and women alike, can flourish.",
+    "context": "At the 1877 Munich Congress of German Scientists, Rudolf Virchow warned that Ernst Haeckel's evolutionary theory aligned with socialism, sparking decades of debate over Darwinism and politics.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch15-ann-6",
+    "targetText": "A classical education is not essential to an understanding of medicine, but it must be made a condition of entrance to maintain the, dignity of science.",
+    "summary": "Outdated classical-language requirements and university gatekeeping served to protect male professional monopolies against women.",
+    "explanation": "Bebel exposes the class and gender bias embedded in European university admissions, citing a Leipzig medical professor who admitted Latin and Greek were unnecessary for medicine but useful for preserving elite status. Similarly, male medical students at Halle protested female classmates on hypocritical moral grounds while ignoring women's longstanding roles as nurses and healers. Yet women doctors, scientists like Marie Curie and Sofia Kovalevskaya, and American female inventors proved women's equal capacity across every field.",
+    "context": "In 1902, male clinical students at the University of Halle organized a formal protest demanding the exclusion of women from medical instruction, even as Prussia moved toward full university admission in 1908.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
       "Historical Materialism"
     ]
   }

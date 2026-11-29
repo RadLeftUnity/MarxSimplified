@@ -1,0 +1,82 @@
+{
+  "id": "to-the-rural-poor",
+  "title": "To the Rural Poor",
+  "author": "V.I. Lenin",
+  "year": "1903",
+  "difficulty": "Easy",
+  "readingTime": "2.3 hours",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "subject": "Class Struggle and Agrarian Politics",
+  "tags": [
+    "Class Struggle",
+    "Peasantry",
+    "Socialism",
+    "Lenin"
+  ],
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1903/rp/index.htm",
+  "context": "Written by V.I. Lenin in March 1903 and published in Geneva by the League of Russian Social-Democracy Abroad, To the Rural Poor was crafted in clear, everyday language to explain socialism to Russian peasants. Bridging the divide between city factories and the countryside, Lenin breaks down rural class divisions among landlords, rich peasant proprietors (kulaks), middle peasants, and landless rural laborers, showing why smallholders and agricultural workers must ally with the urban working class.",
+  "relatesToToday": "Clarifies how economic inequality and class divisions operate outside major cities, showing why rural workers, small farmers, and gig or service laborers share fundamental interests with industrial workers against corporate monopolies and landlords.",
+  "keyTakeaways": [
+    "Socialism means ending the rule of capitalists and landlords so that land, factories, and machines serve all working people rather than enriching a tiny owning minority.",
+    "The countryside is not a single undifferentiated mass: it is divided between wealthy peasant capitalists (kulaks), struggling middle peasants, and exploited rural proletarians.",
+    "Middle peasants cannot escape poverty by siding with rich proprietors; their lasting security lies in allying with the urban working class for democratic rights and socialism."
+  ],
+  "chapters": [
+    {
+      "id": "1-the-struggle-of-the-urban-workers",
+      "title": "1. The Struggle of the Urban Workers",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "2-what-do-the-social-democrats-want",
+      "title": "2. What Do the Social-Democrats Want?",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "3-riches-and-poverty-property-owners-and-workers-in-the-countryside",
+      "title": "3. Riches and Poverty, Property-Owners and Workers in the Countryside",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "4-what-path-should-the-middle-peasant-take-should-he-take-the-side-of-the-property-owners-and-the-rich-or-the-side-of-the-workers-and-the-poor",
+      "title": "4. What Path Should the Middle Peasant Take? Should He Take the Side of the Property-Owners and the Rich or the Side of the Workers and the Poor?",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "5-what-improvements-are-the-social-democrats-striving-to-obtain-for-the-whole-people-and-for-the-workers",
+      "title": "5. What Improvements are the Social-Democrats Striving to Obtain for the Whole People and for the Workers?",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "6-what-improvements-are-the-social-democrats-striving-to-obtain-for-all-the-peasants",
+      "title": "6. What Improvements are the Social-Democrats Striving to Obtain for all the Peasants?",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "7-the-class-struggle-in-the-countryside",
+      "title": "7. The Class Struggle in the Countryside",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "the-programme-of-the-russian-social-democratic-labour-party-proposed-by-the-newspaper-iskra-in-conjunction-with-the-magazine-zarya",
+      "title": "The Programme of the Russian Social-Democratic Labour Party Proposed by the Newspaper Iskra in Conjunction with the Magazine Zarya",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    }
+  ]
+}

@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch10-ann-1",
     "targetText": "The part played by church and state in this sort of \"sacred marriage\" is not a worthy one.",
-    "summary": "Documenting rising divorce rates, domestic violence, and marital misery across Europe and the United States, Bebel shows that capitalist economic pressures and patriarchal legal codes systematically disrupt and dissolve the traditional family across all social classes.",
-    "explanation": "Documenting rising divorce rates, domestic violence, and marital misery across Europe and the United States, Bebel shows that capitalist economic pressures and patriarchal legal codes systematically disrupt and dissolve the traditional family across all social classes.",
+    "summary": "Church and state bless loveless, mercenary marriages without scrutiny while using restrictive laws to trap unhappy couples together.",
+    "explanation": "Bebel exposes the hypocrisy of religious and civil authorities who consecrate any marriage regardless of age disparity or financial coercion, yet erect formidable legal barriers against divorce. By forcing estranged spouses to remain legally bound against their will, the state perpetuates what Bebel calls a condition worse than prostitution, since a married woman is legally compelled to submit to a husband she may despise. Legal coercion cannot manufacture genuine morality where material and emotional foundations are absent.",
+    "context": "The German Civil Code (Burgerliches Gesetzbuch), which took effect on January 1, 1900, abolished Prussian provisions for divorce by mutual consent and tightened legal grounds for separation under conservative and Catholic pressure.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Family and Gender",
+      "The State and Dictatorship of the Proletariat",
+      "Religion"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch10-ann-2",
+    "targetText": "The same action then is judged by entirely different standards, according to whether it has been committed by a man or by a woman, and the women themselves are often most bitter and unmerciful in their condemnation of a \"fallen\" sister.",
+    "summary": "Patriarchal morality enforces a sharp double standard that excuses male infidelity while permanently condemning women for the same act.",
+    "explanation": "Bebel analyzes how male-dominated class society constructs two incompatible moral codes: one granting men wide sexual latitude, and another demanding absolute submission and chastity from women. Because women are economically dependent on marriage and social respectability, they face severe material and social ruin if they violate these norms. Even more tellingly, ruling ideology leads women themselves to police and ostracize other women, reinforcing their collective subordination.",
+    "context": "In nineteenth-century European legal systems, such as pre-1884 French law, a husband's adultery was often only grounds for divorce if he brought his mistress into the marital home, whereas a wife's adultery was severely penalized.",
+    "topics": [
+      "Family and Gender",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch10-ann-3",
+    "targetText": "But life is stronger than law. After there was a decrease in the divorce-rate from 1900 to 1902, there has been a rapid increase ever since",
+    "summary": "Rising divorce rates across Europe prove that restrictive legislation cannot halt the material forces disrupting the bourgeois family.",
+    "explanation": "Citing official statistics from Germany, Prussia, Saxony, and across Europe, Bebel demonstrates that even after the 1900 German Civil Code made divorce harder, the divorce rate quickly resumed its upward climb. From a materialist standpoint, social institutions evolve according to underlying economic conditions rather than statutory decrees. The rising number of divorces initiated by women also reflects growing female resistance to unbearable domestic oppression.",
+    "context": "Following the enactment of the 1900 German Civil Code, official divorce figures dipped briefly in 1900 before climbing from 7,964 in 1900 to 12,489 in 1907.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch10-ann-4",
+    "targetText": "Among the lower classes mercenary marriage is practically unknown. The workingman generally marries for love, but nevertheless many harmful and destructive influences exist in the proletarian marriage also.",
+    "summary": "While working-class marriages are rarely mercenary, capitalist poverty, unemployment, and housing misery steadily undermine proletarian family life.",
+    "explanation": "Bebel draws a sharp class distinction between bourgeois marriage, corrupted by wealth and idleness, and proletarian marriage, which is typically contracted for love yet battered by economic precarity. Industrial crises, machinery-driven layoffs, blacklisting, overcrowded tenements, and exhausting workdays create chronic stress inside working-class homes. Exhausted mothers face a double burden of wage labor and housework, while workers are driven to saloons for brief respite, breeding domestic discord.",
+    "context": "Rapid industrialization and urbanization in late nineteenth-century Germany produced severe working-class housing shortages in cities like Berlin and Chemnitz, forcing families to take in unrelated boarders and lodgers.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch10-ann-5",
+    "targetText": "The constant improvement of machinery, the simplifying of the process of labor by an increased division of labor, and the competitive warfare among individual capitalists, as also among rival industrial countries : all favor the steady increase of woman labor.",
+    "summary": "Technological simplification and capitalist competition drive employers to replace higher-paid men with cheaper female labor.",
+    "explanation": "Echoing Marx's analysis in Capital, Bebel explains that mechanized production deskills labor and lowers physical barriers, enabling capitalists to exploit women because they are paid less and conditioned to be more compliant. This intensifies wage competition between male and female workers while inverting traditional household roles in industrial centers where men are left unemployed. Thus, capitalism itself dissolves the traditional family structure that bourgeois ideologues claim to defend.",
+    "context": "By the late nineteenth century, textile and garment centers such as Chemnitz in Saxony and factory towns in Maine saw widespread female factory employment alongside male seasonal or crisis-driven unemployment.",
+    "topics": [
+      "Political Economy",
+      "Family and Gender",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch10-ann-6",
+    "targetText": "The increasing industrial activity of married women has the most detrimental effect during pregnancy and at child-birth and during the early babyhood of the children, when they depend upon the mother for nourishment.",
+    "summary": "Forcing pregnant and nursing mothers into factories causes widespread infant mortality and physical degeneration among the working class.",
+    "explanation": "Bebel documents how capitalist profit-seeking deprives working-class mothers of rest during pregnancy and forces them back to the factory immediately after childbirth under threat of dismissal. Infants are left neglected, poorly fed, or quieted with opiates, resulting in soaring child mortality and lifelong ill health. He cites striking evidence from the Lancashire cotton famine and the 1909 Swedish general strike, where infant death rates actually fell when mothers were temporarily freed from factory work.",
+    "context": "During the 1860s Lancashire cotton famine caused by the American Civil War and the 1909 Swedish general strike, physicians observed that infant mortality dropped despite economic hardship because mothers could care for their babies.",
+    "topics": [
+      "Political Economy",
+      "Family and Gender",
+      "Class Struggle"
     ]
   }
 ]

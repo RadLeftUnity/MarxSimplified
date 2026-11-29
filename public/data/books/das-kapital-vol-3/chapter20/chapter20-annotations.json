@@ -1,6 +1,36 @@
 [
   {
+    "id": "das-kapital-vol-3-ch20-1",
     "targetText": "III Part IV Conversion of Commodity-Capital and Money-Capital into Commercial Capital and Money-Dealing Capital (Merchant's Capital) Chapter 19.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "This chapter analyzes money-dealing capital as a specialized branch handling the technical circulation of money for all capitalists.",
+    "explanation": "Just as commercial capital specializes in buying and selling commodities, money-dealing capital takes over the purely technical tasks of paying, receiving, storing, and balancing money accounts for industrial and commercial capitalists. By centralizing these cash-handling operations, it reduces circulation costs across the capitalist class while earning the average rate of profit.",
+    "context": "Chapter 19 completes the structural anatomy of merchant's capital in Part IV by isolating money-dealing capital prior to introducing credit and interest in Part V.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch20-2",
+    "targetText": "This purely technical operation of disbursing and receiving money is in itself labour which, as long as the money serves as a means of payment, necessitates drawing up payment balances and acts of balancing accounts. This labour is a cost of circulation, i.e., not labour creating value.",
+    "summary": "Bookkeeping, cash handling, and settling accounts are unproductive costs of circulation that create no new value.",
+    "explanation": "Marx stresses that the labor of clerks, cashiers, and accountants in money-dealing businesses does not produce commodities or add value. However, by centralizing these necessary circulation tasks on a large scale, money-dealing capital minimizes the total social labor and idle cash reserves wasted in circulation.",
+    "context": "In Chapter 19, this extends Marx's distinction between productive labor and circulation costs to the banking and payments sector.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch20-3",
+    "targetText": "Money-changing and the bullion trade are thus the original forms of the money trade, and spring from the two-fold functions of money ; as national money and world-money.",
+    "summary": "Modern finance originated historically in currency exchange and international bullion trading.",
+    "explanation": "Whenever trade crossed national borders, merchants had to convert local coins into foreign currencies or weigh them against pure gold and silver serving as world-money. From these early exchange booths and goldsmith vaults grew banks of exchange and modern financial institutions, long before industrial capitalism took hold.",
+    "context": "Marx traces the historical roots of money-dealing capital in Chapter 19, bridging into Chapter 20's broader history of merchant's capital.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

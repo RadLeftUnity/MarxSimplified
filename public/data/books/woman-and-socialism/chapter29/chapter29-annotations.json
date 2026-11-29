@@ -2,12 +2,59 @@
   {
     "id": "bebel-ws-ch29-ann-1",
     "targetText": "This chapter may be brief. It merely contains the conclusions that may be drawn in regard to the position of woman in future society, from all that has been said so far; conclusions that every reader can easily draw for himself.",
-    "summary": "Summarizing woman's position in future socialist society, Bebel declares that woman will be socially and economically independent, no longer subjected to any trace of domination or exploitation, free to choose her partner solely on the basis of mutual love and respect.",
-    "explanation": "Summarizing woman's position in future socialist society, Bebel declares that woman will be socially and economically independent, no longer subjected to any trace of domination or exploitation, free to choose her partner solely on the basis of mutual love and respect.",
+    "summary": "Bebel introduces this concluding chapter on women's liberation as the logical synthesis of his entire historical and economic argument.",
+    "explanation": "Rather than treating women's emancipation as an isolated moral wish, Bebel frames it as the necessary outcome of socialized production, universal education, and the abolition of private property. Every structural change outlined in previous chapters converges to dismantle both economic dependence and patriarchal subordination.",
+    "context": "Published in 1879 and continuously expanded through fifty editions by 1910, Woman and Socialism became the most widely read Marxist work among German workers and women organizers of the Second International.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Family and Gender",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch29-ann-2",
+    "targetText": "In the new society woman will be entirely independent, both socially and economically. She will not be subjected to even a trace of domination and exploitation, but will be free and man's equal, and mistress of her own lot.",
+    "summary": "Bebel declares that socialist society will guarantee women complete social and economic independence alongside equal access to work, education, and public administration.",
+    "explanation": "Bebel emphasizes that legal equality without economic independence is hollow; true freedom requires that women choose their occupations and participate in industry, teaching, science, art, and governance on the same footing as men. By rotating across productive, cultural, and administrative tasks, women escape both domestic confinement and capitalist wage exploitation.",
+    "context": "In Imperial Germany, women were legally barred from political associations in Prussia until 1908 and lacked voting rights, making Bebel's demand for full civic and economic equality a radical programmatic stance.",
+    "topics": [
+      "Family and Gender",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch29-ann-3",
+    "targetText": "Man shall dispose of his own person, provided that the gratification of his impulses is not harmful or detrimental to others. The satisfaction of the sexual impulse is as much the private concern of each individual, as the satisfaction of any other natural impulse. No one is accountable to any one else, and no third person has a right to interfere.",
+    "summary": "Bebel defends bodily autonomy and free romantic choice as private matters free from state, church, or social interference.",
+    "explanation": "Treating love and sexuality as natural human impulses rather than property contracts, Bebel argues that neither officials nor third parties have any right to police consensual adult unions. When incompatibility or estrangement arises, socialist morality demands the free dissolution of an unnatural bond rather than forced lifelong misery.",
+    "context": "This defense of free love and divorce provoked fierce attacks from conservative clergy and bourgeois moralists, who accused Social Democrats of advocating promiscuity rather than voluntary, equal partnerships.",
+    "topics": [
+      "Family and Gender",
+      "Individualism",
+      "Human Nature"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch29-ann-4",
+    "targetText": "Compulsory marriage is the normal marriage to bourgeois society. It is the only \"moral\" union of the sexes; any other sexual union is \"immoral.\" Bourgeois marriage is, : this we have irrefutably proved, : the result of bourgeois relations. Closely connected with private property and the right of inheritance, it is contracted to obtain \"legitimate\" children.",
+    "summary": "Bebel traces compulsory bourgeois marriage to private property and inheritance law, showing that socialism removes its economic foundation.",
+    "explanation": "Echoing Engels's materialist analysis of the family, Bebel explains that bourgeois marriage enforces state-sanctioned monogamy to secure legitimate heirs for private wealth, even among propertyless workers. Once private property in the means of production and hereditary wealth disappear, marriage reverts to a voluntary personal agreement, while collective childcare ensures motherhood enhances rather than restricts women's freedom.",
+    "context": "Bebel's critique drew on contemporary literary debates, including George Sand's novels and Fanny Lewald's feminist polemics, to expose the double standard of bourgeois sexual morality.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch29-ann-5",
+    "targetText": "The complete emancipation of woman, and her establishment of equal rights with man is one of the aims of our cultured development, whose realization no power on earth can prevent. But it can be accomplished only by means of a transformation that will abolish the rule of man over man, including the rule of the capitalist over the laborer.",
+    "summary": "Bebel concludes that women's full emancipation is inseparable from the overthrow of capitalism and all class rule.",
+    "explanation": "Synthesizing Lewis Henry Morgan's and Johann Jakob Bachofen's anthropological studies, Bebel frames socialism as a dialectical return to the equality of primitive communal society on an infinitely higher scientific and material plane. Women's liberation cannot be achieved within bourgeois society; it demands the abolition of class exploitation itself.",
+    "context": "Friedrich Engels drew heavily on Morgan's Ancient Society (1877) and Bachofen's Mother Right (1861) in his 1884 work The Origin of the Family, Private Property and the State, which reinforced Bebel's later editions.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Stages of Socialism and Communism"
     ]
   }
 ]

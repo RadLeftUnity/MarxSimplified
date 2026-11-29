@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-accumulation-of-money-ann-1",
     "targetText": "Accumulation of Money Whether or not m, the surplus-value turned into money, is immediately added to the capital-value in process and is thus enabled to enter the circuit together with capital M now having the magnitude M', depends on circumstances which are independent of the mere existence of m.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Realized surplus-value in money form cannot automatically rejoin active production without meeting material and technical conditions.",
+    "explanation": "Even after surplus-value is sold for money, whether it can immediately expand the business depends on market supply, minimum plant scale, and technical requirements. Capitalists cannot simply add arbitrary small sums of money directly into machinery or factories.",
+    "context": "In Part I's analysis of money accumulation, Marx examines the friction between the continuous realization of money profits and the discrete thresholds of productive investment.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-of-money-ann-2",
     "targetText": "But in the interim it is accumulated and exists only in the shape of a hoard in process of formation, of growth.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Until surplus-value reaches an investable threshold, it must sit as a growing money hoard.",
+    "explanation": "Hoarding is not an irrational miser's habit under capitalism; it is a necessary transitional phase in accumulation. Money-capital rests outside active production as a growing reserve until it is large enough to purchase additional means of production and labour-power.",
+    "context": "Marx shows how money hoarding is built into the normal rhythm of the productive-capital circuit during accumulation.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

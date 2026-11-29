@@ -2,12 +2,72 @@
   {
     "id": "bebel-ws-ch2-ann-1",
     "targetText": "It is the common lot of woman and worker to be oppressed. The forms of oppression have differed in successive ages and in various countries, but the oppression itself remained.",
-    "summary": "Drawing on Lewis H.",
-    "explanation": "Drawing on Lewis H. Morgan and Friedrich Engels, Bebel examines primeval human society through savagery, barbarism, and civilization. He establishes that women and workingmen share a common history of oppression, yet primeval clan society was originally organized around maternal law (matriarchy) and communal ownership prior to the rise of private property.",
+    "summary": "Women and workers share a parallel history of class and social oppression whose forms have shifted across historical epochs.",
+    "explanation": "Bebel links the historical subordination of women directly to the exploitation of the working class, arguing that both are rooted in economic dependence rather than natural law. To overthrow this oppression, the oppressed must first understand the material laws governing social evolution so they can recognize that seemingly 'natural' hierarchies are historically constructed.",
+    "context": "Bebel draws on nineteenth-century evolutionary anthropology, notably Lewis Henry Morgan's Ancient Society (1877) and Friedrich Engels's The Origin of the Family, Private Property and the State (1884), to historicize gender relations.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Family and Gender",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch2-ann-2",
+    "targetText": "All social dependence and oppression is rooted in the economic dependence of the oppressed upon the oppressor. Woman : so we are taught by the history of human development : has been in this position since an early stage.",
+    "summary": "Every form of social and gender subordination ultimately stems from the oppressed group's economic dependence on its oppressors.",
+    "explanation": "This concise thesis applies historical materialism to the origin of patriarchy: women's inferior status is neither biological destiny nor a divine curse, but the consequence of losing control over the means of subsistence. By noting that women were the first human beings forced into servitude, Bebel underscores that gender hierarchy predates and anticipates class slavery.",
+    "context": "In the late nineteenth century, conservative theologians and bourgeois anthropologists invoked biblical creation myths or craniometry to claim female subordination was eternal; Bebel counters them with materialist prehistory.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch2-ann-3",
+    "targetText": "For it seeks to prove that, if in the past progress of human development, these relations have been transformed as a result of the changing methods of production and distribution, it is obvious that a further change in the methods of production and distribution must again lead to a new transformation in the relation of the sexes. Nothing is eternal, either in nature or in human life; change is the only eternal factor.",
+    "summary": "Because sex and family relations evolve alongside changes in production and distribution, a socialist transformation of the economy will necessarily transform gender relations.",
+    "explanation": "Bebel applies dialectical materialism to human history, arguing that family structures and sexual morality are part of the social superstructure shaped by the economic base. If changing modes of production repeatedly reshaped marriage and kinship in the past, then replacing capitalism with socialist production will inevitably abolish bourgeois patriarchy.",
+    "context": "This dialectical argument was central to German Social Democracy's polemic against bourgeois moralists who treated the Victorian nuclear family as an immutable law of nature.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch2-ann-4",
+    "targetText": "The family is the active element; it is never stationary, but progresses from a lower to a higher form in the same measure in which society develops from a lower to a higher stage. But the systems of kinship are passive. Only in long intervals they register the progress made by the family in course of time, and only then are they radically changed when the family has done so.",
+    "summary": "Real family practices evolve continuously with social development, while formal kinship terms and legal categories lag behind.",
+    "explanation": "Quoting Lewis Henry Morgan, Bebel illustrates the materialist principle that lived social relations change before ideological and legal classifications catch up. Kinship terminology acts like a historical fossil, preserving evidence of earlier communal marriage forms long after material conditions have moved on to newer family structures.",
+    "context": "Morgan's comparative study of Iroquois and Hawaiian kinship systems in Ancient Society (1877) provided Marx and Engels with empirical proof that the monogamous family was a late historical product.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch2-ann-5",
+    "targetText": "But as each stage in social development has its own methods of production, thus each stage also has its own code of morals, which is only a reflection of its social conditions. Morals are determined by custom, and customs correspond to the innermost nature, that is, to the social necessities of any given period.",
+    "summary": "Moral codes are not eternal truths but reflections of the material necessities and mode of production of each historical epoch.",
+    "explanation": "Bebel dismantles bourgeois moral absolutism by showing that sexual and familial norms are historically relative. What modern capitalist society condemns as 'immoral' in primeval societies was in fact rational and necessary for group survival under those specific productive conditions.",
+    "context": "This materialist theory of morality echoes Engels's Anti-Duhring (1878), which argued that every class and epoch generates its own moral standards from its economic relations.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch2-ann-6",
+    "targetText": "Just as the earlier family forms, the gens was founded on the common ownership of property, that is, it was a communistic form of society. Woman was the leader and ruler in this kinship organization and was highly respected, her opinion counting for much in the household as well as in the affairs of the tribe.",
+    "summary": "In the primeval gens, communal property ownership underpinned women's high social standing, authority, and political voice.",
+    "explanation": "Bebel links matriarchal prestige directly to primitive communism: when land, tools, and household goods were held in common and descent followed the mother's line, women exercised real authority in both domestic and tribal councils. This historical precedent proves that female subordination is not inherent to human society, but arose only with the later emergence of private property.",
+    "context": "Bebel integrates Johann Jakob Bachofen's Das Mutterrecht (1861) with Morgan's research on the Iroquois gens to show that early clan societies combined communal economics with female civic authority.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender",
+      "Political Economy"
     ]
   }
 ]

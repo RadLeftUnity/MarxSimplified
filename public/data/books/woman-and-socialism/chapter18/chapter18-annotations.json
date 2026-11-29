@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch18-ann-1",
     "targetText": "The capitalistic system of production not only dominates the social organization but also the political organization.",
-    "summary": "Bebel traces the relentless concentration and centralization of capital, as large-scale mechanized industry crushes small artisans and handicrafts, creating a growing reserve army of labor and concentrating immense wealth in trusts and cartels.",
-    "explanation": "Bebel traces the relentless concentration and centralization of capital, as large-scale mechanized industry crushes small artisans and handicrafts, creating a growing reserve army of labor and concentrating immense wealth in trusts and cartels.",
+    "summary": "Capitalist production shapes both society and the state by extracting surplus value from wage-laborers to fuel relentless capital accumulation.",
+    "explanation": "Bebel grounds his analysis of industrial concentration in Marx's theory of surplus value: capitalists purchase labor power as a commodity not out of benevolence, but to pocket unpaid labor in the form of profit, interest, and rent. Reinvesting this surplus value enlarges plants and upgrades machinery, giving large capitalists a decisive weapon to crush weaker rivals. Consequently, economic power translates directly into political and ideological domination.",
+    "context": "This chapter synthesizes Marx's analysis in 'Capital', Volume I (1867), with official German Empire industrial censuses from 1882, 1895, and 1907.",
     "topics": [
-      "Socialized Production",
+      "Political Economy",
       "Class Struggle",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch18-ann-2",
+    "targetText": "The process of absorption of the small ones by the great ones is becoming clearly evident to all with the unrelenting force of a natural law.",
+    "summary": "Large-scale capitalist industry inevitably ruins small artisans and middle-class proprietors, pushing them into the wage-earning proletariat.",
+    "explanation": "Tracing how mechanized industry conquers one trade after another, Bebel shows that small producers cannot compete with large enterprises that deploy superior technology and cheap female and child labor. Legislative schemes to prop up traditional handicrafts and the petty bourgeoisie fail because they cannot reverse the economic laws of capitalist competition. Society polarizes increasingly into a small oligarchy of major capitalists and a vast majority dependent on selling their labor power.",
+    "context": "In the 1890s and 1900s, German conservative and Center parties promoted guild-style handicraft protections to win petty-bourgeois votes, which the SPD critiqued as reactionary illusions.",
+    "topics": [
+      "Political Economy",
+      "Petty Bourgeoisie",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch18-ann-3",
+    "targetText": "The result is that the agricultural population, which is the real conservative portion of the population and forms the mainstay of the old order of things, is being repressed more and more and overtaken by the population engaged in industry, commerce and traffic.",
+    "summary": "Rapid industrialization shifts Germany's demographic center of gravity from conservative rural districts to the urban industrial working class.",
+    "explanation": "Analyzing German occupational censuses between 1882 and 1907, Bebel documents a historic structural transformation: the agricultural share of the population fell from 42.51 percent to 28.65 percent, while industry, commerce, and transport expanded to 56.16 percent. Because rural society historically formed the social base of monarchy and reaction, this demographic shift strengthens the organized industrial proletariat. Capitalism itself thus undermines the old political order's conservative foundation.",
+    "context": "Between 1871 and 1910, Germany transformed from a predominantly agrarian nation into Europe's leading industrial power, fueling rapid growth in SPD electoral support.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch18-ann-4",
+    "targetText": "The number of small producers and dealers has rapidly decreased from census to census. In 1882 it was 59.1 per cent.; 1895, 46.5, and, 1907, only 37.3 per cent. of all persons gainfully employed. At the same time the number of large manufacturing and commercial enterprises has grown from 22.0 to 29.6, and (1907) to 37.3 per cent.",
+    "summary": "German census data from 1882 to 1907 empirically confirm the steady decline of independent small producers and the dominance of large-scale enterprises.",
+    "explanation": "Bebel marshals detailed statistics across brewing, coal mining, iron smelting, beet sugar, shipping, and steam power to refute bourgeois economists like Yves Guyot who denied industrial concentration. Even where the raw count of small shops appears to grow, many are mere branches of large firms or impoverished one-person operations leading a proletarian existence. Meanwhile, giant establishments command overwhelming shares of output and workforce in mining, machine-building, chemicals, and textiles.",
+    "context": "These empirical findings also directly countered Eduard Bernstein's revisionist claim in the late 1890s that small businesses were surviving and disproving Marx's concentration thesis.",
+    "topics": [
+      "Political Economy",
+      "Reform and Revisionism",
+      "Monopoly and Finance Capital"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch18-ann-5",
+    "targetText": "It is no longer the individual capitalist who is the motive power underlying this development. It is the group of captains of industry, the trust, that is bound to crush the most powerful individual enterprise, wherever it chooses to turn its activities.",
+    "summary": "Joint-stock companies and industrial trusts replace the individual entrepreneur, concentrating market control in monopoly combinations.",
+    "explanation": "Pointing to the rapid rise of U.S. industrial trusts and German syndicates such as the Rhenish-Westphalian Coal Syndicate, Bebel illustrates the transition from competitive to monopoly capitalism. Individual capitalists give way to corporate boards and trust magnates whose capital exports reshape the world market. Small proprietors and even sizable independent firms are powerless before these concentrated combinations.",
+    "context": "Bebel's observations align with Rudolf Hilferding's 'Finance Capital' (1910) and Lenin's later 'Imperialism, the Highest Stage of Capitalism' (1916).",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch18-ann-6",
+    "targetText": "It is an economic law that, with the concentration of industry and its increased productivity, the number of workers employed relatively decreases, while the wealth of a nation, in proportion to the entire population, becomes concentrated in fewer hands.",
+    "summary": "Rising labor productivity under capitalism concentrates national wealth in a tiny elite while keeping the working majority in relative poverty.",
+    "explanation": "Drawing on tax and wealth studies from Saxony, Prussia, Austria, Great Britain, and France, Bebel demonstrates that economic growth distributes gains overwhelmingly to the top. In Prussia, less than 2 percent of taxpayers controlled the same total income as over half of all small earners, while in Britain one-ninth of the population claimed half the national income and 30 percent lived in lifelong poverty. This confirms Marx's general law of capitalist accumulation: wealth at one pole produces relative immiseration at the other.",
+    "context": "Bebel cites contemporary non-socialist economists and statisticians, including Adolf Wagner, Gustav Schmoller, and L. G. Chiozza Money, to validate Marxist conclusions with official data.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Monopoly and Finance Capital"
     ]
   }
 ]

@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-extended-scale-ann-1",
     "targetText": "Surplus-value thus congeals into a hoard and in this form constitutes latent money-capital ; latent because it cannot act as capital so long as it persists in the money-form.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Accumulated surplus-value must often be hoarded as latent money-capital until it reaches the minimum scale required for reinvestment.",
+    "explanation": "Because technological requirements dictate minimum sizes for factories and machinery, capitalists cannot immediately reinvest small increments of surplus-value. Instead, surplus-value accumulates across several circuits as a money hoard, waiting until it is large enough to function as active productive capital.",
+    "context": "In Part I's section on expanded reproduction, Marx explains why hoarding is a structural necessity of capitalist accumulation rather than an aberration.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-extended-scale-ann-2",
+    "targetText": "The constant\naugmentation of his capital becomes a condition of its preservation.",
+    "summary": "Competition compels every capitalist to continually expand their capital simply to survive.",
+    "explanation": "Accumulation on an extended scale is not merely driven by the capitalist's personal greed; it is enforced by competitive market laws. Any capitalist who fails to reinvest surplus-value and adopt more productive methods risks being driven out of business by rivals.",
+    "context": "Marx connects the technical mechanics of expanded reproduction in Volume 2 back to the coercive laws of competition analyzed in Volume 1.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-extended-scale-ann-3",
+    "targetText": "In P ... P', P' does not indicate that the surplus-value has been\nproduced but that the produced surplus-value has been capitalised, hence\nthat capital has been accumulated and that therefore P', in contrast to\nP, consists of the original capital-value plus the value of the capital\naccumulated because of the capital-value's movement.",
+    "summary": "In the expanded productive-capital circuit, P' signifies that surplus-value has already been capitalized into larger productive capacity.",
+    "explanation": "Unlike M' in the money-capital circuit, which shows surplus-value in money form at the end of a cycle, P' shows surplus-value transformed into additional means of production and labour-power. The circuit thus restarts on a broader material and value foundation.",
+    "context": "This distinction sharpens the comparison between the money-capital and productive-capital circuits in Part I of Volume 2.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

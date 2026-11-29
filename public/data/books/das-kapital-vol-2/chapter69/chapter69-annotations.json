@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-constant-capital-in-department-i-ann-1",
     "targetText": "The Constant Capital of Department I It remains for us to analyse the constant capital of department I, amounting to 4,000c.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Marx turns to the 4,000c of constant capital within Department I, which must be replaced inside Department I itself.",
+    "explanation": "Having explained how Department II's 2,000c exchanges with I(v + s), Marx examines the remaining 4,000c of means of production produced by Department I. Because these goods consist of coal, iron, machines, and industrial inputs, they cannot be consumed by workers or capitalists as revenue. Instead, they must circulate among the various capitalists of Department I to replace their own consumed means of production.",
+    "context": "In Chapter 20 on Simple Reproduction (The Constant Capital in Department I), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-constant-capital-in-department-i-ann-2",
     "targetText": "One portion has been absorbed by the social consumption-fund, and another portion has to replace the constant capital of department II, which has already exchanged everything it could dispose of in an exchange with department I.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "After consumer goods and Department II's constant capital are accounted for, the remaining output of Department I must replace Ic.",
+    "explanation": "Marx shows why Ic (4,000) cannot be sold to Department II or consumed by households. Department II has already traded its entire 2,000c for I(v + s), and society's consumption-fund is already filled by Department II's output. Therefore, the 4,000c of Department I can only be realized through mutual exchange and in-kind replacement among Department I capitalists themselves.",
+    "context": "In Chapter 20 on Simple Reproduction (The Constant Capital in Department I), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch6-ann-1",
     "targetText": "The healthy sensuality of the middle ages found its classic exponent in Luther. We are here not so much concerned with the religious reformer, but with Luther, the man.",
-    "summary": "Analyzing the Protestant Reformation, Bebel shows that Martin Luther's opposition to celibacy and monasticism reflected the economic and demographic needs of rising bourgeois and princely society rather than genuine liberation for women.",
-    "explanation": "Analyzing the Protestant Reformation, Bebel shows that Martin Luther's opposition to celibacy and monasticism reflected the economic and demographic needs of rising bourgeois and princely society rather than genuine liberation for women.",
+    "summary": "Martin Luther's defense of natural sexual desire and secular marriage challenged Catholic asceticism while laying the ideological groundwork for bourgeois domesticity.",
+    "explanation": "Bebel evaluates Luther not as a theologian, but as a historical voice of the rising bourgeoisie breaking with feudal monasticism and clerical celibacy. By insisting that sexual desire is a natural necessity akin to hunger and thirst, and that marriage is a worldly affair rather than a church sacrament, Luther articulated a progressive break with medieval dogma, even though his reforms stopped short of genuine female equality.",
+    "context": "Written during the late nineteenth century when German Protestants idealized Luther as a pillar of conservative morality, Bebel uses Luther's own earthy writings on marriage and sexuality to expose modern bourgeois prudery.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Religion",
+      "Family and Gender",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch6-ann-2",
+    "targetText": "Luther and the other reformers went still further in matters pertaining to marriage but, it must be admitted, for opportunistic reasons, in order to please such sovereigns whose lasting support and good will they sought to win and to maintain.",
+    "summary": "The Protestant reformers subordinated moral principle to political expediency by secretly sanctioning bigamy for powerful German princes.",
+    "explanation": "Bebel recounts how Luther and Melanchthon approved Landgrave Philip of Hesse's bigamous marriage in 1540 while urging secrecy lest peasants demand the same privilege. This episode illustrates how religious ideology bends to class and state power: the Reformation depended on princely protection against the Emperor and therefore accommodated aristocratic desires.",
+    "context": "The secret bigamy of Landgrave Philip I of Hesse became one of the most notorious political scandals of the German Reformation, weakening the Protestant Schmalkaldic League.",
+    "topics": [
+      "Religion",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch6-ann-3",
+    "targetText": "The reformation was the protest of the rising bourgeoisie against the constraint of feudal conditions in church, state and society. This rising bourgeoisie struggled for liberation from the narrow bonds of the guild, the court and the papal anathema; it strove for centralization of the powers of the state, simplification of the extravagant church affairs, and the abolition of the numerous abodes of idle persons, the monasteries.",
+    "summary": "The Reformation was fundamentally a bourgeois revolution in religious guise against feudal economic, political, and ecclesiastical restraints.",
+    "explanation": "Applying historical materialism to religious history, Bebel strips away purely theological explanations of the Reformation. Beneath doctrinal disputes over celibacy and sacraments lay the rising urban bourgeoisie's drive to centralize state power, eliminate unproductive monastic wealth, and clear away feudal barriers to commerce and civil marriage.",
+    "context": "This materialist interpretation aligns with Friedrich Engels's The Peasant War in Germany (1850), which analyzed the Reformation as an early bourgeois-revolutionary upheaval.",
+    "topics": [
+      "Historical Materialism",
+      "Religion",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch6-ann-4",
+    "targetText": "While on the one hand the reformation made marriage possible for many people, on the other hand free sexual intercourse was subjected to the most bitter persecution.",
+    "summary": "Protestantism widened access to marriage for clergy and townsfolk while replacing medieval tolerance with harsh, hypocritical bourgeois moralizing.",
+    "explanation": "Bebel captures the contradictory impact of the Reformation on women: abolishing clerical celibacy and monasteries enabled many to marry, yet Protestantism simultaneously waged a fierce campaign against brothels and unmarried women. The joyous, open sensuality of the Middle Ages gave way to a dour, miserly petty-bourgeois respectability that judged 'fallen' women ruthlessly while enforcing patriarchal domesticity.",
+    "context": "Max Weber and later Marxist historians similarly noted how early Protestant asceticism reshaped everyday discipline to suit nascent capitalist accumulation.",
+    "topics": [
+      "Religion",
+      "Family and Gender",
+      "Petty Bourgeoisie"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch6-ann-5",
+    "targetText": "To the princes, on the other hand, the reformation offered the desired excuse to acquire the property of the church, which they proceeded to do on a large scale.",
+    "summary": "German princes and nobles used the Reformation and the chaos of the Thirty Years' War to seize church estates and expropriate peasant common lands.",
+    "explanation": "Bebel connects the religious wars of the sixteenth and seventeenth centuries directly to primitive accumulation in Germany. While the Thirty Years' War decimated the population and devastated commerce, princes confiscated ecclesiastical lands and landlords used Roman law to evict peasants and enclose communal property, driving thousands of impoverished women onto the roads and into destitution.",
+    "context": "The Thirty Years' War (1618-1648) reduced parts of Germany by over half their population and delayed German capitalist unification compared to England and France.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch6-ann-6",
+    "targetText": "But as the circumstances of the craftsmen grew more and more unfavorable, a sentiment of ill will against the female competitors arose. In France, women were excluded from the trades at the close of the fourteenth century; in Germany, not until the close of the seventeenth century.",
+    "summary": "Economic decline led male craft guilds and states to expel women from skilled trades and restrict marriage among the poor.",
+    "explanation": "Bebel demonstrates that women's exclusion from skilled crafts was not an eternal tradition, but a defensive reaction to economic contraction. Whereas medieval guilds had once included female master-workers across weaving, goldsmithing, and baking, stagnating markets prompted male artisans to bar women from trades and led rulers to ban marriage among servants and journeymen out of fear of pauperism.",
+    "context": "This historical evidence refuted nineteenth-century claims that women were naturally unsuited for craft and industrial labor.",
+    "topics": [
+      "Political Economy",
+      "Family and Gender",
+      "Class Struggle"
     ]
   }
 ]

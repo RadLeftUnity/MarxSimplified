@@ -36,10 +36,10 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
   {
     "term": "Analytical Marxism",
     "pattern": "analytical marxism|analytical marxists|analytical marxist|g.a. cohen|john roemer|analytical school",
-    "definition": "A school of Marxist thought (G.A. Cohen, Jon Elster, John Roemer, Erik Olin Wright) that applies the methods of analytic philosophy and formal social science (rational choice theory, game theory, mathematical modeling) to reconstruct Marxist concepts with greater logical precision.",
-    "misconception": "That Analytical Marxism is the most scientifically rigorous form of Marxism. Its critics (from both traditional and dialectical Marxist perspectives) argue that applying individualist rational choice methodology to class analysis distorts the relational and structural nature of capitalism.",
-    "example": "Using formal game theory to model why individual workers defect from labor unions even when collective action would benefit all workers.",
-    "theoryTags": ["Classical Marxism", "Western Marxism"]
+    "definition": "A Neo-Marxist and Western Marxist academic school (G.A. Cohen, Jon Elster, John Roemer, Erik Olin Wright) that emerged in the late 1970s to reconstruct Marx using bourgeois analytic philosophy, methodological individualism, rational-choice theory, and neoclassical game theory while discarding dialectics and the labor theory of value.",
+    "misconception": "That Analytical Marxism is simply a more rigorous version of Classical Marxism. Classical Marxists and Marxist-Leninists critique it as a Neo-Marxist revision that strips Marxism of dialectical materialism, relational class struggle, and surplus-value theory, reducing collective exploitation to individual market choices.",
+    "example": "Using formal game theory to model why individual workers defect from labor unions rather than analyzing the material balance of class power and capitalist state repression.",
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Structural Marxism",
@@ -52,18 +52,18 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
   {
     "term": "Humanist Marxism",
     "pattern": "humanist marxism|marxist humanism|humanist marxist|socialist humanism",
-    "definition": "A tendency that elevates Marx's early philosophical manuscripts (written before he developed his mature scientific method) into the center of Marxist theory, substituting ethical categories of 'alienation' and 'species-being' for the concrete political economy of 'Capital' and the Leninist science of party organization. While Marxist-Leninists fully support human liberation as the ultimate goal of communism, they argue that grounding revolutionary strategy in abstract humanist philosophy rather than in class analysis, historical materialism, and vanguard organization leads away from the practical tasks of building a revolutionary movement.",
-    "misconception": "That Humanist Marxism is simply Marxism that cares about people, or a gentler, more ethical version of socialism. It is actually a specific theoretical tendency that centers Marx's 1844 philosophical manuscripts and the concept of alienation as the primary framework for critique, in contrast to the mature political economy of 'Capital' and materialist class analysis.",
+    "definition": "A Western Marxist and Neo-Marxist tendency that elevates Marx's early 1844 philosophical manuscripts (written before he developed his mature scientific method) into the center of Marxist theory, substituting ethical categories of 'alienation' and 'species-being' for the concrete political economy of 'Capital' and the Leninist science of party organization. While Marxist-Leninists fully support human liberation as the ultimate goal of communism, they argue that grounding revolutionary strategy in abstract humanist philosophy rather than in class analysis, historical materialism, and vanguard organization leads away from the practical tasks of building a revolutionary movement.",
+    "misconception": "That Humanist Marxism is simply Classical Marxism that cares about people, or a gentler, more ethical version of socialism. It is actually a Neo-Marxist revision that centers Marx's pre-1848 philosophical manuscripts and psychological alienation as the primary framework for critique, departing from the mature political economy of 'Capital' and materialist class analysis.",
     "example": "A socialist organization spending most of its energy producing philosophical manifestos about human creativity and self-actualization under socialism, while devoting little effort to organizing workers at the point of production or building mass party structures capable of contesting state power.",
-    "theoryTags": ["Classical Marxism", "Western Marxism"]
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Hegelian Marxism",
     "pattern": "hegelian marxism|hegelian marxist|hegelian marxists|hegelian-marxist",
-    "definition": "A theoretical tendency that re-reads Marx primarily through the lens of Hegel's idealist dialectics, often prioritizing philosophical categories (totality, mediation, negation, alienation) over the materialist, economic, and organizational conclusions Marx drew from them. While Lenin himself studied Hegel intensively (particularly in his 1914 philosophical notebooks) and understood the dialectical method as essential to Marxism, Marxist-Leninists distinguish between using Hegel's dialectics as a tool within a fully materialist and organizationally grounded Marxism, and the Hegelian Marxist tendency to subordinate concrete class politics to philosophical abstraction.",
-    "misconception": "That Hegelian Marxism is the same as Marxism in general, since Marx did come from Hegel. The distinction matters: most Marxism treats Hegel's dialectical method as a tool that Marx inverted and put on materialist foundations; Hegelian Marxism specifically re-emphasizes the philosophical and idealist dimensions of that inheritance, often producing theoretical frameworks that prioritize categories like 'totality,' 'mediation,' and 'alienation' over concrete economic and organizational analysis.",
+    "definition": "A Western Marxist and Neo-Marxist tendency (pioneered by early György Lukács, Karl Korsch, and later the Frankfurt School) that re-reads Marx primarily through Hegel's idealist dialectics, prioritizing philosophical categories (totality, mediation, negation, alienation) over the materialist political economy and organizational conclusions Marx and Lenin drew from them. While Lenin himself studied Hegel intensively (particularly in his 1914 philosophical notebooks) and understood the dialectical method as essential to Marxism, Marxist-Leninists distinguish between using Hegel's dialectics as a tool within a fully materialist and organizationally grounded Marxism, and the Neo-Marxist Hegelian tendency to subordinate concrete class politics to philosophical abstraction.",
+    "misconception": "That Hegelian Marxism is the same as Classical Marxism, since Marx engaged with Hegel. Most Marxism treats Hegel's dialectical method as a tool that Marx inverted and placed on materialist foundations; Hegelian Neo-Marxism specifically re-emphasizes the philosophical and idealist dimensions of that inheritance, prioritizing abstract categories like 'totality,' 'mediation,' and 'alienation' over concrete economic and party-organizational analysis.",
     "example": "A Marxist study group devoting months to reading Hegel's 'Logic' and Lukács's 'History and Class Consciousness' while the actual trade union drives and electoral campaigns in their city receive no organized support, illustrating how Hegelian philosophical depth can coexist with practical political absence.",
-    "theoryTags": ["Western Marxism", "Classical Marxism"]
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Economic Marxism",
@@ -76,10 +76,10 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
   {
     "term": "Political Marxism",
     "pattern": "political marxism|political marxist|political marxists|brenner thesis|robert brenner",
-    "definition": "A school associated with Robert Brenner and Ellen Meiksins Wood that insists capitalism emerged through historically specific social-property relations (particularly in English agrarian capitalism), rejecting commercialization models, and emphasizing that capitalism's defining feature is market compulsion rather than simply market exchange.",
-    "misconception": "That capitalism emerged organically from any flourishing trade or commerce. Political Marxism argues capitalism required specific historical class struggles and property relations that made wage labor and market compulsion structurally necessary for reproduction.",
-    "example": "Explaining the English Agricultural Revolution as the specific historical moment when landlords and capitalist farmers expelled peasants from commons, creating a market-dependent workforce that had to sell labor to survive.",
-    "theoryTags": ["Classical Marxism", "Western Marxism"]
+    "definition": "A Western Marxist and Neo-Marxist academic school associated with Robert Brenner and Ellen Meiksins Wood that rejects Classical Marxism's dialectic of productive forces and relations of production, arguing instead that capitalism emerged contingently from English agrarian social-property relations rather than as a lawful stage of historical materialism.",
+    "misconception": "That Political Marxism is simply a sharper form of Classical Marxism. Classical Marxists and anti-colonial theorists critique it as a Neo-Marxist Eurocentric revision that divorces class struggle from the development of productive forces and downplays the role of colonialism, slavery, and unequal exchange in the rise of global capitalism.",
+    "example": "Treating the English Agricultural Revolution as the sole true origin of capitalism while dismissing the global wealth extracted through transatlantic slavery and colonial plunder as secondary.",
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Cultural Marxism",
@@ -159,15 +159,15 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
     "definition": "A political tendency of Western European communist parties (notably the Italian PCI under Enrico Berlinguer, the Spanish PCE under Santiago Carrillo, and the French PCF under Georges Marchais) in the 1970s to 1980s, which argued that socialism in advanced capitalist democracies should be achieved through parliamentary coalition government, full respect for bourgeois democratic institutions, ideological independence from the Soviet Union, and an alliance with social democratic and centrist forces rather than through vanguard party organization and revolutionary rupture.",
     "misconception": "That Eurocommunism is simply communism adapted for Europe, or an updated form of Marxism-Leninism. Eurocommunism represented a decisive rejection of core Leninist principles: it formally abandoned the dictatorship of the proletariat, dropped the commitment to proletarian internationalism directed from Moscow, and accepted the permanence of liberal democratic institutions as the only legitimate arena for socialist politics. Critics within the communist tradition viewed it as the transformation of communist parties into left social democratic parties.",
     "example": "The Italian Communist Party in the 1970s publicly committing to governing within a parliamentary coalition with Christian Democrats (the 'Historic Compromise'), dropping demands for nationalization of major industries, and explicitly rejecting the Soviet model as inappropriate for Western Europe.",
-    "theoryTags": ["Eurocommunism", "Marxism-Leninism"]
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Autonomism",
     "pattern": "autonomism|autonomist|autonomists|autonomist marxism|workerism|operaismo|workerist",
-    "definition": "An Italian Marxist tendency (Mario Tronti, Antonio Negri, Romano Alquati) emerging from Operaismo in the 1960s to 1970s that places working-class struggle as the primary driver of capitalist restructuring, rather than capital's autonomous logic. Autonomism emphasizes workers' autonomous self-organization, the social factory, immaterial labor, and resistance to capitalist command.",
-    "misconception": "That Autonomism is a movement of spontaneist anarchism. Autonomist Marxists developed rigorous theoretical analyses of factory power composition, capitalist cycles of accumulation and working-class resistance, and the extension of production beyond the factory into social life (the 'social factory').",
-    "example": "Workers walking off the job without union authorization to protest factory speed-up, forcing management to restructure the production line, demonstrating that workers' own action drives capitalist change.",
-    "theoryTags": ["Autonomism", "Western Marxism"]
+    "definition": "A Neo-Marxist and Western Marxist tendency (Mario Tronti, Antonio Negri, Michael Hardt) emerging from Italian Operaismo in the 1960s to 1970s that departs from Classical Marxism and Marxism-Leninism by replacing the industrial proletariat and vanguard party with the 'social factory,' 'immaterial labor,' and the spontaneous 'multitude.'",
+    "misconception": "That Autonomism is simply a militant update to Classical Marxism. Marxist-Leninists critique Autonomism (especially in Negri and Hardt's later work) as a Neo-Marxist revision that dissolves organized working-class party politics and anti-imperialism into spontaneous refusal of work and decentralized networked protest.",
+    "example": "Arguing that digital creative workers and loose social networks ('the multitude') have replaced industrial workers and vanguard parties as the primary force against globalized capital.",
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Situationism",
@@ -196,10 +196,10 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
   {
     "term": "Gramscianism",
     "pattern": "gramscianism|gramscian|gramscians|gramscian marxism|antonio gramsci",
-    "definition": "The political and theoretical tradition drawing on Antonio Gramsci's prison writings (1929 to 1935), particularly his concepts of hegemony, civil society, the war of position versus war of maneuver, organic intellectuals, and the historic bloc, applying them to analyze how ruling-class cultural and ideological leadership secures mass consent for capitalism.",
-    "misconception": "That Gramscianism abandons working-class revolution for cultural politics alone. Gramsci developed his theory of hegemony within the context of developing a communist revolutionary strategy for advanced capitalist societies where direct insurrection ('war of maneuver') had failed, requiring long-term ideological and organizational work ('war of position').",
-    "example": "Building working-class educational centers, alternative media, and community organizations over decades to shift popular common sense away from market ideology and toward socialist values before a political revolutionary moment becomes possible.",
-    "theoryTags": ["Western Marxism", "Marxism-Leninism"]
+    "definition": "A foundational current of Western Marxism and Neo-Marxism drawing on Antonio Gramsci's prison writings (1929 to 1935), particularly his concepts of cultural hegemony, civil society, the war of position versus war of maneuver, organic intellectuals, and the historic bloc. Gramscianism shifts analytical focus toward how ruling-class cultural and ideological leadership secures mass consent for capitalism.",
+    "misconception": "That Gramscianism is simply a straightforward extension of Classical Marxism or Marxism-Leninism. While Gramsci was a founder of the Italian Communist Party who opposed fascism, Classical Marxists and Marxist-Leninists critique Gramscianism for elevating superstructural and cultural struggle over the economic base and the coercive power of the capitalist state, a shift later used by Neo-Marxists, Eurocommunists, and Post-Marxists to justify gradual cultural and parliamentary reformism in place of Leninist revolutionary rupture.",
+    "example": "Focusing socialist strategy primarily on shifting cultural 'common sense' in universities, media, and civil society institutions rather than organizing workplace power and preparing to smash the bourgeois state apparatus.",
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Althusserianism",
@@ -212,8 +212,8 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
   {
     "term": "Lukácsianism",
     "pattern": "lukácsianism|lukácsian|lukács|georg lukács|lukácsian marxism|history and class consciousness",
-    "definition": "The theoretical tradition associated with Hungarian Marxist György Lukács (1885 to 1971), particularly his seminal work 'History and Class Consciousness' (1923), which developed the concepts of reification, class consciousness, totality, and the proletariat as the identical subject-object of history within a Hegelian-Marxist framework.",
-    "misconception": "That Lukács's early Hegelian Marxism represents his most important theoretical contribution. Lukács himself later repudiated key aspects of 'History and Class Consciousness' as idealist, going on to develop socialist realism aesthetics and 'The Ontology of Social Being' as a materialist reconstruction of Marxist ontology.",
+    "definition": "The theoretical tradition associated with Hungarian philosopher György Lukács (1885 to 1971), whose early work 'History and Class Consciousness' (1923) helped launch Western Marxism and Neo-Marxism by centering Hegelian totality, reification, and subjective class consciousness while rejecting Friedrich Engels's dialectics of nature.",
+    "misconception": "That Lukács's early Neo-Marxist Hegelianism represents his final position or orthodox Marxism. Lukács himself later repudiated key aspects of 'History and Class Consciousness' as idealist, going on to develop socialist realism aesthetics and 'The Ontology of Social Being' as a materialist reconstruction of Marxist philosophy.",
     "example": "Analyzing how workers experience commodity fetishism not merely as an intellectual error but as a lived, practical form of consciousness that fragments their understanding of the social totality they collectively produce.",
     "theoryTags": ["Western Marxism", "Neo-Marxism"]
   },
@@ -284,10 +284,10 @@ export const schoolsOfMarxismTerms: GlossaryTerm[] = [
   {
     "term": "Value-Form Theory",
     "pattern": "value-form theory|value-form theorists|value-form marxism|neue marx-lektüre|new marx reading|money form",
-    "definition": "A school of Marxist theory (Helmut Reichelt, Hans-Georg Backhaus, Michael Heinrich) developed from a re-reading of Marx's critique of political economy, arguing that the value-form (the social form taken by labor under capitalism, specifically abstract labor expressed in money) is the essential and irreducible starting point of capitalist society, requiring systematic logical derivation from the commodity form rather than historical or sociological analysis.",
-    "misconception": "That Value-Form Theory simply restates classical Marxist economics. Value-Form theorists argue that earlier Marxist political economy (including Soviet Marxism and some Western Marxism) retained 'Ricardian' residues that confused labor as a physical process with value as a specifically capitalist social form, distorting both the critique of political economy and socialist planning.",
-    "example": "Analyzing how a worker's hour of labor becomes 'abstract labor' (socially equivalent, measurable in money) only through the market exchange of the commodity produced, not because of any intrinsic property of the labor itself.",
-    "theoryTags": ["Value-Form Theory", "Classical Marxism", "Western Marxism"]
+    "definition": "A Neo-Marxist and Western Marxist school (Helmut Reichelt, Hans-Georg Backhaus, Michael Heinrich) emerging from the post-1968 West German 'Neue Marx-Lektüre' under Frankfurt School influence, which breaks with Classical Marxism and Engels's historical method by treating 'Capital' solely as an abstract logical derivation of the money-form.",
+    "misconception": "That Value-Form Theory simply restates Classical Marxist political economy with greater rigor. Classical Marxists and Marxist-Leninists critique Value-Form Theory as a Neo-Marxist academic revision that dismisses Engels, Lenin, and historical materialism as 'worldview Marxism' while detaching value theory from class struggle, imperialism, and socialist economic planning.",
+    "example": "University seminars treating 'Capital' as a purely logical philosophical text about monetary categories while rejecting empirical price-value analysis and state-led socialist planning.",
+    "theoryTags": ["Value-Form Theory", "Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "World-Systems Marxism",

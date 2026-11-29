@@ -1,14 +1,35 @@
 [
   {
+    "id": "das-kapital-vol-3-ch27-1",
     "targetText": "And the rate of profit under all circumstances has something to do with the market-price of the purchased commodities and with their supply and demand, but is determined by entirely different circumstances.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Unlike interest rates, the general rate of profit is governed by exploitation and organic composition rather than supply and demand.",
+    "explanation": "Marx criticizes bourgeois economists who lump profit and interest together as simple products of supply and demand. While market supply and demand determine short-term interest rate fluctuations in the money market, the underlying rate of profit is rooted in surplus-value extraction and the organic composition of capital.",
+    "context": "In Chapter 26, Marx separates the determinants of loanable money-capital accumulation from the real accumulation of productive capital.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch27-2",
     "targetText": "Its Influence on the Interest Rate � \"In England there takes place a steady accumulation of additional wealth, which has a tendency ultimately to assume the form of money.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Steady wealth accumulation in mature capitalist economies creates a growing pool of money-capital seeking interest.",
+    "explanation": "Quoting parliamentary testimony on English banking, Marx examines how rentiers and inactive capitalists accumulate surplus money faster than productive industry can always absorb it. This swelling supply of loanable money-capital tends to push interest rates down until speculation or crisis absorbs or destroys the excess.",
+    "context": "Chapter 26 investigates why loanable money-capital can pile up independently of real industrial expansion and how that shapes interest rate cycles.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch27-3",
     "targetText": "An equal quantity of the circulation might still be held by individuals, but the deposits of merchants at their bankers, the balances of bankers with their money-broker, and the reserve in their till, will all be diminished, and the immediate result of this reduction in the amount of unemployed capital will be a rise in the rate of interest.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Shrinking bank reserves and idle deposits immediately tighten the credit market and drive interest rates up.",
+    "explanation": "Even when the total money circulating in retail trade stays unchanged, a drop in merchants' bank deposits and bankers' cash reserves reduces the pool of loanable money-capital. Because interest rates respond directly to the supply and demand of loanable reserves, any drain on bank liquidity causes interest rates to spike.",
+    "context": "This mechanism in Chapter 26 shows how banking liquidity and reserve levels, rather than the total money supply alone, trigger sharp shifts in interest rates.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

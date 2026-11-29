@@ -1,10 +1,25 @@
 [
   {
+    "id": "das-kapital-vol-3-ch32-1",
     "targetText": "It is truly wonderful how\nin this credit gibberish of the money-market all categories of political\neconomy receive a different meaning and a different form.",
-    "explanation": "Key theoretical concept in Money-Capital and Real Capital. II: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Money-market jargon blurs the scientific distinctions between real capital, money, debt, and circulating commodities.",
+    "explanation": "Marx critiques how bankers and financial commentators use terms like 'floating capital' to lump together bullion, bank notes, debts, and circulating capital. This ideological confusion treats every liquid financial claim as capital itself, obscuring the underlying class relation in which surplus value is extracted from wage-labor.",
+    "context": "In Chapter 32 (Money-Capital and Real Capital II), Marx dissects parliamentary banking testimony to expose the theoretical confusion of mainstream monetary theorists.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch32-2",
     "targetText": "It is at such times that the money-capitalists buy this\ndepreciated paper in huge quantities which in the later phases soon regains its\nformer level and rises above it.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Money-capitalists profit from crises by buying up devalued securities cheaply and selling them once prices recover.",
+    "explanation": "When high interest rates and panic force distressed owners to dump stocks and government bonds below par, concentrated money-capitalists step in to purchase them at depressed prices. Once the crisis subsides and asset prices rebound, financiers capture massive capital gains and higher effective yields at the expense of smaller holders and the public.",
+    "context": "Chapter 32 illustrates how financial crises centralize wealth in the hands of big money-capitalists even when real industrial production stagnates.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

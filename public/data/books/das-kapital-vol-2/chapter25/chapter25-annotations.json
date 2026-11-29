@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-commodity-supply-proper-ann-1",
     "targetText": "But as soon as the commodities lying in the reservoirs of circulation do not make room for the swiftly succeeding wave of production, so that the reservoirs become over-stocked, the commodity-supply expands in consequence of the stagnation in circulation just as the hoards increase when money-circulation is clogged.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "When sales slow down, unsold goods pile up in warehouses just as money piles up in hoards during circulation clogs.",
+    "explanation": "Marx distinguishes between normal, voluntary inventories needed for smooth supply and involuntary inventory buildups caused by stagnant sales. Over-stocked warehouses signal a blockage in the transition C'-M', tying up capital and heralding commercial crisis.",
+    "context": "In this section of Chapter 6, Marx links involuntary commodity stockpiling directly to circulation bottlenecks and crisis.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-commodity-supply-proper-ann-2",
     "targetText": "The renewal depends on the periods required by the commodities for their reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "The size of required commodity reserves depends on how long it takes to produce and replenish them.",
+    "explanation": "Goods with long or seasonal production cycles, such as agricultural crops, require larger standing reserves to bridge the gap until the next harvest. Conversely, faster industrial reproduction reduces the necessary buffer stock, though capitalist anarchy still creates frequent gluts.",
+    "context": "Marx connects inventory levels in Part I to the production and turnover times that he analyzes systematically in Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

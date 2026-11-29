@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-3-ch55-1",
     "targetText": "Law of Value and Rate of Profit It was to be expected that the solution of the apparent contradiction between these two factors would lead to debates just as much after, as before, the publication of Marx's text.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Engels addresses the intense debate over how Marx's law of value reconciles with the equalized general rate of profit.",
+    "explanation": "Bourgeois critics claimed Volume 3 contradicted Volume 1 because commodities sell at prices of production rather than directly at their labor values. Engels explains that Marx's solution is neither a sleight of hand nor a contradiction, but a logical and historical development from simple commodity exchange to capitalist price formation.",
+    "context": "In Chapter 55 (The Law of Value and Rate of Profit), Engels defends Marx's transformation of values into prices of production against critics like Werner Sombart and Conrad Schmidt.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch55-2",
     "targetText": "At the beginning, this barter takes places directly, without the medium of the merchant, on the cities' market days, when the peasant sells and makes his purchases.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "In pre-capitalist peasant and artisan markets, producers knew each other's labor time and exchanged commodities roughly at their labor values.",
+    "explanation": "Engels traces the historical reality of the law of value back to direct barter and local market days before merchant capital dominated trade. Because peasants and urban artisans worked under transparent conditions and owned their own tools, the labor time required to make each good directly regulated exchange ratios.",
+    "context": "This historical argument in Chapter 55 shows that the law of value operated directly for millennia before capitalist competition transformed values into prices of production.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
   }
 ]

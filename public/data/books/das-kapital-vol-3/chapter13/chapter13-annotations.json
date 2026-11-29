@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-3-ch13-1",
     "targetText": "A change in the general rate of profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Changes in the general rate of profit alter prices of production even when individual industry conditions stay fixed.",
+    "explanation": "In Chapter 12's supplementary remarks, Marx shows that the price of production of any commodity can change for two distinct reasons: either the general rate of profit shifts across society, or the value of the commodity itself changes due to productivity shifts. Separating these two causes prevents mistaking economy-wide distribution shifts for changes in production.",
+    "context": "Chapter 12 concludes Part II by clarifying how changes in the general rate of profit, merchant capital, and capitalist illusions interact with prices of production.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch13-2",
     "targetText": "This incessant outflow and inflow of capital between the different spheres of production creates trends of rise and fall in the rate of profit, which equalise one another more or less and thus have a tendency to reduce the rate of profit everywhere to the same common and general level.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Capital's constant movement between industries tends to equalize profit rates to a common social level.",
+    "explanation": "Whenever one sector earns above-average profits, capital floods in, expanding supply and driving profits down; where profits lag, capital exits until supply contracts and profits recover. This relentless inflow and outflow produces the tendency toward a general rate of profit, even though equilibrium is never permanently reached.",
+    "context": "Marx reiterates the competitive mechanism of profit equalization at the close of Part II before turning to the long-run fall of that general rate in Part III.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch13-3",
     "targetText": "Merchant's capital is left out of consideration as it is irrelevant at this point, for we know from the sudden paroxysms of speculation appearing in certain popular articles that it can withdraw masses of capital from one line of business with extraordinary rapidity and throw them with equal rapidity into another.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Merchant capital shifts rapidly between speculative lines of trade, unlike industrial capital tied up in machinery.",
+    "explanation": "Commercial or merchant capital does not create new surplus-value directly, but collects a share of total social profit by speeding up the circulation and sale of goods. Because it holds liquid money and inventories rather than fixed factories, merchant capital can pivot rapidly into speculative booms, which Marx sets aside here to analyze separately in Part IV.",
+    "context": "This aside in Chapter 12 foreshadows Part IV's full treatment of commercial capital while keeping Part II focused on industrial profit equalization.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

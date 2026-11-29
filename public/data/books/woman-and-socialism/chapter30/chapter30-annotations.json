@@ -1,13 +1,48 @@
 [
   {
     "id": "bebel-ws-ch30-ann-1",
-    "targetText": "But an existence worthy of human beings cannot be the manner of living of a single privileged nation, for, being isolated from all other nations, it could neither establish nor maintain this condition.",
-    "summary": "Bebel shows that socialist emancipation is inherently international: global trade, scientific cooperation, universal federated peace, and world infrastructure projects will replace nationalist chauvinism, colonial wars, and military borders.",
-    "explanation": "Bebel shows that socialist emancipation is inherently international: global trade, scientific cooperation, universal federated peace, and world infrastructure projects will replace nationalist chauvinism, colonial wars, and military borders.",
+    "targetText": "But an existence worthy of human beings cannot be the manner of living of a single privileged nation, for, being isolated from all other nations, it could neither establish nor maintain this condition. Our entire development is the product of the combined action of national and international forces and relations.",
+    "summary": "Bebel argues that socialism cannot survive in national isolation because modern economic, scientific, and cultural life is inherently international.",
+    "explanation": "Pointing to global trade, international postal and legal agreements, and cross-border scientific collaboration, Bebel demonstrates that capitalism has already created an interdependent world economy. While ruling classes cling to nationalism to preserve domestic class rule, material interdependence lays the groundwork for an international socialist order.",
+    "context": "Bebel cites the 1890 Berlin International Conference on labor protection, convened partly in response to the growing international socialist labor movement and the founding of the Second International in 1889.",
     "topics": [
-      "Socialized Production",
-      "Class Struggle",
+      "Revolutionary Strategy and Party",
+      "Socialist Transition",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch30-ann-2",
+    "targetText": "As a matter of fact, we see that the class antagonism and class struggle, which is raging in Germany, is stirring all of Europe, the United States of America and Australia.",
+    "summary": "Bebel observes that similar capitalist economic structures produce a unified, worldwide class struggle across continents.",
+    "explanation": "Comparing industrial societies to biological species sharing a common anatomical structure, Bebel argues that wherever capital accumulates and concentrates, it generates the same polarization between wealth and wage-slavery. Consequently, the working-class movement from Russia to North America shares a common historical character that points toward a decisive international confrontation.",
+    "context": "Written at the turn of the twentieth century, this passage reflects the rapid spread of socialist parties, trade unions, and mass strikes across Europe, the Americas, and Australasia.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch30-ann-3",
+    "targetText": "The new society will construct itself upon an international basis. The nations will fraternize, they will join hands, and will endeavor to extend the new conditions to all nations of the world.[1] One nation will no longer approach another as an enemy, to exploit and to oppress it, or as the upholder of a foreign religion that it seeks to force upon it, but as a friend, endeavoring to make civilized beings of all men.",
+    "summary": "Bebel contrasts capitalist colonial violence with socialist international solidarity, rejecting guns, liquor, and forced religious conversion.",
+    "explanation": "Denouncing imperialist conquest and missionary hypocrisy, Bebel envisions a cooperative world federation in which advanced nations assist others peacefully rather than plundering their resources. Socialist internationalism replaces colonial subjugation with mutual respect, shared technology, and cultural exchange.",
+    "context": "Bebel was a vocal critic of German colonial brutality in Africa and China in the Reichstag, notably condemning the Herero and Nama genocide in German South-West Africa (1904 to 1907).",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch30-ann-4",
+    "targetText": "When the civilized nations are united in a mighty federation, then the time will have come when the trumpets of war shall be silenced forever. Eternal peace will then no longer be a dream, as uniformed gentlemen would have the world believe.",
+    "summary": "Bebel predicts that an international federation of socialist nations will permanently abolish war and militarism.",
+    "explanation": "Exposing how ruling classes manufacture national hatreds and wars to deflect domestic unrest, Bebel rejects Prussian Field Marshal Moltke's fatalistic claim that separate nations must always settle disputes by force. Once peoples recognize their shared material interests and dismantle class rule, armaments will become museum relics and a common world culture can emerge.",
+    "context": "Field Marshal Helmuth von Moltke's posthumous writings on the Franco-Prussian War (1870 to 1871) were widely quoted by German militarists to justify ever-larger military budgets before World War I.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Revolutionary Strategy and Party",
+      "Socialist Transition"
     ]
   }
 ]

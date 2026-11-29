@@ -1,22 +1,52 @@
 [
   {
+    "id": "das-kapital-vol-2-ch48-simple-reproduction-ann-1",
     "targetText": "Let us consider the circuit, or turnover, of the capital invested in the production of precious metals first in the form of M ; C .",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Gold production provides the fresh money needed to replace worn coins and support simple reproduction across society.",
+    "explanation": "Even in an economy with zero growth, gold and silver coins wear out in daily circulation and must be replenished. Tracing the circuit of precious-metal producers shows how new money enters the economy without violating the law of value.",
+    "context": "In Chapter 17's subsection on simple reproduction, Marx explains how money circulates the total annual surplus-value.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-ch48-simple-reproduction-ann-2",
     "targetText": "Simple Reproduction In the case of simple reproduction the surplus-value produced and realised annually, or periodically, if there are several turnovers during the year, is consumed individually, that is to say, unproductively, by its owner, the capitalist.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "In simple reproduction, capitalists spend all realized surplus-value on personal consumption rather than reinvesting it.",
+    "explanation": "Because the entire surplus-value is consumed unproductively as capitalist revenue, the scale of production remains unchanged from year to year. Yet even here, the capitalist class must advance enough money into circulation to buy back the surplus-product from one another.",
+    "context": "Marx uses simple reproduction in Chapter 17 to solve the puzzle of how capitalists realize their surplus-value in money.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-ch48-simple-reproduction-ann-3",
     "targetText": "Finally the same applies also to that portion of the product of precious metals which is equal to the value of the periodically consumed constant capital, both the constant circulating and constant fixed capital consumed during the year.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Precious-metal producers must also replace their consumed constant capital through exchange with other industries.",
+    "explanation": "Just like any other industrial sector, mining companies must exchange a portion of their newly mined gold for machinery, timber, and fuel to keep operating. This exchange simultaneously supplies other capitalists with the gold needed for monetary circulation.",
+    "context": "Marx integrates the money-producing sector into the broader circuit of constant capital replacement in Chapter 17.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-ch48-simple-reproduction-ann-4",
     "targetText": "The proportion in which the existing quantity of money is split into a hoard and money in circulation varies continually, but the total quantity of money is always equal to the sum of the money hoarded and the money circulating.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Total money in an economy constantly shifts between active circulation and idle hoards as turnover rhythms fluctuate.",
+    "explanation": "Whenever wages are paid, depreciation reserves are set aside, or sales are delayed, money moves between active circulation and hoards. Rather than needing an ever-growing supply of gold for every transaction, the existing stock of money flexes between hoards and active medium of circulation.",
+    "context": "This monetary principle in Chapter 17 shows how capitalism accommodates uneven turnover cycles without constant cash shortages.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-ch48-simple-reproduction-ann-5",
     "targetText": "Simple Reproduction In the case of simple reproduction the surplus-value produced and realised annually, or periodically, if there are several turnovers during the year, is consumed individually, that is to say, unproductively, by its owner, the capitalist.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Marx refutes the claim that capitalists cannot realize surplus-value in money without an external non-capitalist buyer.",
+    "explanation": "By spending their own money reserves on luxury goods and consumption, capitalists themselves provide the monetary demand that realizes each other's surplus-value. The money they advance for consumption returns to the capitalist class as realized profit, ready to circulate again.",
+    "context": "This insight concludes Part II's analysis of surplus-value circulation and directly anticipates Part III's social reproduction schemas.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

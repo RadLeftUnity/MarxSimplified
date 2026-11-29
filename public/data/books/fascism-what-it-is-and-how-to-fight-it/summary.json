@@ -1,0 +1,110 @@
+{
+  "id": "fascism-what-it-is-and-how-to-fight-it",
+  "title": "Fascism: What It Is and How to Fight It",
+  "author": "Leon Trotsky",
+  "year": "1944",
+  "difficulty": "Medium",
+  "readingTime": "1.2 hours",
+  "coverGradient": "linear-gradient(135deg, #4b1d2e 0%, #1c0910 100%)",
+  "subject": "Fascism Analysis and United Front",
+  "tags": [
+    "Fascism Analysis",
+    "Trotskyism",
+    "United Front",
+    "Class Struggle"
+  ],
+  "marxistsOrgUrl": "https://www.marxists.org/archive/trotsky/works/1944/1944-fas.htm",
+  "context": "Compiled in 1944 from Leon Trotsky's 1931-1934 writings on Italy, Germany, France, and the United States, this pamphlet analyzes fascism as a counter-revolutionary mass movement of the ruined petty bourgeoisie mobilized by monopoly capital to crush organized labor, advocating a proletarian united front and workers' self-defense.",
+  "relatesToToday": "Clarifies the social base of modern far-right movements, why liberal institutions and police cannot be relied upon to stop fascism, and why working-class unity and independent organization are decisive.",
+  "keyTakeaways": [
+    "Fascism is not mere military dictatorship; it is a counter-revolutionary mass movement of the desperate petty bourgeoisie financed and directed by big capital to destroy all independent workers' organizations.",
+    "Because fascism draws its shock troops from ruined small proprietors and middle strata, defeating it requires winning over or neutralizing those layers through decisive working-class leadership.",
+    "Neither passive reliance on bourgeois police and courts nor sectarian refusal to form a proletarian united front can stop fascism; workers must unite in action while maintaining political independence."
+  ],
+  "chapters": [
+    {
+      "id": "1969-pamphlet-introduction",
+      "title": "1969 Pamphlet Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "fascism-what-is-it",
+      "title": "Fascism: What Is It?",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "how-mussolini-triumphed",
+      "title": "How Mussolini Triumphed",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "the-fascist-danger-looms-in-germany",
+      "title": "The Fascist Danger Looms in Germany",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "an-aesop-fable",
+      "title": "An Aesop Fable",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "the-german-cops-and-army",
+      "title": "The German Cops and Army",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "bourgeoisie-petty-bourgeoisie-and-proletariat",
+      "title": "Bourgeoisie, Petty Bourgeoisie, and Proletariat",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "the-collapse-of-bourgeois-democracy",
+      "title": "The Collapse of Bourgeois Democracy",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "does-the-petty-bourgeoisie-fear-revolution",
+      "title": "Does the Petty Bourgeoisie Fear Revolution?",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "the-workers-militia-and-its-opponents",
+      "title": "The Workers' Militia and Its Opponents",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "the-perspective-in-the-united-states",
+      "title": "The Perspective in the United States",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    },
+    {
+      "id": "build-the-revolutionary-party",
+      "title": "Build the Revolutionary Party!",
+      "textFile": "chapter12/chapter12.txt",
+      "annotationFile": "chapter12/chapter12-annotations.json",
+      "summaryFile": "chapter12/chapter12-summary.txt"
+    }
+  ]
+}

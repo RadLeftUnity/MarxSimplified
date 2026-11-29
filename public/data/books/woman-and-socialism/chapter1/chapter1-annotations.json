@@ -2,12 +2,61 @@
   {
     "id": "bebel-ws-ch1-ann-1",
     "targetText": "WE are living in an age of great social transformations that are steadily progressing.",
-    "summary": "Bebel introduces the woman question as an inseparable component of the general social question.",
-    "explanation": "Bebel introduces the woman question as an inseparable component of the general social question. He shows that millions of women are either excluded from marriage and motherhood by economic conditions or trapped in marital servitude and super-exploited wage labor. True female emancipation requires complete economic independence and the socialist reorganization of society.",
+    "summary": "Bebel opens his work by situating the woman question at the center of the broader social upheavals reshaping modern society.",
+    "explanation": "By framing the woman question as an inseparable component of the general social question, Bebel rejects the notion that women's subordination is a timeless, natural condition. He argues that the restlessness across all strata of society reflects deep material contradictions that demand a radical transformation of social institutions rather than superficial legal tinkering.",
+    "context": "First published in 1879 under Bismarck's Anti-Socialist Laws (1878-1890), Woman and Socialism had to be distributed clandestinely in Germany and became one of the most widely read socialist texts of the Second International.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Family and Gender",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch1-ann-2",
+    "targetText": "To us then, the woman question is only one phase of the general social question that at present occupies all intelligent minds, its final solution can only be attained by removing social extremes and the evils which are a result of such extremes.",
+    "summary": "The emancipation of women cannot be achieved in isolation from the abolition of class inequality and capitalist exploitation.",
+    "explanation": "Here Bebel establishes the core Marxist-feminist thesis of the book: women's oppression is structurally bound up with the class structure of society. Because social extremes of wealth and poverty produce both economic exploitation and domestic subjugation, resolving the woman question requires dismantling the capitalist system that generates these extremes.",
+    "context": "In late nineteenth-century Germany, the Social Democratic Party (SPD) was the primary political force linking women's liberation to the broader labor movement, against both conservative traditionalists and moderate liberal reformers.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch1-ann-3",
+    "targetText": "But tinder prevailing conditions woman's invasion of industry has the detrimental effect of increasing competition on the labor market, and the result is a reduction in wages for both male and female workers.",
+    "summary": "Under capitalism, drawing women into industrial wage labor depresses wages across the entire working class rather than liberating women.",
+    "explanation": "Bebel critiques the bourgeois assumption that access to trades and industries automatically frees women. Within a capitalist labor market, employers exploit women as a cheaper reserve of labor power, intensifying competition between male and female workers and driving down the value of labor power for the working class as a whole.",
+    "context": "During Germany's rapid late-nineteenth-century industrialization, factory owners increasingly hired women and children at a fraction of male wages, fueling debates inside trade unions over how to organize female workers.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch1-ann-4",
+    "targetText": "The female sex as such has a double yoke to bear. Firstly, women suffer as a result of their social dependence upon men, and the inferior position alloted to them in society; formal equality before the law alleviates this condition, but does not remedy it. Secondly, women suffer as a result of their economic dependence, which is the lot of women in general, and especially of the proletarian women, as it is of the proletarian men.",
+    "summary": "Women endure a dual oppression: social subordination to men and economic dependence under capitalism.",
+    "explanation": "Bebel articulates a foundational concept of socialist feminism by distinguishing between gender-based legal and social subordination and class-based economic exploitation. While bourgeois legal reforms can ease formal civic disabilities, they leave intact the economic dependence of wives and the wage slavery of proletarian women, both of which require a socialist reorganization of property and labor.",
+    "context": "Written when German women were barred from political associations under the Prussian Law of Association (1850-1908) and subordinated under patriarchal civil codes, this passage bridges democratic rights and proletarian revolution.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch1-ann-5",
+    "targetText": "The Socialist Party is the only one that has made the full equality of women, their liberation from every form of dependence and oppression, an integral part of its program; not for reasons of propaganda, but from necessity. For there can be no liberation of mankind without social independence and equality of the sexes.",
+    "summary": "Socialism necessarily champions the complete liberation of women because human emancipation is impossible while half of humanity remains subordinate.",
+    "explanation": "Bebel concludes the introduction by explaining why the socialist movement cannot treat women's liberation as an optional or secondary demand. Because the oppression of women is rooted in private property and class rule, the proletariat cannot emancipate itself without abolishing every form of social and economic dependence between the sexes.",
+    "context": "The SPD formally incorporated women's suffrage and full legal equality into its Erfurt Program of 1891, largely shaped by Bebel and Clara Zetkin, making it the first major European party to do so.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Family and Gender",
+      "Class Struggle"
     ]
   }
 ]

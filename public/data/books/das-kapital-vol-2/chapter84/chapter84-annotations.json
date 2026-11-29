@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-formation-of-a-hoard-ann-1",
     "targetText": "The Formation of a Hoard It is evident that both the investments of capital in the numerous lines of industry constituting class I and the different individual investments of capital within each of these lines of industry, according to their age, i.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Capitalists must first hoard surplus-value in money form until they accumulate enough to buy large-scale new equipment.",
+    "explanation": "Marx explains why hoarding is an unavoidable phase of capital accumulation. A factory owner cannot buy half a blast furnace or a third of a locomotive; surplus-value must be saved as idle money-capital until it reaches the minimum scale required for productive investment. During this hoarding phase, one capitalist sells without buying, creating a temporary asymmetry in circulation.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (The Formation of a Hoard), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-formation-of-a-hoard-ann-2",
     "targetText": "Let us note by the way: Once more we find here, as we did in the case of simple reproduction, that the exchange of the various component parts of the annual product, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "As in simple reproduction, the exchange of annual product components in expanded reproduction must balance both value and material form.",
+    "explanation": "Marx underscores the continuity between his analyses of simple and expanded reproduction. Even when capital is growing, every portion of surplus-value earmarked for expansion must find its matching physical form in the market: extra machines from Department I and extra food and clothing from Department II. Value accumulation cannot succeed without material proportionality.",
+    "context": "In the final sections of Chapter 20 on Simple Reproduction (The Formation of a Hoard), Marx accounts for the annual reproduction of gold and silver as money material and critiques Destutt de Tracy.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

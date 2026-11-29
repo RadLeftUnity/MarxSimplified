@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-third-stage-c-m-ann-1",
     "targetText": "of yarn represent commodity capital, C', only because they are a converted form of the productive capital P, hence in a connection which exists originally only in the circuit of this individual capital, or only for the capitalist who produced the yarn with the help of his capital.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Finished goods function as commodity-capital only because they carry the value and surplus-value produced by productive capital.",
+    "explanation": "To an ordinary buyer, yarn is simply a useful commodity, but within the circuit of industrial capital it is C', the pregnant carrier of both advanced capital-value and newly created surplus-value. Its character as commodity-capital stems directly from its origin in the capitalist production process P.",
+    "context": "In the third stage (C'-M') of the money-capital circuit, Marx explains how finished products must be sold to realize the surplus-value embedded in them.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-third-stage-c-m-ann-2",
     "targetText": "A given capital-value will serve, in widely different degrees, as a creator of products and value, and the scale of reproduction will be extended or reduced commensurate with the particular speed with which that capital throws off its commodity-form and assumes that of money, or with the rapidity of the sale.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Faster sales accelerate capital's return to money form and expand the scale of reproduction.",
+    "explanation": "The speed of the sale C'-M' directly governs how quickly advanced capital can re-enter production and generate fresh surplus-value. When commodities sit unsold, capital is immobilized and accumulation slows down, even though circulation itself creates no new value.",
+    "context": "This observation in Part I anticipates Volume 2's later, detailed investigation in Part II of how circulation time and turnover speed affect annual surplus-value.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

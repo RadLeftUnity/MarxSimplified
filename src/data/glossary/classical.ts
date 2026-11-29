@@ -468,10 +468,10 @@ export const classicalTerms: GlossaryTerm[] = [
   {
     "term": "Cultural Hegemony",
     "pattern": "cultural hegemony|hegemony|hegemonic",
-    "definition": "The leadership or dominance of a ruling class achieved by shaping cultural values, morals, and common sense so that subordinate classes accept the status quo voluntarily.",
-    "misconception": "Dominance maintained purely through military control. Hegemony operates through media, education, and culture to make capitalist values seem like universal human values.",
-    "example": "Working-class people taking pride in corporate competition and viewing strikes as disruptive nuisances.",
-    "theoryTags": ["Classical Marxism"]
+    "definition": "A Neo-Marxist and Western Marxist concept formulated by Antonio Gramsci describing the leadership of a ruling class achieved by shaping cultural values, morals, and common sense in civil society so that subordinate classes accept the status quo voluntarily.",
+    "misconception": "That Cultural Hegemony is a Classical Marxist concept or that ideological consent alone sustains capitalism. While Marx and Engels noted that the ruling ideas of an epoch are those of the ruling class, Classical Marxists and Marxist-Leninists emphasize that capitalist rule ultimately rests on private ownership of production and the armed coercive apparatus of the state, which cannot be overcome solely through cultural persuasion.",
+    "example": "Neo-Marxist theorists attributing the survival of capitalism primarily to popular acceptance of media and educational narratives rather than to economic compulsion and state repression.",
+    "theoryTags": ["Neo-Marxism", "Western Marxism"]
   },
   {
     "term": "Social Reproduction",

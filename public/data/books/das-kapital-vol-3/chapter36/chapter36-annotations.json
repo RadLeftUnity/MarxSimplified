@@ -1,10 +1,25 @@
 [
   {
+    "id": "das-kapital-vol-3-ch36-1",
     "targetText": "Fourthly, an export of metal assumes the aspect of a drain when the movement of decrease continues for a long time, so that the decrease represents a tendency of movement and depresses the metal reserve of the bank considerably below its average level, down to approximately its average minimum.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "A sustained export of gold becomes a bullion drain when it pushes central bank reserves down toward their minimum threshold.",
+    "explanation": "While routine international trade causes minor, temporary gold movements, a prolonged outflow signals structural trade imbalances or foreign capital flight. As the central bank's metallic reserve nears its critical floor, panic spreads through the credit system because paper claims can no longer be guaranteed in world money.",
+    "context": "In Chapter 36 (Precious Metal and Rate of Exchange), Marx analyzes how international payments and gold reserves govern foreign exchange rates and domestic credit crises.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch36-2",
     "targetText": "Are not foreign countries considerably in debt to the merchants of this country? ; Very largely.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Heavy foreign indebtedness to British merchants shows how trade credit shapes international bullion flows and exchange rates.",
+    "explanation": "Marx highlights parliamentary evidence showing that Britain's position as the world's dominant creditor meant foreign buyers owed vast sums to British exporters. When these commercial debts could not be settled in commodities, payments had to be made in precious metal, driving fluctuations in the rate of exchange.",
+    "context": "Chapter 36 connects Britain's global commercial dominance in the nineteenth century to the mechanics of international credit and bullion drains.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital",
+      "Imperialism and Colonialism"
+    ]
   }
 ]

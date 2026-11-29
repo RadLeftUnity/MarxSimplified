@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-reserve-fund-ann-1",
     "targetText": "However this accumulation-fund can also perform special services of a subordinate nature, that is to say can enter into capital's movement in circuits without this process assuming the form of P .",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Money set aside for accumulation can also act as a buffer to keep existing production running smoothly.",
+    "explanation": "Before an accumulation fund is large enough to expand production to P', it can be drawn upon to cover unexpected delays in sales or sudden price increases in raw materials. Thus, latent money-capital serves a dual role as both an expansion fund and an operational buffer.",
+    "context": "Marx explains how reserve funds stabilize individual capital circuits against market disruptions in Part I.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-reserve-fund-ann-2",
     "targetText": "Reserve Fund In the form in which we have just discussed, the hoard, as which the surplus-value exists, is a fund for the accumulation of money, the money-form temporarily assumed by capital accumulation and to that extent a condition of this accumulation.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "The reserve fund is a temporary money hoard that bridges the gap between realizing surplus-value and reinvesting it.",
+    "explanation": "By holding surplus-value in liquid money form, capitalists bridge temporal mismatches between when commodities are sold and when new equipment or raw materials can be purchased. This reserve fund is therefore a structural prerequisite for continuous accumulation.",
+    "context": "This section of Chapter 2 clarifies the practical function of money reserves within the circuit of productive capital.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-reserve-fund-ann-3",
     "targetText": "P', hence without an expansion of capitalist reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Using the reserve fund to cover interruptions maintains the current scale of production rather than expanding it.",
+    "explanation": "When hoarded surplus-value is spent to bridge a circulation delay or offset a price shock, it prevents contraction without creating expanded productive capacity. Accumulation is thus temporarily subordinated to maintaining continuity in the existing circuit.",
+    "context": "Marx distinguishes between using reserve money for stabilization versus using it for extended reproduction in Part I.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

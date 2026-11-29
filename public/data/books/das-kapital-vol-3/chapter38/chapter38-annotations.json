@@ -2,10 +2,36 @@
   {
     "id": "das-kapital-vol-3-ch38-1",
     "targetText": "The analysis of landed property in its various historical forms is beyond\nthe scope of this work. We shall be concerned with it only in so far as a\nportion of the surplus-value produced by capital falls to the share of the\nlandowner.",
-    "explanation": "Ground rent is the share of surplus value that flows to landowners simply because they hold legal monopoly over land. The capitalist farmer extracts surplus value from workers, then surrenders part of it to the landowner as rent.",
     "summary": "Ground rent is the portion of surplus value that falls to the landowner due to monopoly ownership of the soil.",
+    "explanation": "Ground rent is the share of surplus value that flows to landowners simply because they hold legal monopoly over land. The capitalist farmer extracts surplus value from workers, then surrenders part of it to the landowner as rent.",
+    "context": "In Chapter 38, which opens Part VI on the Transformation of Surplus-Profit into Ground-Rent, Marx defines the scope of his inquiry into capitalist landed property.",
     "topics": [
-      "Political Economy"
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch38-2",
+    "targetText": "This common element in the various forms of rent, namely that of being the\neconomic realisation of landed property, of legal fiction by grace of which\ncertain individuals have an exclusive right to certain parts of our planet\n; makes it possible for the differences to escape detection.",
+    "summary": "Landed property is a legal monopoly over parts of the planet, and rent is the economic payment extracted through that monopoly.",
+    "explanation": "Marx strips away the naturalizing illusion surrounding ground rent by calling private land ownership a legal fiction. Because all forms of rent realize this monopoly right economically, bourgeois economists often confuse capitalist ground rent with feudal dues or interest on capital.",
+    "context": "This passage in Chapter 38 establishes the theoretical foundation for Part VI by separating the legal title to land from the capitalist production process.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch38-3",
+    "targetText": "However, this difference is supposed to be gradually disappearing in\nEngland; this he attributes largely to the emigration precisely of the class of\nsmall tenants. The same Morton illustrates with an example in which clearly the\nwage of the tenant himself, and even more surely that of his labourers, suffers\na deduction for ground-rent. This takes place in the case of leaseholds with\nless than 70 to 80 acres (30-34 ha.) where a two-horse plough cannot be\nmaintained.",
+    "summary": "On small leaseholds, landowners extract rent by cutting directly into the wages of agricultural laborers and the subsistence of small tenants.",
+    "explanation": "Marx cites John C. Morton's agricultural data to show that when farms are too small for efficient machinery, rent cannot come solely from surplus profit above average profit. Instead, the landlord's rent encroaches upon necessary labor, depressing both farmworkers' wages and the small tenant's own living standard.",
+    "context": "In Chapter 38, Marx uses concrete English farming examples to distinguish true capitalist ground rent from deductions out of wages and profit.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Petty Bourgeoisie"
     ]
   }
 ]

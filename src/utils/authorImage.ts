@@ -32,6 +32,7 @@ export const getAuthorImageUrl = (author: string): string => {
   if (lower.includes('nkrumah')) return '/images/authors/nkrumah.jpg';
   if (lower.includes('kanafani')) return '/images/authors/kanafani.jpg';
   if (lower.includes("sa'b") || lower.includes('sab') || lower.includes('saab')) return '/images/authors/hasan-sab.jpg';
+  if (lower.includes('trotsky')) return '/images/authors/trotsky.jpg';
 
   return '';
 };
@@ -57,6 +58,7 @@ export const getAuthorCoverGradient = (author: string): string => {
   if (lower.includes('engels')) return 'linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)';
 
   if (lower.includes('lenin')) return 'linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)';
+  if (lower.includes('trotsky')) return 'linear-gradient(135deg, #4b1d2e 0%, #1c0910 100%)';
   if (lower.includes('mao')) return 'linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)';
   if (lower.includes('stalin')) return 'linear-gradient(135deg, #7c1a22 0%, #30080c 100%)';
   if (lower.includes('guevara') || lower.includes('che')) return 'linear-gradient(135deg, #1b4332 0%, #081c15 100%)';

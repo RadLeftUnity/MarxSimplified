@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-replacement-of-iic-in-accumulation-ann-1",
     "targetText": "(On account of the specific turnover of the circulating component parts this way of presenting the matter may nevertheless be adopted.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Marx simplifies his accumulation tables by assuming all advanced constant capital turns over once per year.",
+    "explanation": "To keep the mathematics of expanded reproduction tractable, Marx abstracts from multi-year fixed capital lifespans in his schematic illustrations. He assumes that the circulating capital and the annual wear-and-tear of fixed capital together equal the total capital entering annual production. This abstraction isolates the core proportionality rules between Department I and Department II.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Replacement of IIc, in Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-iic-in-accumulation-ann-2",
     "targetText": "It is then assumed that the circulating portion together with the portion of value of the fixed capital transferred to it is turned over so often during the year that the aggregate sum of the commodities supplied is equal in value to all the capital entering into the annual production.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Assuming annual turnover equals total advanced capital lets Marx focus cleanly on the value proportions of accumulation.",
+    "explanation": "Marx explains his methodological simplification in Chapter 21: by treating all constant capital consumed in a year as turning over once, he avoids repeating the fixed-capital depreciation complications already solved in Chapter 20. This allows the reproduction tables to highlight the exact ratios required for balanced capital growth.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Replacement of IIc, in Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-iic-in-accumulation-ann-3",
     "targetText": "In simple reproduction both of them must be equal and replace one another, since otherwise simple reproduction cannot proceed without disturbance, as we have seen above.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Whereas simple reproduction requires I(v + s) to equal IIc exactly, expanded reproduction requires I(v + s) to exceed IIc.",
+    "explanation": "Marx summarizes the structural difference between stationary and growing reproduction in his closing remarks on IIc. Under simple reproduction, any mismatch between I(v + s) and IIc causes an immediate disturbance. Under expanded reproduction, I(v + s) must systematically exceed IIc so that part of Department I's surplus-product can be converted into additional constant capital for both departments.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Replacement of IIc, in Accumulation), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

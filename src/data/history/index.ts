@@ -227,8 +227,8 @@ export const CATEGORY_LABELS: Record<CountryCategory | 'all', { label: string; d
     icon: '',
   },
   'global-south': {
-    label: 'Global South / Periphery',
-    description: 'Developing nations, anti-colonial liberation histories, and non-aligned sovereignty movements.',
+    label: 'Global South / Dependent Nations',
+    description: 'Developing and semi-colonial nations, anti-colonial liberation histories, and non-aligned sovereignty movements.',
     icon: '',
   },
   'global-north': {

@@ -2,28 +2,44 @@
   {
     "id": "das-kapital-vol-1-ch12-1",
     "targetText": "The working-day is thus not a constant, but a variable quantity.\nOne of its parts, certainly, is determined by the working-time required\nfor the reproduction of the labour-power of the labourer himself. But its\ntotal amount varies with the duration of the surplus-labour. The working-day\nis, therefore, determinable, but is, per se, indeterminate. [1]",
-    "explanation": "The length of the working day is not naturally fixed. One portion (necessary labor) reproduces the worker's wages, while the rest (surplus labor) is fought over: capital pushes for longer hours, workers push for shorter ones."
+    "summary": "The length of the working-day is not fixed by nature, but varies with the struggle over surplus labour-time.",
+    "explanation": "The length of the working-day is not naturally predetermined. One portion (necessary labour) is set by the time needed to reproduce the worker's wages, while the remaining portion (surplus labour) is contested: capital pushes to lengthen hours for more profit, while workers fight to shorten them.",
+    "context": "Part III, Chapter 10: The Working-Day (Section 1: The Limits of the Working-Day)",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
     "id": "das-kapital-vol-1-ch12-2",
     "targetText": "Capital is dead labour, that, vampire-like, only lives by sucking\nliving labour, and lives the more, the more labour it sucks. The time during\nwhich the labourer works, is the time during which the capitalist consumes\nthe labour-power he has purchased of him. [4]",
-    "explanation": "One of Marx's most famous metaphors: capital has no life of its own. Like a vampire, it sustains itself only by draining the life-force of living workers, and \"the more labour it sucks, the more it thrives.\""
+    "summary": "Capital is dead labour that survives only by draining living workers of their labour-time.",
+    "explanation": "In one of his most famous metaphors, Marx illustrates that accumulated capital (machinery, money, raw materials) has no creative life of its own. Like a vampire, capital sustains and expands itself solely by absorbing living labour-time from workers during the hours they are under its command.",
+    "context": "Part III, Chapter 10: The Working-Day (Section 1: The Limits of the Working-Day)",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
     "id": "das-kapital-vol-1-ch12-3",
     "targetText": "the extension of the working-day encounters moral ones. The\nlabourer needs time for satisfying his intellectual and social wants, the\nextent and number of which are conditioned by the general state of social\nadvancement.",
-    "explanation": "The working day has both physical limits (the body needs sleep and food) and moral limits (workers need education, social life, and leisure). Capital constantly pushes against both boundaries.",
+    "summary": "Beyond physical survival, the working-day has moral and social limits set by workers' needs for education, rest, and community.",
+    "explanation": "The working-day is bounded by two elastic barriers: physical limits (the human body needs sleep, food, and recovery) and moral limits (workers require time for intellectual growth, family, and social life). Capital constantly strains against both boundaries until checked by collective worker resistance and factory legislation.",
+    "context": "Part III, Chapter 10: The Working-Day (Section 1: The Limits of the Working-Day)",
     "topics": [
-      "The State"
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
     ]
   },
   {
     "id": "das-kapital-vol-1-ch12-4",
     "targetText": "In the United States of North America, every independent movement\nof the workers was paralysed so long as slavery disfigured a part of the\nRepublic. Labour cannot emancipate itself in the white skin where in the\nblack it is branded. But out of the death of slavery a new life at once\narose. The first fruit of the Civil War was the eight hours' agitation,\nthat ran with the seven-leagued boots of the locomotive from the Atlantic\nto the Pacific, from New England to California.",
     "summary": "\"Labour cannot emancipate itself in the white skin where in the black it is branded\": racial oppression paralyzes the entire working class.",
-    "explanation": "Marx demonstrates that racial slavery and anti-Black racism divide and paralyze the labor movement. Only with the destruction of chattel slavery in the US Civil War could a united national movement for the eight-hour workday emerge.",
+    "explanation": "Marx demonstrates that chattel slavery and anti-Black racism divide and paralyze the entire labour movement. Only with the destruction of slavery in the US Civil War could a united national movement for the eight-hour workday emerge across the country.",
+    "context": "Part III, Chapter 10: The Working-Day (Section 7: The Struggle for a Normal Working-Day, citing the US Civil War and eight-hour movement)",
     "topics": [
-      "Racial Equality",
+      "Imperialism and Colonialism",
       "Class Struggle"
     ]
   },

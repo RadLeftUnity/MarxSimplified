@@ -16,7 +16,7 @@ export const italyData: CountryData = {
   isHistoricState: false,
   
   officialGovUrl: 'https://www.governo.it/',
-  overviewText: `Italy represents a major European capitalist state where foundational Marxist theoretical developments (**Antonio Gramsci's Hegemony Theory**) emerged alongside a mass communist working-class movement, which defeated Mussolini's fascism through an armed partisan resistance, only to face NATO and CIA clandestine subversion (**Operation Gladio**).
+  overviewText: `Italy represents a major European capitalist state where Western Marxist and Neo-Marxist theoretical developments (**Antonio Gramsci's Hegemony Theory**) emerged alongside a mass communist working-class movement, which defeated Mussolini's fascism through an armed partisan resistance, only to face NATO and CIA clandestine subversion (**Operation Gladio**).
 
 In the aftermath of WWI, revolutionary Turin workers established Factory Councils, analyzed by **Antonio Gramsci** in *L'Ordine Nuovo*, leading to the 1921 founding of the Italian Communist Party (**PCI**). In 1922, Benito Mussolini's fascist Blackshirts seized power, imprisoning Gramsci in 1926 (where he authored his famous *Prison Notebooks* on cultural hegemony). During WWII, the communist-led **Garibaldi Brigades** launched the armed anti-fascist Resistance (*Resistenza*), liberating northern cities and executing Mussolini in April 1945.
 
@@ -30,7 +30,7 @@ Following WWII, under **Palmiro Togliatti** and later **Enrico Berlinguer**, the
   ],
 
   quickFacts: [
-    { label: 'Gramsci and Prison Notebooks (1926)', value: 'Antonio Gramsci authored foundational Marxist theories of hegemony and passive revolution [1]' },
+    { label: 'Gramsci and Prison Notebooks (1926)', value: 'Antonio Gramsci authored Western Marxist and Neo-Marxist theories of cultural hegemony and passive revolution [1]' },
     { label: 'Garibaldi Partisan Resistance (1943)', value: 'Communist guerrillas led armed anti-fascist liberation, executing Mussolini in 1945 [2]' },
     { label: 'Years of Lead and CIA Operation Gladio', value: 'NATO and CIA strategy of tension used neo-fascist bombings to stop communist power [3]' },
     { label: 'Eurocommunism and Berlinguer (1970s)', value: 'PCI under Berlinguer mobilized 2M members, pioneering Western European socialism [4]' },
@@ -57,7 +57,7 @@ On January 21, 1921, at the Livorno Congress, Gramsci, Amadeo Bordiga, and Palmi
       summary: 'Oct 1922 March on Rome; Nov 1926: Gramsci imprisoned, writing Prison Notebooks before 1937 martyrdom.',
       details: `In October 1922, Benito Mussolini's fascist Blackshirts executed the March on Rome. In November 1926, the fascist regime outlawed the PCI and imprisoned Antonio Gramsci, with the fascist prosecutor declaring: "We must stop this brain from functioning for twenty years."
 
-In prison, Gramsci authored his 3,000-page ***Prison Notebooks*** (*Quaderni del carcere*), developing revolutionary Marxist concepts of cultural hegemony, war of position, organic intellectuals, and passive revolution before dying in 1937. [1][2]`,
+In prison, Gramsci authored his 3,000-page ***Prison Notebooks*** (*Quaderni del carcere*), developing Western Marxist and Neo-Marxist concepts of cultural hegemony, war of position, organic intellectuals, and passive revolution before dying in 1937 (concepts later invoked by Eurocommunists to justify gradualist parliamentary reformism over Leninist revolutionary rupture). [1][2]`,
       keyFigures: ['Benito Mussolini', 'Antonio Gramsci', 'Palmiro Togliatti'],
       citationIds: [1, 2],
     },
@@ -141,7 +141,7 @@ To crush mounting labor and student dissent, the Meloni administration introduce
       label: 'Selections from the Prison Notebooks of Antonio Gramsci',
       publisher: 'Antonio Gramsci / International Publishers',
       year: '1971',
-      excerpt: 'Foundational theoretical text developing revolutionary Marxist concepts of cultural hegemony, war of position, organic intellectuals, and passive revolution.',
+      excerpt: 'Foundational Western Marxist and Neo-Marxist text developing concepts of cultural hegemony, war of position, organic intellectuals, and passive revolution.',
     },
     {
       id: 2,

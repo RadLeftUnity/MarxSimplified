@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-3-ch43-1",
     "targetText": "Compared with Table II, the\ngrain-rent from D is the same, namely, 6 qrs, but the money-rent has fallen\nfrom �18 to �9.",
-    "explanation": "Key theoretical concept in Differential Rent II : Second Case: Falling Price of Production: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "When the regulating price of production falls, physical grain rent can double while money rent stays flat or drops.",
+    "explanation": "Comparing his analytical tables, Marx demonstrates that higher agricultural productivity lowers the unit price of grain. As a result, landowners may receive the same or larger physical quantities of grain rent while their monetary rent income falls, proving that physical fertility and money revenue do not move in lockstep.",
+    "context": "In Chapter 43 (Differential Rent II: Second Case), Engels reconstructs Marx's tables for intensive investment when the regulating price of production falls.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch43-2",
     "targetText": "If it were to remain constant, = �3, then the worst soil A, which used to yield\nno rent with an investment of only �2�, would now yield rent without worse soil\nbeing brought under cultivation.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Productivity gains on the worst soil can lower the regulating market price instead of turning the worst soil into rent-bearing land.",
+    "explanation": "If a second investment on the worst soil A is more productive than the first, and the market price were somehow held constant, soil A would start yielding differential rent. Instead, competition drives the regulating price of production downward to match the new lower average cost, preventing rent from forming on A under pure differential rent.",
+    "context": "This passage in Chapter 43 explains why falling prices of production alter the distribution of surplus profit across all soil grades.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

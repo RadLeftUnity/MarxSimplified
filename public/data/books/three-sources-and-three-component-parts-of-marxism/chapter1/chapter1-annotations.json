@@ -1,0 +1,36 @@
+[
+  {
+    "id": "three-sources-ch1-ann-1",
+    "targetText": "And no other attitude is to be expected, for there can be no “impartial” social science in a society based on class struggle. In one way or another, all official and liberal science defends wage-slavery, whereas Marxism has declared relentless war on that slavery.",
+    "summary": "Social science cannot be politically neutral in a class-divided society because mainstream institutions defend the existing economic order.",
+    "explanation": "Lenin argues that academic economics, law, and sociology are never purely objective when they study wealth and power. Because universities, journals, and state institutions operate within capitalism, official theories tend to justify wage labor as natural or inevitable, whereas Marxism openly takes the side of the working class in abolishing exploitation.",
+    "context": "Written in 1913 for the legal Bolshevik journal Prosveshcheniye in Tsarist Russia, where Marxist publications faced censorship and academic hostility.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "three-sources-ch1-ann-2",
+    "targetText": "On the contrary, the genius of Marx consists precisely in his having furnished answers to questions already raised by the foremost minds of mankind. His doctrine emerged as the direct and immediate continuation of the teachings of the greatest representatives of philosophy, political economy and socialism.",
+    "summary": "Marxism is not a closed dogma invented from scratch, but a synthesis of the highest intellectual traditions of its era.",
+    "explanation": "Critics often dismissed Marxism as a narrow, rigid sect detached from mainstream culture. Lenin counters that Marx engaged deeply with the leading thinkers of Europe, taking their unresolved contradictions and resolving them through a unified materialist framework.",
+    "context": "Lenin was addressing both liberal critics and Russian Narodniks who treated Marxism as an alien or dogmatic import.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "three-sources-ch1-ann-3",
+    "targetText": "It is the legitimate successor to the best that man produced in the nineteenth century, as represented by German philosophy, English political economy and French socialism.",
+    "summary": "Marxism unites three major nineteenth-century traditions: German philosophy, English economics, and French socialism.",
+    "explanation": "This sentence gives the essay its structure and famous thesis. Each of the three most advanced countries in Europe contributed a key piece of modern thought: Germany in dialectics and materialism, Britain (the most industrialized economy) in the labor theory of value, and France (the crucible of modern revolutions) in socialist ideals and class politics.",
+    "context": "Friedrich Engels had earlier traced these same three national traditions in Socialism: Utopian and Scientific.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  }
+]

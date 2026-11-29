@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-the-physiocrats-ann-1",
     "targetText": "1: \"The whole value of the seed, too, is properly a fixed capital.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Adam Smith misclassifies seed as fixed capital because it stays on the farm, confusing physical location with value turnover.",
+    "explanation": "Marx criticizes Smith's muddled definition of fixed and circulating capital. Seed is completely consumed in a single agricultural cycle and transfers its entire value to the crop, making it circulating constant capital. Smith calls it fixed capital merely because it does not change owners in the market, showing his failure to grasp how value circulates.",
+    "context": "In Part III (The Physiocrats), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-physiocrats-ann-2",
     "targetText": "The Physiocrats Quesnay's Tableau �conomique shows in a few broad outlines how the annual result of the national production, representing a definite value, is distributed by means of the circulation in such a way that, other things being equal, simple reproduction, i.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Quesnay's Tableau Economique was the first attempt to map how society's annual product circulates to sustain simple reproduction.",
+    "explanation": "Marx credits the French Physiocrats, especially Francois Quesnay, for pioneering the macroeconomic study of social reproduction. Despite their mistaken belief that only agricultural labor creates surplus-value, Quesnay's Tableau brilliantly showed how commodities and money circulate between classes to replace both consumed inputs and subsistence goods. Marx's own reproduction schemas build directly on this scientific breakthrough.",
+    "context": "In Part III (The Physiocrats), Marx shifts from individual capital circuits to the reproduction and circulation of total social capital, reviewing earlier economic theories.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

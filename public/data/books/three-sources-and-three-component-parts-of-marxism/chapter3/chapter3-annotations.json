@@ -1,0 +1,45 @@
+[
+  {
+    "id": "three-sources-ch3-ann-1",
+    "targetText": "Adam Smith and David Ricardo, by their investigations of the economic system, laid the foundations of the labour theory of value. Marx continued their work; he provided a proof of the theory and developed it consistently. He showed that the value of every commodity is determined by the quantity of socially necessary labour time spent on its production.",
+    "summary": "Marx developed Smith and Ricardo's labor theory of value by showing that value depends on socially necessary labor time.",
+    "explanation": "A commodity's value is not determined by how slowly an individual worker makes it, but by the average labor time required under normal technological and social conditions. By grounding value in socially necessary labor time, Marx resolved inconsistencies left by classical English economists.",
+    "context": "This core concept is developed in the opening chapters of Marx's Capital, Volume 1 (1867).",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "three-sources-ch3-ann-2",
+    "targetText": "Where the bourgeois economists saw a relation between things (the exchange of one commodity for another) Marx revealed a relation between people.",
+    "summary": "Market exchange looks like an interaction between objects and prices, but it actually connects human producers.",
+    "explanation": "This is Marx's famous insight into commodity fetishism. When people buy and sell goods, prices appear to be natural properties of objects, hiding the fact that exchange is a social relationship between the workers who produced those goods.",
+    "context": "Classical economists treated market categories like money and capital as eternal things rather than historical social relations.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "three-sources-ch3-ann-3",
+    "targetText": "The worker spends one part of the day covering the cost of maintaining himself and his family (wages), while the other part of the day he works without remuneration, creating for the capitalist surplus-value, the source of profit, the source of the wealth of the capitalist class.",
+    "summary": "Capitalist profit comes from surplus-value, the unpaid portion of the worker's day beyond what covers their wages.",
+    "explanation": "Even when workers are paid the full market value of their labor-power, they produce more value during a workday than their wages cost. The capitalist appropriates this extra value as surplus-value, which is the true source of profit, interest, and rent.",
+    "context": "Lenin calls the doctrine of surplus-value the cornerstone of Marx's economic theory.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "three-sources-ch3-ann-4",
+    "targetText": "Production itself becomes more and more social: hundreds of thousands and millions of workers become bound together in a regular economic organism: but the product of this collective labour is appropriated by a handful of capitalists.",
+    "summary": "Capitalism organizes production collectively across millions of workers while keeping ownership and profits private.",
+    "explanation": "This is the fundamental contradiction of capitalism: factories, supply chains, and industries require cooperative, socialized labor on a massive scale, yet a tiny class of owners pockets the output. This contradiction fuels overproduction crises, unemployment, and the eventual push toward social ownership.",
+    "context": "Lenin also noted the rise of monopolies and trusts here, a theme he later analyzed in Imperialism, the Highest Stage of Capitalism (1916).",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
+  }
+]

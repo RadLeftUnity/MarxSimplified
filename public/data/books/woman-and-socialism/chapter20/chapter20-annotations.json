@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch20-ann-1",
     "targetText": "The economic revolution in industry and trade has also largely affected agricultural conditions.",
-    "summary": "Bebel examines how global grain competition, mortgage indebtedness, and capitalist land concentration ruin small peasants and drive rural populations into industrial cities, aggravating the cleavage between town and country.",
-    "explanation": "Bebel examines how global grain competition, mortgage indebtedness, and capitalist land concentration ruin small peasants and drive rural populations into industrial cities, aggravating the cleavage between town and country.",
+    "summary": "Capitalist industrialization transforms agriculture by integrating rural labor into industrial enterprises and eroding traditional village isolation.",
+    "explanation": "Bebel begins his analysis of the agrarian question by showing that capitalism does not leave the countryside untouched. Large landowners establish sugar refineries, distilleries, and breweries on their estates to exploit cheaper, less organized rural labor and avoid urban taxes and regulations. Simultaneously, conscription, railways, and communication awaken new needs among rural workers, undermining patriarchal deference and fueling demands for higher wages.",
+    "context": "The SPD's agrarian debates of the 1890s, exemplified by Karl Kautsky's 'The Agrarian Question' (1899), sought to understand how capitalism reshaped peasant and estate agriculture.",
     "topics": [
-      "Socialized Production",
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch20-ann-2",
+    "targetText": "European agriculture, and especially German agriculture, has entered upon a new phase of its development since the close of the seventies of the last century.",
+    "summary": "Cheap overseas grain imports from the 1870s onward triggered an agrarian crisis in Europe and accelerated mass migration from countryside to city.",
+    "explanation": "Steamships and North American railways flooded European markets with cheap grain from the United States, Canada, Argentina, Russia, and India, shattering the profitability of traditional Central European grain farming. Facing falling prices and brutal semi-servile conditions on eastern estates, millions of rural laborers and smallholders emigrated or fled to industrial cities like Berlin, Hamburg, and the Ruhr. This rural exodus created acute labor shortages on large estates while swelling the urban proletariat.",
+    "context": "Known as the Great Agrarian Crisis (1873 to 1896), this global price shock reshaped European tariff politics and accelerated Germany's urbanization.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch20-ann-3",
+    "targetText": "Sometimes the products are bought and the capital is loaned by one and the same person, and in that event the peasant is entirely in the hands of his creditor. In this manner the peasants of entire villages and districts are sometimes in the hands of a few creditors.",
+    "summary": "Mortgage debt, middlemen, and usurious credit reduce small peasants to nominal owners who are actually exploited by merchant and finance capital.",
+    "explanation": "Using German agricultural census data showing that over three-quarters of farms are under five hectares, Bebel dismantles the myth of the independent, prosperous smallholder. Lacking capital for machinery, fertilizer, or storage, small peasants must sell crops immediately at low prices to pay taxes, rent, and interest. Creditors often find it more profitable to leave indebted peasants on the land as nominal owners, extracting their surplus labor through high-interest mortgages rather than directly managing the farm.",
+    "context": "Bebel's analysis reflects Karl Kautsky's argument that small peasant survival often masked extreme self-exploitation and subordination to usury and merchant capital.",
+    "topics": [
+      "Political Economy",
+      "Petty Bourgeoisie",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch20-ann-4",
+    "targetText": "Soil that has been cultivated for ages, where for thousands of years many generations made a living, are transformed into a wilderness where deer may roam about, and the mountains that have been taken possession of by the capitalistic nobility or bourgeoisie are the hunting grounds of the chamois.",
+    "summary": "Aristocratic and bourgeois landlords expropriate entire peasant communities in Austria and Germany to convert productive land into private hunting preserves.",
+    "explanation": "Bebel draws a striking parallel between the historic clearances in Scotland and Ireland and contemporary land concentration in the Austrian Alps and German provinces. Nobles, clergy, and newly rich financiers buy up peasant farms and close off common Alpine pastures, depopulating villages to create luxury game reserves. Ironically, these same landlords then pose in parliament as defenders of the peasantry to demand grain and meat tariffs at the expense of urban workers.",
+    "context": "Bebel cites T. W. Teifen's 1906 study of Austrian property concentration, exposing the alliance between feudal aristocracy and industrial bourgeoisie in the Habsburg Empire.",
+    "topics": [
       "Class Struggle",
+      "Political Economy",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch20-ann-5",
+    "targetText": "Whatever the state and society may do to uphold these classes that form a considerable basis of the existing form of state and society, their endeavours remain patch-work. The agrarian taxes harm this portion of the agricultural population more than they benefit them.",
+    "summary": "Protective agricultural tariffs enrich large estate owners while harming the vast majority of small farmers who must buy food and work off-farm.",
+    "explanation": "Bebel demonstrates that around 80 percent of German farms do not produce enough grain to feed the farming family itself and rely on supplementary industrial wages. Consequently, high tariffs on imported grain raise the cost of living for small peasants just as they do for urban workers, while channeling windfall profits to large Junker estates. State agrarian policy is thus revealed as a class subsidy for big landowners disguised as peasant protection.",
+    "context": "This was a key point of contention between the SPD and conservative agrarian leagues (Bund der Landwirte) during the 1902 Bülow tariff debates.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch20-ann-6",
+    "targetText": "The powers of the state do not control the stock market, the stock market controls the powers of the state.",
+    "summary": "Financial speculation and stock-exchange magnates dominate commodity prices and subordinate state policy to private profit.",
+    "explanation": "Concluding his critique of capitalist agriculture and industry, Bebel points to the stock exchange as the supreme expression of a society governed by money. Speculators gamble on harvests, weather, public debt, and even rumors of war, dictating terms to producers and consumers alike. Rather than regulating capital in the public interest, bourgeois governments act as instruments of the financial oligarchy.",
+    "context": "Written during the era of rising German universal banks and international commodity speculation, this observation prefigures Marxist theories of finance capital.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy"
     ]
   }
 ]

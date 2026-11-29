@@ -1,14 +1,35 @@
 [
   {
+    "id": "das-kapital-vol-3-ch23-1",
     "targetText": "\" \"The rate of interest depends 1) on the rate of profit; 2) on the proportion in which the entire profit is divided between the lender and borrower.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "The interest rate is bounded by the general rate of profit and set by the supply-and-demand struggle between lenders and borrowers.",
+    "explanation": "Because interest is merely a fraction of gross profit, the general rate of profit sets the upper ceiling for the rate of interest over the long run. Within that ceiling, however, there is no \"natural\" rate of interest: the actual division of profit between passive money-lenders and active industrial capitalists is determined solely by competition in the loan market.",
+    "context": "In Chapter 22, Marx explains how gross profit splits into interest and profit of enterprise, refuting the classical notion of a natural interest rate.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch23-2",
     "targetText": "[5] However, the rate of interest also has a tendency to fall quite independently of the fluctuations in the rate of profit.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Interest rates tend to fall over time due to growing rentier wealth and centralized banking, independent of industrial profit shifts.",
+    "explanation": "Even apart from the long-run tendency of the rate of profit to fall, two forces push interest rates downward as capitalism matures: the growing class of rentiers living off interest income who compete to lend funds, and the expansion of banks that pool society's idle cash reserves.",
+    "context": "Chapter 22 notes this long-term downward pressure on interest rates to distinguish financial market trends from underlying industrial profitability.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch23-3",
     "targetText": "The development of the credit system and the attendant ever-growing control of industrialists and merchants over the money savings of all classes of society that is effected through the bankers, and the progressive concentration of these savings in amounts which can serve as money-capital, must also depress the rate of interest.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Banks centralize scattered savings from all classes into loanable money-capital, expanding credit supply and lowering interest rates.",
+    "explanation": "By gathering small household savings, worker deposits, and temporary business reserves into massive pools of loanable capital, the banking system turns idle cash into active money-capital. This concentration of credit supply intensifies competition among lenders and exerts downward pressure on interest rates.",
+    "context": "This passage in Chapter 22 highlights the social power of banking centralization, foreshadowing Marx's fuller analysis of credit and fictitious capital in Chapters 25 to 27.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

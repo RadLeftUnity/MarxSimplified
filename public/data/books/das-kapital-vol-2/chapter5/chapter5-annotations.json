@@ -1,6 +1,36 @@
 [
   {
+    "id": "das-kapital-vol-2-second-stage-function-of-productive-capital-ann-1",
     "targetText": "Function of Productive Capital The circuit of capital, which we have here considered, begins with the act of circulation M ; C, the transmutation of money into commodities ; purchase.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Once money buys labour-power and means of production, circulation pauses so productive consumption can occur.",
+    "explanation": "The purchase M-C is merely the prelude to the productive stage, where capital leaves the market and enters the workshop. Here, labour-power cannot be resold by the capitalist; it must be consumed in production alongside raw materials and machinery to create commodities of greater value.",
+    "context": "Marx transitions from the first circulation stage (M-C) to the second, productive stage (P) of the money-capital circuit.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-second-stage-function-of-productive-capital-ann-2",
+    "targetText": "Whatever the social form of production, labourers and means of\nproduction always remain factors of it. But in a state of separation from\neach other either of these factors can be such only potentially. For production\nto go on at all they must unite.",
+    "summary": "Every society must unite workers and means of production, and capitalism unites them through the wage-labour market.",
+    "explanation": "While labour and tools are universal requirements of human production, the specific way they are combined defines each historical mode of production. Under capitalism, workers are separated from the means of production and can only reunite with them by selling their labour-power to capitalists.",
+    "context": "This passage grounds the second stage of capital's circuit in historical materialism, showing that productive capital is a historically specific social relation rather than a natural feature of industry.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-second-stage-function-of-productive-capital-ann-3",
+    "targetText": "Human labour-power is by nature no more capital than by means of production.\nThey acquire this specific social character only under definite, historically\ndeveloped conditions, just as only under such conditions the character\nof money is stamped upon precious metals, or that of money-capital upon\nmoney.",
+    "summary": "Tools and human labour become capital only under capitalist social relations, not by their physical nature.",
+    "explanation": "Bourgeois economics naturalizes capital by confusing machines and raw materials with capital itself. Marx insists that means of production and labour-power only function as productive capital when private ownership and wage-labour force them into the circuit of value self-expansion.",
+    "context": "Marx reinforces his critique of economic fetishism within Part I's analysis of productive capital.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

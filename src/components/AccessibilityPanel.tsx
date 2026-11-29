@@ -23,7 +23,7 @@ interface AccessibilityPanelProps {
 
 export const DEFAULT_A11Y_SETTINGS: AccessibilitySettings = {
   fontSize: 'normal',
-  fontFamily: 'sans',
+  fontFamily: 'serif',
   lineHeight: 'normal',
   theme: 'dark',
 };

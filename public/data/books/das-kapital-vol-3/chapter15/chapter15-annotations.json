@@ -2,6 +2,33 @@
   {
     "id": "das-kapital-vol-3-ch15-1",
     "targetText": "If we consider the enormous development of the productive forces\nof social labour in the last 30 years alone as compared with all preceding\nperiods; if we consider, in particular, the enormous mass of fixed capital,\naside from the actual machinery, which goes into the process of social\nproduction as a whole, then the difficulty which has hitherto troubled the\neconomist, namely to explain the falling rate of profit, gives place to its\nopposite, namely to explain why this fall is not greater and more rapid. There\nmust be some counteracting influences at work, which cross and annul the effect\nof the general law, and which give it merely the characteristic of a tendency,\nfor which reason we have referred to the fall of the general rate of profit as\na tendency to fall.",
-    "explanation": "The falling rate of profit is only a tendency because counteracting forces slow it down: intensifying worker exploitation, depressing wages below value, cheapening raw materials, expanding foreign trade, and growing the stock-capital sector."
+    "summary": "Counteracting forces slow down and offset the fall in the profit rate, making it a tendency rather than a straight-line collapse.",
+    "explanation": "Given the massive growth of fixed capital and industrial machinery, Marx notes that the real puzzle is why the rate of profit has not fallen even faster. He identifies six counteracting influences: intensifying worker exploitation, depressing wages below value, cheapening constant capital, relative overpopulation, foreign trade, and the growth of stock-capital.",
+    "context": "Chapter 14 immediately follows Chapter 13's statement of the law, explaining why empirical profit rates fluctuate and recover rather than plunging uninterruptedly.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch15-2",
+    "targetText": "This factor does not abolish the general law. But it causes that law to act rather as a tendency, i.e., as a law whose absolute action is checked, retarded, and weakened, by counteracting circumstances.",
+    "summary": "Counteracting factors weaken and delay the falling rate of profit without eliminating its underlying necessity.",
+    "explanation": "Raising the rate of surplus-value through longer hours or faster work paces can temporarily lift profitability, yet the same mechanization that intensifies labor also tends to reduce the number of workers employed per unit of capital. Marx emphasizes that these opposing pressures do not cancel the law out; they turn it into a contradictory tendency.",
+    "context": "Within Section I of Chapter 14, Marx clarifies the dialectical relationship between a structural economic law and its counter-tendencies.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch15-3",
+    "targetText": "the value of the constant capital does not increase in the same proportion as its material volume.",
+    "summary": "Rising productivity cheapens machines and raw materials, so constant capital's value grows slower than its physical mass.",
+    "explanation": "Although a modern factory worker processes vastly more cotton and operates far larger machinery than an artisan, improved productivity in agriculture and machine-building lowers the unit value of those inputs. Cheapening the elements of constant capital slows the rise in c/v and acts as a major brake on the falling rate of profit.",
+    "context": "In Section III of Chapter 14, Marx shows how the same productivity gains that drive the law of the falling rate of profit simultaneously generate one of its strongest counter-tendencies.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

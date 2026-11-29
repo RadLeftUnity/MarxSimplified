@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-ch36-the-time-of-circulation-ann-1",
     "targetText": "But successive shipments of commodities can start their passage\nat shorter intervals of time and thus reach the market one after another\nwithout accumulating in large quantities as potential commodity-capital\nbefore actual shipment.",
-    "explanation": "Key theoretical concept in The Time of Circulation: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Staggered, frequent shipments keep commodities flowing to market without building up idle warehouse stockpiles.",
+    "explanation": "When transport networks like railways and steamships operate regularly, capitalists can dispatch smaller batches continuously instead of waiting to fill giant seasonal shipments. This compresses circulation time and reduces the capital tied up in waiting inventory.",
+    "context": "In Chapter 14, Marx examines how selling time and physical transport distance determine the circulation segment of turnover.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-ch36-the-time-of-circulation-ann-2",
     "targetText": "A similar effect is produced in various branches of business by\nthe more or less prolonged periods in which rather large quantities of\nraw material are thrown on the market.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Seasonal raw-material harvests force firms to buy in bulk and hold reserves, extending the purchasing side of circulation time.",
+    "explanation": "Just as selling time delays the return of money, buying time requires firms to hold money reserves or raw-material stockpiles when supplies arrive seasonally, such as cotton or grain. Reliable transport and communications help smooth these purchasing intervals and free up capital.",
+    "context": "Marx analyzes both selling time and buying time in Chapter 14 to show how market logistics shape capital's turnover speed.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

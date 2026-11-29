@@ -1,10 +1,23 @@
 [
   {
+    "id": "das-kapital-vol-2-book-keeping-ann-1",
     "targetText": "As unity within its circuits, as value in motion, whether in the sphere of production or in either phase of the sphere of circulation, capital exists ideally only in the form of money of account, primarily in the mind of the producer of commodities, the capitalist producer of commodities.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Book-keeping tracks capital's movement across production and circulation in the ideal form of money of account.",
+    "explanation": "Because industrial capital constantly changes physical and value forms, capitalists must track prices, costs, and balances symbolically on paper. Money of account allows the capitalist to monitor value in motion, even though accounting itself is a pure circulation cost that creates no new value.",
+    "context": "In Chapter 6's subsection on book-keeping, Marx explains why accounting is indispensable to capitalist control yet remains unproductive overhead.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-book-keeping-ann-2",
     "targetText": "If his capital is already functioning, is engaged in the process of its own constant reproduction, he must continually reconvert a part of his product into a book-keeper, clerks, and the like, by transforming that part into money.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Maintaining accounting and clerical staff diverts a portion of the social product into unproductive circulation expenses.",
+    "explanation": "To keep track of continuous reproduction, capitalists must hire book-keepers and clerks and pay for office supplies out of realized commodity sales. Like buying and selling, this clerical labour is socially necessary under commodity production, even though it adds no surplus-value.",
+    "context": "Marx shows how book-keeping grows with the scale and social concentration of capitalist production in Part I.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

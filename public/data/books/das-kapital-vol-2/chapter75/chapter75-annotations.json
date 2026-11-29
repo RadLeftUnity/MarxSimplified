@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-replacement-of-the-fixed-capital-ann-1",
     "targetText": "Replacement of the Fixed Capital In the analysis of the exchanges of the annual reproduction the following presents great difficulty.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Asymmetrical fixed capital replacement threatens the balance between Department I and Department II under simple reproduction.",
+    "explanation": "Marx explains why fixed capital depreciation disrupts the neat annual equation I(v + s) = IIc. If some Department II capitalists only hoard depreciation money while others buy new machines in kind, the flow of money and commodities between Department I and Department II can fall out of sync. Maintaining equilibrium requires that total annual money hoarded for depreciation equals total fixed capital replaced in kind.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Replacement of the Fixed Capital), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-replacement-of-the-fixed-capital-ann-2",
     "targetText": "Replacement of the Fixed Capital In the analysis of the exchanges of the annual reproduction the following presents great difficulty.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Asymmetrical fixed capital replacement threatens the balance between Department I and Department II under simple reproduction.",
+    "explanation": "Marx explains why fixed capital depreciation disrupts the neat annual equation I(v + s) = IIc. If some Department II capitalists only hoard depreciation money while others buy new machines in kind, the flow of money and commodities between Department I and Department II can fall out of sync. Maintaining equilibrium requires that total annual money hoarded for depreciation equals total fixed capital replaced in kind.",
+    "context": "In Chapter 20's analysis of Simple Reproduction (Replacement of the Fixed Capital), Marx resolves how constant capital, variable capital, and surplus-value are replaced in both value and material form across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

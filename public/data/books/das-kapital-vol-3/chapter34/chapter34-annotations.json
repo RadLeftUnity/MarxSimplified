@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-3-ch34-1",
     "targetText": "Wilson asks the arch-usurer Chapman, whether he does not regard his high rate of interest as a sign of great prosperity and a high rate of profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Marx examines testimony from bankers to refute the claim that high interest rates automatically signal high industrial profits.",
+    "explanation": "By citing James Wilson's questioning of the financier Chapman, Marx exposes how bankers mistake tight credit and rising interest rates for healthy business prosperity. In reality, interest rates often peak during periods of speculative strain or impending crisis when industrial profits are already under pressure.",
+    "context": "In Chapter 34 (The Medium of Circulation in the Credit System), Marx continues his critique of British banking theories and parliamentary inquiries into the 1847 and 1857 crises.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch34-2",
     "targetText": "But the very existence of these bills of exchange depends in turn on credit, which the industrialists and merchants mutually give one another.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Bills of exchange depend on mutual commercial credit extended between industrialists and merchants before banks even discount them.",
+    "explanation": "Marx shows that credit money does not originate solely from central bank note issuance, as the Currency School claimed. Instead, bills of exchange emerge organically from commodity circulation when capitalists buy and sell on credit, making the credit system rooted in the real reproduction process.",
+    "context": "Chapter 34 establishes that commercial credit is the foundation upon which bank credit and banknote circulation rest.",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

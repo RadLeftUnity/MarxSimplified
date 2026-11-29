@@ -1,14 +1,35 @@
 [
   {
+    "id": "das-kapital-vol-3-ch57-1",
     "targetText": "The problem of transformation of values into production prices, the decline of the rate of profit, crisis theory, the analysis of the credit system ; all these questions refer to parts of the third volume of Capital Soon the question was raised as to how strongly Engels intervened into Marx's text during the editing of the manuscript (e.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "The 1992 publication of Marx's original 1864 to 1865 manuscript in MEGA allowed scholars to compare Marx's draft with Engels' 1894 edition.",
+    "explanation": "Because Volume 3 covers contentious topics like the transformation problem, the falling rate of profit, crisis theory, and credit, readers long wondered how much Engels reshaped Marx's rough draft. Comparing the 1894 book against the raw MEGA II/4.2 manuscript reveals both Engels' immense editorial labor and the places where his structuring influenced later interpretations.",
+    "context": "Chapter 57 is an appendix essay examining Engels' editing of Volume 3 in light of Marx's original 1864 to 1865 manuscripts.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch57-2",
     "targetText": "Marx did not structure the third chapter of his manuscript, which deals with the \"Law of the Tendency of the Rate of Profit to Fall.",
-    "explanation": "The tendential fall of the rate of profit occurs because technological progress increases constant capital faster than living labor power, shrinking the relative source of surplus value."
+    "summary": "Engels divided Marx's unsegmented chapter on the falling rate of profit into three distinct chapters (Chapters 13 to 15).",
+    "explanation": "While Marx's draft on the tendency of the rate of profit to fall flowed continuously from the core law into counteracting factors and crisis reflections, Engels split it into three separate chapters. This editorial division made the text far more readable, though it also shaped how twentieth-century Marxists debated crisis theory.",
+    "context": "This section of Chapter 57 analyzes how Engels' chapter divisions affected later readings of Marx's crisis theory.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch57-3",
     "targetText": "Fictitious Capital\" (MEGA II.",
-    "explanation": "Fictitious capital refers to financial paper assets (stocks, bonds, debt obligations) whose value represents claims on future surplus value rather than active physical production."
+    "summary": "Engels assembled Chapters 25 through 35 on credit and banking from Marx's sprawling draft section titled 'Credit. Fictitious Capital.'",
+    "explanation": "Marx left his notes on banking, credit, and fictitious capital as a massive, loosely organized collection of excerpts, commentary, and parliamentary quotes. Engels rearranged these materials, integrated footnotes into the main body, and added transitional bridges to produce a coherent Part V.",
+    "context": "Chapter 57 documents how Engels constructed the famous Part V credit chapters out of Marx's raw research notebooks.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy"
+    ]
   }
 ]

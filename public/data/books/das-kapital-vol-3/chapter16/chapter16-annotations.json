@@ -2,6 +2,35 @@
   {
     "id": "das-kapital-vol-3-ch16-1",
     "targetText": "On the other hand, the rate of self-expansion of the total capital, or the\nrate of profit, being the goal of capitalist production (just as self-expansion\nof capital is its only purpose), its fall checks the formation of new\nindependent capitals and thus appears as a threat to the development of the\ncapitalist production process. It breeds over-production, speculation, crises,\nand surplus-capital alongside surplus-population. Those economists, therefore,\nwho, like Ricardo, regard the capitalist mode of production as absolute, feel\nat this point that it creates a barrier itself, and for this reason attribute\nthe barrier to Nature (in the theory of rent), not to production. But the main\nthing about their horror of the falling rate of profit is the feeling that\ncapitalist production meets in the development of its productive forces a\nbarrier which has nothing to do with the production of wealth as such; and this\npeculiar barrier testifies to the limitations and to the merely historical,\ntransitory character of the capitalist mode of production; testifies that for\nthe production of wealth, it is not an absolute mode, moreover, that at a\ncertain stage it rather conflicts with its further development.",
-    "explanation": "Profit is the sole purpose of capitalist production. When the rate of profit falls, new investment stalls, existing capitalists devour smaller competitors, overproduction builds up, speculation surges, and economic crises erupt."
+    "summary": "A falling rate of profit halts new investment, breeds speculation and crises, and exposes capitalism as a historically limited system.",
+    "explanation": "Because profit is the sole motive of capitalist production, a falling rate of profit slows new capital formation, intensifies competition that destroys smaller firms, and fuels speculative bubbles and overproduction crises. Marx highlights why bourgeois economists like Ricardo feared this law: it proves that the barrier to human wealth is capitalist relations themselves, demonstrating that capitalism is transitory rather than eternal.",
+    "context": "Chapter 15 unfolds the internal contradictions of the falling rate of profit, showing how the law turns productive progress into periodic economic crises.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch16-2",
+    "targetText": "The conditions of direct exploitation, and those of realising it, are not identical. They diverge not only in place and time, but also logically. The first are only limited by the productive power of society, the latter by the proportional relation of the various branches of production and the consumer power of society.",
+    "summary": "Squeezing surplus-value from workers in production is distinct from selling commodities on the market to realize that profit.",
+    "explanation": "Capitalists can extract vast surplus-value inside factories limited only by technology and workforce size, but turning those goods into money requires buyers with effective demand. Because capitalist distribution restricts working-class consumption to narrow limits while pushing endless accumulation, production constantly outstrips the market's capacity to absorb commodities.",
+    "context": "In Section I of Chapter 15, this distinction explains why crisis is rooted in the clash between expanded production and restricted working-class consumption.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch16-3",
+    "targetText": "It is no contradiction at all on this self-contradictory basis that there should be an excess of capital simultaneously with a growing surplus of population.",
+    "summary": "Capitalism routinely produces idle capital alongside unemployed workers because profitability, not human need, governs investment.",
+    "explanation": "From the standpoint of meeting human needs, having unused machinery and unemployed workers at the same time appears absurd. Yet under capitalism, capital is only deployed when it yields an acceptable rate of profit; when profit rates fall or markets clog, capital sits idle and workers are thrown into the reserve army of labor simultaneously.",
+    "context": "This observation in Chapter 15 captures the central paradox of capitalist stagnation and crisis, setting the stage for Part IV and Part V's analysis of idle money and credit.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   }
 ]

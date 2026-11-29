@@ -1,6 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-3-ch40-1",
     "targetText": "When it had risen to 30 shillings per quarter, B could be taken under cultivation, and when it reached 60 shillings A could be taken under cultivation; and the capital invested did not have to content itself with a rate of profit lower than 20%.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "As rising demand forces cultivation onto less fertile soils, the worst soil sets the market price and generates rent on better lands.",
+    "explanation": "Using numerical examples of soils A through D, Marx shows how the regulating price of wheat is set by the worst land still needed to meet social demand (allowing its capitalist farmer the average 20 percent profit). All more fertile soils produce wheat more cheaply, so their surplus profit grows with each step down in soil quality and is captured by landlords as differential rent.",
+    "context": "In Chapter 40 (Differential Rent I), Marx analyzes differences in soil fertility and location across distinct plots cultivated simultaneously.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch40-2",
+    "targetText": "A comparison of these three tables (whereby sequence I is to be taken twice,\nrising from A to D, and descending from D to A), which may be considered either\nas given gradations under some stage of society, for instance, as existing side\nby side in three different countries, or as succeeding one another in different\nperiods of development within the same country, shows:",
+    "summary": "Differential rent arises from unequal soil fertility regardless of whether cultivation moves from best to worst land or worst to best.",
+    "explanation": "Marx refutes Ricardo's rigid historical assumption that humanity always farms the most fertile land first and is inevitably forced onto poorer soils. Differential rent I depends only on the simultaneous existence of soils of varying fertility and location, whether agriculture expands onto worse land or improves onto better land.",
+    "context": "This methodological point in Chapter 40 separates the structural logic of differential rent from Malthusian and Ricardian claims of inevitable diminishing returns.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch40-3",
+    "targetText": "For practical cultivation higher soil fertility coincides with greater\ncapability of immediate exploitation of such fertility. The latter may be\ngreater in a naturally poor soil than in a naturally rich one; but it is the\nkind of soil which a colonist will take up first, and must take up when capital\nis wanting.",
+    "summary": "Historically, cultivators often farm lighter, poorer soils first because rich soils require heavy capital and drainage to work.",
+    "explanation": "Marx points out that natural fertility is not an abstract geological fact, but depends on the existing level of technology and available capital. Settlers or capital-poor farmers frequently begin on light, dry soils that are easy to plow, moving to richer river valleys only after society develops drainage and heavy implements.",
+    "context": "This closing observation in Chapter 40 reinforces Marx's historical-materialist critique of bourgeois natural-law theories of agriculture.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

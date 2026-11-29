@@ -1,14 +1,34 @@
 [
   {
+    "id": "das-kapital-vol-2-the-turnover-of-an-individual-variable-capital-ann-1",
     "targetText": "But because in the case of A the circuit, the turnover of the advanced capital, is consummated, the replacement value after the lapse of the first 5 weeks is already in the form in which it can set new labour-power in motion for a term of 5 weeks ; in its original form, the money-form.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "A fast-turning individual capital recovers its wage outlay in money form early enough to reuse the same cash repeatedly.",
+    "explanation": "When capital A completes its 5-week turnover, the money returned from sales can immediately pay the next 5 weeks of wages without needing a huge upfront reserve. By contrast, a slow-turning capital B with a 50-week cycle must advance ten times as much money-capital upfront to employ the same weekly workforce.",
+    "context": "In Section II of Chapter 16, Marx compares fast-turning and slow-turning individual variable capitals to show how turnover affects capital efficiency.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-turnover-of-an-individual-variable-capital-ann-2",
     "targetText": "The Turnover of the Individual Variable Capital \"Whatever the form of the process of production in a society, it must be a continuous process, must continue to go periodically through the same phases.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Every society must organize production as a continuous, self-renewing process rather than a one-off event.",
+    "explanation": "Because human needs are continuous, social production cannot stop after a single batch of goods; it must constantly renew its inputs and labour-power. Under capitalism, this continuity takes the form of recurring capital turnovers driven by surplus-value.",
+    "context": "Marx quotes Volume 1 here to ground the turnover of individual variable capital in the universal requirement of continuous social reproduction.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-turnover-of-an-individual-variable-capital-ann-3",
     "targetText": "When viewed therefore as a connected whole and as flowing on with incessant renewal, every social process of production is, at the same time, a process of reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Continuous production is simultaneously reproduction, renewing both material goods and the class relations of production.",
+    "explanation": "Looking at individual capitals in isolation hides how each turnover depends on the simultaneous renewal of other capitals and the working class. Viewing production as an unbroken flow reveals that capital's turnover reproduces both commodities and wage-labour itself.",
+    "context": "This principle in Chapter 16 prepares the transition from individual capital turnover to the social point of view.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   }
 ]

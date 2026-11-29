@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-the-working-period-smaller-than-the-circulation-period-ann-1",
     "targetText": "The Working Period Smaller than the Circulation Period We begin by assuming once more a period of turnover of 9 weeks, of which 3 weeks are assigned to the working period with an available capital I of &pound;300.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "When circulation lasts longer than production, more than two supplemental capitals are needed to prevent factory shutdowns.",
+    "explanation": "If it takes three weeks to produce a batch of goods but six weeks to sell it and collect payment, the capitalist needs three separate tranches of 300 pounds operating in rotation. Long circulation periods therefore inflate the total capital advance relative to active productive capital.",
+    "context": "In Section III of Chapter 15, Marx analyzes the case where market circulation outlasts the factory working period.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-working-period-smaller-than-the-circulation-period-ann-2",
     "targetText": "In this entire section we have discussed only the turnovers of the circulating capital, not those of the fixed, for the simple reason that the question at issue has nothing to do with fixed capital.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Fixed capital remains in the factory regardless of sales delays, so the cash-bridge problem belongs strictly to circulating capital.",
+    "explanation": "Machines and buildings do not have to be repurchased every three weeks when goods are waiting in transit or on store shelves. Only circulating capital (wages and raw materials) must be continually re-advanced in money form to keep production moving during circulation lags.",
+    "context": "Marx clarifies the analytical boundary of Chapter 15's turnover models before summarizing the general conclusions.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

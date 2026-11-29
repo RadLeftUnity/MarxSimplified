@@ -122,7 +122,7 @@ Following the 1917 Russian Revolution and the 1919 Seattle General Strike, the C
 
 US corporations (Ford, IBM, Standard Oil, DuPont, ITT) maintained business ties with Nazi Germany throughout the 1930s, with some operations continuing after 1939. The US entered WWII after Pearl Harbor in 1941.
 
-Exiled from Nazi Germany, Frankfurt School theorists (Theodor Adorno, Max Horkheimer, Herbert Marcuse, Erich Fromm) relocated to Columbia University, analyzing how the Culture Industry (Kulturindustrie) uses mass entertainment (film, radio, advertising, pop music) to pacify working-class revolutionary consciousness. Their work Dialectic of Enlightenment (1944) critiqued instrumental reason and the authoritarian tendencies within modernity.
+Exiled from Nazi Germany, Frankfurt School theorists (Theodor Adorno, Max Horkheimer, Herbert Marcuse, Erich Fromm) relocated to Columbia University, developing a Neo-Marxist and Western Marxist critique of the Culture Industry (*Kulturindustrie*) that argued mass entertainment (film, radio, advertising, pop music) pacified working-class revolutionary consciousness. Their work *Dialectic of Enlightenment* (1944) shifted focus away from Marxist-Leninist party organizing and materialist political economy toward philosophical pessimism and cultural criticism.
 
 Following WWII, the 1944 Bretton Woods conference established the US Dollar as global reserve currency, backed by gold, and created the IMF and World Bank. The US dropped atomic bombs on Hiroshima and Nagasaki in August 1945, demonstrating imperial hegemony and initiating the nuclear age. [4][5]`,
       keyFigures: ['Franklin D. Roosevelt', 'Theodor Adorno', 'Max Horkheimer', 'Herbert Marcuse', 'Paul Robeson', 'Harry S. Truman'],
@@ -273,7 +273,7 @@ In response, American workers continue a historic trade union revival: Shawn Fai
       label: 'Capitalism and Slavery & Dialectic of Enlightenment (Frankfurt School)',
       publisher: 'Eric Williams, Theodor Adorno & Max Horkheimer / UNC Press & Continuum',
       year: '1947',
-      excerpt: 'Foundational analysis of chattel slavery primitive accumulation and the Frankfurt School critique of the Culture Industry pacifying class consciousness.',
+      excerpt: 'Foundational analysis of chattel slavery primitive accumulation alongside the Neo-Marxist Frankfurt School critique of the Culture Industry.',
     },
     {
       id: 5,

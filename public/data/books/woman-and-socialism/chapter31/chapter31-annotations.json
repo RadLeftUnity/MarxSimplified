@@ -2,11 +2,66 @@
   {
     "id": "bebel-ws-ch31-ann-1",
     "targetText": "There are people who regard the question of population as one of the most important and urgent of all, because, they claim that we are threatened with over-population, indeed, that it is already at hand.",
-    "summary": "Refuting Thomas Malthus's reactionary theory of overpopulation, Bebel proves with agricultural and scientific data that the earth can abundantly feed many times its current population once land and science are freed from capitalist artificial scarcity, while emancipated women will freely regulate childbearing.",
-    "explanation": "Refuting Thomas Malthus's reactionary theory of overpopulation, Bebel proves with agricultural and scientific data that the earth can abundantly feed many times its current population once land and science are freed from capitalist artificial scarcity, while emancipated women will freely regulate childbearing.",
+    "summary": "Bebel introduces the Malthusian overpopulation scare and frames the population question as an international problem of production and distribution.",
+    "explanation": "Following Marx's characterization of Thomas Malthus's Essay on the Principle of Population as a superficial plagiarism written to excuse poverty, Bebel challenges the claim that human reproduction inevitably outstrips food supply. He argues that fears of overpopulation recurrently emerge during periods of social decay, when ruling classes blame natural laws rather than unjust property relations for mass hunger.",
+    "context": "Thomas Robert Malthus published his Essay on the Principle of Population in 1798 during Britain's Industrial Revolution, and his arguments were revived by late nineteenth-century Neo-Malthusians and German economists.",
     "topics": [
-      "Socialized Production",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch31-ann-2",
+    "targetText": "During such a time the ruling classes, who have good cause to consider the world, as it is, the best of worlds, had to seek a plausible explanation, relieving them of all responsibility, for so contradictory a phenomenon as the pauperization of the masses in the midst of increasing wealth and flourishing industry. Nothing was more convenient than to blame the too rapid increase of the workingmen by their having too many children for this state of affairs, instead of blaming the fact that they were being made superfluous by the process of production, and the further fact that the soil was becoming accumulated in the hands of the landlords.",
+    "summary": "Bebel explains that Malthusianism became popular because it absolved landlords and capitalists of responsibility for industrial poverty.",
+    "explanation": "Examining England's industrial revolution alongside ancient Roman latifundia and Reformation-era land enclosures, Bebel shows that mass pauperization arises from expropriating producers from the land and concentrating wealth. Blaming workers' family size turns a social contradiction (mechanized abundance alongside working-class destitution) into a convenient moral alibi for the bourgeoisie.",
+    "context": "Just as Roman aristocrats turned grain fields into private estates and English landlords enclosed common lands, nineteenth-century mechanization displaced handicraft workers while boosting aggregate output.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch31-ann-3",
+    "targetText": "This system, : as has been shown, : consists in the separation of the worker from his means of production, be it the land or tools, and their transfer into the hands of the capitalists. This system constantly creates new branches of industry, developes and concentrates them, but it also constantly turns out into the street new masses of the population and makes them \"superfluous.\"",
+    "summary": "Bebel demonstrates that capitalism itself manufactures a relative surplus population by displacing workers and turning farmland into landlord estates.",
+    "explanation": "Drawing on Marx's theory of the reserve army of labor and evidence from Ireland, Scotland, Hungary, and Italy, Bebel proves that overpopulation is a social product rather than a biological inevitability. Land monopoly, debt, and militarism force millions to emigrate from fertile countries, while domestic industry simultaneously demands cheap child labor in sweatshops.",
+    "context": "In Ireland, British landlordism converted millions of acres of tilled soil into grazing pastures and hunting grounds, cutting the island's population from 8 million to 4.3 million over the nineteenth century.",
+    "topics": [
+      "Political Economy",
       "Class Struggle",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch31-ann-4",
+    "targetText": "The \"law of decrease of the productivity of the soil\" is a notion of Malthus that could be accepted at a time when agriculture was very undeveloped, but it has long since been refuted by science and experience. The yield of a field is in direct ratio to the amount of human labor power (including science and technic) expended on it, and to the amount of proper fertilizers applied to it.",
+    "summary": "Bebel refutes the Malthusian law of diminishing soil returns by citing agricultural chemistry, mechanization, and vast uncultivated global farmland.",
+    "explanation": "Appealing to agricultural chemist Justus von Liebig and economist Johann Karl Rodbertus, Bebel shows that soil fertility is expandable through scientific fertilization, irrigation, and steam-powered cultivation. Surveying Europe, the Americas, Asia, Africa, and oceanic fisheries, he concludes that humanity suffers from a shortage of organized labor and rational social institutions, not a shortage of arable earth.",
+    "context": "Justus von Liebig's mid-nineteenth-century breakthroughs in soil chemistry and mineral fertilizers revolutionized European agriculture and undermined classical assumptions of fixed natural limits.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch31-ann-5",
+    "targetText": "Everywhere it is the social institutions : the existing methods of production and distribution of the products : that cause misery and want, not a too great number of people.",
+    "summary": "Bebel exposes the irrationality of capitalist hunger amidst abundance, where good harvests ruin farmers and speculators destroy food to keep prices high.",
+    "explanation": "Pointing to grain tariffs, deliberate crop destruction, and military maneuvers that trample fields, Bebel illustrates the absurdity of fearing overpopulation when capitalism suffers from crises of overproduction. Millions starve not because food is lacking, but because they lack the purchasing power to buy commodities produced for private profit.",
+    "context": "Late nineteenth-century European agrarian protectionism imposed high grain tariffs to shield large landowners from cheap American and Russian imports, raising bread prices for urban workers.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch31-ann-6",
+    "targetText": "In the future one factor will be decisive in regard to the question of population: the higher, freer position of woman. As a rule, intelligent and energetic women are not inclined to regard a number of children as a \"Godsend,\" and to spend the best years of their lives in a condition of pregnancy, or with babes at their breasts.",
+    "summary": "Bebel argues that women's emancipation and rising living standards will naturally moderate birth rates under socialism without coercive state policies.",
+    "explanation": "Confirming Marx's insight that each historical mode of production has its own law of population, Bebel notes that extreme poverty currently drives high birth rates, whereas educated, economically independent women choose smaller families. By uniting scientific planning with women's bodily autonomy, socialism consciously harmonizes population growth with social resources.",
+    "context": "Bebel's argument refuted conservative economist Adolf Wagner and Neo-Malthusian polemicist H. Ferdy, who demanded marriage restrictions for workers or claimed socialism would collapse under unchecked population growth.",
+    "topics": [
+      "Family and Gender",
       "Historical Materialism"
     ]
   }

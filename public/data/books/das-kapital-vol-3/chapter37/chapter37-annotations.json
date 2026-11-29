@@ -1,10 +1,24 @@
 [
   {
+    "id": "das-kapital-vol-3-ch37-1",
     "targetText": "In our times, it is the rate of profit which regulates the rate of interest.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Under developed capitalism, the general rate of profit sets the upper limit and regulating standard for the rate of interest.",
+    "explanation": "Unlike pre-capitalist societies where usurers extracted arbitrary, ruinous interest from peasants and feudal lords, modern capitalism subordinates interest-bearing capital to industrial production. Interest becomes a mere fraction of the average profit produced by wage-labor.",
+    "context": "In Chapter 37 (Pre-Capitalist Relationships), Marx contrasts modern credit under industrial capitalism with ancient and feudal usury.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "das-kapital-vol-3-ch37-2",
     "targetText": "Pre-Capitalist Relationships Interest-bearing capital, or, as we may call it in its antiquated form, usurer's capital, belongs together with its twin brother, merchant's capital, to the antediluvian forms of capital, which long precede the capitalist mode of production and are to be found in the most diverse economic formations of society.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods."
+    "summary": "Usurer's capital and merchant's capital are ancient forms of capital that existed long before the capitalist mode of production.",
+    "explanation": "Marx explains that lending money at interest and trading for profit emerged across slave, feudal, and petty-commodity societies without transforming production itself. In pre-capitalist formations, usury parasitically drained producers and rulers alike without creating wage-labor or modern industrial accumulation.",
+    "context": "Chapter 37 closes Part V by situating interest-bearing capital historically, showing how capitalism revolutionizes credit from external usury into an instrument of socialized production.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
   }
 ]

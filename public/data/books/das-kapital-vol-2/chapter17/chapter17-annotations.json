@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-the-time-of-circulation-ann-1",
     "targetText": "The total time during which it describes its circuit is therefore equal to the sum of its time of production and its time of circulation.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Capital's total circuit duration equals its time spent in production plus its time spent in market circulation.",
+    "explanation": "Capital does not only spend time inside the factory; it also spends time in the market as money waiting to buy inputs and as commodities waiting to be sold. Both periods together determine how long capital takes to complete one full circuit.",
+    "context": "Chapter 5 introduces circulation time as a distinct magnitude that limits how rapidly capital can self-expand.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-time-of-circulation-ann-2",
     "targetText": "2) The time of circulation is but a phase of the time of turnover; the latter however includes the time of production or reproduction.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Circulation time is a negative limit on value creation because it delays capital's return to the productive phase.",
+    "explanation": "During circulation time, capital undergoes only formal metamorphoses between commodity and money without generating any surplus-value. Shortening circulation time therefore increases the number of productive turnovers per year and boosts annual profit.",
+    "context": "Marx defines the relationship between circulation time and turnover time here, laying the groundwork for Part II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-time-of-circulation-ann-3",
     "targetText": "2) The time of circulation is but a phase of the time of turnover; the latter however includes the time of production or reproduction.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Turnover time encompasses both production and circulation, uniting the factory and the market into one temporal measure.",
+    "explanation": "To understand the efficiency of capital accumulation, one cannot examine production time alone; the entire span from advancing money to recovering it must be measured. Production and circulation times mutually constrain each other in determining the pace of reproduction.",
+    "context": "This point in Chapter 5 establishes the analytical bridge between Part I's circuits and Part II's turnover theory.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

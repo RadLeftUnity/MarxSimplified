@@ -1,6 +1,37 @@
 [
   {
+    "id": "das-kapital-vol-3-ch48-1",
     "targetText": "The high rate of profit in the Middle Ages is not entirely due to the low composition of capital, in which the variable component invested in wages predominates.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "High medieval profit rates reflected low capital composition and merchant swindling of feudal landlords rather than modern capitalist relations.",
+    "explanation": "Marx explains that in the Middle Ages, merchants and usurers earned high profit rates partly because production used minimal fixed capital relative to living labor, and partly through unequal exchange and fraud that siphoned off feudal landlords' rents. Under mature capitalism, by contrast, the general rate of profit governs rent rather than being bounded by it.",
+    "context": "In Chapter 48 (Genesis of Capitalist Ground-Rent), Marx traces the historical transition from feudal labor rent, rent in kind, and money rent to modern capitalist ground rent.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch48-2",
+    "targetText": "In its further development money-rent must lead ; aside from all\nintermediate forms, e.g., the small peasant tenant farmer ; either to the\ntransformation of land into peasants' freehold, or to the form\ncorresponding to the capitalist mode of production, that is, to rent paid by\nthe capitalist tenant farmer.",
+    "summary": "The transition from feudal rent in kind to money rent dissolves feudalism into either peasant smallholdings or capitalist tenant farming.",
+    "explanation": "Once feudal obligations are commuted into fixed money payments, the traditional personal bond between lord and serf gives way to contractual market relations. This shift opens two historical paths: either peasants buy out their plots as small proprietors, or wealthier farmers hire wage-laborers and pay capitalist ground rent.",
+    "context": "This passage in Chapter 48 shows how the monetization of feudal rent accelerated the rise of agrarian capitalism.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch48-3",
+    "targetText": "Proprietorship of land parcels by its very nature excludes the development\nof social productive forces of labour, social forms of labour, social\nconcentration of capital, large-scale cattle-raising, and the progressive\napplication of science.",
+    "summary": "Fragmented small-parcel peasant ownership blocks large-scale cooperation, scientific agriculture, and the growth of social productivity.",
+    "explanation": "Marx argues that petty-bourgeois peasant proprietorship traps agriculture in isolated, undercapitalized plots that cannot afford modern agronomy or collective machinery. Moreover, as he notes immediately after, usury, heavy taxes, and high land prices drain the small peasant's resources and undermine both soil and laborer.",
+    "context": "In Chapter 48, Marx's critique of small-parcel ownership explains why both capitalist concentration and, ultimately, socialized agriculture supersede fragmented peasant farming.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Petty Bourgeoisie"
+    ]
   }
 ]

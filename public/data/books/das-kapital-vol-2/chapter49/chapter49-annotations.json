@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-chapter49-ann-1",
     "targetText": "This additional amount of money has been advanced precisely as additional money-capital, and therefore returns to the capitalist through the turnover of his capital.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Extra money-capital advanced for expanded production returns to the capitalist through the normal turnover circuit.",
+    "explanation": "Marx shows that when capitalists expand production, the additional money they advance for wages and materials does not disappear from their hands permanently. Provided the expanded commodity-capital is sold at its value, the advanced money-capital flows back through turnover along with realized surplus-value. Expanded reproduction therefore follows the same monetary return laws as simple reproduction.",
+    "context": "In the closing section of Part II on the turnover of variable capital, Marx examines how expanded reproduction affects money circulation across society.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-chapter49-ann-2",
     "targetText": ", by measures which accelerate the circulation of the same coins ; or by the transformation of money from the form of a hoard into that of a circulating medium.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Faster money velocity or releasing hoarded cash can finance expanded reproduction without minting new coins.",
+    "explanation": "Marx explains how an expanding capitalist economy meets its growing need for circulating money. Rather than requiring a proportional increase in gold or currency, the system can speed up the turnover of existing coins or draw idle money out of hoards into active circulation. Credit and banking mechanisms further economize on physical money during rapid accumulation.",
+    "context": "In the closing section of Part II on the turnover of variable capital, Marx examines how expanded reproduction affects money circulation across society.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-chapter49-ann-3",
     "targetText": "Accumulation and Reproduction on an Extended Scale Since accumulation takes place in the form of extended reproduction, it is evident that it does not offer any new problem with regard to money-circulation.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Expanded reproduction does not create a fundamentally new mystery about where circulating money originates.",
+    "explanation": "Marx argues that capital accumulation does not require a magical external source of money to realize surplus-value. Just as in simple reproduction, the capitalist class as a whole must throw enough money into circulation to buy and sell its own expanded product, and that money returns to its issuers. The real challenge of accumulation lies in maintaining material proportionality between sectors, not in finding extra coins.",
+    "context": "In the closing section of Part II on the turnover of variable capital, Marx examines how expanded reproduction affects money circulation across society.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

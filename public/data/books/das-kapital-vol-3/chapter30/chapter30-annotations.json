@@ -1,14 +1,25 @@
 [
   {
+    "id": "das-kapital-vol-3-ch30-1",
     "targetText": "But in all these cases, the capital, as whose offshoot (interest) state payments are considered, is illusory, fictitious capital.",
-    "explanation": "Fictitious capital refers to financial paper assets (stocks, bonds, debt obligations) whose value represents claims on future surplus value rather than active physical production.",
+    "summary": "State debt bonds are fictitious capital because the money lent to the government has already been spent and yields interest only from future taxes.",
+    "explanation": "Marx demonstrates that government securities do not represent functioning productive capital, since the state consumes the borrowed funds rather than investing them in surplus-value-producing enterprise. The bondholder's annual interest is a claim on future state revenue extracted through taxation, while the bond's market price fluctuates as a capitalized claim on that income stream.",
+    "context": "In Part V, Chapter 30, Marx breaks down the component parts of bank capital to distinguish real money-capital from fictitious capital held in state bonds and securities.",
     "topics": [
-      "The State"
+      "Monopoly and Finance Capital",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
     ]
   },
   {
+    "id": "das-kapital-vol-3-ch30-2",
     "targetText": "The most important portion of this paper consists of bills of exchange, that is, promises to pay made by industrial capitalists or merchants.",
-    "explanation": "Commercial or merchant capital doesn’t create new surplus value directly, but collects a share of total social profit by speeding up the circulation and sale of goods.",
-    "topics": []
+    "summary": "Bills of exchange are commercial promises to pay that circulate as credit money and are discounted by banks for a share of the surplus value.",
+    "explanation": "Commercial credit arises directly among industrial capitalists and merchants who advance commodities to one another against written promises to pay at a future date. When bankers discount these bills before maturity, they advance cash minus interest, capturing a portion of the surplus value already generated in production and circulation.",
+    "context": "This passage in Chapter 30 shows how private commercial IOUs form the core of bank reserves and link industrial reproduction to the banking system.",
+    "topics": [
+      "Monopoly and Finance Capital",
+      "Political Economy"
+    ]
   }
 ]

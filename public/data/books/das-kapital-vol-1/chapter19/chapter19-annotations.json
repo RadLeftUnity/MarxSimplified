@@ -1,6 +1,6 @@
 [
   {
-    "id": "das-kapital-vol-1-chapter19-ann-2",
+    "id": "das-kapital-vol-1-chapter19-ann-1",
     "targetText": "Surplus-value and the value of labour-power vary in opposite directions. A variation in the productiveness of labour, its increase or diminution, causes a variation in the opposite direction in the value of labour-power, and in the same direction in surplus-value.",
     "summary": "Inverse variation of surplus-value and wages: productivity gains in wage goods reduce the value of labour-power and raise surplus-value.",
     "explanation": "When productivity rises in industries producing food, clothing, and shelter, the value of labour-power falls. Consequently, the capitalist extracts a larger proportion of surplus-value even if the real material standard of living of the worker remains unchanged or rises slightly.",
@@ -18,6 +18,17 @@
     "context": "Part V, Chapter 17: Changes of Magnitude in the Price of Labour-Power and in Surplus-Value",
     "topics": [
       "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter19-ann-3",
+    "targetText": "Increased intensity of labour means increased expenditure of labour in a given time. Hence a working-day of more intense labour is embodied in more products than is one of less intense labour, the length of each day being the same.",
+    "summary": "Intensifying labour packs more work into the same hours, creating more total value rather than cheapening each unit.",
+    "explanation": "Marx contrasts higher productivity with higher labour intensity. While technological productivity spreads the same total value over more goods, speeding up the pace of work forces the worker to expend more vital energy per hour, generating greater total value in the same working day and often accelerating physical wear and tear.",
+    "context": "Part V, Chapter 17: Changes of Magnitude in the Price of Labour-Power and in Surplus-Value (Section 2)",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
     ]
   }
 ]

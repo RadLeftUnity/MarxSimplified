@@ -1,13 +1,62 @@
 [
   {
     "id": "bebel-ws-ch7-ann-1",
-    "targetText": "Following the example set by Louis XIV of France, most of the princely courts, that were very numerous in Germany in those days, indulged in an extravagance of outward display, especially in the maintenance of concubines, that were in no re",
-    "summary": "Bebel examines eighteenth-century absolutism, courtly debauchery in Germany and France, mercantilist population policies, and the outbreak of the French Revolution, where working-class and bourgeois women demanded civic and political rights only to be suppressed by the bourgeois convention.",
-    "explanation": "Bebel examines eighteenth-century absolutism, courtly debauchery in Germany and France, mercantilist population policies, and the outbreak of the French Revolution, where working-class and bourgeois women demanded civic and political rights only to be suppressed by the bourgeois convention.",
+    "targetText": "Following the example set by Louis XIV of France, most of the princely courts, that were very numerous in Germany in those days, indulged in an extravagance of outward display, especially in the maintenance of concubines, that were in no relation to the size and productiveness of their small domains.",
+    "summary": "Eighteenth-century German absolutist courts squandered public wealth on aristocratic luxury and royal mistresses, corrupting public morality across classes.",
+    "explanation": "Bebel opens his survey of the eighteenth century by exposing the parasitic decadence of absolutist monarchs who imitated Versailles at the expense of an overtaxed populace. Far from upholding Christian family values, kings and dukes normalized bigamy and concubinage, while bourgeois families eagerly prostituted their daughters to court favorites for social advancement.",
+    "context": "Bebel cites eighteenth-century Berlin under Frederick William II and Vienna under Maria Theresa to show that absolutist 'morality commissions' were powerless against ruling-class corruption.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Class Struggle",
+      "Family and Gender",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch7-ann-2",
+    "targetText": "The establishment of a world market and the constant opening of new markets for the products of European industry, not only revolutionized the methods of production, but also revolutionized the views, sentiments and conceptions of the European nations and their governments.",
+    "summary": "The expansion of the world market replaced local guild handicrafts with large-scale manufacture, pulling women back into industrial production.",
+    "explanation": "Bebel traces how overseas trade and colonial expansion transformed European economic life and state policy. As merchant capitalists bypassed restrictive guilds to organize large-scale textile and lace manufacture, women and children were drawn en masse into wage labor under brutal hours and starvation wages, fundamentally altering both family life and labor markets.",
+    "context": "By the late eighteenth century, early industrial capitalism in Britain and France already employed hundreds of thousands of women and children in textile mills, foreshadowing the Industrial Revolution.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch7-ann-3",
+    "targetText": "During three-fourths of the eighteenth century political economists as well as the governments considered a large population the greatest good fortune to the state. Only at the close of the eighteenth and the beginning of the nineteenth century a reversion of opinion took place.",
+    "summary": "State marriage and population laws shifted abruptly according to whether rulers needed more taxpayers and soldiers or feared impoverished rebellions.",
+    "explanation": "Bebel shows that official morality and marriage laws are governed by the fiscal and military needs of the ruling class rather than timeless ethics. Absolutist states subsidized early marriage to replenish armies and tax rolls after devastating wars, only to reimpose harsh property qualifications on marriage once economic crises and revolutionary unrest made the poor appear dangerous.",
+    "context": "Frederick the Great's 1741 remark to Voltaire comparing subjects to deer populating a royal park exemplifies the cold utilitarianism of mercantilist population policy.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat",
+      "Family and Gender"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch7-ann-4",
+    "targetText": "Then came the French revolution. It swept away the old political and social order in France, and also wafted a breath of its spirit to Germany, that could not long be resisted.",
+    "summary": "The French Revolution shattered feudal restrictions across Europe and cleared the legal path for modern capitalist industry and freer movement.",
+    "explanation": "Bebel explains how the bourgeois revolution in France and its Napoleonic aftermath broke the political grip of feudal guilds and caste barriers in Germany. Even after the reactionary Restoration of 1815, the rise of steam power, railways, and factories compelled the German bourgeoisie to push for national unification, freedom of trade, and the repeal of feudal marriage restrictions.",
+    "context": "Bebel distinguishes between the failed democratic 'revolution from below' of 1848-1849 and Bismarck's 'revolution from above' of 1866-1871, which unified Germany under Prussian leadership to serve capitalist development.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch7-ann-5",
+    "targetText": "In 1863 the Bishop of Mayence, von Ketteler, lamented that \"to abolish the existing barriers to marriage meant the destruction of marriage itself, since now married couples were enabled to leave each other at will.\" This lament contains the unintentional confession that in modern marriages the moral bonds are so weak, that man and wife can be kept together only by force.",
+    "summary": "Clerical opposition to repealing marriage restrictions unwittingly admitted that bourgeois marriage relies on legal coercion rather than genuine affection.",
+    "explanation": "Bebel seizes on Bishop von Ketteler's reactionary complaint to expose the hollowness of patriarchal marriage under capitalism. If removing state barriers to marriage and divorce threatens to dissolve existing unions, it proves that those marriages are held together by economic dependence and legal compulsion rather than mutual love.",
+    "context": "Wilhelm Emmanuel von Ketteler, Bishop of Mainz, was a prominent Catholic social conservative during the era of German unification who opposed liberal civil marriage reforms.",
+    "topics": [
+      "Family and Gender",
+      "Religion",
+      "Class Struggle"
     ]
   }
 ]

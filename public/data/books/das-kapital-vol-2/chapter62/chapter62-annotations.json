@@ -1,26 +1,62 @@
 [
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-1-of-4-ann-1",
     "targetText": "In the circuits M ; C .",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Individual capital circuits (M-C...P...C'-M') presuppose that inputs can be bought and outputs sold in the wider social market.",
+    "explanation": "Marx points out that the three circuits studied in Part I always assumed the market already contained the required machinery, raw materials, and consumer goods. In Part III, Marx asks how the aggregate social capital produces and exchanges all of these physical elements simultaneously. Simple reproduction must replace both the value and the material form of every commodity consumed during the year.",
+    "context": "In Part III's critique of classical political economy (Simple Reproduction (Part 1 of 4)), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-1-of-4-ann-2",
     "targetText": "Quite apart from particular circumstances, this is necessitated by the difference, if nothing else, in the periods of production, and thus of the turnovers, of the various commodity-capitals.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Uneven production and turnover times across industries require money reserves and commodity stocks to keep circulation smooth.",
+    "explanation": "Marx notes that agriculture, heavy industry, and consumer manufacturing all operate on different turnover schedules. Because some capitals tie up money for months while others turn over weekly, capitalists must hold idle money-capital and buffer stocks to bridge timing gaps. These turnover differences complicate how money circulates between Department I and Department II.",
+    "context": "In Part III's critique of classical political economy (Simple Reproduction (Part 1 of 4)), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-1-of-4-ann-3",
     "targetText": "These, again, are divided into fixed capital, such as machines, instruments of labour, buildings, labouring animals, etc.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Constant capital comprises both durable fixed capital like machinery and circulating constant capital like raw materials.",
+    "explanation": "Marx breaks down constant capital (c) into its two turnover forms within each department. Fixed capital (buildings, machines, tools) lasts for many years and transfers value gradually through wear and tear, whereas circulating constant capital (raw materials, fuel, semi-finished goods) is used up in one cycle. Tracking both forms is crucial when Marx later models fixed capital replacement crises.",
+    "context": "In Part III's critique of classical political economy (Simple Reproduction (Part 1 of 4)), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-1-of-4-ann-4",
     "targetText": "1) The 500v, representing wages of the labourers, and 500s, representing surplus-value of the capitalists, in department II, must be spent for articles of consumption.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "In Department II, workers' wages (500v) and capitalists' surplus-value (500s) are spent entirely on consumer goods produced within Department II.",
+    "explanation": "Marx demonstrates the first key balance of simple reproduction. Because Department II produces articles of consumption, the 1,000 units of value representing its own workers' wages (500v) and capitalists' surplus-value (500s) are realized internally through purchases of its own output. That leaves 2,000 units of consumer goods (IIc) that must be traded with Department I for means of production.",
+    "context": "In Part III's critique of classical political economy (Simple Reproduction (Part 1 of 4)), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-1-of-4-ann-5",
     "targetText": "1) The 500v, representing wages of the labourers, and 500s, representing surplus-value of the capitalists, in department II, must be spent for articles of consumption.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "In Department II, workers' wages (500v) and capitalists' surplus-value (500s) are spent entirely on consumer goods produced within Department II.",
+    "explanation": "Marx demonstrates the first key balance of simple reproduction. Because Department II produces articles of consumption, the 1,000 units of value representing its own workers' wages (500v) and capitalists' surplus-value (500s) are realized internally through purchases of its own output. That leaves 2,000 units of consumer goods (IIc) that must be traded with Department I for means of production.",
+    "context": "In Part III's critique of classical political economy (Simple Reproduction (Part 1 of 4)), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-simple-reproduction-part-1-of-4-ann-6",
     "targetText": "Chapter 20: Simple Reproduction Part 1 I.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Chapter 20 introduces the two-department schema of simple reproduction to show how total social capital replaces itself.",
+    "explanation": "Marx constructs his famous numerical model of simple reproduction, assuming all surplus-value is consumed rather than accumulated. By dividing the economy into Department I (means of production) and Department II (articles of consumption), he proves that steady reproduction requires strict value and material proportions. Specifically, the new value created in Department I must equal the constant capital consumed in Department II.",
+    "context": "In Part III's critique of classical political economy (Simple Reproduction (Part 1 of 4)), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

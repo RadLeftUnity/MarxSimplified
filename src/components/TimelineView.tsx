@@ -2,11 +2,13 @@ import React, { useState, useEffect, useRef } from 'react';
 import type { TimelinePhase, Citation } from '../data/history/types';
 import { FormattedText } from './FormattedText';
 import {
-  ArrowDown,
-  ArrowUp,
+  ArrowLeft,
+  ArrowRight,
   Users,
-  ChevronUp,
-  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  List,
+  Layers,
 } from 'lucide-react';
 
 import { CopyImageButton } from './CopyImageButton';
@@ -20,6 +22,14 @@ interface TimelineViewProps {
   coverImage?: string;
 }
 
+const CATEGORY_BADGE_MAP: Record<string, { label: string; className: string }> = {
+  revolution: { label: 'Revolution', className: 'cat-revolution' },
+  policies: { label: 'Policy and Economy', className: 'cat-policies' },
+  successes: { label: 'Achievements', className: 'cat-successes' },
+  challenges: { label: 'Contradictions', className: 'cat-challenges' },
+  legacy: { label: 'Legacy', className: 'cat-legacy' },
+};
+
 export const TimelineView: React.FC<TimelineViewProps> = ({
   timeline,
   sources: _sources,
@@ -29,101 +39,53 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
 }) => {
   const [activeIdx, setActiveIdx] = useState(0);
   const [direction, setDirection] = useState<'next' | 'prev'>('next');
-  const [, setIsAnimating] = useState(false);
-  const lastWheelTimeRef = useRef<number>(0);
+  const [viewMode, setViewMode] = useState<'focused' | 'chronology'>('focused');
   const stageRef = useRef<HTMLDivElement>(null);
   const spineNodeRefs = useRef<Map<number, HTMLButtonElement>>(new Map());
   const yearPillRefs = useRef<Map<number, HTMLButtonElement>>(new Map());
-  const pillsRowRef = useRef<HTMLDivElement>(null);
 
-
-  // Navigate to specific index with animation direction
   const goToIndex = (targetIdx: number) => {
     if (targetIdx < 0 || targetIdx >= timeline.length || targetIdx === activeIdx) return;
-
     setDirection(targetIdx > activeIdx ? 'next' : 'prev');
-    setIsAnimating(true);
     setActiveIdx(targetIdx);
-
-    // Reset animation state after transition finishes
-    setTimeout(() => {
-      setIsAnimating(false);
-    }, 380);
   };
 
-  // Auto-scroll active spine node and active year pill into center view
   useEffect(() => {
+    setActiveIdx(0);
+  }, [timeline]);
+
+  useEffect(() => {
+    if (viewMode !== 'focused') return;
     const spineEl = spineNodeRefs.current.get(activeIdx);
     if (spineEl) {
-      spineEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      spineEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
     const pillEl = yearPillRefs.current.get(activeIdx);
     if (pillEl) {
       pillEl.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
     }
-    // Reset internal card scroll position to top on era change
     const cardEl = stageRef.current?.querySelector('.dynamic-node-card');
     if (cardEl) {
       cardEl.scrollTop = 0;
     }
-  }, [activeIdx]);
+  }, [activeIdx, viewMode]);
 
-  // JS Wheel event interceptor with throttling (400ms cooldown)
-  const handleWheel = (e: React.WheelEvent<HTMLDivElement>) => {
-    const cardEl = stageRef.current?.querySelector('.dynamic-node-card') as HTMLDivElement | null;
-    if (cardEl) {
-      const isScrollable = cardEl.scrollHeight > cardEl.clientHeight + 4;
-      if (isScrollable) {
-        const isAtBottom = cardEl.scrollTop + cardEl.clientHeight >= cardEl.scrollHeight - 10;
-        const isAtTop = cardEl.scrollTop <= 10;
-
-        if (e.deltaY > 0 && !isAtBottom) {
-          // Allow internal scrolling down inside the card before changing era
-          return;
-        }
-        if (e.deltaY < 0 && !isAtTop) {
-          // Allow internal scrolling up inside the card before changing era
-          return;
-        }
-      }
-    }
-
-    const now = Date.now();
-    if (now - lastWheelTimeRef.current < 400) {
-      return; // Throttled
-    }
-
-    if (Math.abs(e.deltaY) > 20) {
-      if (e.deltaY > 0 && activeIdx < timeline.length - 1) {
-        lastWheelTimeRef.current = now;
-        goToIndex(activeIdx + 1);
-      } else if (e.deltaY < 0 && activeIdx > 0) {
-        lastWheelTimeRef.current = now;
-        goToIndex(activeIdx - 1);
-      }
-    }
-  };
-
-  // Scroll pills row manually via chevrons
-  const scrollPillsRow = (dir: 'left' | 'right') => {
-    if (pillsRowRef.current) {
-      const scrollAmount = dir === 'left' ? -200 : 200;
-      pillsRowRef.current.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-    }
-  };
-
-  // Keyboard navigation support (Arrow Up / Down)
   useEffect(() => {
+    if (viewMode !== 'focused') return;
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (document.activeElement?.tagName === 'INPUT' || document.activeElement?.tagName === 'TEXTAREA') {
+      if (
+        document.activeElement?.tagName === 'INPUT' ||
+        document.activeElement?.tagName === 'TEXTAREA' ||
+        document.activeElement?.tagName === 'SELECT'
+      ) {
         return;
       }
-      if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
         if (activeIdx < timeline.length - 1) {
           e.preventDefault();
           goToIndex(activeIdx + 1);
         }
-      } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+      } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
         if (activeIdx > 0) {
           e.preventDefault();
           goToIndex(activeIdx - 1);
@@ -133,198 +95,276 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [activeIdx, timeline.length]);
+  }, [activeIdx, timeline.length, viewMode]);
 
   const activePhase = timeline[activeIdx];
 
-  return (
-    <div
-      className="dynamic-timeline-stage"
-      ref={stageRef}
-      onWheel={handleWheel}
-      tabIndex={0}
-    >
-      {/* Full-Width Responsive Year Selector Bar */}
-      <div className="timeline-top-control-bar">
-        <div className="full-width-year-bar-wrapper">
-          <button
-            className="year-nav-arrow-btn"
-            onClick={() => scrollPillsRow('left')}
-            title="Scroll years left"
-          >
-            <ChevronUp className="btn-small-icon" style={{ transform: 'rotate(-90deg)' }} />
-          </button>
+  const renderPhaseCard = (phase: TimelinePhase, idx: number, isChronology = false) => {
+    const catInfo = phase.categoryTag ? CATEGORY_BADGE_MAP[phase.categoryTag] : null;
+    return (
+      <div
+        key={isChronology ? phase.id : `${phase.id}-${direction}`}
+        className={`dynamic-node-card editorial-timeline-card glass-panel ${
+          !isChronology ? (direction === 'next' ? 'anim-spawn-next' : 'anim-spawn-prev') : ''
+        }`}
+      >
+        <div className="node-card-header">
+          <div className="node-card-meta-row">
+            <div className="node-card-badges">
+              <span className="node-era-index-pill">
+                Era {idx + 1} of {timeline.length}
+              </span>
+              <span className="node-period-pill">{phase.period}</span>
+              {catInfo && (
+                <span className={`node-category-pill ${catInfo.className}`}>
+                  {catInfo.label}
+                </span>
+              )}
+            </div>
 
-          <div className="timeline-year-pills-row" ref={pillsRowRef}>
-            {timeline.map((phase, idx) => (
-              <button
-                key={phase.id}
-                ref={(el) => {
-                  if (el) yearPillRefs.current.set(idx, el);
-                }}
-                className={`timeline-year-pill ${idx === activeIdx ? 'active' : ''}`}
-                onClick={() => goToIndex(idx)}
-                title={`Jump to ${phase.period}: ${phase.title}`}
-              >
-                <span>{phase.period}</span>
-              </button>
-            ))}
+            <div className="node-card-actions">
+              {isChronology && (
+                <button
+                  className="timeline-focus-jump-btn"
+                  onClick={() => {
+                    setActiveIdx(idx);
+                    setViewMode('focused');
+                  }}
+                  title="Open in Focused Era view"
+                >
+                  Focus Era
+                </button>
+              )}
+              <CopyImageButton
+                id={`copy-timeline-${phase.id}`}
+                onGenerateCanvas={() =>
+                  generateTimelineEventCardCanvas({
+                    countryName: countryName || 'Socialist History',
+                    flagUrl,
+                    coverImage,
+                    title: phase.title,
+                    period: phase.period,
+                    summary: phase.summary,
+                    details: phase.details,
+                    keyFigures: phase.keyFigures,
+                    sources: _sources,
+                    citationIds: phase.citationIds,
+                  })
+                }
+              />
+            </div>
           </div>
 
-          <button
-            className="year-nav-arrow-btn"
-            onClick={() => scrollPillsRow('right')}
-            title="Scroll years right"
-          >
-            <ChevronDown className="btn-small-icon" style={{ transform: 'rotate(-90deg)' }} />
-          </button>
-        </div>
+          <h3 className="node-card-title">{phase.title}</h3>
 
-        <div className="timeline-step-buttons">
-          <button
-            className="timeline-step-btn"
-            onClick={() => goToIndex(activeIdx - 1)}
-            disabled={activeIdx === 0}
-            title="Previous Era (Scroll Up / Arrow Up)"
-          >
-            <ChevronUp className="btn-small-icon" />
-          </button>
-          <button
-            className="timeline-step-btn"
-            onClick={() => goToIndex(activeIdx + 1)}
-            disabled={activeIdx === timeline.length - 1}
-            title="Next Era (Scroll Down / Arrow Down)"
-          >
-            <ChevronDown className="btn-small-icon" />
-          </button>
-        </div>
-      </div>
-
-      {/* Dynamic Interactive Stage Layout (Spine Left + Spawning Card Right) */}
-      <div className="dynamic-stage-content-grid">
-        {/* Left Interactive Spine Stepper (Always Center-Aligned) */}
-        <div className="dynamic-spine-column">
-          <div className="spine-vertical-line" />
-          {timeline.map((phase, idx) => {
-            const isActive = idx === activeIdx;
-            const isPassed = idx < activeIdx;
-            return (
-              <button
-                key={phase.id}
-                ref={(el) => {
-                  if (el) spineNodeRefs.current.set(idx, el);
-                }}
-                className={`spine-node-button ${isActive ? 'active' : ''} ${isPassed ? 'passed' : ''}`}
-                onClick={() => goToIndex(idx)}
-                title={`Era ${idx + 1}: ${phase.period} - ${phase.title}`}
-              >
-                <div className={`spine-node-dot ${isActive ? 'dot-glowing' : ''}`}>
-                  <div className="dot-core" />
-                </div>
-                <div className="spine-node-info">
-                  <span className="node-period-label">{phase.period}</span>
-                  <span className="node-title-snippet">{phase.title}</span>
-                </div>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Right Spawning Content Card Viewport */}
-        <div className="dynamic-card-viewport">
-          {activePhase && (
-            <>
-              <div
-                key={`${activePhase.id}-${direction}`}
-                className={`dynamic-node-card glass-panel ${
-                  direction === 'next' ? 'anim-spawn-next' : 'anim-spawn-prev'
-                }`}
-              >
-                {/* Card Header */}
-                <div className="node-card-header">
-                  <div className="node-card-header-top-row" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem' }}>
-                    <h3 className="node-card-title" style={{ flex: 1 }}>{activePhase.title}</h3>
-                    <CopyImageButton
-                      id={`copy-timeline-${activePhase.id}`}
-                      onGenerateCanvas={() =>
-                        generateTimelineEventCardCanvas({
-                          countryName: countryName || 'Socialist History',
-                          flagUrl,
-                          coverImage,
-                          title: activePhase.title,
-                          period: activePhase.period,
-                          summary: activePhase.summary,
-                          details: activePhase.details,
-                          keyFigures: activePhase.keyFigures,
-                          sources: _sources,
-                          citationIds: activePhase.citationIds,
-                        })
-                      }
-                    />
-                  </div>
-                  {activePhase.keyFigures && activePhase.keyFigures.length > 0 && (
-                    <div className="card-header-key-figures">
-                      <div className="compact-key-figures-inline">
-                        <Users className="btn-small-icon text-gold" style={{ flexShrink: 0 }} />
-                        <span className="compact-label">Key Figures:</span>
-                        <div className="card-key-figures-pills-wrap">
-                          {activePhase.keyFigures.map((f, i) => (
-                            <span key={i} className="meta-pill figure-pill">
-                              {f}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  )}
-                </div>
-
-                {/* Summary Callout Box */}
-                <div className="node-card-summary glass-panel">
-                  <FormattedText text={activePhase.summary} paragraphClassName="summary-text" />
-                </div>
-
-                {/* Narrative Analysis with Interactive Citations & Glossary Terms */}
-                <div className="node-card-details">
-                  <h5 className="details-header-label">Historical Analysis and Dialectics</h5>
-                  <div className="details-text-wrapper">
-                    <FormattedText text={activePhase.details} paragraphClassName="details-paragraph" />
-                  </div>
+          {phase.keyFigures && phase.keyFigures.length > 0 && (
+            <div className="card-header-key-figures">
+              <div className="compact-key-figures-inline">
+                <Users className="btn-tiny-icon text-gold" style={{ flexShrink: 0 }} />
+                <span className="compact-label">Key Figures</span>
+                <div className="card-key-figures-pills-wrap">
+                  {phase.keyFigures.map((f, i) => (
+                    <span key={i} className="meta-pill figure-pill">
+                      {f}
+                    </span>
+                  ))}
                 </div>
               </div>
-
-              {/* Dedicated Fixed Bottom Era Navigation Bar */}
-              <div className="timeline-compact-bottom-bar glass-panel">
-                <div className="compact-bar-nav-left">
-                  {activeIdx > 0 && (
-                    <button
-                      className="compact-nav-btn"
-                      onClick={() => goToIndex(activeIdx - 1)}
-                      title={`Scroll up to ${timeline[activeIdx - 1].period}`}
-                    >
-                      <ArrowUp className="btn-small-icon text-gold" />
-                      <span>Scroll up for {timeline[activeIdx - 1].period}</span>
-                    </button>
-                  )}
-                </div>
-
-                <div className="compact-bar-nav-right">
-                  {activeIdx < timeline.length - 1 && (
-                    <button
-                      className="compact-nav-btn"
-                      onClick={() => goToIndex(activeIdx + 1)}
-                      title={`Scroll down to ${timeline[activeIdx + 1].period}`}
-                    >
-                      <span>Scroll down for {timeline[activeIdx + 1].period}</span>
-                      <ArrowDown className="btn-small-icon text-gold" />
-                    </button>
-                  )}
-                </div>
-              </div>
-            </>
+            </div>
           )}
         </div>
+
+        <div className="node-card-summary">
+          <FormattedText text={phase.summary} paragraphClassName="summary-text" />
+        </div>
+
+        <div className="node-card-details">
+          <h5 className="details-header-label">Historical Analysis and Dialectics</h5>
+          <div className="details-text-wrapper">
+            <FormattedText text={phase.details} paragraphClassName="details-paragraph" />
+          </div>
+        </div>
       </div>
+    );
+  };
+
+  return (
+    <div className="dynamic-timeline-stage" ref={stageRef} tabIndex={0}>
+      {/* Clean Unified Control Bar */}
+      <div className="timeline-top-control-bar">
+        <div className="timeline-mode-switch" role="group" aria-label="Timeline view mode">
+          <button
+            className={`timeline-mode-btn ${viewMode === 'focused' ? 'active' : ''}`}
+            onClick={() => setViewMode('focused')}
+            title="Read one era at a time with sidebar index"
+          >
+            <Layers className="btn-tiny-icon" />
+            <span>Focused</span>
+          </button>
+          <button
+            className={`timeline-mode-btn ${viewMode === 'chronology' ? 'active' : ''}`}
+            onClick={() => setViewMode('chronology')}
+            title="Scroll through all eras continuously"
+          >
+            <List className="btn-tiny-icon" />
+            <span>Full Timeline</span>
+          </button>
+        </div>
+
+        {viewMode === 'focused' && (
+          <>
+            <div className="timeline-year-pills-row" aria-label="Quick era jump">
+              {timeline.map((phase, idx) => (
+                <button
+                  key={phase.id}
+                  ref={(el) => {
+                    if (el) yearPillRefs.current.set(idx, el);
+                  }}
+                  className={`timeline-year-pill ${idx === activeIdx ? 'active' : ''}`}
+                  onClick={() => goToIndex(idx)}
+                  title={`${phase.period}: ${phase.title}`}
+                >
+                  <span>{phase.period}</span>
+                </button>
+              ))}
+            </div>
+
+            <div className="timeline-step-buttons">
+              <button
+                className="timeline-step-btn"
+                onClick={() => goToIndex(activeIdx - 1)}
+                disabled={activeIdx === 0}
+                title="Previous Era (Arrow Up / Left)"
+                aria-label="Previous Era"
+              >
+                <ChevronLeft className="btn-small-icon" />
+              </button>
+              <span className="timeline-step-counter">
+                {activeIdx + 1}/{timeline.length}
+              </span>
+              <button
+                className="timeline-step-btn"
+                onClick={() => goToIndex(activeIdx + 1)}
+                disabled={activeIdx === timeline.length - 1}
+                title="Next Era (Arrow Down / Right)"
+                aria-label="Next Era"
+              >
+                <ChevronRight className="btn-small-icon" />
+              </button>
+            </div>
+          </>
+        )}
+
+        {viewMode === 'chronology' && (
+          <span className="timeline-chronology-hint">
+            Showing all {timeline.length} historical eras in chronological order
+          </span>
+        )}
+      </div>
+
+      {viewMode === 'focused' ? (
+        <div className="dynamic-stage-content-grid">
+          {/* Compact Editorial Era Rail */}
+          <nav className="dynamic-spine-column" aria-label="Timeline eras">
+            <div className="spine-vertical-line" />
+            {timeline.map((phase, idx) => {
+              const isActive = idx === activeIdx;
+              const isPassed = idx < activeIdx;
+              return (
+                <button
+                  key={phase.id}
+                  ref={(el) => {
+                    if (el) spineNodeRefs.current.set(idx, el);
+                  }}
+                  className={`spine-node-button ${isActive ? 'active' : ''} ${isPassed ? 'passed' : ''}`}
+                  onClick={() => goToIndex(idx)}
+                  title={`${phase.period}: ${phase.title}`}
+                >
+                  <div className="spine-node-dot">
+                    <div className="dot-core" />
+                  </div>
+                  <div className="spine-node-info">
+                    <span className="node-period-label">{phase.period}</span>
+                    <span className="node-title-snippet">{phase.title}</span>
+                  </div>
+                </button>
+              );
+            })}
+          </nav>
+
+          {/* Focused Era Reading Viewport */}
+          <div className="dynamic-card-viewport">
+            {activePhase && (
+              <>
+                {renderPhaseCard(activePhase, activeIdx, false)}
+
+                <div className="timeline-compact-bottom-bar">
+                  <div className="compact-bar-nav-left">
+                    {activeIdx > 0 ? (
+                      <button
+                        className="compact-nav-btn"
+                        onClick={() => goToIndex(activeIdx - 1)}
+                      >
+                        <ArrowLeft className="btn-tiny-icon text-gold" />
+                        <span className="compact-nav-meta">
+                          <span className="compact-nav-dir">Previous</span>
+                          <span className="compact-nav-period">{timeline[activeIdx - 1].period}</span>
+                        </span>
+                      </button>
+                    ) : (
+                      <span className="compact-nav-spacer" />
+                    )}
+                  </div>
+
+                  <div className="compact-bar-progress-dots" aria-hidden="true">
+                    {timeline.map((p, idx) => (
+                      <button
+                        key={p.id}
+                        className={`progress-dot-btn ${idx === activeIdx ? 'active' : idx < activeIdx ? 'passed' : ''}`}
+                        onClick={() => goToIndex(idx)}
+                        title={p.period}
+                      />
+                    ))}
+                  </div>
+
+                  <div className="compact-bar-nav-right">
+                    {activeIdx < timeline.length - 1 ? (
+                      <button
+                        className="compact-nav-btn"
+                        onClick={() => goToIndex(activeIdx + 1)}
+                      >
+                        <span className="compact-nav-meta align-right">
+                          <span className="compact-nav-dir">Next</span>
+                          <span className="compact-nav-period">{timeline[activeIdx + 1].period}</span>
+                        </span>
+                        <ArrowRight className="btn-tiny-icon text-gold" />
+                      </button>
+                    ) : (
+                      <span className="compact-nav-spacer" />
+                    )}
+                  </div>
+                </div>
+              </>
+            )}
+          </div>
+        </div>
+      ) : (
+        /* Full Continuous Chronology Feed */
+        <div className="timeline-chronology-feed">
+          <div className="chronology-spine-line" />
+          {timeline.map((phase, idx) => (
+            <div key={phase.id} className="chronology-item-row">
+              <div className="chronology-marker-col">
+                <div className="chronology-marker-dot" />
+                <span className="chronology-marker-period">{phase.period}</span>
+              </div>
+              <div className="chronology-card-col">
+                {renderPhaseCard(phase, idx, true)}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

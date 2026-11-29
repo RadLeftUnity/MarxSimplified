@@ -1,6 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-3-ch42-1",
     "targetText": "The rate of surplus-profit, considering both the additional capital and the total capital invested in the soil, decreases; but the absolute magnitude of the surplus-profit increases; just as the decreasing rate of profit on capital in general is, in the main, accompanied by an increase in the absolute amount of profit.",
-    "explanation": "The rate of profit ($p/C$) measures surplus value relative to total invested capital (constant plus variable), whereas the rate of surplus value ($s/v$) measures exploitation relative to labor costs alone."
+    "summary": "Even when the rate of surplus profit per unit of capital falls with intensive investment, the total mass of rent increases.",
+    "explanation": "Marx draws an explicit parallel between the falling rate of surplus profit in intensive agriculture and the tendential fall in the general rate of profit. Although each additional pound invested on better soil yields less extra grain than the first, the absolute quantity of surplus product and money rent per acre still rises.",
+    "context": "In Chapter 42 (Differential Rent II: First Case), Marx examines intensive capital investment under the assumption that the regulating price of production remains constant.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch42-2",
+    "targetText": "I. If the additional capital invested in any one of the rent-bearing soils\n; B, C, D ; produces only as much as the same capital upon soil A, i.e.,\nif it yields only the average profit at the regulating price of production, but\nno surplus-profit, then the effect upon the rent is nil. Everything remains as\nbefore. It is the same as though an arbitrary number of acres of A quality,\ni.e., of the worst soil, has been added to the cultivated area.",
+    "summary": "Additional capital on better land that yields only the average profit adds nothing to differential rent.",
+    "explanation": "If a second investment on fertile soil produces no more output per pound than capital invested on the worst rentless soil A, it creates no cost advantage over the market price. Therefore, the landowner cannot extract any additional differential rent from that second outlay.",
+    "context": "This first case in Chapter 42 establishes the baseline benchmark for measuring how successive capital investments alter rent per acre.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-3-ch42-3",
+    "targetText": "When we refer to surplus-product here, this should always be understood to\nmean that aliquot part of the output which represents surplus-profit.\nOrdinarily, we mean by excess product or surplus-product that portion of the\noutput which represents the total surplus-value, or in some cases that portion\nwhich represents the average profit. The specific meaning which this term\nassumes in the case of rent-bearing capital gives rise to misunderstanding, as\npreviously pointed out.",
+    "summary": "In rent theory, surplus-product refers specifically to the output representing surplus profit above average profit, not total surplus value.",
+    "explanation": "Marx warns readers against confusing two distinct uses of the term surplus-product. In Volume 1 and general surplus-value analysis, surplus-product corresponds to all unpaid labor; in ground-rent analysis, it denotes only the extra physical output whose sale yields surplus profit above the capitalist's average profit.",
+    "context": "This clarification in Chapter 42 prevents analytical errors when translating physical grain yields into monetary ground rent.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

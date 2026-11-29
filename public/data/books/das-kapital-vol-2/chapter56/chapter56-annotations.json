@@ -1,14 +1,32 @@
 [
   {
+    "id": "das-kapital-vol-2-smith-s-general-points-of-view-ann-1",
     "targetText": "of the annual produce of the land and labour of every country,\" into wages, profit and rent, the three sources of revenue for wage-labourers, capitalists, and landowners, he must needs smuggle in a fourth element by circuitous route, namely the element of capital.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Having reduced all value to wages, profit, and rent, Adam Smith is forced to smuggle constant capital back in through the back door.",
+    "explanation": "Marx exposes the central contradiction in Adam Smith's theory of value. Although Smith claims the entire annual product resolves into wages, profit, and rent (v + s), he cannot deny that producers must also replace worn-out tools, seeds, and raw materials. Because his formula leaves no room for constant capital (c), Smith has to reintroduce it inconsistently in his later chapters.",
+    "context": "In Part III's critique of classical political economy (Smith's General Points of View), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-smith-s-general-points-of-view-ann-2",
     "targetText": "(see the above quotations), the replacement of the consumed fixed capital by a new one is not a new outlay of capital, but only a renewal of the old capital-value in new form.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Replacing worn-out machinery is not a fresh capital investment, but the renewal of existing constant capital-value.",
+    "explanation": "Marx notes a moment where Smith's own examples contradict his dogma that all value resolves into revenue. When a capitalist replaces a worn-out machine, that expenditure restores already existing constant capital-value rather than paying wages or generating profit. Yet Smith's overall framework lacks the category of constant capital needed to account for this replacement consistently.",
+    "context": "In Part III's critique of classical political economy (Smith's General Points of View), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-smith-s-general-points-of-view-ann-3",
     "targetText": ") On this we comment as follows: 1) Adam Smith expressly deals here only with simple reproduction, not reproduction on an extended scale, or accumulation.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Smith's analysis assumes simple reproduction, where society merely maintains its existing scale without net accumulation.",
+    "explanation": "Marx clarifies the scope of Smith's argument: Smith is examining a stationary economy that reproduces its existing capital stock year after year. Even under this simplified assumption of simple reproduction, Smith's omission of constant capital makes it impossible to explain how society replaces its tools and raw materials without eating into its future productive capacity.",
+    "context": "In Part III's critique of classical political economy (Smith's General Points of View), Marx exposes Adam Smith's error of omitting constant capital by resolving all commodity value into wages, profit, and rent.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

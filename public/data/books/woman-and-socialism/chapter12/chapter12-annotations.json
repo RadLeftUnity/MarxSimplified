@@ -2,12 +2,73 @@
   {
     "id": "bebel-ws-ch12-ann-1",
     "targetText": "The usual advice to women to seek their salvation in marriage, this being their true profession, is thoughtlessly approved of by the vast majority of men.",
-    "summary": "Examining demographic imbalances between men and women caused by war, emigration, industrial accidents, and economic crises, Bebel refutes those who tell women that marriage is their sole 'natural profession' when millions of women are structurally prevented from marrying.",
-    "explanation": "Examining demographic imbalances between men and women caused by war, emigration, industrial accidents, and economic crises, Bebel refutes those who tell women that marriage is their sole 'natural profession' when millions of women are structurally prevented from marrying.",
+    "summary": "Telling women that marriage is their sole natural profession ignores the demographic and economic realities that prevent millions from marrying.",
+    "explanation": "Bebel exposes the absurdity of conservative ideologues who insist that a woman's only legitimate sphere is wifehood and motherhood. Using census data from across Europe, he shows that wars, male emigration, industrial fatalities, and economic barriers to supporting a family leave millions of women structurally unable to marry. Preaching marriage as a universal duty to women who are denied the material possibility of marriage is both cruel and sociologically dishonest.",
+    "context": "In the 1900 German census, nearly 40 percent of women of childbearing age (18 to 45) were unmarried, widowed, or divorced, refuting conservative claims that all women could rely on a husband for support.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Family and Gender",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch12-ann-2",
+    "targetText": "The authors describe the dependence and enslavement of woman among different nations and during various periods of civilization, but being blinded by a narrow conception of the Darwinian theory, they trace everything to physiological causes, and disregard the social and economic causes that have had the strongest influence on woman's physiological and psychological development.",
+    "summary": "Bebel refutes Schopenhauer and Lombroso by showing that supposed female traits are products of historical oppression rather than biological destiny.",
+    "explanation": "Critiquing Arthur Schopenhauer's misogynistic philosophy and Cesare Lombroso and Guglielmo Ferrero's pseudo-scientific criminology, Bebel demonstrates how bourgeois thinkers mistake historically conditioned behavior for innate biology. For example, female vanity and focus on dress arise only in class societies where women must compete on the marriage market for economic survival; in earlier matriarchal societies, men adorned themselves to court women. Eliminating economic dependence will likewise transform human character.",
+    "context": "Cesare Lombroso and Guglielmo Ferrero published Woman as a Criminal and Prostitute in 1893, using social Darwinism and craniometry to argue that women were evolutionarily inferior to men.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch12-ann-3",
+    "targetText": "Only when the highest valuation of human life has been established, : which will be the case in a Socialistic community, : will society be enabled to prevent a great majority of accidents on land and sea. At present many persons are killed or maimed as a result of ill-applied economy of employers.",
+    "summary": "Capitalist cost-cutting and profit-seeking cause preventable industrial and maritime deaths that deplete the male population.",
+    "explanation": "Bebel connects the numerical excess of women in Europe directly to capitalist exploitation of male labor in dangerous industries, mines, railways, and shipping. Employers sacrifice worker safety to maximize profits, even sending unseaworthy 'death-ships' to sea for insurance payouts, because surplus labor makes human life cheap. Only a socialist society organized around human need rather than private profit will value and protect workers' lives.",
+    "context": "In the 1870s, British MP Samuel Plimsoll exposed shipowners who overloaded and over-insured decrepit vessels, leading to the Merchant Shipping Act of 1876 and the Plimsoll load line.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch12-ann-4",
+    "targetText": "Our social conditions have created a profound contradiction between man as a sex being and man as a social being.",
+    "summary": "Capitalist property rules and state restrictions clash with human biological maturity, forcing millions into prolonged celibacy or secret vice.",
+    "explanation": "Bebel identifies a sharp dialectical contradiction between nature and bourgeois society: humans reach sexual maturity in their teens, yet economic insecurity and state regulations (such as marriage security deposits for army officers) force men and women to delay marriage into their late twenties or thirties. This prolonged suppression of natural impulses produces nervous illness, hysteria, and commercialized sexual vice. Resolving this contradiction requires transforming the underlying social order rather than moralistic preaching.",
+    "context": "In Imperial Germany and Austria-Hungary, military officers were legally barred from marrying without superior permission and proof of substantial private wealth or dowry.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Family and Gender",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch12-ann-5",
+    "targetText": "At a convention of women in Berlin during the spring of 1894, a minority expressed the thought that it might be well if the bourgeois women would co-operate with the proletarian women, that is, the Socialist women; but with a majority of the delegates this suggestion called forth a storm of protest. But the conservative tendencies of the bourgeois women will not accomplish the liberation of womankind.",
+    "summary": "Bourgeois women's organizations seek elite patronage and professional access while rejecting solidarity with working-class socialist women.",
+    "explanation": "Bebel highlights the irreconcilable class divide within the nineteenth-century women's movement. Unmarried daughters of impoverished salaried families often undercut proletarian women in home-based garment work, while bourgeois women's clubs court aristocratic patronage and refuse to question capitalism. Because bourgeois feminism defends the existing class order, only the proletarian women's movement can achieve the thoroughgoing liberation of all women.",
+    "context": "At the founding of the Federation of German Women's Associations (Bund Deutscher Frauenvereine) in Berlin in 1894, the conservative majority refused to admit socialist working-class women's groups.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch12-ann-6",
+    "targetText": "As all these unnatural conditions that are especially harmful to women are established by the nature of bourgeois society and increase with the duration of its existence, this society proves itself incompetent to abolish the evils and to liberate woman. To accomplish this a different social order will be necessary.",
+    "summary": "Because capitalism itself generates declining birthrates, rising divorce, and marital misery, only a socialist transformation can liberate women.",
+    "explanation": "Summarizing his statistical and historical indictment of modern marriage, Bebel concludes that the crisis of the family is structural, not accidental. Falling birthrates, climbing divorce rates, deferred marriage, and gender imbalances are all products of capitalist property relations and class inequality. Therefore, piecemeal reforms within bourgeois society cannot solve the woman question; genuine human emancipation requires replacing capitalism with socialism.",
+    "context": "This conclusion bridges Bebel's empirical critique of bourgeois marriage in Part II of Woman and Socialism to his analysis of prostitution, wage labor, and the future socialist society.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender",
+      "Socialist Transition"
     ]
   }
 ]

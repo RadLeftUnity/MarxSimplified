@@ -2,7 +2,13 @@
   {
     "id": "das-kapital-vol-1-the-rate-of-surplus-value-ann-1",
     "targetText": "The rate of surplus-value is therefore an exact expression for\nthe degree of exploitation of labour-power by capital, or of the labourer\nby the capitalist. [7]",
-    "explanation": "The rate of surplus value (s / v) measures the degree of exploitation: the ratio of unpaid surplus labor time to paid necessary labor time."
+    "summary": "The rate of surplus-value (s/v) measures the exact degree of exploitation of the worker by capital.",
+    "explanation": "By comparing surplus-value (s) solely to variable capital (v) rather than total capital (c + v), Marx isolates the true rate of exploitation. This ratio reveals how much unpaid surplus labour the capitalist extracts relative to the paid necessary labour represented by wages.",
+    "context": "Part III, Chapter 9: The Rate of Surplus-Value (Section 1: The Degree of Exploitation of Labour-Power)",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
   },
   {
     "id": "das-kapital-vol-1-chapter11-ext-2",
@@ -10,6 +16,27 @@
     "summary": "The rate of surplus-value formula: the ratio of surplus-labour to necessary labour expressed in materialised and living form.",
     "explanation": "Marx demonstrates that s/v is identical to the ratio of surplus labour-time to necessary labour-time. Whether measured in monetary value or in living hours worked, this fraction reveals the precise proportion of unpaid labour extracted from the working class.",
     "context": "Part III, Chapter 9: The Rate of Surplus-Value",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter11-ext-3",
+    "targetText": "The new value actually created in the process, the value produced, or value-product, is therefore not the same as the value of the product; it is not, as it would at first sight appear (c + v) + s or &pound;410 const. + &pound;90 var. + &pound;90 surpl.; but v + s or &pound;90 var. + &pound;90 surpl., not &pound;590 but &pound;180.",
+    "summary": "Newly created value (v + s) must be separated from constant capital (c) to see how surplus-value arises.",
+    "explanation": "Marx distinguishes the total value of the finished product (c + v + s) from the new value-product created during the working day (v + s). Because constant capital (c) merely reappears unchanged in the output, equating c to zero in analysis exposes the exact division of living labour between wages and profit.",
+    "context": "Part III, Chapter 9: The Rate of Surplus-Value (Section 1: The Degree of Exploitation of Labour-Power)",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter11-ext-4",
+    "targetText": "The last working-hour but one is, like the first, an ordinary working-hour, neither more nor less. How then can the spinner produce in one hour, in the shape of yarn, a value that embodies 5&frac34; hours' labour? The truth is that he performs no such miracle.",
+    "summary": "Marx refutes Nassau Senior's claim that all factory profit comes from the final hour of the working day.",
+    "explanation": "In 1836, Oxford economist Nassau Senior argued on behalf of Manchester mill owners that reducing the workday by one hour would wipe out all net profit, claiming the final hour produced the entire surplus. Marx demolishes this sophistry by showing Senior confused constant capital transferred from cotton and machinery with new value created by living labour across every hour of the day.",
+    "context": "Part III, Chapter 9: The Rate of Surplus-Value (Section 3: Senior's \"Last Hour\", written against opposition to the Factory Acts and Ten-Hours agitation)",
     "topics": [
       "Political Economy",
       "Class Struggle"

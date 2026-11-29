@@ -1,18 +1,43 @@
 [
   {
+    "id": "das-kapital-vol-2-accumulation-in-department-ii-ann-1",
     "targetText": "We have seen that a money-supply must be accumulated at many points, hence money must be withdrawn from circulation, partly for the purpose of making it possible to form new money-capital in I, and partly to hold fast temporarily the value of the gradually depreciating fixed capital in the form of money.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Capitalist accumulation requires simultaneous money hoards at many points, both for new investment and for fixed capital depreciation.",
+    "explanation": "Marx summarizes why idle money reserves constantly form across the capitalist economy. Firms hoard cash both to replace aging machinery later and to save up for future expansion. These overlapping hoards withdraw money from circulation in some firms while other firms release their hoards to buy equipment, creating a complex balancing act.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation in Department II), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-in-department-ii-ann-2",
     "targetText": "Accumulation in Department II We have hitherto assumed that A, A', A'' (I) sell their surplus-product to B, B', B'', etc.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "When Department I capitalists hoard money instead of buying consumer goods, Department II struggles to sell its surplus-product.",
+    "explanation": "Marx analyzes the asymmetrical relationship between Department I and Department II during accumulation. When Department I capitalists withhold spending to build up money hoards for expansion, they reduce their purchases from Department II. Department I's hoarding can therefore leave Department II holding unsold consumer goods unless another group of capitalists is simultaneously dishoarding.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation in Department II), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-in-department-ii-ann-3",
     "targetText": "Accumulation in Department II We have hitherto assumed that A, A', A'' (I) sell their surplus-product to B, B', B'', etc.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Department II faces a structural realization problem when Department I hoards surplus-value instead of spending it on consumer goods.",
+    "explanation": "Marx examines how accumulation in Department I affects Department II. If firms in Department I sell to Department II without buying back consumer goods because they are hoarding cash, Department II cannot realize its own surplus-value in money. Smooth accumulation therefore requires synchronized investment and spending across both departments.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation in Department II), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-in-department-ii-ann-4",
     "targetText": "As far as this portion is concerned there is therefore an over-production, which, likewise as far as the same portion is concerned, clogs reproduction, even on the same scale.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Unilateral hoarding by one sector creates unsold goods in the other, triggering localized overproduction even without falling demand.",
+    "explanation": "Marx shows how crises of overproduction are rooted in the basic mechanics of capitalist circulation. When one group of capitalists sells commodities and hoards the money instead of buying, another group is left with unsaleable inventory. This clogging of reproduction demonstrates why capitalism is inherently vulnerable to gluts and recessions.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation in Department II), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

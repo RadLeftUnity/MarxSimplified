@@ -18,5 +18,27 @@
     "topics": [
       "Political Economy"
     ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter5-ann-3",
+    "targetText": "Just as every qualitative difference between commodities is extinguished in money, so money, on its side, like the radical leveller that it is, does away with all distinctions. [43a] But money itself is a commodity, an external object, capable of becoming the private property of any individual. Thus social power becomes the private power of private persons.",
+    "summary": "Money turns collective social power into private wealth that any individual can hoard and wield.",
+    "explanation": "Because money can buy anything, it erases traditional feudal hierarchies and qualitative differences, acting as a radical social leveller. Yet because money is itself a privately owned object, the social power of human labor becomes concentrated in private hands, fueling both the greed for gold and class inequality.",
+    "context": "Part I, Chapter 3: Money, or the Circulation of Commodities (Section 3A: Hoarding)",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-1-chapter5-ann-4",
+    "targetText": "In a crisis, the antithesis between commodities and their value-form, money, becomes heightened into an absolute contradiction. Hence, in such events, the form under which money appears is of no importance. The money famine continues, whether payments have to be made in gold or in credit money such as bank-notes.",
+    "summary": "During a financial crisis, credit breaks down and everyone desperately demands hard cash as the sole valid form of value.",
+    "explanation": "When money functions as a means of payment for debts, chains of credit link buyers and sellers across time. Once a commercial crisis disrupts these payments, ordinary commodities become unsaleable and confidence in credit collapses, triggering a sudden scramble for liquid money as the only recognized incarnation of social wealth.",
+    "context": "Part I, Chapter 3: Money, or the Circulation of Commodities (Section 3B: Means of Payment)",
+    "topics": [
+      "Political Economy",
+      "Monopoly and Finance Capital"
+    ]
   }
 ]

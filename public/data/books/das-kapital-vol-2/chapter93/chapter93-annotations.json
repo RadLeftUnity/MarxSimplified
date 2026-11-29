@@ -1,10 +1,22 @@
 [
   {
+    "id": "das-kapital-vol-2-supplementary-remarks-ann-1",
     "targetText": "From the\nmoney derived from this I(v + s) of the production of gold that portion of the gold must be deducted which certain branches of production II need as\nraw material, etc., in short as an element for the replacement of their\nconstant capital.",
-    "explanation": "Key theoretical concept in Supplementary Remarks: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Part of the gold mined in Department I must be deducted for branches of Department II that use gold as a raw material.",
+    "explanation": "In Volume 2's final remarks, Marx refines his model of gold production to account for industrial and luxury uses of gold. Not all newly mined gold enters circulation as money; a portion serves as raw material for jewelry, dentistry, or manufacturing in Department II. That portion exchanges just like any ordinary constant capital input.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Supplementary Remarks), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-supplementary-remarks-ann-2",
     "targetText": "From these owners, pro rata to their\nhoard formation, the money does not return to its point of departure.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Money withdrawn into hoards by capitalists does not immediately return to its point of departure in circulation.",
+    "explanation": "Marx closes Volume 2 by noting that whenever capitalists convert realized surplus-value into idle money hoards, that money temporarily drops out of active circulation. Unless other capitalists simultaneously spend from their own hoards or credit expands, unilateral hoarding interrupts the smooth return of money-capital. This insight points directly toward the credit system and crisis dynamics analyzed in Volume 3.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Supplementary Remarks), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

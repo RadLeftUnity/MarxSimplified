@@ -2,12 +2,61 @@
   {
     "id": "bebel-ws-ch13-ann-1",
     "targetText": "Marriage constitutes one phase of the sex relations of bourgeois society; prostitution constitutes the other.",
-    "summary": "Bebel demonstrates that prostitution is not an isolated moral failing, but a necessary social institution of bourgeois society, forming the shadowy complement to pecuniary bourgeois marriage and driven directly by female poverty, low wages, and patriarchal double standards.",
-    "explanation": "Bebel demonstrates that prostitution is not an isolated moral failing, but a necessary social institution of bourgeois society, forming the shadowy complement to pecuniary bourgeois marriage and driven directly by female poverty, low wages, and patriarchal double standards.",
+    "summary": "Bourgeois marriage and prostitution are two inseparable halves of the same capitalist sexual and property order.",
+    "explanation": "Bebel argues that prostitution is not an isolated moral aberration, but the structural counterpart to mercenary bourgeois marriage. Because economic insecurity, military rules, and property calculations prevent many men from marrying, while loveless marriages leave others dissatisfied, bourgeois society relies on a commercialized market for male sexual gratification. Meanwhile, low wages and social double standards push impoverished women into selling their bodies.",
+    "context": "In late nineteenth-century Europe, bourgeois moralists treated prostitution as an innate female vice while ignoring how delayed marriage and female poverty sustained the trade.",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
-      "Historical Materialism"
+      "Family and Gender",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch13-ann-2",
+    "targetText": "Prostitution thus becomes a necessary social institution of bourgeois society, just as the police, the standing army, the church and the capitalist class.",
+    "summary": "Prostitution functions as a core institution of class society rather than an eternal biological inevitability.",
+    "explanation": "Bebel challenges prominent bourgeois physicians and hygienists such as Max Rubner and F. S. Huegel, who claimed prostitution was an indestructible product of human nature or innate female vice. Drawing on historical examples from antiquity and medieval theology through modern capitalism, he demonstrates that prostitution is socially produced by property relations, class inequality, and the economic subordination of women. Only a socialist transformation of society can eliminate its material roots.",
+    "context": "Nineteenth-century German medical authorities and criminologists frequently invoked biological determinism to justify state-regulated brothels as a necessary safety valve for bourgeois society.",
+    "topics": [
+      "Historical Materialism",
+      "Family and Gender",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch13-ann-3",
+    "targetText": "On the one hand the state officially recognizes prostitution ; on the other hand it persecutes and punishes prostitutes and procurers.",
+    "summary": "State regulation of prostitution exposes the hypocrisy of bourgeois law by policing women while shielding male clients.",
+    "explanation": "Bebel exposes the legal and sanitary contradiction of police-regulated prostitution in Germany, France, and Britain. While laws formally criminalize brothels and pimping, police force registered women into degrading medical exams and strip them of civil liberties, yet leave the men who purchase them and spread venereal disease entirely untouched. He highlights how English women led by Josephine Butler won the repeal of the Contagious Diseases Acts only by rallying the support of the working class.",
+    "context": "In Britain, Josephine Butler's campaign against the Contagious Diseases Acts (1864-1869) gained decisive backing from trade unions and working-class voters, leading to full repeal in 1886.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Family and Gender",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch13-ann-4",
+    "targetText": "Our bourgeois society is like a great masquerade in which all seek to deceive one another. Every one wears his official gown with dignity, while unofficially he indulges his passions without restraint.",
+    "summary": "Beneath its pious public morality, the ruling class sustains high-profit vice networks and an international traffic in impoverished women.",
+    "explanation": "Bebel documents how judges, aristocrats, officers, and prominent businessmen who publicly champion family values secretly patronize luxury brothels while police look the other way. At the same time, poverty and unemployment feed an organized international white-slave trade that treats young women from Germany, Austria-Hungary, and Eastern Europe as commodities shipped across continents. Moralistic outrage cannot curb a trade driven by capitalist profit and desperate economic need.",
+    "context": "During the 1880s and 1890s, Social Democratic deputies in the German Reichstag repeatedly raised the issue of organized international trafficking in women from German and Austro-Hungarian ports.",
+    "topics": [
+      "Class Struggle",
+      "Family and Gender",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch13-ann-5",
+    "targetText": "The whole social organism is in a state of unrest by which the women are most deeply affected. Women are beginning to realize this more and more and to seek redress. They demand in the first place economic independence.",
+    "summary": "The degradation of marriage and the spread of prostitution compel women to demand economic independence and equal access to work.",
+    "explanation": "Concluding his analysis of prostitution, venereal disease, and illegitimate motherhood, Bebel marks a pivotal historical turning point. Rather than passively enduring dependence on marriage or falling into destitution, women across social classes are awakening to their oppression and demanding the right to earn an independent living in trades and learned professions. This sets the stage for Bebel's examination in the next chapters of whether capitalist wage labor actually delivers women's emancipation.",
+    "context": "By the late nineteenth century, women's organizations across Europe and North America were increasingly campaigning for access to universities, civil service jobs, and skilled trades.",
+    "topics": [
+      "Family and Gender",
+      "Class Struggle",
+      "Political Economy"
     ]
   }
 ]

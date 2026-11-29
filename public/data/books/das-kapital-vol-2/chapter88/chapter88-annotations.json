@@ -1,30 +1,72 @@
 [
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-1",
     "targetText": "This constant repetition of departure from and return to the starting-point, the pocket of the capitalist, does not add in any way to the money roving over this circuit.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "The continuous departure and return of money in capital circuits does not increase the total quantity of circulating money.",
+    "explanation": "Marx reiterates a key monetary principle as he prepares his numerical tables of expanded reproduction. Because money advanced by capitalists returns to their pockets when commodities are sold, the same money supply can mediate larger volumes of trade as long as turnover and credit adapt. Capitalist growth is driven by reinvesting surplus-value, not by printing money.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-2",
     "targetText": "(On account of the specific turnover of the circulating component parts this way of presenting the matter may nevertheless be adopted.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Marx simplifies his accumulation tables by assuming all advanced constant capital turns over once per year.",
+    "explanation": "To keep the mathematics of expanded reproduction tractable, Marx abstracts from multi-year fixed capital lifespans in his schematic illustrations. He assumes that the circulating capital and the annual wear-and-tear of fixed capital together equal the total capital entering annual production. This abstraction isolates the core proportionality rules between Department I and Department II.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-3",
     "targetText": "It is then assumed that the circulating portion together with the portion of value of the fixed capital transferred to it is turned over so often during the year that the aggregate sum of the commodities supplied is equal in value to all the capital entering into the annual production.",
-    "explanation": "Fixed capital transfers its value gradually over multiple production cycles (e.g. factory machinery), while circulating capital transfers its entire value in a single cycle (raw materials/wages)."
+    "summary": "Assuming annual turnover equals total advanced capital lets Marx focus cleanly on the value proportions of accumulation.",
+    "explanation": "Marx explains his methodological simplification in Chapter 21: by treating all constant capital consumed in a year as turning over once, he avoids repeating the fixed-capital depreciation complications already solved in Chapter 20. This allows the reproduction tables to highlight the exact ratios required for balanced capital growth.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-4",
     "targetText": "Or a part of II represented by necessities of life is directly converted into new variable capital within department II.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "While Department I expands its constant capital directly, Department II converts necessities directly into new variable capital for hiring workers.",
+    "explanation": "Marx contrasts how the two departments accumulate physically. Department I can retain part of its own surplus-product (iron, machines) as additional constant capital, while Department II can retain part of its own surplus-product (food, clothing) to feed additional workers. However, each department must still trade with the other to acquire the remaining half of its expansion inputs.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-5",
     "targetText": "Or a part of II represented by necessities of life is directly converted into new variable capital within department II.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Department II can convert part of its surplus-product of necessities directly into wages for newly hired workers within Department II.",
+    "explanation": "Marx explains how Department II expands its variable capital. Because Department II produces basic means of subsistence, its capitalists can use part of their surplus-product to support additional workers in their own sector. To expand their machinery and raw materials, however, they must still trade with Department I.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-6",
     "targetText": "Where in II is the source of the money for this? It would rather seem that II is a very unprofitable field for the formation of new money-capital which accompanies actual accumulation and necessitates it under capitalist production, and which at first actually presents itself as simple hoarding.",
-    "explanation": "Hoarding money capital is a necessary phase under capitalism to accumulate sufficient reserves before purchasing large fixed assets or expanding production."
+    "summary": "Marx asks how Department II acquires the money-capital needed to fund expansion when it sells consumer goods.",
+    "explanation": "Marx poses the puzzle of money hoarding for accumulation in Department II. Unlike Department I, which sells means of production to Department II, Department II seems at first glance to face a barrier in accumulating cash reserves. Marx resolves this by showing that money-capital comes from capitalists' existing reserves and credit, returning through balanced inter-departmental trade.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-accumulation-and-reproduction-on-an-expanded-scale-part-2-of-2-ann-7",
     "targetText": "Chapter 21: Accumulation and Reproduction on an Extended Scale Part 2 III.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Part 2 of Chapter 21 presents Marx's numerical schemas of expanded reproduction, proving the proportionality conditions for growth.",
+    "explanation": "In this concluding part of Volume 2, Marx works out multi-year numerical tables tracking how Departments I and II capitalize half of Department I's surplus-value. He demonstrates that balanced growth is mathematically possible, but only if strict ratios are maintained between I(v + s) and IIc plus accumulated constant capital. Because capitalism lacks central planning, these ratios are constantly violated in reality.",
+    "context": "In Chapter 21 on Accumulation and Reproduction on an Extended Scale (Accumulation and Reproduction on an Expanded Scale (part 2 of 2)), Marx models how surplus-value is converted into additional constant and variable capital across Departments I and II.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]

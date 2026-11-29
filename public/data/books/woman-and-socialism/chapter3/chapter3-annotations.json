@@ -2,11 +2,72 @@
   {
     "id": "bebel-ws-ch3-ann-1",
     "targetText": "With the increase in population a number of sister gentes arose that again brought forth several daughter gentes.",
-    "summary": "Bebel traces how the development of herding, agriculture, metalworking, and private property led men to overthrow maternal law (the 'world-historical defeat of the female sex') and establish patriarchy, paternal inheritance, and monogamous marriage designed to secure private property for male heirs.",
-    "explanation": "Bebel traces how the development of herding, agriculture, metalworking, and private property led men to overthrow maternal law (the 'world-historical defeat of the female sex') and establish patriarchy, paternal inheritance, and monogamous marriage designed to secure private property for male heirs.",
+    "summary": "Population growth and the expansion of clan branches set the stage for economic changes that eventually broke up the matriarchal gens.",
+    "explanation": "Bebel traces the transition from the matriarchal gens to patriarchal society as a material process driven by population growth, the division of labor, and the emergence of private property. As herding, agriculture, and metalworking became male-dominated spheres generating surplus wealth, men sought to overthrow maternal inheritance so they could pass property to their own biological children.",
+    "context": "This chapter expands on Friedrich Engels's famous thesis in The Origin of the Family, Private Property and the State (1884), which termed the rise of paternal inheritance 'the world-historical defeat of the female sex.'",
     "topics": [
-      "Family & Patriarchy",
-      "Marxist Feminism",
+      "Family and Gender",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch3-ann-2",
+    "targetText": "With the breaking up of the old gentile organization the power and influence of woman rapidly declined. The matriarchate disappeared and the patriarchate took its place. Man, being an owner of private property, had an interest in having legitimate children to whom he could will his property, and he, therefore, forced upon woman the prohibition of intercourse with other men.",
+    "summary": "The rise of private property motivated men to abolish maternal law and enforce strict female chastity to guarantee legitimate male heirs.",
+    "explanation": "Bebel explains the material origin of the sexual double standard: monogamy and strict chastity were imposed on women not out of abstract virtue, but to ensure certainty of paternity for the inheritance of private wealth. Meanwhile, property-owning men reserved for themselves sexual freedom, concubinage, and polygyny.",
+    "context": "Bebel illustrates this transition using both ancient Hebrew patriarchal law in the Old Testament and Solon's inheritance reforms in classical Athens.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch3-ann-3",
+    "targetText": "With the established rule of private property the subjugation of woman by man was accomplished. As a result of this subjugation woman came to be regarded as an inferior being and to be despised. The matriarchate implied communism and equality of all. The rise of the patriarchate implied the rule of private property and the subjugation and enslavement of woman.",
+    "summary": "Private property, patriarchal domination, and the ideological degradation of women emerged together as a single historical package.",
+    "explanation": "Here Bebel states the fundamental antagonism between communal society and private property in stark terms. Once men monopolized surplus wealth and established patriarchal inheritance, women's social power collapsed and ideology followed suit, portraying women as naturally inferior to justify their domestic confinement and legal powerlessness.",
+    "context": "Bebel cites Aristophanes's comedy Ecclesiazusae (The Assemblywomen) to show that even conservative Athenians associated women's political rule with the restoration of communal property.",
+    "topics": [
+      "Political Economy",
+      "Family and Gender",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch3-ann-4",
+    "targetText": "To satisfy the demand for mercenary women, especially among the younger men, prostitution developed, an institution that had not been known during the dominance of the matriarchate. Prostitution differs from free sexual intercourse by the fact that the woman yields her body in return for material gain, be it to one man or to a number of men.",
+    "summary": "Prostitution arose alongside patriarchal monogamy and private property as the commodification of women's bodies for material gain.",
+    "explanation": "Bebel defines prostitution in strictly economic terms as a product of class society and property relations, unknown under primitive communism. By noting that Athenian lawmaker Solon established state-run brothels (deikteria) to protect upper-class wives, Bebel shows that prostitution is the structural complement to bourgeois and patriarchal marriage rather than its opposite.",
+    "context": "In Imperial Germany, state-regulated brothels and police registration of prostitutes were fiercely debated; Bebel used ancient Athens to expose the hypocrisy of nineteenth-century moralists.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch3-ann-5",
+    "targetText": "Marriage by purchase still exists in our very midst, in fact, in bourgeois society it is more generally established than at any other time. The money marriages, so prevalent among our propertied classes, are nothing more than marriage by purchase.",
+    "summary": "Bourgeois marriage among the propertied classes is a modern continuation of ancient marriage by purchase.",
+    "explanation": "Bebel strips away the romantic veneer of nineteenth-century middle-class matrimony, comparing dowry negotiations and property-driven alliances directly to the bride-purchase of antiquity. When marriage is governed by capital accumulation and inheritance, women are treated as commodities and contractual instruments rather than free partners.",
+    "context": "This critique parallels Marx and Engels's observation in the Communist Manifesto (1848) that the bourgeoisie has reduced family relations to mere money relations.",
+    "topics": [
+      "Family and Gender",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "bebel-ws-ch3-ann-6",
+    "targetText": "The state came into existence as a necessary product of the new social order based on conflicting interests. Its direction naturally was assumed by those who had the greatest interest in its founding and who, thanks to their social power, were most influential: the propertied classes.",
+    "summary": "The state emerged as an instrument of the propertied classes to manage class antagonisms and protect private wealth.",
+    "explanation": "Summarizing the Marxist theory of the state, Bebel explains that public coercive power, written law, and a specialized legal bureaucracy were unnecessary in egalitarian clan society. Only when private property divided society into creditors and debtors, masters and slaves, and rich and poor did the ruling class require the state to maintain order in its own interest.",
+    "context": "Bebel's analysis of the Roman state and jurisprudence aligns closely with Engels's The Origin of the Family, Private Property and the State (1884), showing how Roman law codified patriarchal property rights across Europe.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
       "Historical Materialism"
     ]
   }

@@ -2,6 +2,33 @@
   {
     "id": "das-kapital-vol-2-the-circuit-of-money-capital-ann-1",
     "targetText": "The circular movement [1] of capital takes place in three\nstages, which, according to the presentation in Volume I, form the following\nseries:",
-    "explanation": "Capital is not static wealth; it is capital in motion. It rotates continuously through money (M), production (P), and expanded commodities (C'), returning as money-capital (M')."
+    "summary": "Capital moves continuously through three interconnected stages of money, production, and commodity sale.",
+    "explanation": "Capital is not static wealth; it is value in motion. It rotates continuously through money (M), productive capital (P), and expanded commodities (C'), returning as expanded money-capital (M').",
+    "context": "This opening passage of Volume 2 shifts the analysis from the immediate production process of Volume 1 to the forms capital assumes as it moves through circulation and production.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-circuit-of-money-capital-ann-2",
+    "targetText": "Hence the formula for the circuit of money-capital is: M ; C ...\nP ... C' ; M', the dots indicating that the process of circulation is interrupted,\nand C' and M' designating C and M increased by surplus-value.",
+    "summary": "The money-capital circuit formula captures how circulation pauses for production, where surplus-value is created.",
+    "explanation": "In this notation, the dots mark the transition out of the market into the factory, where labour-power and means of production combine to generate new value. Without this productive interruption, money cannot self-expand into M'.",
+    "context": "Marx establishes the foundational notation for the circuit of money-capital, which serves as the starting point for comparing all three circuits of industrial capital in Part I.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "das-kapital-vol-2-the-circuit-of-money-capital-ann-3",
+    "targetText": "In order to conceive these forms in their pure state, one must\nfirst of all discard all factors which have nothing to do with the changing\nor building of forms as such.",
+    "summary": "Marx abstracts from price fluctuations and market disturbances to isolate the pure forms of capital's circuit.",
+    "explanation": "By assuming commodities trade at their values under stable conditions, Marx isolates the structural metamorphoses of capital from accidental market noise. This dialectical method reveals the underlying laws of circulation before introducing complications like price changes or crises.",
+    "context": "This methodological assumption underpins all of Part I of Volume 2, allowing Marx to trace the pure transitions between money-capital, productive capital, and commodity-capital.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
   }
 ]

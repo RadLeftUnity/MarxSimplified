@@ -1,22 +1,52 @@
 [
   {
+    "id": "das-kapital-vol-2-the-mediation-of-the-exchange-by-the-circulation-of-money-ann-1",
     "targetText": "The money does not vanish on dropping out of the circuit of the metamorphosis of a given commodity.",
-    "explanation": "The circuit of capital describes how value transforms from money capital into productive assets (machinery/labor) and commodity capital, returning as expanded money capital."
+    "summary": "Money does not disappear after a single purchase; it remains in circulation to mediate other commodity exchanges.",
+    "explanation": "Marx reminds the reader of a basic monetary law from Volume 1: when a capitalist or worker spends money, that money simply passes into another seller's hands and continues circulating. Because the same coins and notes mediate multiple transactions over the year, the total quantity of money required for social reproduction is much smaller than the total value of the annual product.",
+    "context": "In Chapter 20 on Simple Reproduction (The Mediation of the Exchange by the Circulation of Money), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-mediation-of-the-exchange-by-the-circulation-of-money-ann-2",
     "targetText": "Quite apart from particular circumstances, this is necessitated by the difference, if nothing else, in the periods of production, and thus of the turnovers, of the various commodity-capitals.",
-    "explanation": "Capital turnover time consists of production time plus circulation time; reducing turnover time accelerates the annual rate of profit accumulation."
+    "summary": "Uneven production and turnover times across industries require money reserves and commodity stocks to keep circulation smooth.",
+    "explanation": "Marx notes that agriculture, heavy industry, and consumer manufacturing all operate on different turnover schedules. Because some capitals tie up money for months while others turn over weekly, capitalists must hold idle money-capital and buffer stocks to bridge timing gaps. These turnover differences complicate how money circulates between Department I and Department II.",
+    "context": "In Chapter 20 on Simple Reproduction (The Mediation of the Exchange by the Circulation of Money), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-mediation-of-the-exchange-by-the-circulation-of-money-ann-3",
     "targetText": "The Mediation of Exchange by the Circulation of Money So far as we have analysed circulation up to the present, it proceeded between the various classes of producers as indicated in the following scheme: 1) Between department I and department II: I.",
-    "explanation": "Department I represents the branch of production that manufactures means of production (machinery, raw materials, industrial equipment)."
+    "summary": "Money mediates both internal exchanges within each department and the great inter-departmental exchange between I and II.",
+    "explanation": "Marx maps the three main channels of monetary circulation in simple reproduction: between Department I and Department II, within Department II (IIv + IIs), and within Department I (Ic). By tracking the exact path of money-advances in each channel, Marx refutes the misconception that capitalists need an ever-growing external money supply to realize surplus-value.",
+    "context": "In Chapter 20 on Simple Reproduction (The Mediation of the Exchange by the Circulation of Money), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-mediation-of-the-exchange-by-the-circulation-of-money-ann-4",
     "targetText": "The Mediation of Exchange by the Circulation of Money So far as we have analysed circulation up to the present, it proceeded between the various classes of producers as indicated in the following scheme: 1) Between department I and department II: I.",
-    "explanation": "Department II represents the branch of social production that produces consumer goods and means of individual consumption."
+    "summary": "Money mediates both internal exchanges within each department and the great inter-departmental exchange between I and II.",
+    "explanation": "Marx maps the three main channels of monetary circulation in simple reproduction: between Department I and Department II, within Department II (IIv + IIs), and within Department I (Ic). By tracking the exact path of money-advances in each channel, Marx refutes the misconception that capitalists need an ever-growing external money supply to realize surplus-value.",
+    "context": "In Chapter 20 on Simple Reproduction (The Mediation of the Exchange by the Circulation of Money), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   },
   {
+    "id": "das-kapital-vol-2-the-mediation-of-the-exchange-by-the-circulation-of-money-ann-5",
     "targetText": "Although I threw only &pound;1,000 into circulation (aside from those exchanges which promote the reproduction of I and which we shall have to analyse later), it has withdrawn double that amount from it.",
-    "explanation": "Social reproduction requires continuous exchange between Department I and Department II to balance industrial equipment needs with consumer wage goods."
+    "summary": "Department I advances 1,000 in money-wages and withdraws 2,000 worth of goods, because the same money circulates twice.",
+    "explanation": "Marx illustrates the velocity of money in inter-departmental exchange. Capitalists in Department I pay 1,000 in wages, which workers spend on Department II's consumer goods; Department II then uses that exact same 1,000 to buy constant capital from Department I. If Department I also advances 1,000 for its own capitalists' consumption, 2,000 in money suffices to circulate 4,000 in commodities.",
+    "context": "In Chapter 20 on Simple Reproduction (The Mediation of the Exchange by the Circulation of Money), Marx divides social production into Department I (means of production) and Department II (means of consumption) to establish the proportionality conditions for reproduction.",
+    "topics": [
+      "Political Economy"
+    ]
   }
 ]
