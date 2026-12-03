@@ -1,5 +1,5 @@
 import React from 'react';
-import { Moon, Sun, Sliders, Search, User, Landmark, BookOpen, Tag, BookMarked, HelpCircle } from 'lucide-react';
+import { Moon, Sun, Sliders, Search, User, Landmark, BookOpen, Tag, BookMarked, HelpCircle, GraduationCap } from 'lucide-react';
 
 export type Theme = 'dark' | 'sepia' | 'high-contrast' | 'gray' | 'light';
 
@@ -12,6 +12,7 @@ interface NavbarProps {
   onGoToSearch?: () => void;
   onGoToAuthors?: () => void;
   onGoToFAQ?: () => void;
+  onGoToLearn?: () => void;
   theme: Theme;
   onThemeChange: (theme: Theme) => void;
   onOpenA11y: () => void;
@@ -26,6 +27,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onGoToSearch,
   onGoToAuthors,
   onGoToFAQ,
+  onGoToLearn,
   theme,
   onThemeChange,
   onOpenA11y,
@@ -48,6 +50,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         >
           <BookOpen className="btn-small-icon text-gold" style={{ marginRight: '4px' }} />
           <span>Library</span>
+        </button>
+        <button
+          onClick={onGoToLearn}
+          className={`nav-btn ${currentPage === 'learn' ? 'nav-btn-active' : ''}`}
+          id="nav-btn-learn"
+          title="Learn Marxist fundamentals visually"
+        >
+          <GraduationCap className="btn-small-icon text-gold" style={{ marginRight: '4px' }} />
+          <span>Learn</span>
         </button>
         <button
           onClick={onGoToAuthors}

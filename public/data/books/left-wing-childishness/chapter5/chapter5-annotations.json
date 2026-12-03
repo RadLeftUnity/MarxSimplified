@@ -32,5 +32,35 @@
       "The State",
       "Petty Bourgeoisie"
     ]
+  },
+  {
+    "id": "left-wing-childishness-ch5-ann-4",
+    "targetText": "These workers in the central leading institutions like Chief Leather Committee and Central Textile Committee take their place by the side of the capitalists, learn from them, establish trusts, establish “state capitalism”, which under Soviet power represents the threshold of socialism, the condition of its firm victory.",
+    "summary": "Factory workers in state committees actively learned industrial management alongside bourgeois specialists.",
+    "explanation": "Rather than echoing intellectual objections from Kommunist, rank-and-file textile, tobacco, and leather workers rolled up their sleeves in state economic boards to master accounting, supply chains, and large-scale coordination.",
+    "topics": [
+      "Workers Control",
+      "State Capitalism"
+    ]
+  },
+  {
+    "id": "left-wing-childishness-ch5-ann-5",
+    "targetText": "my pamphlet was written before the Bolsheviks seized power, when it was impossible to treat the Bolsheviks to vulgar petty-bourgeois arguments such as: “Yes, of course, after seizing power, you begin to talk about discipline.”",
+    "summary": "Lenin's emphasis on strict accounting and labor discipline was written in The State and Revolution before October 1917.",
+    "explanation": "Quoting his own pre-October text, Lenin proves that labor discipline and state control over production and consumption were not post-revolution excuses, but core principles of Marxist transition theory.",
+    "topics": [
+      "The State",
+      "Socialist Transition"
+    ]
+  },
+  {
+    "id": "left-wing-childishness-ch5-ann-6",
+    "targetText": "“Accounting and control: that is mainly what is needed for the smooth working, for the proper functioning of the first phase of communist society”",
+    "summary": "Nationwide accounting and control are the backbone of the lower phase of communism (socialism).",
+    "explanation": "Until productivity rises enough for 'from each according to his ability, to each according to his needs,' society must track labor and distribution strictly across both former capitalists and undisciplined elements.",
+    "topics": [
+      "Stages of Socialism and Communism",
+      "Workers Control"
+    ]
   }
 ]

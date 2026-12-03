@@ -1,9 +1,32 @@
 [
   {
-    "targetText": "The alternation of parliamentary and non-parliamentary forms of struggle, of the tactics of boycotting parliament and that of participating in parliament, of legal and illegal forms of struggle, and likewise their interrelations and connections; all this was marked by an extraordinary wealth of content.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "left-wing-communism-ch3-ann-0",
+    "targetText": "Without the “dress rehearsal” of 1905, the victory of the October Revolution in 1917 would have been impossible.",
+    "summary": "The defeated 1905 Revolution served as the essential dress rehearsal for 1917.",
+    "explanation": "Even though the 1905 uprising was crushed by Tsarism, it forged the first Soviets, tested worker-peasant alliances, and taught millions how economic strikes escalate into political insurrection. Lenin treats defeat as indispensable practical training.",
     "topics": [
-      "Elections"
+      "Revolutionary Strategy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch3-ann-1",
+    "targetText": "They had to realise; and it is from bitter experience that the revolutionary class learns to realise this; that victory is impossible unless one has learned how to attack and retreat properly.",
+    "summary": "Revolutionary strategy requires knowing how to retreat in good order, not only how to attack.",
+    "explanation": "During the 1907 to 1910 reaction, the Bolsheviks preserved their core organization by retreating into legal work inside reactionary parliaments, trade unions, and insurance societies, while expelling phrase-mongers who refused tactical retreats.",
+    "topics": [
+      "Revolutionary Strategy",
+      "Vanguard Party"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch3-ann-2",
+    "targetText": "Legal parliamentarianism, with an extremely reactionary “parliament”, rendered most useful service to the Bolsheviks, the party of the revolutionary proletariat. The Bolshevik deputies were exiled to Siberia.",
+    "summary": "Bolshevik Duma deputies used a reactionary parliament as a public platform against World War I.",
+    "explanation": "When World War I erupted in 1914, Bolshevik deputies in the Tsarist Duma denounced the imperialist war and were exiled to Siberia. Their principled stand proved to workers that legal parliamentary seats could serve revolutionary agitation.",
+    "topics": [
+      "Elections",
+      "Imperialism"
     ]
   }
 ]

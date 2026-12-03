@@ -1,46 +1,22 @@
 [
   {
-    "targetText": "The article outlines the progress of the negotiations between the four organisations mentioned, for the formation of a united Communist Party, on the basis of affiliation to the Third International, the recognition of the Soviet system instead of parliamentarianism, and the recognition of the dictatorship of the proletariat.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "left-wing-communism-ch9-ann-0",
+    "targetText": "politics is a science and an art that does not fall from the skies or come gratis, and that, if it wants to overcome the bourgeoisie, the proletariat must train its own proletarian “class politicians”, of a kind in no way inferior to bourgeois politicians.",
+    "summary": "Class hatred of capitalist politicians is only the starting point; workers must master politics as a science and art.",
+    "explanation": "Responding to William Gallacher's anti-parliamentary letter, Lenin praises workers' anger at corrupt politicians while warning that despising politics leaves the working class unarmed. Workers must develop skilled organizers and strategists able to outmaneuver bourgeois parties.",
     "topics": [
-      "Dictatorship of the Proletariat",
-      "Elections"
+      "Revolutionary Strategy",
+      "Class Struggle"
     ]
   },
   {
-    "targetText": "Science demands, first, that the experience of other countries be taken into account, especially if these other countries, which are also capitalist, are undergoing, or have recently undergone, a very similar experience; second, it demands that account be taken of all the forces, groups, parties, classes and masses operating in a given country, and also that policy should not be determined only by the desires and views, by the degree of class-consciousness and the militancy of one group or party alone.",
-    "summary": "Revolutionary strategy must be grounded in an objective analysis of all class forces, not the subjective militancy of an ultra-left minority.",
-    "explanation": "Lenin contrasts scientific socialism with ultra-left voluntarism, showing that communists cannot base their tactics merely on their own hatred of bourgeois politicians while ignoring where the majority of workers currently stand.",
+    "id": "left-wing-communism-ch9-ann-1",
+    "targetText": "The Communist Party should propose the following “compromise” election agreement to the Hendersons and Snowdens: let us jointly fight against the alliance between Lloyd George and the Conservatives; let us share parliamentary seats in proportion to the number of workers’ votes polled for the Labour Party and for the Communist Party (not in elections, but in a special ballot), and let us retain complete freedom of agitation, propaganda and political activity.",
+    "summary": "Lenin proposes a tactical electoral bloc with the British Labour Party while preserving complete ideological independence.",
+    "explanation": "Because British workers still trusted Labour leaders like Arthur Henderson and Philip Snowden, Lenin urged communists to support Labour against the Conservatives in elections, on the strict condition that communists remain free to criticize Labour's reformism so workers learn from experience.",
     "topics": [
-      "Ultra Leftism",
-      "Historical Materialism",
-      "Revolutionary Strategy"
-    ]
-  },
-  {
-    "targetText": "“The Communist Party must not compromise. . . . The Communist Party must keep its doctrine pure, and its independence of reformism inviolate, its mission is to lead the way, without stopping or turning, by the direct road to the communist revolution.”",
-    "summary": "Ultra-leftism treats doctrinal purity as a substitute for winning over the working-class majority through practical political experience.",
-    "explanation": "Distinguishing between necessary tactical compromises that preserve organizational strength vs. opportunist surrenders of principle is essential for political leadership.",
-    "topics": [
-      "Ultra Leftism",
-      "Revolutionary Strategy"
-    ]
-  },
-  {
-    "targetText": "To act otherwise would mean hampering the cause of the revolution, since revolution is impossible without a change in the views of the majority of the working class, a change brought about by the political experience of the masses, never by propaganda alone.",
-    "summary": "The working masses cannot be won to revolution by propaganda alone; they must learn through their own practical political experience.",
-    "explanation": "Lenin explains why ultra-left abstentionism fails: when a small revolutionary minority refuses to engage with mass organizations or elections, it abandons the masses instead of helping them see through reformist leaders in practice.",
-    "topics": [
-      "Ultra Leftism",
       "Elections",
       "Revolutionary Strategy"
-    ]
-  },
-  {
-    "targetText": "There are several political parties and organisations (the British Socialist Party[35], the Socialist Labour Party, the South Wales Socialist Society, the Workers’ Socialist Federation[36]), which desire to form a Communist Party and are already negotiating among themselves to this end.",
-    "explanation": "Lenin supported tactical electoral support for the British Labour Party to help workers experience Labour leaders in power and realize their reformist limitations.",
-    "topics": [
-      "Elections"
     ]
   }
 ]

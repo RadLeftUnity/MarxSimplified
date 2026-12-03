@@ -1,28 +1,32 @@
 [
   {
-    "targetText": "Should Revolutionaries Work in Reactionary Trade Unions? The German “Lefts” consider that, as far as they are concerned, the reply to this question is an unqualified negative.",
-    "summary": "Revolutionaries must work inside reactionary trade unions rather than abandoning the masses to reformist bureaucrats.",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
+    "id": "left-wing-communism-ch6-ann-0",
+    "targetText": "the dictatorship is exercised by the proletariat organised in the Soviets; the proletariat is guided by the Communist Party of Bolsheviks, which, according to the figures of the latest Party Congress (April 1920), has a membership of 611,000.",
+    "summary": "How the Soviet state, the Communist Party, trade unions, and non-party masses worked together in 1920.",
+    "explanation": "Lenin lays out the concrete architecture of Soviet power: a disciplined vanguard party of 611,000 members guiding millions of workers through non-party trade unions, Soviets, and workers' conferences rather than ruling in isolation.",
     "topics": [
-      "Ultra Leftism",
-      "Trade Unionism"
+      "Dictatorship of the Proletariat",
+      "Vanguard Party"
     ]
   },
   {
-    "targetText": "To refuse to work in the reactionary trade unions means leaving the insufficiently developed or backward masses of workers under the influence of the reactionary leaders, the agents of the bourgeoisie, the labour aristocrats, or “workers who have become completely bourgeois”",
-    "summary": "Abandoning reactionary trade unions hands the working masses over to pro-capitalist labor bureaucrats.",
-    "explanation": "Lenin demonstrates that ultra-left sectarians who withdraw from mainstream unions to form 'pure' revolutionary unions actually do the bourgeoisie a favor by isolating communists from rank-and-file workers.",
+    "id": "left-wing-communism-ch6-ann-1",
+    "targetText": "We can (and must) begin to build socialism, not with abstract human material, or with human material specially prepared by us, but with the human material bequeathed to us by capitalism.",
+    "summary": "Socialism must be built with real working people shaped by capitalism, not imaginary 'pure' converts.",
+    "explanation": "Lenin rejects utopian perfectionism. Workers enter the struggle carrying habits from capitalist society, so revolutionaries cannot wait for an idealized working class before organizing.",
     "topics": [
-      "Ultra Leftism",
-      "Trade Unionism"
+      "Historical Materialism",
+      "Socialism"
     ]
   },
   {
-    "targetText": "The Leaders, the Party, the Class, the Masses | Should We Participate in Bourgeois Parliaments?",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "should-revolutionaries-work-in-reactionary-trade-unions-ann-2",
+    "targetText": "If you want to help the “masses” and win the sympathy and support of the “masses”, you should not fear difficulties, or pinpricks, chicanery, insults and persecution from the “leaders” (who, being opportunists and social-chauvinists, are in most cases directly or indirectly connected with the bourgeoisie and the police), but must absolutely work wherever the masses are to be found.",
+    "summary": "Communists must organize inside mainstream trade unions wherever ordinary workers are gathered.",
+    "explanation": "Quitting conservative trade unions because their officials are reactionary only abandons millions of workers to those officials. Lenin cites Bolshevik work even inside Tsarist police-run assemblies (Zubatovism) to show that militants must go where the masses are.",
     "topics": [
-      "Ultra Leftism",
-      "Elections"
+      "Trade Unionism",
+      "Ultra Leftism"
     ]
   }
 ]

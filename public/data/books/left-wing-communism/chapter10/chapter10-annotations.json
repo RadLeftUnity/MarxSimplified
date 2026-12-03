@@ -1,17 +1,32 @@
 [
   {
-    "targetText": "Communists, adherents of the Third International in all countries, exist for the purpose of changing ; all along the line, in all spheres of life; the old socialist, trade unionist, syndicalist, and parliamentary type of work into a new type of work, the communist.",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
+    "id": "left-wing-communism-ch10-ann-0",
+    "targetText": "Victory cannot be won with a vanguard alone. To throw only the vanguard into the decisive battle, before the entire class, the broad masses, have taken up a position either of direct support for the vanguard, or at least of sympathetic neutrality towards it and of precluded support for the enemy, would be, not merely foolish but criminal.",
+    "summary": "A vanguard party cannot win a revolution by itself; the broad working masses must learn through their own experience.",
+    "explanation": "Propaganda alone never convinces tens of millions. Lenin explains that workers only break with reformist illusions when lived crises, such as the Kornilov coup in Russia or the Kapp Putsch in Germany, prove that extreme reaction is the real alternative to workers' power.",
     "topics": [
-      "Ultra Leftism",
-      "Elections"
+      "Vanguard Party",
+      "Revolutionary Strategy"
     ]
   },
   {
-    "targetText": "In less than two years, the international character of the Soviets, the spread of this form of struggle and organisation to the world working-class movement and the historical mission of the Soviets as the grave-digger, heir and successor of bourgeois parliamentarianism and of bourgeois democracy in general, all became clear.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "left-wing-communism-ch10-ann-1",
+    "targetText": "in these circumstances one must count in millions and tens of millions.",
+    "summary": "Small propaganda circles count in thousands, but revolutionary leadership must calculate the alignment of millions.",
+    "explanation": "Lenin outlines three objective tests for a mature revolutionary situation: ruling-class factions must be divided and exhausted, intermediate petty-bourgeois parties discredited in the eyes of the public, and the working class surging toward decisive action.",
     "topics": [
-      "Elections"
+      "Revolutionary Strategy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch10-ann-2",
+    "targetText": "revolutionaries who are incapable of combining illegal forms of struggle with every form of legal struggle are poor revolutionaries indeed.",
+    "summary": "Communists must master every form of struggle, combining legal and illegal methods as conditions demand.",
+    "explanation": "Lenin rejects the simplistic idea that illegal work is always revolutionary and legal work always opportunist. It is easy to shout slogans during an uprising; the harder and more vital skill is organizing patiently inside non-revolutionary institutions before a crisis erupts.",
+    "topics": [
+      "Revolutionary Strategy",
+      "Ultra Leftism"
     ]
   }
 ]

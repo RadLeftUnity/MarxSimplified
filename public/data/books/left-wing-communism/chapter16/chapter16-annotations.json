@@ -1,10 +1,22 @@
 [
   {
+    "id": "left-wing-communism-ch16-ann-0",
     "targetText": "In the Russian edition of this book I somewhat incorrectly described the conduct of the Communist Party of Holland as a whole, in the sphere of international revolutionary policy.",
-    "explanation": "Key theoretical concept in Appendix V: Note from Wijnkoop, June 30, 1920: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "summary": "Lenin models revolutionary honesty by publicly correcting an overgeneralization about the Dutch Communist Party.",
+    "explanation": "After Dutch delegates David Wijnkoop and his comrades objected that ultra-left views came only from a small faction (such as Pannekoek and Gorter) rather than the whole party, Lenin published their letter and amended his wording.",
+    "topics": [
+      "Vanguard Party",
+      "Ultra Leftism"
+    ]
   },
   {
+    "id": "left-wing-communism-ch16-ann-1",
     "targetText": "We feel, nevertheless, that we must protest against your laying the responsibility for their actions on the Communist Party.",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "The Dutch delegation clarifies that the party leadership itself opposed anti-parliamentary ultra-leftism.",
+    "explanation": "Publishing this protest demonstrates healthy Comintern debate: national parties could challenge even Lenin's characterization when a small opposition group was mistaken for the entire party.",
+    "topics": [
+      "Ultra Leftism",
+      "Revolutionary Strategy"
+    ]
   }
 ]

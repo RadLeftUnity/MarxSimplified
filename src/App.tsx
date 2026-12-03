@@ -13,6 +13,7 @@ import { Search } from './pages/Search';
 import { Authors } from './pages/Authors';
 import { History } from './pages/History';
 import { FAQ } from './pages/FAQ';
+import { Learn } from './pages/Learn';
 import { AccessibilityPanel, DEFAULT_A11Y_SETTINGS } from './components/AccessibilityPanel';
 import type { AccessibilitySettings, ReaderFontSize, Theme } from './components/AccessibilityPanel';
 import { Loader2, AlertTriangle } from 'lucide-react';
@@ -484,6 +485,10 @@ export default function App() {
     navigate('/faq');
   };
 
+  const handleGoToLearn = () => {
+    navigate('/learn');
+  };
+
   const handleSelectMatchFromSearch = (
     bookId: string,
     chapterId: string,
@@ -520,6 +525,8 @@ export default function App() {
       ? 'history'
       : location.pathname.startsWith('/faq')
       ? 'faq'
+      : location.pathname.startsWith('/learn')
+      ? 'learn'
       : location.pathname.startsWith('/glossary')
       ? 'glossary'
       : location.pathname === '/search'
@@ -578,6 +585,9 @@ export default function App() {
   } else if (location.pathname.startsWith('/faq')) {
     headTitle = 'Frequently Asked Questions - Marxist Theory and Answers';
     headDescription = 'Theory-grounded answers to common questions and anti-communist misconceptions connected directly to original Marxist texts.';
+  } else if (location.pathname.startsWith('/learn')) {
+    headTitle = 'Learn Marxism Visually - Fundamentals and Interactive Charts';
+    headDescription = 'Visual, beginner-friendly interactive charts explaining Marxist fundamentals like dialectical materialism with historical examples.';
   }
 
   return (
@@ -590,6 +600,7 @@ export default function App() {
         onGoToTopics={() => handleGoToTopics()}
         onGoToHistory={handleGoToHistory}
         onGoToFAQ={handleGoToFAQ}
+        onGoToLearn={handleGoToLearn}
         onGoToSearch={handleGoToSearch}
         onGoToAuthors={handleGoToAuthors}
         theme={a11ySettings.theme}
@@ -714,6 +725,8 @@ export default function App() {
               path="/history/*"
               element={<History onBackToLibrary={handleGoHome} />}
             />
+
+            <Route path="/learn/*" element={<Learn />} />
 
             <Route
               path="/faq/*"

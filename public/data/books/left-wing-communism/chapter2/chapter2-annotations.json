@@ -1,13 +1,42 @@
 [
   {
-    "targetText": "In What Sense We Can Speak of the International Significance of the Russian Revolution",
-    "explanation": "Lenin argues that core lessons of the Russian Revolution have universal validity across international labor struggles, rather than being isolated to Russian conditions."
+    "id": "left-wing-communism-ch2-ann-0",
+    "targetText": "the Bolsheviks could not have retained power for two and a half months, let alone two and a half years, without the most rigorous and truly iron discipline in our Party, or without the fullest and unreserved support from the entire mass of the working class",
+    "summary": "Revolutionary survival required both iron party discipline and deep, active support from the working class.",
+    "explanation": "Lenin refutes the caricature that Bolshevik discipline meant top-down command alone. Party cohesion only worked because it was anchored in the trust and active participation of the most conscious sections of the proletariat.",
+    "topics": [
+      "Vanguard Party",
+      "Revolutionary Strategy"
+    ]
   },
   {
-    "targetText": "During those fifteen years, no other country knew anything even approximating to that revolutionary experience, that rapid and varied succession of different forms of the movement; legal and illegal, peaceful and stormy, underground and open, local circles and mass movements, and parliamentary and terrorist forms.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "left-wing-communism-ch2-ann-1",
+    "targetText": "small-scale production is still widespread in the world, and small-scale production engenders capitalism and the bourgeoisie continuously, daily, hourly, spontaneously, and on a mass scale.",
+    "summary": "Small-scale commodity production constantly regenerates capitalist relations even after a revolution.",
+    "explanation": "Overthrowing capitalists once does not end capitalism automatically. As long as fragmented, small-scale private production persists, market habits and petty-bourgeois accumulation keep reproducing capitalist pressures every day, making a firm workers' state necessary.",
     "topics": [
-      "Elections"
+      "Dictatorship of the Proletariat",
+      "Petty Bourgeoisie"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch2-ann-2",
+    "targetText": "First, by the class-consciousness of the proletarian vanguard and by its devotion to the revolution, by its tenacity, self-sacrifice and heroism. Second, by its ability to link up, maintain the closest contact, and; if you wish; merge, in certain measure, with the broadest masses of the working people; primarily with the proletariat, but also with the non-proletarian masses of working people. Third, by the correctness of the political leadership exercised by this vanguard, by the correctness of its political strategy and tactics, provided the broad masses have seen, from their own experience, that they are correct.",
+    "summary": "Lenin defines the three pillars that make revolutionary party discipline real rather than empty posturing.",
+    "explanation": "True discipline cannot be decreed from above. It rests on three concrete conditions: vanguard devotion, organic ties to both workers and broader working people, and a strategy that ordinary people verify as effective through their own lived experience.",
+    "topics": [
+      "Vanguard Party",
+      "Revolutionary Strategy"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch2-ann-3",
+    "targetText": "a correct revolutionary theory, which, in its turn, is not a dogma, but assumes final shape only in close connection with the practical activity of a truly mass and truly revolutionary movement.",
+    "summary": "Marxist theory is a living guide to action, shaped and tested by mass struggle rather than rigid dogma.",
+    "explanation": "Lenin emphasizes the dialectical unity of theory and practice. Marxism is not a set of memorized slogans; it is sharpened through decades of legal, illegal, parliamentary, and mass struggles.",
+    "topics": [
+      "Dialectics",
+      "Historical Materialism"
     ]
   }
 ]

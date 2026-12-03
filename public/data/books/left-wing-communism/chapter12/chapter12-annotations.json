@@ -1,23 +1,22 @@
 [
   {
-    "targetText": "Let them try to prepare for (and then implement) the dictatorship of the proletariat, without a rigorously centralised party with iron discipline, without the ability to become masters of every sphere, every branch, and every variety of political and cultural work.",
-    "explanation": "Bolshevik party discipline was not maintained through blind obedience, but through vanguard class-consciousness, deep ties to working people, and practical tactical success.",
+    "id": "left-wing-communism-ch12-ann-0",
+    "targetText": "The split among the Communists in Germany is an accomplished fact. The “Lefts”, or the “opposition on principle”, have formed a separate Communist Workers’ Party, as distinct from the Communist Party.",
+    "summary": "In April 1920, German ultra-leftists broke away to form the Communist Workers' Party of Germany (KAPD).",
+    "explanation": "The KAPD split from the main Communist Party of Germany (KPD) over refusing trade union work and boycotting parliament. Rather than panic over the split, Lenin notes that practical struggle will test their anti-organizational theories.",
     "topics": [
-      "Dictatorship of the Proletariat"
+      "Ultra Leftism",
+      "Vanguard Party"
     ]
   },
   {
-    "targetText": "There is reason to fear that the split with the “Lefts”, the anti-parliamentarians (in part anti-politicals too, who are opposed to any political party and to work in the trade unions), will become an international phenomenon, like the split with the “Centrists” (i.",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
+    "id": "left-wing-communism-ch12-ann-1",
+    "targetText": "Let the “Lefts” put themselves to a practical test on a national and international scale. Let them try to prepare for (and then implement) the dictatorship of the proletariat, without a rigorously centralised party with iron discipline, without the ability to become masters of every sphere, every branch, and every variety of political and cultural work.",
+    "summary": "Practical experience will expose the impossibility of winning power without a disciplined, versatile party.",
+    "explanation": "Lenin challenges the German 'Lefts' to test their ideas in real class struggle, confident that workers will see that a revolution cannot succeed without centralism and mastery of every field of political work.",
     "topics": [
-      "Elections"
-    ]
-  },
-  {
-    "targetText": ", opponents of participation in parliament), which group is still part of the Italian Socialist Party.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
-    "topics": [
-      "Elections"
+      "Dictatorship of the Proletariat",
+      "Revolutionary Strategy"
     ]
   }
 ]
