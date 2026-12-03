@@ -1,24 +1,10 @@
 import React, { useState } from 'react';
 import { HISTORICAL_ERAS } from '../../data/learn/historicalMaterialismData';
 
-type HmNodeKey =
-  | 'superstructure'
-  | 'forces'
-  | 'relations'
-  | 'baseShapes'
-  | 'superstructureProtects'
-  | null;
-
 export const HistoricalMaterialismWidget: React.FC = () => {
   const [selectedId, setSelectedId] = useState<string>(HISTORICAL_ERAS[3].id);
-  const [focusedNode, setFocusedNode] = useState<HmNodeKey>(null);
 
   const era = HISTORICAL_ERAS.find((item) => item.id === selectedId) ?? HISTORICAL_ERAS[3];
-
-  const handleSelectEra = (id: string) => {
-    setSelectedId(id);
-    setFocusedNode(null);
-  };
 
   return (
     <section className="dm-widget glass-panel" aria-label="Historical Materialism Interactive Chart">
@@ -29,7 +15,7 @@ export const HistoricalMaterialismWidget: React.FC = () => {
           <div className="dm-guide-body">
             <strong className="dm-guide-title">Material Base (How We Live)</strong>
             <span className="dm-guide-text">
-              Tools, workplaces, and who owns them form the foundation of society.
+              Tools, labor, and who owns workplaces and land form the foundation of society.
             </span>
           </div>
         </div>
@@ -38,7 +24,7 @@ export const HistoricalMaterialismWidget: React.FC = () => {
           <div className="dm-guide-body">
             <strong className="dm-guide-title">Superstructure (Ideas and Rules)</strong>
             <span className="dm-guide-text">
-              Laws, government, schools, and media grow out of that economic Base.
+              Laws, the state, schools, and media grow out of and defend that economic Base.
             </span>
           </div>
         </div>
@@ -47,7 +33,7 @@ export const HistoricalMaterialismWidget: React.FC = () => {
           <div className="dm-guide-body">
             <strong className="dm-guide-title">Why History Shifts</strong>
             <span className="dm-guide-text">
-              When new tools outgrow old ownership rules, society reorganizes into a new era.
+              When productive forces outgrow old ownership rules, class struggle transforms society.
             </span>
           </div>
         </div>
@@ -65,7 +51,7 @@ export const HistoricalMaterialismWidget: React.FC = () => {
                   type="button"
                   role="tab"
                   aria-selected={isActive}
-                  onClick={() => handleSelectEra(item.id)}
+                  onClick={() => setSelectedId(item.id)}
                   className={`dm-scenario-pill ${isActive ? 'active' : ''}`}
                 >
                   <span className="dm-scenario-pill-title">{item.label}</span>
@@ -91,89 +77,65 @@ export const HistoricalMaterialismWidget: React.FC = () => {
           </h2>
           <p className="dm-chart-subtitle">
             {era.summary}{' '}
-            <span className="dm-hover-hint">(Hover or tap any box or arrow for details)</span>
+            <span className="dm-hover-hint">(Hover any box or arrow for details)</span>
           </p>
         </div>
 
         {/* Top Tier: Superstructure */}
         <div className="hm-superstructure-row">
-          <button
-            type="button"
-            onClick={() =>
-              setFocusedNode(focusedNode === 'superstructure' ? null : 'superstructure')
-            }
-            className={`dm-node hm-node-superstructure ${
-              focusedNode === 'superstructure' ? 'is-focused' : ''
-            }`}
-          >
+          <div tabIndex={0} className="dm-node hm-node-superstructure">
             <span className="dm-node-tag">Superstructure (Laws, State, Culture)</span>
             <strong className="dm-node-heading">{era.superstructure.title}</strong>
             <span className="dm-node-detail">{era.superstructure.detail}</span>
-          </button>
+          </div>
         </div>
 
         {/* Middle: Interactive Bidirectional CSS Arrows */}
         <div className="hm-arrows-row">
-          <button
-            type="button"
-            onClick={() => setFocusedNode(focusedNode === 'baseShapes' ? null : 'baseShapes')}
-            className={`hm-arrow-pair hm-arrow-btn ${
-              focusedNode === 'baseShapes' ? 'is-focused' : ''
-            }`}
-          >
+          <div tabIndex={0} className="hm-arrow-pair hm-arrow-btn">
             <div className="css-arrow-up" aria-hidden="true">
               <span className="css-arrow-head-up" />
               <span className="css-arrow-shaft-v hm-shaft-up" />
             </div>
             <span className="hm-arrow-caption">Base shapes and limits</span>
             <span className="dm-node-detail">{era.baseShapes}</span>
-          </button>
+          </div>
 
-          <button
-            type="button"
-            onClick={() =>
-              setFocusedNode(
-                focusedNode === 'superstructureProtects' ? null : 'superstructureProtects'
-              )
-            }
-            className={`hm-arrow-pair hm-arrow-btn ${
-              focusedNode === 'superstructureProtects' ? 'is-focused' : ''
-            }`}
-          >
+          <div tabIndex={0} className="hm-arrow-pair hm-arrow-btn">
             <span className="hm-arrow-caption">Superstructure protects</span>
             <div className="css-arrow-down css-arrow-down-short" aria-hidden="true">
               <span className="css-arrow-shaft-v hm-shaft-down" />
               <span className="css-arrow-head-down" />
             </div>
             <span className="dm-node-detail">{era.superstructureProtects}</span>
-          </button>
+          </div>
         </div>
 
-        {/* Bottom Tier: Economic Base */}
+        {/* Bottom Tier: Economic Base with Internal Clash Arrow */}
         <div className="hm-base-box">
           <div className="hm-base-label">Economic Base (Foundation of Society)</div>
-          <div className="hm-base-grid">
-            <button
-              type="button"
-              onClick={() => setFocusedNode(focusedNode === 'forces' ? null : 'forces')}
-              className={`dm-node hm-node-base ${focusedNode === 'forces' ? 'is-focused' : ''}`}
-            >
+          <div className="hm-base-grid hm-base-grid-with-arrow">
+            <div tabIndex={0} className="dm-node hm-node-base">
               <span className="dm-node-tag">Forces of Production (Tools and Labor)</span>
               <strong className="dm-node-heading">{era.forces.title}</strong>
               <span className="dm-node-detail">{era.forces.detail}</span>
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={() => setFocusedNode(focusedNode === 'relations' ? null : 'relations')}
-              className={`dm-node hm-node-base ${
-                focusedNode === 'relations' ? 'is-focused' : ''
-              }`}
-            >
+            <div tabIndex={0} className="hm-base-clash-btn" aria-label="Base contradiction">
+              <span className="hm-base-clash-label">Clash</span>
+              <div className="css-arrow-double" aria-hidden="true">
+                <span className="css-arrow-head-left" />
+                <span className="css-arrow-shaft-h" />
+                <span className="css-arrow-head-right" />
+              </div>
+              <span className="dm-node-detail">{era.baseTension}</span>
+            </div>
+
+            <div tabIndex={0} className="dm-node hm-node-base">
               <span className="dm-node-tag">Relations of Production (Ownership)</span>
               <strong className="dm-node-heading">{era.relations.title}</strong>
               <span className="dm-node-detail">{era.relations.detail}</span>
-            </button>
+            </div>
           </div>
         </div>
 

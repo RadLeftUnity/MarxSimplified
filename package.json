@@ -14,21 +14,28 @@
     "test:topics": "node tools/check-faq-topics.js",
     "discord:wotd": "node discord/send-word-of-the-day.js",
     "discord:wotd:dry": "node discord/send-word-of-the-day.js --dry-run",
+    "discord:votd": "node discord/send-volume-of-the-day.js",
+    "discord:votd:dry": "node discord/send-volume-of-the-day.js --dry-run",
     "discord:cron": "node discord/cron-runner.js",
     "discord:cron:daemon": "node discord/cron-runner.js --daemon"
   },
   "dependencies": {
+    "d3-geo": "^3.1.2",
     "html-to-image": "^1.11.13",
     "lucide-react": "^1.31.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2"
+    "react-router-dom": "^7.18.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@types/adm-zip": "^0.5.8",
+    "@types/d3-geo": "^3.1.1",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
+    "@types/topojson-client": "^3.1.5",
     "@vitejs/plugin-react": "^6.0.4",
     "adm-zip": "^0.6.0",
     "oxlint": "^1.75.0",

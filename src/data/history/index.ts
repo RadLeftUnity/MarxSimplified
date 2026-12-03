@@ -41,6 +41,7 @@ import { sierraLeoneData } from './countries/sierraLeone';
 import { beninData } from './countries/benin';
 import { senegalData } from './countries/senegal';
 import { angolaData } from './countries/angola';
+import { australiaData } from './countries/australia';
 import { philippinesData } from './countries/philippines';
 import { malaysiaData } from './countries/malaysia';
 import { ethiopiaData } from './countries/ethiopia';
@@ -74,11 +75,13 @@ import { swedenData } from './countries/sweden';
 import { norwayData } from './countries/norway';
 import { finlandData } from './countries/finland';
 import { denmarkData } from './countries/denmark';
+import { greenlandData } from './countries/greenland';
 import { gdrData } from './countries/gdr';
 import { albaniaData } from './countries/albania';
 import { polandData } from './countries/poland';
 import { czechoslovakiaData } from './countries/czechoslovakia';
 import { hungaryData } from './countries/hungary';
+import { icelandData } from './countries/iceland';
 import { romaniaData } from './countries/romania';
 import { southYemenData } from './countries/southYemen';
 import { grenadaData } from './countries/grenada';
@@ -114,6 +117,7 @@ export const allCountries: CountryData[] = [
   czechoslovakiaData,
   czechiaData,
   hungaryData,
+  icelandData,
   romaniaData,
   southYemenData,
   yemenModernData,
@@ -168,6 +172,7 @@ export const allCountries: CountryData[] = [
   beninData,
   senegalData,
   angolaData,
+  australiaData,
   philippinesData,
   malaysiaData,
   ethiopiaData,
@@ -203,6 +208,7 @@ export const allCountries: CountryData[] = [
   norwayData,
   finlandData,
   denmarkData,
+  greenlandData,
   israelData,
 ];
 
