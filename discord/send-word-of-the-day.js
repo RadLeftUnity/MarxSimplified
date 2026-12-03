@@ -6,10 +6,10 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const GLOSSARY_DIR = path.resolve(__dirname, '../src/data/glossary');
 
-// Default target categories if not specified in environment
-const DEFAULT_ALLOWED_CATEGORIES = ['Marxism-Leninism', 'Maoism', 'Marxist Feminism'];
-// Default excluded categories when accepting all categories
-const DEFAULT_EXCLUDED_CATEGORIES = ['Capitalist Theory', 'Bourgeois Philosophy'];
+// Default target categories if not specified in environment (empty = include all glossary terms)
+const DEFAULT_ALLOWED_CATEGORIES = [];
+// Default excluded categories when accepting all categories (empty = exclude none)
+const DEFAULT_EXCLUDED_CATEGORIES = [];
 
 // Load environment variables from .env, .env.local, or discord-webhook.json
 function loadEnv() {

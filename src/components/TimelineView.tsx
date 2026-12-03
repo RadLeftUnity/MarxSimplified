@@ -20,6 +20,7 @@ interface TimelineViewProps {
   countryName?: string;
   flagUrl?: string;
   coverImage?: string;
+  onJumpToCitation?: (citationNum: string) => void;
 }
 
 const CATEGORY_BADGE_MAP: Record<string, { label: string; className: string }> = {
@@ -36,6 +37,7 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
   countryName,
   flagUrl,
   coverImage,
+  onJumpToCitation,
 }) => {
   const [activeIdx, setActiveIdx] = useState(0);
   const [direction, setDirection] = useState<'next' | 'prev'>('next');
@@ -98,6 +100,29 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
   }, [activeIdx, timeline.length, viewMode]);
 
   const activePhase = timeline[activeIdx];
+
+  const renderCitationBadge = onJumpToCitation
+    ? (citationNum: string) => {
+        const matchedSource = _sources?.find((s) => String(s.id) === citationNum);
+        return (
+          <a
+            href={`#history-citation-${citationNum}`}
+            className="faq-citation-badge-link"
+            onClick={(e) => {
+              e.preventDefault();
+              onJumpToCitation(citationNum);
+            }}
+            title={
+              matchedSource
+                ? `Jump to Source [${citationNum}]: ${matchedSource.label}`
+                : `Jump to Source [${citationNum}]`
+            }
+          >
+            [{citationNum}]
+          </a>
+        );
+      }
+    : undefined;
 
   const renderPhaseCard = (phase: TimelinePhase, idx: number, isChronology = false) => {
     const catInfo = phase.categoryTag ? CATEGORY_BADGE_MAP[phase.categoryTag] : null;
@@ -175,13 +200,13 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
         </div>
 
         <div className="node-card-summary">
-          <FormattedText text={phase.summary} paragraphClassName="summary-text" />
+          <FormattedText text={phase.summary} paragraphClassName="summary-text" renderCitation={renderCitationBadge} />
         </div>
 
         <div className="node-card-details">
           <h5 className="details-header-label">Historical Analysis and Dialectics</h5>
           <div className="details-text-wrapper">
-            <FormattedText text={phase.details} paragraphClassName="details-paragraph" />
+            <FormattedText text={phase.details} paragraphClassName="details-paragraph" renderCitation={renderCitationBadge} />
           </div>
         </div>
       </div>

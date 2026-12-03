@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { BookCard } from '../components/BookCard';
+import { PageJumpControl } from '../components/PageJumpControl';
 import type { Book } from '../components/BookCard';
 import { Search, BookOpen, RotateCcw, ChevronLeft, ChevronRight } from 'lucide-react';
 
@@ -278,18 +279,38 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
                   </button>
 
                   <div className="pagination-pages">
-                    {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
-                      <button
-                        key={pageNum}
-                        className={`pagination-num-btn ${currentPage === pageNum ? 'active' : ''}`}
-                        onClick={() => {
-                          setCurrentPage(pageNum);
-                          window.scrollTo({ top: 250, behavior: 'smooth' });
-                        }}
-                      >
-                        {pageNum}
-                      </button>
-                    ))}
+                    {(() => {
+                      const items: Array<number | 'ellipsis-left' | 'ellipsis-right'> = [];
+                      if (totalPages <= 7) {
+                        for (let i = 1; i <= totalPages; i++) items.push(i);
+                      } else {
+                        items.push(1);
+                        if (currentPage > 3) items.push('ellipsis-left');
+                        const start = Math.max(2, currentPage - 1);
+                        const end = Math.min(totalPages - 1, currentPage + 1);
+                        for (let i = start; i <= end; i++) items.push(i);
+                        if (currentPage < totalPages - 2) items.push('ellipsis-right');
+                        items.push(totalPages);
+                      }
+                      return items.map((item) =>
+                        typeof item === 'string' ? (
+                          <span key={item} className="pagination-ellipsis" aria-hidden="true">
+                            ...
+                          </span>
+                        ) : (
+                          <button
+                            key={item}
+                            className={`pagination-num-btn ${currentPage === item ? 'active' : ''}`}
+                            onClick={() => {
+                              setCurrentPage(item);
+                              window.scrollTo({ top: 250, behavior: 'smooth' });
+                            }}
+                          >
+                            {item}
+                          </button>
+                        )
+                      );
+                    })()}
                   </div>
 
                   <button
@@ -303,6 +324,16 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
                   >
                     Next <ChevronRight className="btn-icon" />
                   </button>
+
+                  <PageJumpControl
+                    currentPage={currentPage}
+                    totalPages={totalPages}
+                    idPrefix="library-page-jump"
+                    onJump={(page) => {
+                      setCurrentPage(page);
+                      window.scrollTo({ top: 250, behavior: 'smooth' });
+                    }}
+                  />
                 </div>
               </div>
             )}

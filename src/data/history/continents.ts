@@ -77,6 +77,7 @@ export const COUNTRY_CONTINENT_MAP: Record<string, Continent> = {
   'germany': 'Europe',
   'greece': 'Europe',
   'hungary': 'Europe',
+  'iceland': 'Europe',
   'ireland': 'Europe',
   'italy': 'Europe',
   'norway': 'Europe',
@@ -103,6 +104,7 @@ export const COUNTRY_CONTINENT_MAP: Record<string, Continent> = {
   'cuba': 'North America',
   'dominica': 'North America',
   'dominican-republic': 'North America',
+  'greenland': 'North America',
   'grenada': 'North America',
   'guatemala': 'North America',
   'haiti': 'North America',
@@ -126,6 +128,7 @@ export const COUNTRY_CONTINENT_MAP: Record<string, Continent> = {
   'venezuela-bolivarian': 'South America',
 
   // Oceania
+  'australia': 'Oceania',
   'hawaii': 'Oceania',
 };
 

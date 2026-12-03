@@ -3,6 +3,7 @@ import { User, BookOpen, ChevronLeft, ChevronRight, Tag, ArrowLeft } from 'lucid
 import type { Book } from '../components/BookCard';
 import { authorsData } from '../data/authorsData';
 import { FormattedText } from '../components/FormattedText';
+import { PageJumpControl } from '../components/PageJumpControl';
 import { getAuthorImageUrl } from '../utils/authorImage';
 
 interface AuthorsProps {
@@ -142,6 +143,13 @@ export const Authors: React.FC<AuthorsProps> = ({
                 Page <strong>{authorsPage}</strong> of {totalAuthorPages}
               </span>
 
+              <PageJumpControl
+                currentPage={authorsPage}
+                totalPages={totalAuthorPages}
+                idPrefix="authors-page-jump"
+                onJump={(page) => setAuthorsPage(page)}
+              />
+
               <button
                 className="nav-footer-btn"
                 onClick={() => setAuthorsPage((p) => Math.min(totalAuthorPages, p + 1))}
@@ -248,6 +256,13 @@ export const Authors: React.FC<AuthorsProps> = ({
                       <span className="page-indicator">
                         Page <strong>{booksPage}</strong> of {totalBookPages}
                       </span>
+
+                      <PageJumpControl
+                        currentPage={booksPage}
+                        totalPages={totalBookPages}
+                        idPrefix="author-books-page-jump"
+                        onJump={(page) => setBooksPage(page)}
+                      />
 
                       <button
                         className="nav-footer-btn"

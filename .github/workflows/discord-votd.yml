@@ -1,0 +1,28 @@
+name: Discord Volume of the Day Bot
+
+on:
+  schedule:
+    # Runs daily at 13:00 UTC (0 13 * * *)
+    - cron: '0 13 * * *'
+  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+
+jobs:
+  post-volume-of-the-day:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Dependencies
+        run: npm ci || npm install
+
+      - name: Send Volume of the Day to Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SITE_URL: 'https://marxsimplified.onrender.com'
+        run: node discord/send-volume-of-the-day.js

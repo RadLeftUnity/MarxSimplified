@@ -9,6 +9,7 @@ import {
   type Continent,
 } from '../data/history';
 import { TimelineView } from '../components/TimelineView';
+import { WorldHistoryMap } from '../components/WorldHistoryMap';
 import { FormattedText } from '../components/FormattedText';
 import {
   Search as SearchIcon,
@@ -31,6 +32,8 @@ import {
   Clock,
   Zap,
   Info,
+  LayoutGrid,
+  Map as MapIcon,
 } from 'lucide-react';
 import { CopyImageButton } from '../components/CopyImageButton';
 import { generateHistoryCardCanvas } from '../utils/shareCardCanvas';
@@ -104,6 +107,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
   const [stateStatusFilter, setStateStatusFilter] = useState<'all' | 'active' | 'historic'>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [sortBy, setSortBy] = useState<'name-asc' | 'name-desc' | 'ideology' | 'era'>('name-asc');
+  const [catalogView, setCatalogView] = useState<'grid' | 'map'>('map');
   const [mainTab, setMainTab] = useState<'timeline' | 'overview' | 'geopolitics' | 'contradictions' | 'sources'>('timeline');
 
   // Handle URL navigation (e.g. /history/albania-modern, ?country=albania-modern, or #country-albania-modern)
@@ -204,6 +208,39 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
     });
 
   const activeCountry = selectedCountryId ? getCountryById(selectedCountryId) : null;
+
+  const handleJumpToCitation = (citationNum: string) => {
+    setMainTab('sources');
+    setTimeout(() => {
+      const el = document.getElementById(`history-citation-${citationNum}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('citation-card-highlighted');
+        setTimeout(() => el.classList.remove('citation-card-highlighted'), 2200);
+      }
+    }, 60);
+  };
+
+  const renderHistoryCitation = (citationNum: string) => {
+    const matchedSource = activeCountry?.sources.find((s) => String(s.id) === citationNum);
+    return (
+      <a
+        href={`#history-citation-${citationNum}`}
+        className="faq-citation-badge-link"
+        onClick={(e) => {
+          e.preventDefault();
+          handleJumpToCitation(citationNum);
+        }}
+        title={
+          matchedSource
+            ? `Jump to Source [${citationNum}]: ${matchedSource.label}`
+            : `Jump to Source [${citationNum}]`
+        }
+      >
+        [{citationNum}]
+      </a>
+    );
+  };
 
   return (
     <div className={`history-page-wrapper ${activeCountry ? 'detail-mode' : 'catalog-mode'}`}>
@@ -431,6 +468,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                   countryName={activeCountry.name}
                   flagUrl={activeCountry.flagUrl}
                   coverImage={activeCountry.coverImage}
+                  onJumpToCitation={handleJumpToCitation}
                 />
               )}
 
@@ -449,7 +487,11 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                     <span className="box-section-label">
                       <BookOpen className="section-icon text-gold" /> Educational Historical Analysis and Overview
                     </span>
-                    <FormattedText text={activeCountry.overviewText} paragraphClassName="country-overview-paragraph" />
+                    <FormattedText
+                      text={activeCountry.overviewText}
+                      paragraphClassName="country-overview-paragraph"
+                      renderCitation={renderHistoryCitation}
+                    />
                   </div>
                 </div>
               )}
@@ -468,6 +510,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                           : `${activeCountry.shortName} faces ongoing or historical imperialist pressure, foreign sanctions regimes, asset seizures, and interventionist attempts aimed at subverting its sovereign economic and political self-determination.`)
                       }
                       paragraphClassName="country-overview-paragraph"
+                      renderCitation={renderHistoryCitation}
                     />
                   </div>
 
@@ -573,7 +616,11 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                         <li key={idx} className="contradiction-item-card glass-panel">
                           <span className="contradiction-bullet-num">{idx + 1}</span>
                           <div className="contradiction-text-content">
-                            <FormattedText text={item} paragraphClassName="contradiction-paragraph" />
+                            <FormattedText
+                              text={item}
+                              paragraphClassName="contradiction-paragraph"
+                              renderCitation={renderHistoryCitation}
+                            />
                           </div>
                         </li>
                       ))}
@@ -590,7 +637,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                     </span>
                     <div className="sources-list">
                       {activeCountry.sources.map((source) => (
-                        <div key={source.id} className="source-item">
+                        <div key={source.id} id={`history-citation-${source.id}`} className="source-item">
                           <span className="source-num">[{source.id}]</span>
                           <div className="source-details">
                             <span className="source-label-text">{source.label}</span>
@@ -757,9 +804,39 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                 {stateStatusFilter !== 'all' && ` • Status: ${stateStatusFilter}`}
                 {searchQuery && ` • Search: "${searchQuery}"`}
               </span>
+
+              <div className="history-view-toggle" role="tablist" aria-label="Archive view mode">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={catalogView === 'grid'}
+                  className={`history-view-btn ${catalogView === 'grid' ? 'active' : ''}`}
+                  onClick={() => setCatalogView('grid')}
+                >
+                  <LayoutGrid className="btn-small-icon" />
+                  <span>Grid View</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={catalogView === 'map'}
+                  className={`history-view-btn ${catalogView === 'map' ? 'active' : ''}`}
+                  onClick={() => setCatalogView('map')}
+                >
+                  <MapIcon className="btn-small-icon" />
+                  <span>World Map</span>
+                </button>
+              </div>
             </div>
 
-            {/* Country Cards Grid */}
+            {catalogView === 'map' ? (
+              <WorldHistoryMap
+                allCountries={allCountries}
+                filteredCountries={filteredCountries}
+                onSelectCountry={handleSelectCountry}
+              />
+            ) : (
+            /* Country Cards Grid */
             <div className="country-cards-grid">
               {filteredCountries.length === 0 ? (
                 <div className="glossary-empty-state glass-panel" style={{ gridColumn: '1 / -1', textAlign: 'center', padding: '40px 20px' }}>
@@ -846,6 +923,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                 ))
               )}
             </div>
+            )}
           </main>
         </div>
       )}

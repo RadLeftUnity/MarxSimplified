@@ -674,6 +674,47 @@
   gap: 12px;
 }
 
+.hm-base-grid-with-arrow {
+  grid-template-columns: minmax(0, 1fr) 110px minmax(0, 1fr);
+  align-items: center;
+}
+
+.hm-base-clash-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 4px;
+  cursor: pointer;
+}
+
+.hm-base-clash-btn:hover,
+.hm-base-clash-btn:focus-visible {
+  z-index: 25;
+}
+
+.hm-base-clash-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.hm-base-clash-btn .dm-node-detail {
+  top: auto;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%) translateY(-4px);
+}
+
+.hm-base-clash-btn:hover .dm-node-detail,
+.hm-base-clash-btn:focus-visible .dm-node-detail {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
 .hm-node-base {
   border-top: 3px solid var(--primary);
 }
