@@ -1,41 +1,66 @@
-import React, { useState } from 'react';
-import { Calculator, GitCompareArrows, GraduationCap, Layers } from 'lucide-react';
+import React, { useEffect } from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
+import { Calculator, GitCompareArrows, GraduationCap, Layers, Target } from 'lucide-react';
 import { DialecticalMaterialismWidget } from '../components/learn/DialecticalMaterialismWidget';
 import { HistoricalMaterialismWidget } from '../components/learn/HistoricalMaterialismWidget';
 import { SurplusValueWidget } from '../components/learn/SurplusValueWidget';
+import { ContradictionsWidget } from '../components/learn/ContradictionsWidget';
 import '../components/learn/Learn.css';
 
-type LearnWidgetId =
+export type LearnWidgetId =
   | 'dialectical-materialism'
+  | 'contradictions'
   | 'historical-materialism'
-  | 'surplus-value';
+  | 'capital-and-surplus-value';
 
-interface LearnWidgetItem {
+export interface LearnWidgetItem {
   id: LearnWidgetId;
   label: string;
+  description: string;
   icon: React.ReactNode;
 }
 
-const LEARN_WIDGETS: LearnWidgetItem[] = [
+export const LEARN_WIDGETS: LearnWidgetItem[] = [
   {
     id: 'dialectical-materialism',
     label: 'Dialectical Materialism',
+    description: 'Interactive chart showing Thesis, Antithesis, Contradictions, Change, and Synthesis across history.',
     icon: <GitCompareArrows size={16} />,
+  },
+  {
+    id: 'contradictions',
+    label: 'Types of Contradictions',
+    description: 'Interactive 10-node flowchart exploring Principal, Secondary, Antagonistic, and Non-Antagonistic contradictions.',
+    icon: <Target size={16} />,
   },
   {
     id: 'historical-materialism',
     label: 'Historical Materialism',
+    description: 'Visual guide to how the Economic Base and Superstructure shape historical eras.',
     icon: <Layers size={16} />,
   },
   {
-    id: 'surplus-value',
+    id: 'capital-and-surplus-value',
     label: 'Capital and Surplus Value',
+    description: 'Interactive calculator for Constant Capital, Variable Capital, Surplus Value, and Rate of Exploitation.',
     icon: <Calculator size={16} />,
   },
 ];
 
+const DEFAULT_WIDGET_ID: LearnWidgetId = 'dialectical-materialism';
+
 export const Learn: React.FC = () => {
-  const [activeWidget, setActiveWidget] = useState<LearnWidgetId>('dialectical-materialism');
+  const { widgetSlug } = useParams<{ widgetSlug?: string }>();
+  const navigate = useNavigate();
+
+  const matched = LEARN_WIDGETS.find((item) => item.id === widgetSlug);
+  const activeWidget: LearnWidgetId = matched ? matched.id : DEFAULT_WIDGET_ID;
+
+  useEffect(() => {
+    if (!matched) {
+      navigate(`/learn/${DEFAULT_WIDGET_ID}`, { replace: true });
+    }
+  }, [matched, navigate]);
 
   return (
     <main className="learn-page-container">
@@ -55,7 +80,7 @@ export const Learn: React.FC = () => {
                   type="button"
                   role="tab"
                   aria-selected={isActive}
-                  onClick={() => setActiveWidget(item.id)}
+                  onClick={() => navigate(`/learn/${item.id}`)}
                   className={`learn-sidebar-btn ${isActive ? 'active' : ''}`}
                 >
                   <span className="learn-sidebar-btn-icon">{item.icon}</span>
@@ -68,8 +93,9 @@ export const Learn: React.FC = () => {
 
         <div className="learn-content">
           {activeWidget === 'dialectical-materialism' && <DialecticalMaterialismWidget />}
+          {activeWidget === 'contradictions' && <ContradictionsWidget />}
           {activeWidget === 'historical-materialism' && <HistoricalMaterialismWidget />}
-          {activeWidget === 'surplus-value' && <SurplusValueWidget />}
+          {activeWidget === 'capital-and-surplus-value' && <SurplusValueWidget />}
         </div>
       </div>
     </main>
