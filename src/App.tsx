@@ -13,7 +13,7 @@ import { Search } from './pages/Search';
 import { Authors } from './pages/Authors';
 import { History } from './pages/History';
 import { FAQ } from './pages/FAQ';
-import { Learn } from './pages/Learn';
+import { Learn, LEARN_WIDGETS } from './pages/Learn';
 import { AccessibilityPanel, DEFAULT_A11Y_SETTINGS } from './components/AccessibilityPanel';
 import type { AccessibilitySettings, ReaderFontSize, Theme } from './components/AccessibilityPanel';
 import { Loader2, AlertTriangle } from 'lucide-react';
@@ -586,8 +586,15 @@ export default function App() {
     headTitle = 'Frequently Asked Questions - Marxist Theory and Answers';
     headDescription = 'Theory-grounded answers to common questions and anti-communist misconceptions connected directly to original Marxist texts.';
   } else if (location.pathname.startsWith('/learn')) {
-    headTitle = 'Learn Marxism Visually - Fundamentals and Interactive Charts';
-    headDescription = 'Visual, beginner-friendly interactive charts explaining Marxist fundamentals like dialectical materialism with historical examples.';
+    const slug = location.pathname.replace(/^\/learn\/?/, '').split('/')[0];
+    const widgetMeta = LEARN_WIDGETS.find((w) => w.id === slug);
+    if (widgetMeta) {
+      headTitle = `${widgetMeta.label} - Learn Marxism Visually`;
+      headDescription = widgetMeta.description;
+    } else {
+      headTitle = 'Learn Marxism Visually - Fundamentals and Interactive Charts';
+      headDescription = 'Visual, beginner-friendly interactive charts explaining Marxist fundamentals like dialectical materialism with historical examples.';
+    }
   }
 
   return (
@@ -726,7 +733,8 @@ export default function App() {
               element={<History onBackToLibrary={handleGoHome} />}
             />
 
-            <Route path="/learn/*" element={<Learn />} />
+            <Route path="/learn" element={<Learn />} />
+            <Route path="/learn/:widgetSlug" element={<Learn />} />
 
             <Route
               path="/faq/*"
