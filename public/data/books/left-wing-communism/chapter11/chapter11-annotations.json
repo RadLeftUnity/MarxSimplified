@@ -1,33 +1,22 @@
 [
   {
-    "targetText": "Let them try to prepare for (and then implement) the dictatorship of the proletariat, without a rigorously centralised party with iron discipline, without the ability to become masters of every sphere, every branch, and every variety of political and cultural work.",
-    "explanation": "Bolshevik party discipline was not maintained through blind obedience, but through vanguard class-consciousness, deep ties to working people, and practical tactical success.",
+    "id": "left-wing-communism-ch11-ann-0",
+    "targetText": "Before publishing houses in our country; which has been plundered by the imperialists of the whole world in revenge for the proletarian revolution, and which is still being plundered and blockaded by them regardless of all promises they made to their workers; were able to bring out my pamphlet, additional material arrived from abroad.",
+    "summary": "Lenin wrote the Appendix under imperialist blockade as new reports arrived from Germany, Italy, and Holland.",
+    "explanation": "In May 1920, Soviet Russia was still under economic blockade and foreign intervention. Lenin added five short appendix notes to address fast-moving splits and debates in European communist parties just before the Second Comintern Congress.",
     "topics": [
-      "Dictatorship of the Proletariat"
+      "Imperialism",
+      "Revolutionary Strategy"
     ]
   },
   {
-    "targetText": "There is reason to fear that the split with the “Lefts”, the anti-parliamentarians (in part anti-politicals too, who are opposed to any political party and to work in the trade unions), will become an international phenomenon, like the split with the “Centrists” (i.",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
+    "id": "left-wing-communism-ch11-ann-1",
+    "targetText": "Of course, under the rule of the bourgeoisie it is very “difficult” to eradicate bourgeois habits from our own, i.e., the workers’, party; it is “difficult” to expel from the party the familiar parliamentary leaders who have been hopelessly corrupted by bourgeois prejudices; it is “difficult” to subject to proletarian discipline the absolutely essential (even if very limited) number of people coming from the ranks of the bourgeoisie",
+    "summary": "Running away from parliamentary work avoids the real difficulty of building a disciplined workers' party.",
+    "explanation": "Lenin argues that purging opportunism from inside mass institutions is genuinely hard, but boycotting those institutions does not solve the problem; it only postpones the political training every revolutionary party must master.",
     "topics": [
-      "Elections"
+      "Vanguard Party",
+      "Opportunism"
     ]
-  },
-  {
-    "targetText": ", opponents of participation in parliament), which group is still part of the Italian Socialist Party.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
-    "topics": [
-      "Elections"
-    ]
-  },
-  {
-    "targetText": "The Communists and the Independents in Germany In this pamphlet I have expressed the opinion that a compromise between the Communists and the Left wing of the Independents is necessary and useful to communism, but will not be easy to bring about.",
-    "explanation": "Distinguishing between necessary tactical compromises that preserve organizational strength vs. opportunist surrenders of principle is essential for political leadership.",
-    "topics": []
-  },
-  {
-    "targetText": "32 of The Red Flag, organ of the Central Committee, the Communist Party of Germany (Die Rote Fahne, Zentralorgan der Kommunistischen Partei Deutschlands, Spartakusbund, of March 26, 1920) published a “statement” by this Central Committee regarding the Kapp-Lüttwitz military putsch and on the “socialist government”.",
-    "explanation": "The Kapp Putsch (1920) was a reactionary monarchist coup attempt in Germany defeated by a united general strike of German working people.",
-    "topics": []
   }
 ]

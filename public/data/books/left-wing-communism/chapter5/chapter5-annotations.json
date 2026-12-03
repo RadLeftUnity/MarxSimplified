@@ -7,35 +7,37 @@
     "context": "Chapter 5: Left-Wing Communism in Germany. The Leaders, the Party, the Class, the Masses",
     "topics": [
       "Individualism",
-      "Revolutionary Strategy and Party"
+      "Revolutionary Strategy"
     ]
   },
   {
-    "targetText": "Whoever brings about even the slightest weakening of the iron discipline of the party of the proletariat (especially during its dictatorship), is actually aiding the bourgeoisie against the proletariat.",
-    "explanation": "Bolshevik party discipline was not maintained through blind obedience, but through vanguard class-consciousness, deep ties to working people, and practical tactical success.",
     "id": "left-wing-communism-ch5-ann-1",
-    "summary": "Iron discipline of the proletarian party: weakening discipline objectively aids the bourgeois enemy.",
+    "targetText": "Whoever brings about even the slightest weakening of the iron discipline of the party of the proletariat (especially during its dictatorship), is actually aiding the bourgeoisie against the proletariat.",
+    "summary": "Weakening proletarian party discipline during a revolution objectively helps the capitalist class.",
+    "explanation": "During the dictatorship of the proletariat, the overthrown bourgeoisie still commands international capital, old administrative habits, and small-scale production. Any erosion of party unity leaves the working class disorganized against a coordinated counter-revolution.",
     "topics": [
-      "Revolutionary Strategy and Party",
-      "The State and Dictatorship of the Proletariat"
+      "Vanguard Party",
+      "Dictatorship of the Proletariat"
     ]
   },
   {
-    "targetText": "This should unite all workers who follow the slogan: ‘Get out of the trade unions!’ It is here that the militant proletariat musters its ranks for battle.",
-    "summary": "Lenin refutes the ultra-left slogan 'Get out of the trade unions!' as sectarian isolation from the working masses.",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
+    "id": "left-wing-communism-ch5-ann-2",
+    "targetText": "The question arises: who is to exercise this dictatorship: the Communist Party or the proletarian class?",
+    "summary": "Lenin rejects the false opposition between the party, its leaders, the class, and the masses.",
+    "explanation": "German ultra-leftists posed 'dictatorship of the class' against 'dictatorship of the party' as if they were enemies. Lenin responds that modern classes are always led by political parties, and parties by experienced leaders; pitting them against each other in the abstract abandons organization altogether.",
     "topics": [
       "Ultra Leftism",
-      "Trade Unionism"
+      "Vanguard Party"
     ]
   },
   {
+    "id": "left-wing-communism-ch5-ann-3",
     "targetText": "Accordingly, all compromise with other parties, all reversion to parliamentary forms of struggle which have become historically and politically obsolete, and any policy of manoeuvring and compromise must be emphatically rejected.",
-    "summary": "Ultra-left dogmatism rejects all tactical maneuvering and parliamentary struggle on abstract principle.",
-    "explanation": "Distinguishing between necessary tactical compromises that preserve organizational strength vs. opportunist surrenders of principle is essential for political leadership.",
+    "summary": "German Left-Communists elevated an aversion to compromise into a rigid, self-defeating dogma.",
+    "explanation": "By quoting the Frankfurt opposition pamphlet directly, Lenin shows how ultra-leftists confused revolutionary firmness with refusing all tactical maneuvering, leaving them unable to build alliances or reach workers outside their small circle.",
     "topics": [
       "Ultra Leftism",
-      "Democracy and Elections"
+      "Elections"
     ]
   }
 ]

@@ -1,10 +1,42 @@
 [
   {
-    "targetText": "This was in 1902, when Kautsky wrote an article for the revolutionary Iskra, [1] entitled “The Slavs and Revolution”.",
-    "explanation": "Key theoretical concept in In What Sense We Can Speak of the International Significance of the Russian Revolution: Marxists analyze how structural economic conditions determine political and social relations under capitalism."
+    "id": "left-wing-communism-ch1-ann-0",
+    "targetText": "We now possess quite considerable international experience, which shows very definitely that certain fundamental features of our revolution have a significance that is not local, or peculiarly national, or Russian alone, but international.",
+    "summary": "Core lessons of the October Revolution hold universal international validity, not merely local Russian relevance.",
+    "explanation": "Lenin distinguishes between Russian national peculiarities and the universal laws of proletarian revolution. While every country has its own historical path, core features such as Soviet power, smashing the bourgeois state, and revolutionary party discipline apply internationally.",
+    "topics": [
+      "Revolutionary Strategy",
+      "Historical Materialism"
+    ]
   },
   {
+    "id": "left-wing-communism-ch1-ann-1",
+    "targetText": "It would, of course, be grossly erroneous to exaggerate this truth and to extend it beyond certain fundamental features of our revolution.It would also be erroneous to lose sight of the fact that, soon after the victory of the proletarian revolution in at least one of the advanced countries, a sharp change will probably come about: Russia will cease to be the model and will once again become a backward country (in the “Soviet” and the socialist sense).",
+    "summary": "Lenin warns against turning Russia into a permanent rigid template once advanced industrial nations revolt.",
+    "explanation": "Far from promoting Russian exceptionalism, Lenin stresses that Russia led the way only because of concrete historical conditions. He openly acknowledges that once industrialized countries establish socialism, their higher productive capacity will surpass Russia's starting point.",
+    "topics": [
+      "Revolutionary Strategy",
+      "Socialism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch1-ann-2",
+    "targetText": "The “revolutionary” leaders of the Second International, such as Kautsky in Germany and Otto Bauer and Friedrich Adler in Austria, have failed to understand this, which is why they have proved to be reactionaries and advocates of the worst kind of opportunism and social treachery.",
+    "summary": "Second International leaders abandoned Marxism by dismissing Soviet power as a uniquely Russian anomaly.",
+    "explanation": "Reformist leaders like Karl Kautsky and Otto Bauer used Russia's economic backwardness as an excuse to reject revolutionary politics in Western Europe. Lenin exposes how this pedantic orthodoxy masked their capitulation to their own capitalist states.",
+    "topics": [
+      "Opportunism",
+      "Revisionism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch1-ann-3",
     "targetText": "How well Karl Kautsky wrote eighteen years ago!",
-    "explanation": "Modern relevance: understanding these underlying systemic dynamics helps clarify contemporary economic policies and labor movements."
+    "summary": "Lenin contrasts Kautsky's 1902 revolutionary foresight with his 1920 reformist betrayal.",
+    "explanation": "By quoting Kautsky's own 1902 Iskra article predicting that Russia would become the storm center of world revolution, Lenin proves that Kautsky's later hostility to the Bolsheviks was not principled Marxism, but political degeneration.",
+    "topics": [
+      "Opportunism",
+      "Historical Materialism"
+    ]
   }
 ]

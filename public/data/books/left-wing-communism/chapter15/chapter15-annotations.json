@@ -1,9 +1,32 @@
 [
   {
-    "targetText": "the wrong conclusion that any participation in parliament is harmful in principle.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "left-wing-communism-ch15-ann-0",
+    "targetText": "However, Comrade Bordiga and his “Left” friends draw from their correct criticism of Turati and Co. the wrong conclusion that any participation in parliament is harmful in principle.",
+    "summary": "Correctly hating reformist sellouts does not justify boycotting elections in principle.",
+    "explanation": "Lenin diagnoses Amadeo Bordiga's core logical leap: seeing reformist MPs betray workers, Bordiga blamed parliament itself instead of building disciplined communist fractions inside parliament.",
     "topics": [
+      "Ultra Leftism",
       "Elections"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch15-ann-1",
+    "targetText": "Let us take, say, journalistic work. Newspapers, pamphlets and leaflets perform the indispensable work of propaganda, agitation and organisation. No mass movement in any country at all civilised can get along without a journalistic apparatus.",
+    "summary": "Just as bourgeois newspapers can be corrupt without making journalism 'obsolete', reformist MPs do not make elections useless.",
+    "explanation": "Lenin compares parliamentary work to journalism: bourgeois journalists often sell out, yet no revolutionary concludes that communists should abandon newspapers. Both arenas must be filled with revolutionary content.",
+    "topics": [
+      "Revolutionary Strategy",
+      "Elections"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch15-ann-2",
+    "targetText": "The childishness of those who “repudiate” participation in parliament consists in their thinking it possible to “solve” the difficult problem of combating bourgeois-democratic influences within the working-class movement in such a “simple”, “easy”, allegedly revolutionary manner, whereas they are actually merely running away from their own shadows",
+    "summary": "Refusing electoral work tries to dodge the hard task of winning workers away from bourgeois illusions.",
+    "explanation": "Boycotting parliament feels pure and radical, but it leaves bourgeois ideas unchallenged among the millions of workers who still follow elections.",
+    "topics": [
+      "Ultra Leftism",
+      "Bourgeois Democracy"
     ]
   }
 ]

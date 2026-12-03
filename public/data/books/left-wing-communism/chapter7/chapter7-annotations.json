@@ -1,39 +1,32 @@
 [
   {
-    "targetText": "Should Revolutionaries Work in Reactionary Trade Unions?",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
+    "id": "left-wing-communism-ch7-ann-0",
+    "targetText": "Parliamentarianism is “historically obsolete” from the standpoint of world history, i.e., the era of bourgeois parliamentarianism is over, and the era of the proletarian dictatorship has begun.",
+    "summary": "Something can be 'historically obsolete' on a world scale while remaining politically decisive in daily life.",
+    "explanation": "Lenin draws a sharp line between propaganda and practical politics. Even though proletarian democracy represents the higher historical form, bourgeois parliaments still shape mass consciousness for millions of workers who have not yet broken with electoralism.",
     "topics": [
-      "Ultra Leftism",
-      "Trade Unionism"
-    ],
-    "id": "should-we-participate-in-bourgeois-parliaments-ann-1"
+      "Elections",
+      "Dialectics"
+    ]
   },
   {
-    "targetText": "Should We Participate in Bourgeois Parliaments? It is with the utmost contempt; and the utmost levity; that the German “Left” Communists reply to this question in the negative.",
-    "summary": "Boycotting bourgeois parliaments out of sectarian contempt isolates revolutionaries from workers who still have electoral illusions.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
-    "topics": [
-      "Ultra Leftism",
-      "Elections"
-    ],
-    "id": "should-we-participate-in-bourgeois-parliaments-ann-2"
-  },
-  {
+    "id": "should-we-participate-in-bourgeois-parliaments-ann-3",
     "targetText": "Parliamentarianism is of course “politically obsolete” to the Communists in Germany; but; and that is the whole point; we must not regard what is obsolete to us as something obsolete to a class, to the masses.",
     "summary": "Ultra-leftists mistake their own subjective revolutionary convictions for the objective readiness of the working masses.",
     "explanation": "Lenin warns that just because the communist vanguard has seen through bourgeois parliamentarism does not mean millions of workers have; revolutionaries must work where the masses still have illusions in order to educate them.",
     "topics": [
       "Ultra Leftism",
       "Elections"
-    ],
-    "id": "should-we-participate-in-bourgeois-parliaments-ann-3"
+    ]
   },
   {
-    "targetText": "Should Revolutionaries Work in Reactionary Trade Unions? | No Compromises?",
-    "explanation": "Distinguishing between necessary tactical compromises that preserve organizational strength vs. opportunist surrenders of principle is essential for political leadership.",
+    "id": "left-wing-communism-ch7-ann-2",
+    "targetText": "Frankly acknowledging a mistake, ascertaining the reasons for it, analysing the conditions that have led up to it, and thrashing out the means of its rectification; that is the hallmark of a serious party; that is how it should perform its duties, and how it should educate and train its class, and then the masses.",
+    "summary": "A serious revolutionary party openly admits, analyzes, and corrects its tactical mistakes.",
+    "explanation": "Unlike Rosa Luxemburg and Karl Liebknecht, German ultra-leftists boycotted the January 1919 elections and refused to admit the error afterward. Lenin defines honest self-criticism as the dividing line between a real mass party and an isolated sect.",
     "topics": [
-      "Ultra Leftism"
-    ],
-    "id": "should-we-participate-in-bourgeois-parliaments-ann-4"
+      "Vanguard Party",
+      "Revolutionary Strategy"
+    ]
   }
 ]

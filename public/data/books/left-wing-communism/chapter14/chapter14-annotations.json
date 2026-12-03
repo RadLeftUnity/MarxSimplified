@@ -1,8 +1,21 @@
 [
   {
-    "targetText": "in Italy The issues of the Italian newspaper Il Soviet referred to above fully confirm what I have said in the pamphlet about the Italian Socialist Party’s error in tolerating such members and even such a group of parliamentarians in their ranks.",
-    "explanation": "Boycotting parliamentary elections is only effective during active revolutionary uprisings; otherwise, parliament must be used as a public platform to educate workers.",
+    "id": "left-wing-communism-ch14-ann-0",
+    "targetText": "The issues of the Italian newspaper Il Soviet referred to above fully confirm what I have said in the pamphlet about the Italian Socialist Party’s error in tolerating such members and even such a group of parliamentarians in their ranks.",
+    "summary": "Lenin agrees with Italian Left critics that reformists like Filippo Turati sabotaged the Italian Socialist Party from within.",
+    "explanation": "While criticizing Amadeo Bordiga's abstentionism, Lenin firmly sides with him against Filippo Turati's reformist wing, which openly reassured the liberal press that revolution in Italy was not a real threat.",
     "topics": [
+      "Opportunism",
+      "Revisionism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch14-ann-1",
+    "targetText": "That truth is that the ideas and political activities of Turati, Trèves, Modigliani, Dugoni and Co. are really and precisely of the kind that the British correspondent has described.",
+    "summary": "A liberal British newspaper interview inadvertently exposed the reformism of Italy's right-wing socialist deputies.",
+    "explanation": "The Manchester Guardian reported Turati mocking revolutionary talk as harmless posturing. Lenin uses this bourgeois press report as proof that reformist parliamentarians act as a safety valve for capitalism.",
+    "topics": [
+      "Opportunism",
       "Elections"
     ]
   }

@@ -32,5 +32,25 @@
       "Socialized Production",
       "Petty Bourgeoisie"
     ]
+  },
+  {
+    "id": "left-wing-childishness-ch3-ann-4",
+    "targetText": "But what does the word “transition” mean? Does it not mean, as applied to an economy, that the present system contains elements, particles, fragments of both capitalism and socialism?",
+    "summary": "A transitional economy never flips overnight; it mixes elements of both capitalism and socialism.",
+    "explanation": "Lenin reminds critics that 'transition' literally means multiple economic forms coexist. Pretending Russia already has pure socialism ignores the real struggle between small commodity production, state capitalism, and emerging socialist institutions.",
+    "topics": [
+      "Socialist Transition",
+      "Dialectics"
+    ]
+  },
+  {
+    "id": "left-wing-childishness-ch3-ann-5",
+    "targetText": "The petty bourgeois who hoards his thousands is an enemy of state capitalism. He wants to employ his thousands just for himself, against the poor, in opposition to any kind of state control.",
+    "summary": "Private profiteers resist state capitalism because it subjects their hoarding to public accounting and control.",
+    "explanation": "Lenin illustrates with concrete arithmetic how paying a controlled 'tribute' under state-regulated enterprise is far better for workers than losing wealth to black-market speculation and tax evasion.",
+    "topics": [
+      "State Capitalism",
+      "Petty Bourgeoisie"
+    ]
   }
 ]

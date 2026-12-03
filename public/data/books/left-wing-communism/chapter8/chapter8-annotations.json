@@ -1,27 +1,31 @@
 [
   {
-    "targetText": "(The history of the British labour movement provides a very large number of instances of such treacherous compromises by British trade union leaders, but, in one form or another, almost all workers in all countries have witnessed the same sort of thing.",
-    "explanation": "Lenin refutes ultra-leftists who wanted to abandon conservative trade unions. Revolutionaries must work inside flawed mass institutions where real workers are located.",
-    "topics": [
-      "Ultra Leftism",
-      "Trade Unionism"
-    ]
-  },
-  {
-    "targetText": "No Compromises? In the quotation from the Frankfurt pamphlet, we have seen how emphatically the “Lefts” have advanced this slogan.",
-    "summary": "Dogmatically rejecting all tactical compromises ties the hands of the revolutionary party in complex class struggles.",
-    "explanation": "Distinguishing between necessary tactical compromises that preserve organizational strength vs. opportunist surrenders of principle is essential for political leadership.",
+    "id": "left-wing-communism-ch8-ann-0",
+    "targetText": "“What childish innocence it is to present one’s own impatience as a theoretically convincing argument!”",
+    "summary": "Quoting Engels against the Blanquists, Lenin shows that refusing all compromises confuses impatience with theory.",
+    "explanation": "In 1874, Friedrich Engels criticized Blanquist exiles who boasted that they would never compromise or stop at intermediate stations. Lenin uses Engels to show that German ultra-leftists are repeating the same pre-Marxist mistake.",
     "topics": [
       "Ultra Leftism",
       "Revolutionary Strategy"
     ]
   },
   {
-    "targetText": "“The German Communists are Communists because, through all the intermediate stations and all compromises created, not by them but by the course of historical development, they clearly perceive and constantly pursue the final aim; the abolition of classes and the creation of a society in which there will no longer be private ownership of land or of the means of production. The thirty-three Blanquists are Communists just because they imagine that, merely because they want to skip the intermediate stations and compromises, the matter is settled, and if ‘it begins’ in the next few days; which they take for granted; and they take over power, ‘communism will be introduced’ the day after tomorrow. If that is not immediately possible, they are not Communists.\n\n“What childish innocence it is to present one’s own impatience as a theoretically convincing argument!”",
-    "summary": "Engels and Lenin critique Blanquist ultra-leftism for mistaking revolutionary impatience for Marxist strategy.",
-    "explanation": "Quoting Engels against the Blanquist Communards, Lenin shows that dogmatically rejecting all intermediate steps and tactical compromises is childish impatience rather than scientific socialism.",
+    "id": "left-wing-communism-ch8-ann-1",
+    "targetText": "After all, the German Lefts cannot but know that the entire history of Bolshevism, both before and after the October Revolution, is full of instances of changes of tack, conciliatory tactics and compromises with other parties, including bourgeois parties!",
+    "summary": "Bolshevik history is full of tactical shifts, temporary blocs, and compromises when they strengthened the working class.",
+    "explanation": "Lenin lists concrete examples, from the 1907 Duma blocs to the 1918 Brest-Litovsk peace treaty, to prove that principled revolutionaries use compromises when forced by correlation of forces, without ever surrendering their independent program.",
     "topics": [
-      "Ultra Leftism",
+      "Revolutionary Strategy",
+      "Opportunism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch8-ann-2",
+    "targetText": "Naturally, there are individual cases of exceptional difficulty and complexity, when the greatest efforts are necessary for a proper assessment of the actual character of this or that “compromise”, just as there are cases of homicide when it is by no means easy to establish whether the homicide was fully justified and even necessary",
+    "summary": "Judging whether a political compromise is principled or opportunist requires concrete analysis, not a blanket ban.",
+    "explanation": "Lenin compares political compromise to self-defense versus murder: no general rule can replace analyzing the specific situation, who gains leverage, and whether the party preserves its freedom to agitate and organize.",
+    "topics": [
+      "Dialectics",
       "Revolutionary Strategy"
     ]
   }

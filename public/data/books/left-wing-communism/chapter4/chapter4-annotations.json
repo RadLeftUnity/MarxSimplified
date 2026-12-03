@@ -1,18 +1,32 @@
 [
   {
-    "targetText": "[14] The reference is to the otzovists [the term otzovist derives from the Russian verb “otozvat” meaning “to recall”.",
-    "summary": "The Otzovists (Recallists) were an ultra-left Bolshevik faction who rejected all legal and parliamentary forms of struggle.",
-    "explanation": "The Otzovists (Recallists) were an ultra-left Bolshevik faction who advocated recalling socialist deputies from the tsarist Duma, rejecting all legal forms of political activity.",
+    "id": "left-wing-communism-ch4-ann-0",
+    "targetText": "Bolshevism took shape, developed and became steeled in the long years of struggle against petty-bourgeois revolutionism, which smacks of anarchism, or borrows something from the latter and, in all essential matters, does not measure up to the conditions and requirements of a consistently proletarian class struggle.",
+    "summary": "Bolshevism was forged by fighting both right-wing opportunism and petty-bourgeois ultra-leftism.",
+    "explanation": "While Western European socialists often knew Bolshevism only for fighting reformism, Lenin explains that it equally had to combat impatient petty-bourgeois radicalism, which swings from frantic slogans to demoralization instead of patient class organization.",
     "topics": [
       "Ultra Leftism",
-      "Elections"
+      "Petty Bourgeoisie"
     ]
   },
   {
-    "targetText": "It is in this way that the “leaders” of the British trade unions, as well as of the Fabian society and the “Independent” Labour Party, dodge responsibility for the treachery they have perpetrated, for having made a compromise that is really tantamount to the worst kind of opportunism, treachery and betrayal.",
-    "explanation": "Lenin supported tactical electoral support for the British Labour Party to help workers experience Labour leaders in power and realize their reformist limitations.",
+    "id": "left-wing-communism-ch4-ann-1",
+    "targetText": "Anarchism was not infrequently a kind of penalty for the opportunist sins of the working-class movement. The two monstrosities complemented each other.",
+    "summary": "Ultra-left anarchism and right-wing opportunism feed off each other.",
+    "explanation": "When official socialist leaders betray workers through parliamentary sellouts, angry rank-and-file workers often swing to the opposite extreme of rejecting all politics and discipline. Lenin shows that defeating ultra-leftism requires ruthlessly exposing opportunism too.",
     "topics": [
-      "Elections"
+      "Anarchism",
+      "Opportunism"
+    ]
+  },
+  {
+    "id": "left-wing-communism-ch4-ann-2",
+    "targetText": "The boycott proved correct at the time, not because nonparticipation in reactionary parliaments is correct in general, but because we accurately appraised the objective situation, which was leading to the rapid development of the mass strikes first into a political strike, then into a revolutionary strike, and finally into an uprising.",
+    "summary": "Boycotting elections is a concrete tactical question, not an eternal principle.",
+    "explanation": "Lenin explains why the 1905 Duma boycott succeeded while the 1908 Otzovist (Recallist) boycott failed: in 1905 a mass revolutionary upsurge was actively sweeping the regime away, whereas by 1908 the wave had ebbed and refusing legal work only isolated the party.",
+    "topics": [
+      "Elections",
+      "Ultra Leftism"
     ]
   }
 ]
