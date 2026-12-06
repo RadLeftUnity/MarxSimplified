@@ -1,0 +1,35 @@
+[
+  {
+    "id": "epu-3-1",
+    "targetText": "Certain comrades affirm that the Party acted wrongly in preserving commodity production after it had assumed power and nationalized the means of production in our country. They consider that the Party should have banished commodity production there and then. In this connection they cite Engels, who says:",
+    "summary": "Stalin addresses ultraleftist critics who demanded the immediate abolition of commodity production and money after the October Revolution, misquoting Engels out of historical context.",
+    "context": "Engels had assumed a country where capitalism had already concentrated all means of production, including agriculture, into social property.",
+    "topics": [
+      "Political Economy",
+      "Socialist Construction",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "epu-3-2",
+    "targetText": "d) Industry should be developed to the utmost and the collective farms should be placed on the modern technical basis of large-scale production, not expropriating them, but on the contrary generously supplying them with first-class tractors and other machines;",
+    "summary": "Instead of expropriating the peasantry, Leninist policy builds heavy industry to supply collective farms with modern machinery, gradually elevating cooperative property toward public ownership.",
+    "context": "Preserving the worker-peasant alliance requires economic exchange through commodities rather than coercive confiscation.",
+    "topics": [
+      "Socialist Construction",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "epu-3-3",
+    "targetText": "Today there are two basic forms of socialist production in our country: state, or publicly-owned production, and collective-farm production, which cannot be said to be publicly owned. In the state enterprises, the means of production and the product of production are national property. In the collective farm, although the means of production (land, machines) do belong to the state, the product of production is the property of the different collective farms, since the labour, as well as the seed, is their own, while the land, which has been turned over to the collective farms in perpetual tenure, is used by them virtually as their own property, in spite of the fact that they cannot sell, buy, lease or mortgage it.",
+    "summary": "Commodity production persists in the USSR because two distinct forms of socialist property coexist: state (public) ownership in industry and collective-farm (group) ownership in agriculture.",
+    "context": "Because collective farms own their produce, exchange with state industry and urban consumers must take the form of commodity circulation rather than direct distribution.",
+    "topics": [
+      "Political Economy",
+      "Socialist Construction",
+      "Planned Economy"
+    ]
+  }
+]

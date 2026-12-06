@@ -8,11 +8,21 @@ interface LibraryProps {
   books: Book[];
   onSelectBook: (id: string) => void;
   progressMap: Record<string, 'not-started' | 'reading' | 'completed'>;
+  topicCategories?: string[];
+  topicBookMap?: Record<string, Set<string>>;
+  bookTopicsMap?: Record<string, string[]>;
 }
 
 const BOOKS_PER_PAGE = 6;
 
-export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressMap }) => {
+export const Library: React.FC<LibraryProps> = ({
+  books,
+  onSelectBook,
+  progressMap,
+  topicCategories = [],
+  topicBookMap = {},
+  bookTopicsMap = {},
+}) => {
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [filterAuthor, setFilterAuthor] = useState<string>('All');
   const [filterYear, setFilterYear] = useState<string>('All');
@@ -37,14 +47,35 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
   }, [books]);
 
   const tags = useMemo(() => {
+    return ['All', ...topicCategories];
+  }, [topicCategories]);
+
+  const difficulties = useMemo(() => {
+    const order = [
+      'Beginner',
+      'Introductory',
+      'Easy',
+      'Easy-Medium',
+      'Intermediate',
+      'Medium',
+      'Medium-Hard',
+      'Hard',
+      'Advanced',
+    ];
     const set = new Set<string>();
     books.forEach((b) => {
-      b.tags?.forEach((t) => set.add(t));
+      if (b.difficulty) set.add(b.difficulty);
     });
-    return ['All', ...Array.from(set).sort()];
+    const sorted = Array.from(set).sort((a, b) => {
+      const idxA = order.indexOf(a);
+      const idxB = order.indexOf(b);
+      if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+      if (idxA !== -1) return -1;
+      if (idxB !== -1) return 1;
+      return a.localeCompare(b);
+    });
+    return ['All', ...sorted];
   }, [books]);
-
-  const difficulties = ['All', 'Easy-Medium', 'Medium', 'Hard'];
 
   const filteredBooks = useMemo(() => {
     return books.filter((book) => {
@@ -55,7 +86,8 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
         const matchesAuthor = book.author.toLowerCase().includes(query);
         const matchesDesc = book.shortDescription.toLowerCase().includes(query);
         const matchesSubject = book.subject?.toLowerCase().includes(query) ?? false;
-        const matchesTags = book.tags?.some((t) => t.toLowerCase().includes(query)) ?? false;
+        const matchesTags =
+          bookTopicsMap[book.id]?.some((t) => t.toLowerCase().includes(query)) ?? false;
         const matchesYear = book.year.includes(query);
 
         if (!matchesTitle && !matchesAuthor && !matchesDesc && !matchesSubject && !matchesTags && !matchesYear) {
@@ -76,9 +108,12 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
         return false;
       }
 
-      // Tag filter
-      if (filterTag !== 'All' && (!book.tags || !book.tags.includes(filterTag))) {
-        return false;
+      // Subject / Topic annotation filter
+      if (filterTag !== 'All') {
+        const matchingBookIds = topicBookMap[filterTag];
+        if (!matchingBookIds || !matchingBookIds.has(book.id)) {
+          return false;
+        }
       }
 
       // Difficulty filter
@@ -88,7 +123,7 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
 
       return true;
     });
-  }, [books, searchQuery, filterAuthor, filterYear, filterTag, filterDifficulty]);
+  }, [books, searchQuery, filterAuthor, filterYear, filterTag, filterDifficulty, topicBookMap, bookTopicsMap]);
 
   // Reset to page 1 whenever any filter or search query changes
   useEffect(() => {
@@ -255,6 +290,7 @@ export const Library: React.FC<LibraryProps> = ({ books, onSelectBook, progressM
                   key={book.id}
                   book={book}
                   progress={progressMap[book.id] || 'not-started'}
+                  topicTags={bookTopicsMap[book.id] || []}
                   onSelect={onSelectBook}
                 />
               ))}

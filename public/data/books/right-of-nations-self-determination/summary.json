@@ -1,0 +1,89 @@
+{
+  "id": "right-of-nations-self-determination",
+  "title": "The Right of Nations to Self-Determination",
+  "author": "V.I. Lenin",
+  "year": "1914",
+  "difficulty": "Medium",
+  "readingTime": "1.9 hours",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1914/self-det/index.htm",
+  "context": "Written between February and May 1914 on the eve of World War I, V.I. Lenin defends the Bolshevik program on the national question against Rosa Luxemburg's objections and bourgeois-nationalist opportunism. Lenin explains why socialists in oppressor nations must unconditionally defend the right of oppressed nations to political secession and independent statehood.",
+  "relatesToToday": "Remains the foundational Marxist-Leninist framework for solidarity with anti-imperialist national liberation struggles and distinguishing between oppressor-nation chauvinism and oppressed-nation resistance.",
+  "keyTakeaways": [
+    "Self-determination in political terms means the right to political secession and independent statehood.",
+    "Socialists must distinguish strictly between the nationalism of oppressor imperialist powers and the anti-colonial nationalism of oppressed nations.",
+    "Consistent democracy on the national question is essential for building voluntary internationalist unity among workers across nations."
+  ],
+  "chapters": [
+    {
+      "id": "1-what-is-meant-by-the-self-determination-of-nations",
+      "title": "1. What Is Meant by the Self-Determination of Nations?",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "2-the-historically-concrete-presentation-of-the-question",
+      "title": "2. The Historically Concrete Presentation of the Question",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "3-the-concrete-features-of-the-national-question-in-russia-and-russia-s-bourgeois-democratic-reformation",
+      "title": "3. Concrete Features of the National Question in Russia",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "4-practicality-in-the-national-question",
+      "title": "4. Practicality in the National Question",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "5-the-liberal-bourgeoisie-and-the-socialist-opportunists-in-the-national-question",
+      "title": "5. Liberal Bourgeoisie and Socialist Opportunists",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "6-norway-s-secession-from-sweden",
+      "title": "6. Norway's Secession from Sweden",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "7-the-resolution-of-the-london-international-congress-1896",
+      "title": "7. Resolution of the London International Congress, 1896",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "8-the-utopian-karl-marx-and-the-practical-rosa-luxemburg",
+      "title": "8. The Utopian Karl Marx and the Practical Rosa Luxemburg",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "9-the-1903-programme-and-its-liquidators",
+      "title": "9. The 1903 Programme and Its Liquidators",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "10-conclusion",
+      "title": "10. Conclusion",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    }
+  ]
+}

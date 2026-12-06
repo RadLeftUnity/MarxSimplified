@@ -15,6 +15,7 @@ import {
 import { CATEGORY_LABELS, type CountryData } from '../data/history';
 import {
   GEO_ID_TO_COUNTRY_IDS,
+  GEO_NAME_TO_COUNTRY_IDS,
   MAP_ISLAND_PINS,
   resolveCountriesByIds,
 } from '../data/history/mapMapping';
@@ -273,7 +274,11 @@ export const WorldHistoryMap: React.FC<WorldHistoryMapProps> = ({
           >
             {geoFeatures.map((geo, idx) => {
               const geoId = geo.id !== undefined ? String(geo.id).padStart(3, '0') : '';
-              const mappedIds = GEO_ID_TO_COUNTRY_IDS[geoId] || [];
+              const geoName = geo.properties?.name || '';
+              const mappedIds =
+                (geoId ? GEO_ID_TO_COUNTRY_IDS[geoId] : undefined) ||
+                (geoName ? GEO_NAME_TO_COUNTRY_IDS[geoName] : undefined) ||
+                [];
               const allMatched = resolveCountriesByIds(mappedIds, allById);
               const filteredMatched = resolveCountriesByIds(mappedIds, filteredById);
               const displayStates = filteredMatched.length > 0 ? filteredMatched : allMatched;

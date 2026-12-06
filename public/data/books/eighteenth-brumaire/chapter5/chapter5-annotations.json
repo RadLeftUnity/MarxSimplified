@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ann-eb-ch5-descending-revolution",
+    "targetText": "Each party kicks from behind at the one driving forward, and leans over\nin front toward the party which presses backward. No wonder that in\nthis ridiculous posture it loses its balance and, having made the\ninevitable grimaces, collapses with curious gyrations. The revolution\nthus moves in a descending line.",
+    "summary": "Unlike the ascending radicalism of 1789-1794, the 1848 revolution moved in a descending line as each party betrayed its left-wing ally to appease reaction.",
+    "explanation": "Marx contrasts the trajectory of 1789 (where Constitutionalists gave way to Girondists, and Girondists to Jacobins) with 1848-1851. In 1848, every class party feared the proletariat below it more than reaction above it: the petty-bourgeois democrats betrayed the workers, the bourgeois republicans betrayed the democrats, and the Party of Order surrendered to military force.",
+    "context": "This pattern of 'descending revolution' explains why reformist coalitions that punch left to appease conservatives inevitably pave the way for right-wing victory.",
+    "topics": [
+      "Revolution",
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "ann-eb-ch5-superstructure-interests",
+    "targetText": "Upon the different forms of property, upon the social conditions of\nexistence, rises an entire superstructure of distinct and peculiarly\nformed sentiments, illusions, modes of thought, and views of life. The\nentire class creates and forms them out of its material foundations and\nout of the corresponding social relations.",
+    "summary": "Political ideologies, party loyalties, and worldviews are rooted in material property relations rather than abstract principles.",
+    "explanation": "Analyzing the split between Legitimists and Orleanists inside the Party of Order, Marx formulates one of the clearest statements of historical materialism. Although both factions claimed to fight over royal dynasties and sacred traditions, their real division lay in two distinct forms of property: large landed estates (Bourbons) versus finance and industrial capital (Orleans). Ideologies are the superstructure built upon material class interests.",
+    "context": "Marxist analysis always looks beneath surface ideological disputes (whether religious, dynastic, or cultural) to uncover the conflicting material and property interests driving political factions.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-eb-ch5-social-democracy-petty-bourgeois",
+    "targetText": "The peculiar character of social-democracy is\nepitomized in the fact that democratic-republican institutions are\ndemanded as a means, not of doing away with two extremes, capital and\nwage labor, but of weakening their antagonism and transforming it into\nharmony.",
+    "summary": "Petty-bourgeois social-democracy seeks to soften the conflict between capital and wage labor through democratic reforms rather than abolishing exploitation.",
+    "explanation": "Marx provides a classic critique of petty-bourgeois social-democracy (represented by the Montagne in 1849). Because the petty bourgeoisie occupies an intermediate position between capitalists and wage workers, its political representatives imagine they can reconcile class antagonisms through parliamentary reforms, credit schemes, and universal suffrage without overthrowing capitalist property.",
+    "context": "This critique remains directly relevant to modern social-democratic parties that promise to humanize capitalism through welfare and regulation while leaving private ownership of the means of production intact.",
+    "topics": [
+      "Petty Bourgeoisie",
+      "Reform and Revisionism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-eb-ch5-petty-bourgeois-bluster",
+    "targetText": "But the revolutionary threats of the petty\nbourgeois and their democratic representatives are mere attempts to\nintimidate the antagonist. And when they have run into a blind alley,\nwhen they have sufficiently compromised themselves to make it necessary\nto activate their threats, then this is done in an ambiguous fashion\nthat avoids nothing so much as the means to the end and tries to find\nexcuses for succumbing.",
+    "summary": "Petty-bourgeois democrats combine loud revolutionary rhetoric with cowardly vacillation when decisive class struggle arrives.",
+    "explanation": "Describing the fiasco of June 13, 1849, when the Montagne called for armed resistance in parliament and then staged an unarmed street march that dispersed at the first sight of troops, Marx diagnoses the structural weakness of petty-bourgeois politics. Believing itself above class divisions as the voice of 'the people,' the Montagne neither prepared for real insurrection nor stayed within legal parliamentary bounds.",
+    "context": "Lenin repeatedly cited Marx's analysis of the Montagne when criticizing Menshevik and Socialist-Revolutionary vacillation in 1917, insisting that revolutionary parties must never play at insurrection.",
+    "topics": [
+      "Petty Bourgeoisie",
+      "Revolutionary Strategy and Party",
+      "Revolution"
+    ]
+  }
+]

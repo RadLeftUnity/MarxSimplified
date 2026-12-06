@@ -1,0 +1,47 @@
+{
+  "id": "dialectical-and-historical-materialism",
+  "title": "Dialectical and Historical Materialism",
+  "author": "Joseph Stalin",
+  "year": "1938",
+  "difficulty": "Easy",
+  "readingTime": "58 mins",
+  "coverGradient": "linear-gradient(135deg, #7c1a22 0%, #30080c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/archive/stalin/works/1938/09.htm",
+  "context": "Published in September 1938 as Section 2 of Chapter IV of the History of the Communist Party of the Soviet Union (Bolsheviks), Joseph Stalin presents a concise, systematic exposition of the philosophical foundations of Marxism-Leninism: the dialectical method, philosophical materialism, and historical materialism.",
+  "relatesToToday": "Serves as a clear, accessible primer on why scientific socialists analyze society through material production, interconnected contradictions, and qualitative revolutionary leaps rather than moralizing idealism.",
+  "keyTakeaways": [
+    "Dialectics studies nature and society as interconnected, constantly changing processes driven by internal contradictions.",
+    "Philosophical materialism holds that matter and objective reality exist independently of human consciousness.",
+    "Historical materialism explains how the mode of material production shapes social classes, institutions, and political ideas."
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "1-marxist-dialectical-method",
+      "title": "1) Marxist Dialectical Method",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "2-marxist-philosophical-materialism",
+      "title": "2) Marxist Philosophical Materialism",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "3-historical-materialism",
+      "title": "3) Historical Materialism",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    }
+  ]
+}

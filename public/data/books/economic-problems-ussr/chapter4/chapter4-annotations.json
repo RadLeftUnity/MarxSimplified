@@ -1,0 +1,35 @@
+[
+  {
+    "id": "epu-4-1",
+    "targetText": "It is sometimes asked whether the law of value exists and operates in our country, under the socialist system.",
+    "summary": "Stalin affirms that the law of value continues to operate wherever commodities and commodity production exist, including within the socialist economy of the USSR.",
+    "context": "However, unlike under capitalism, the law of value is strictly bounded by public ownership and state planning.",
+    "topics": [
+      "Political Economy",
+      "Planned Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "epu-4-2",
+    "targetText": "The trouble is that our business executives and planners, with few exceptions, are poorly acquainted with the operations of the law of value, do not study them, and are unable to take account of them in their computations. This, in fact, explains the confusion that still reigns in the sphere of price-fixing policy. Here is one of many examples. Some time ago it was decided to adjust the prices of cotton and grain in the interest of cotton growing, to establish more accurate prices for grain sold to the cotton growers, and to raise the prices of cotton delivered to the state. Our business executives and planners submitted a proposal on this score which could not but astound the members of the Central Committee, since it suggested fixing the price of a ton of grain at practically the same level as a ton of cotton, and, moreover, the price of a ton of grain was taken as equivalent to that of a ton of baked bread. In reply to the remarks of members of the Central Committee that the price of a ton of bread must be higher than that of a ton of grain, because of the additional expense of milling and baking, and that cotton was generally much dearer than grain, as was also borne out by their prices in the world market, the authors of the proposal could find nothing coherent to say. The Central Committee was therefore obliged to take the matter into its own hands and to lower the prices of grain and raise the prices of cotton. What would have happened if the proposal of these comrades had received legal force? We should have ruined the cotton growers and would have found ourselves without cotton.",
+    "summary": "Ignoring the law of value in cost accounting, pricing, and enterprise profitability leads to waste and arbitrary pricing rather than disciplined socialist management.",
+    "context": "Stalin insists that planners must master economic accounting (khozraschet) rather than treating the law of value as nonexistent.",
+    "topics": [
+      "Planned Economy",
+      "Political Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "epu-4-3",
+    "targetText": "If this were true, it would be incomprehensible why our light industries, which are the most profitable, are not being developed to the utmost, and why preference is given to our heavy industries, which are often less profitable, and some-times altogether unprofitable.",
+    "summary": "Because the law of value does not regulate socialist production, the Soviet state prioritizes heavy industry over more immediately profitable light industry to secure long-term industrialization and defense.",
+    "context": "This demonstrates the fundamental superiority of socialist planning over capitalist profit-driven investment.",
+    "topics": [
+      "Planned Economy",
+      "Socialist Construction",
+      "Political Economy"
+    ]
+  }
+]

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { AlertTriangle, Lock, RotateCcw, CheckCircle2, Unlock, Undo2, Trophy } from 'lucide-react';
 import { CONTRADICTION_SCENARIOS } from '../../data/learn/contradictionsData';
 import type { FlowchartNodeData } from '../../data/learn/contradictionsData';
+import { ContradictionTypesVisualPuzzle, ContradictionMisconceptions } from './ContradictionTypesVisualPuzzle';
 
 interface PuzzleSnapshot {
   resolvedIds: string[];
@@ -11,6 +12,7 @@ interface PuzzleSnapshot {
 }
 
 export const ContradictionsWidget: React.FC = () => {
+  const [activeTab, setActiveTab] = useState<'visual-types' | 'misconceptions' | 'strategy-puzzle'>('visual-types');
   const [selectedId, setSelectedId] = useState<string>(CONTRADICTION_SCENARIOS[0].id);
   const [resolvedIds, setResolvedIds] = useState<string[]>([]);
   const [triggeredEmergentIds, setTriggeredEmergentIds] = useState<string[]>([]);
@@ -365,6 +367,23 @@ export const ContradictionsWidget: React.FC = () => {
         onMouseEnter={() => setHoveredId(node.id)}
         onMouseLeave={() => setHoveredId((prev) => (prev === node.id ? null : prev))}
       >
+        <div
+          className={`fc-type-ribbon ${
+            isEmergent && !resolved
+              ? 'ribbon-emergent'
+              : isAntagonistic
+              ? 'ribbon-antagonistic'
+              : 'ribbon-dialogue'
+          }`}
+          title={
+            isAntagonistic
+              ? 'Antagonistic Contradiction (Resolved by Struggle)'
+              : 'Non-Antagonistic Contradiction (Resolved by Negotiation)'
+          }
+        >
+          {isAntagonistic ? 'Antagonistic' : 'Non-Antagonistic'}
+        </div>
+
         <div className="fc-mini-top">
           <span className="fc-mini-badge">
             {resolved ? (
@@ -386,7 +405,7 @@ export const ContradictionsWidget: React.FC = () => {
 
         <div className="fc-mini-title">{node.title}</div>
         {isEmergent && !resolved && affectsLabels && (
-          <div className="fc-emergent-affects">Affects: {affectsLabels}</div>
+          <div className="fc-emergent-affects">Affects {affectsLabels}</div>
         )}
 
         <div className="fc-mini-footer">
@@ -473,23 +492,58 @@ export const ContradictionsWidget: React.FC = () => {
   };
 
   return (
-    <section className="dm-widget glass-panel" aria-label="Contradictions Strategy Puzzle">
-      {/* Single Compact Explainer Box */}
-      <div className="ct-single-guide-box" aria-label="What is a contradiction">
-        <div className="ct-single-guide-title">Dialectical Strategy Puzzle</div>
-        <p className="ct-single-guide-text">
-          A contradiction is two opposing forces or needs inside the same system pushing it to
-          change. <strong>Antagonistic</strong> clashes (red dot) are opposing class interests
-          resolved by struggle; <strong>Non-Antagonistic</strong> clashes (gold dot) are internal
-          issues solved by negotiation. Note: these are loose, simplified examples to help visualize
-          how contradictions interact, block, and shift in real history.
-        </p>
+    <section className="dm-widget glass-panel" aria-label="Contradictions Interactive Guide">
+      <div className="ct-main-tabs" role="tablist" aria-label="Contradictions learning modes">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'visual-types'}
+          className={`ct-main-tab ${activeTab === 'visual-types' ? 'active' : ''}`}
+          onClick={() => setActiveTab('visual-types')}
+          id="ct-tab-visual-types"
+        >
+          <span>Contradiction Types</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'misconceptions'}
+          className={`ct-main-tab ${activeTab === 'misconceptions' ? 'active' : ''}`}
+          onClick={() => setActiveTab('misconceptions')}
+          id="ct-tab-misconceptions"
+        >
+          <span>Common Misconceptions</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'strategy-puzzle'}
+          className={`ct-main-tab ${activeTab === 'strategy-puzzle' ? 'active' : ''}`}
+          onClick={() => setActiveTab('strategy-puzzle')}
+          id="ct-tab-strategy-puzzle"
+        >
+          <span>Contradiction Examples</span>
+        </button>
       </div>
 
-      {/* Scenario Selector & Puzzle Controls */}
+      {activeTab === 'visual-types' ? (
+        <ContradictionTypesVisualPuzzle />
+      ) : activeTab === 'misconceptions' ? (
+        <ContradictionMisconceptions />
+      ) : (
+        <>
+          <div className="ct-single-guide-box" aria-label="Simulation note">
+            <p className="ct-single-guide-text">
+              These interactive scenarios are simplified schematic simulations designed to
+              illustrate how contradictions interact, block, and shift over time. Real historical
+              events are far more complex, fluid, and multi-layered than any flowchart model.
+            </p>
+          </div>
+
+          {/* Scenario Selector & Puzzle Controls */}
       <div className="sv-controls-top">
         <div className="dm-scenario-bar sv-preset-bar">
-          <span className="dm-scenario-label">Choose a scenario:</span>
+          <span className="dm-scenario-label">Choose a scenario</span>
           <div className="dm-scenario-pills" role="tablist" aria-label="Contradiction scenarios">
             {CONTRADICTION_SCENARIOS.map((item) => {
               const isActive = item.id === scenario.id;
@@ -545,8 +599,8 @@ export const ContradictionsWidget: React.FC = () => {
             </p>
           </div>
           <div className="fc-puzzle-hud">
-            <span className="fc-hud-stat">Moves: {history.length}</span>
-            <span className="fc-hud-stat">Pushbacks: {triggeredEmergentIds.length}</span>
+            <span className="fc-hud-stat">Moves {history.length}</span>
+            <span className="fc-hud-stat">Pushbacks {triggeredEmergentIds.length}</span>
             <div className="ct-progress-box">
               <span className="ct-progress-label">
                 {liftedCount} / {totalNodes} Resolved
@@ -674,6 +728,8 @@ export const ContradictionsWidget: React.FC = () => {
           </span>
         </div>
       </div>
+        </>
+      )}
     </section>
   );
 };

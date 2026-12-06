@@ -1,0 +1,37 @@
+[
+  {
+    "id": "epm-2-1",
+    "targetText": "Wages are determined through the antagonistic struggle between capitalist and worker. Victory goes necessarily to the capitalist. The capitalist can live longer without the worker than can the worker without the capitalist.",
+    "summary": "Wages are not a fair price set by neutral market harmony; they are decided by class struggle where employers hold structural leverage because workers must sell their labor to eat.",
+    "context": "In his 1844 Paris notebooks, Marx uses classical political economy's own premises to show the structural asymmetry between capital and wage-labor.",
+    "topics": ["Wage Labor", "Class Struggle", "Political Economy"]
+  },
+  {
+    "id": "epm-2-2",
+    "targetText": "The worker has become a commodity, and it is a bit of luck for him if he can find a buyer. And the demand on which the life of the worker depends, depends on the whim of the rich and the capitalists.",
+    "summary": "Under capitalism, human labor power is bought and sold like any other commodity, leaving the worker's very survival at the mercy of capitalist market fluctuations and profit calculations.",
+    "context": "This commodification of the working class exposes the hypocrisy of bourgeois \"freedom\": workers are legally free yet economically compelled to find a capitalist buyer or starve.",
+    "topics": ["Wage Labor", "Political Economy", "Crises of Capitalism"]
+  },
+  {
+    "id": "epm-2-3",
+    "targetText": "The concentration of capital increases, the big capitalists ruin the small, and a section of the erstwhile capitalists sinks into the working class, which as a result of this supply again suffers to some extent a depression of wages and passes into a still greater dependence on the few big capitalists.",
+    "summary": "Capitalist competition inevitably destroys smaller proprietors and concentrates wealth in fewer hands, swelling the proletariat and deepening workers' subordination to big capital.",
+    "context": "Marx here anticipates the law of concentration and centralization of capital later elaborated in Capital and analyzed by Lenin as the economic basis of monopoly capitalism and imperialism.",
+    "topics": ["Monopoly and Finance Capital", "Political Economy", "Petty Bourgeoisie"]
+  },
+  {
+    "id": "epm-2-4",
+    "targetText": "Thus in a declining state of society : increasing misery of the worker; in an advancing state : misery with complications; and in a fully developed state of society : static misery.",
+    "summary": "Whether a capitalist economy is shrinking, booming, or stagnant, the working class faces systemic exploitation: economic decline brings destitution, while booms bring overwork, mechanization, and heightened competition.",
+    "context": "This refutes the reformist myth that capitalist growth automatically lifts all boats; without abolishing private ownership of the means of production, workers remain trapped in wage slavery.",
+    "topics": ["Wage Labor", "Crises of Capitalism", "Reform and Revisionism"]
+  },
+  {
+    "id": "epm-2-5",
+    "targetText": "In theory, rent of land and profit on capital are deductions suffered by wages. In actual fact, however, wages are a deduction which land and capital allow to go to the worker, a concession from the product of labour to the workers, to labour.",
+    "summary": "Although all value is created by human labor, capitalist property relations invert reality so that landlords and capitalists treat the worker's subsistence wage as a grudging allowance out of their own revenue.",
+    "context": "Marx's insight cuts through bourgeois ideology: capitalists do not \"create jobs\" out of generosity; workers create all social wealth and receive only a fraction back as wages.",
+    "topics": ["Wage Labor", "Political Economy", "Class Struggle"]
+  }
+]

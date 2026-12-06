@@ -24,7 +24,7 @@ export const LEARN_WIDGETS: LearnWidgetItem[] = [
   {
     id: 'dialectical-materialism',
     label: 'Dialectical Materialism',
-    description: 'Interactive chart showing Thesis, Antithesis, Contradictions, Change, and Synthesis across history.',
+    description: 'Interactive chart of the Three Laws of Materialist Dialectics: Unity of Opposites, Quantity into Quality, and Negation of the Negation.',
     icon: <GitCompareArrows size={16} />,
   },
   {

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ann-dhm-ch4-mode-of-production-determinant",
+    "targetText": "This force, historical materialism holds, is the\n method of procuring the means of life necessary for\n human existence, the mode of production of material\n values : food, clothing, footwear, houses, fuel,\n instruments of production, etc. : which are indispensable\n for the life and development of society.",
+    "summary": "Neither geography nor population density determines social development; the chief determinant force is the mode of production of material values.",
+    "explanation": "Stalin systematically refutes geographical determinism and demographic theories of history: Europe passed through primitive communism, slavery, feudalism, and capitalism while its geography barely changed, and densely populated Belgium lags behind the USSR in social development. Historical materialism identifies the mode of production, uniting productive forces (tools and labor skill) with relations of production (property relations), as the primary driver of historical change.",
+    "context": "This clarifies that history is above all the history of the working masses who produce material wealth, not merely the exploits of kings and generals.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ann-dhm-ch4-productive-forces-most-mobile",
+    "targetText": "The second feature of production is that its\n changes and development always begin with changes and\n development of the productive forces, and in the first\n place, with changes and development of the instruments of\n production. Productive forces are therefore the most mobile\n and revolutionary element of production.",
+    "summary": "Changes in society begin with the development of productive forces, which eventually outgrow and shatter outdated property relations.",
+    "explanation": "Stalin traces how new instruments of production transform social relations across five historical epochs: primitive communism, slavery, feudalism, capitalism, and socialism. While relations of production initially accelerate productive forces, they eventually become fetters upon them, triggering class struggle and social revolution.",
+    "context": "Understanding the primacy of productive forces helps explain why socialist revolutions must both transform property relations and rapidly develop modern industry and technology.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ann-dhm-ch4-capitalism-overproduction-crisis",
+    "targetText": "On the other hand, by expanding\n production and concentrating millions of workers in huge\n mills and factories, capitalism lends the process of\n production a social character and thus undermines its own\n foundation, inasmuch as the social character of the process\n of production demands the social ownership of the means of\n production; yet the means of production remain private\n capitalist property, which is incompatible with the social\n character of the process of production.",
+    "summary": "Capitalism's fundamental contradiction pits socialized production by millions of workers against private capitalist appropriation.",
+    "explanation": "Stalin summarizes the Marxist analysis of capitalist crisis: modern industry socializes labor on a massive scale, yet private ownership concentrates wealth in capitalist hands and depresses working-class purchasing power. This contradiction erupts in periodic crises of over-production, where goods are destroyed while millions starve, proving that capitalist property relations are ripe for socialist revolution.",
+    "context": "By contrast, Stalin notes that social ownership of the means of production in the USSR eliminated crises of over-production by aligning socialized production with planned social distribution.",
+    "topics": [
+      "Crises of Capitalism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-dhm-ch4-spontaneous-to-revolutionary-overthrow",
+    "targetText": "On\n the contrary such a transition usually takes place by means\n of the revolutionary overthrow of the old relations of\n production and the establishment of new relations of\n production.",
+    "summary": "New productive forces emerge spontaneously inside the old society, but replacing the old relations of production requires conscious revolutionary overthrow.",
+    "explanation": "In the third feature of production, Stalin explains why people do not foresee the long-term social consequences of everyday technological improvements (such as iron tools or early manufactories). Yet once new productive forces mature and collide with obsolete property relations, the transition to a new social order never happens automatically: it requires conscious class struggle and political revolution.",
+    "context": "This resolves the false dichotomy between economic determinism and revolutionary agency: economic development prepares the objective conditions, while organized class struggle carries out the revolution.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution",
+      "Class Struggle"
+    ]
+  }
+]

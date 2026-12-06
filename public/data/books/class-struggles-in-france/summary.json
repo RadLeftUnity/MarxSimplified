@@ -1,0 +1,47 @@
+{
+  "id": "class-struggles-in-france",
+  "title": "The Class Struggles in France, 1848 to 1850",
+  "author": "Karl Marx",
+  "year": "1850",
+  "difficulty": "Medium",
+  "readingTime": "4.0 hours",
+  "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1850/class-struggles-france/index.htm",
+  "context": "Written in 1850 for the Neue Rheinische Zeitung, Karl Marx analyzes the 1848 French Revolution from the February uprising and the June 1848 workers' insurrection to the defeat of the petty-bourgeois democrats in 1849 and the 1850 electoral crisis. Here Marx first develops his materialist analysis of class alliances and explicitly formulates the concept of the dictatorship of the proletariat.",
+  "relatesToToday": "Demonstrates how financial aristocracy factions, industrial capitalists, and middle classes realign during revolutionary crises, and why universal suffrage alone cannot overcome bourgeois state power.",
+  "keyTakeaways": [
+    "Revolutions are the locomotives of history that strip away political illusions and expose real class interests.",
+    "The June 1848 Parisian uprising marked the first decisive battle between the modern proletariat and the unified bourgeoisie.",
+    "Revolutionary socialism requires the class dictatorship of the proletariat as the necessary transition to abolishing all class distinctions."
+  ],
+  "chapters": [
+    {
+      "id": "part-i",
+      "title": "Part I: The Defeat of June 1848",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "part-ii",
+      "title": "Part II: From June 1848 to June 13, 1849",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "part-iii",
+      "title": "Part III: Consequences of June 13, 1849",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "part-iv",
+      "title": "Part IV: The Abolition of Universal Suffrage in 1850",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    }
+  ]
+}

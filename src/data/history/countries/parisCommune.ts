@@ -14,6 +14,13 @@ export const parisCommuneData: CountryData = {
   governingParty: "Council of the Paris Commune (Blanquists and First International)",
   governingIdeology: "Socialism",
   isHistoricState: true,
+  counterpartInfo: {
+    id: 'france',
+    name: 'France',
+    label: 'Modern Capitalist Counterpart',
+    contrastText:
+      'Compare the 1871 Paris Commune\'s 72 days of direct proletarian democracy with the modern French capitalist republic built after Versailles crushed the Commune.',
+  },
 
   overviewText: `The Paris Commune of 1871 stands as the world's first working-class socialist state, established on March 18, 1871, when the armed proletarian National Guard of Paris refused to surrender their cannons to Adolphe Thiers' reactionary French bourgeois government following the Franco-Prussian War.
 

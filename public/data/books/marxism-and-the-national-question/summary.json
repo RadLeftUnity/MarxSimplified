@@ -1,0 +1,82 @@
+{
+  "id": "marxism-and-the-national-question",
+  "title": "Marxism and the National Question",
+  "author": "Joseph Stalin",
+  "year": "1913",
+  "difficulty": "Medium",
+  "readingTime": "1.7 hours",
+  "coverGradient": "linear-gradient(135deg, #7c1a22 0%, #30080c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/archive/stalin/works/1913/03a.htm",
+  "context": "Written in Vienna in early 1913 at Lenin's encouragement, Joseph Stalin presents the Bolshevik materialist definition of a nation and critiques Austro-Marxist 'cultural-national autonomy' (Otto Bauer and Karl Renner). Stalin shows why territorial autonomy, full equality of languages, and the right of secession unite workers across national lines.",
+  "relatesToToday": "Provides the classic Marxist-Leninist framework for analyzing national identity, opposing both ethnic chauvinism and the artificial division of workers' organizations along ethnic lines.",
+  "keyTakeaways": [
+    "A nation is a historically constituted, stable community of people formed on the basis of a common language, territory, economic life, and psychological make-up.",
+    "Cultural-national autonomy divides the working class by ethnicity rather than uniting workers across territorial and class lines.",
+    "Full national equality, regional autonomy, and the right to self-determination remove distrust and strengthen internationalist class solidarity."
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "i-the-nation",
+      "title": "I. THE NATION",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "ii-the-national-movement",
+      "title": "II. THE NATIONAL MOVEMENT",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "iii-presentation-of-the-question",
+      "title": "III. PRESENTATION OF THE QUESTION",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "iv-cultural-national-autonomy",
+      "title": "IV. CULTURAL-NATIONAL AUTONOMY",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "v-the-bund-its-nationalism-its-separatism",
+      "title": "V. THE BUND, ITS NATIONALISM, ITS SEPARATISM",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "vi-the-caucasians-the-conference-of-the-liquidators",
+      "title": "VI. THE CAUCASIANS, THE CONFERENCE OF THE LIQUIDATORS",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "chapter-8",
+      "title": "* * *",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "vii-the-national-question-in-russia",
+      "title": "VII. THE NATIONAL QUESTION IN RUSSIA",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    }
+  ]
+}

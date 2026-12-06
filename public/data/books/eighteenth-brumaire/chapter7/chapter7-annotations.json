@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ann-eb-ch7-society-of-december-10",
+    "targetText": "This Bonaparte, who\nconstitutes himself chief of the lumpenproletariat, who here alone\nrediscovers in mass form the interests which he personally pursues, who\nrecognizes in this scum, offal, refuse of all classes the only class upon which\nhe can base himself unconditionally, is the real Bonaparte, the Bonaparte\nsans phrase.",
+    "summary": "Bonaparte built his private shock-troop force, the Society of December 10, from the urban lumpenproletariat.",
+    "explanation": "Marx portraits Louis Bonaparte as the political organizer of the lumpenproletariat: declassed elements, ruined bourgeois adventurers, vagabonds, and petty criminals detached from productive labor. Organized as a fake 'benevolent society,' these detachments packed rallies, cheered the pretender, and beat up republicans under police protection, serving as Bonaparte's personal street army before he won over the regular military.",
+    "context": "Twentieth-century fascist movements similarly recruited declassed lumpen elements into paramilitary street gangs (such as the Blackshirts and Brownshirts) to terrorize labor unions and socialist parties.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "ann-eb-ch7-petty-squabbles",
+    "targetText": "Thus during the whole of this period we see the party of Order\ncompelled by its equivocal position to dissipate and disintegrate its struggle\nwith the executive power in petty jurisdictional squabbles, pettifoggery,\nlegalistic hairsplitting, and delimitational disputes, and to make the most\nridiculous matters of form the substance of its activity.",
+    "summary": "Afraid of arousing the working class, the parliamentary bourgeoisie avoided principled confrontation and reduced its fight with Bonaparte to petty legalisms.",
+    "explanation": "Marx shows why the Party of Order repeatedly ducked major constitutional showdowns (such as investigating Bonaparte's murder plots or the fraudulent Gold Bars Lottery) while picking absurdly minor procedural fights. Because a principled struggle against the executive would have required mobilizing the masses outside parliament, the bourgeoisie preferred humiliating compromises that eroded its own authority.",
+    "context": "Liberal parliamentary oppositions frequently repeat this mistake when confronting authoritarian executives, substituting procedural hearings and decorum for mass working-class mobilization.",
+    "topics": [
+      "Democracy and Elections",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ann-eb-ch7-dismissal-of-changarnier",
+    "targetText": "By repulsing the army, which places itself in the person of Changarnier at\nits disposal, and so surrendering the army irrevocably to the President, the\nparty of Order declares that the bourgeoisie has forfeited its vocation to\nrule.",
+    "summary": "When Bonaparte dismissed General Changarnier in January 1851 without parliamentary resistance, the bourgeoisie surrendered armed force to the executive.",
+    "explanation": "General Changarnier commanded both the Paris army garrison and the National Guard on behalf of the Party of Order. When Bonaparte sacked him in January 1851, parliament had the legal authority to requisition troops and defend itself, yet the royalist leaders begged Bonaparte to reconsider instead of fighting. Marx marks this moment as the end of parliamentary supremacy: stripped of ministry, army, and popular support, the Assembly became an impotent debating club.",
+    "context": "Control over the armed forces is always the decisive question of state power; a legislature that surrenders command of the military to a hostile executive retains only formal existence.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  }
+]

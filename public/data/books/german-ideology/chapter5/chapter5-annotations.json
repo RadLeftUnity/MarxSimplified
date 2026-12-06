@@ -1,0 +1,37 @@
+[
+  {
+    "id": "gi-5-1",
+    "targetText": "In religion people make their empirical world into an entity that is only conceived, imagined, that confronts them as something foreign. This again is by no means to be explained from other concepts, from \"self-consciousness\" and similar nonsense, but from the entire hitherto existing mode of production and intercourse, which is just as independent of the pure concept as the invention of the self-acting mule and the use of railways are independent of Hegelian philosophy.",
+    "summary": "Religion is not an autonomous error of consciousness to be refuted by philosophical preaching; it is an ideological reflection of real alienation rooted in the prevailing mode of production and social intercourse.",
+    "context": "Marxism-Leninism applies this principle directly: religious illusions wither only as the material conditions of exploitation, class oppression, and powerlessness are overthrown through socialist construction and scientific education.",
+    "topics": ["Historical Materialism", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "gi-5-2",
+    "targetText": "One of the most difficult tasks confronting philosophers is to descend from the world of thought to the actual world. Language is the immediate actuality of thought. Just as philosophers have given thought an independent existence, so they were bound to make language into an independent realm.",
+    "summary": "Because philosophers detach ideas from the material labor of real individuals, they treat language and concepts as a self-contained kingdom rather than practical expressions of social life.",
+    "context": "This insight anticipates and refutes twentieth-century postmodernism and linguistic idealism, which reduce class struggle and economic exploitation to mere \"discourses\" or wordplay.",
+    "topics": ["Dialectics and Philosophy", "Historical Materialism", "Theory and Philosophy"]
+  },
+  {
+    "id": "gi-5-3",
+    "targetText": "The material life of individuals, which by no means depends merely on their \"will\", their mode of production and form of intercourse, which mutually determined each other : this is the real basis of the state and remained so at all the stages at which division of labor and private property are still necessary, quite independently of the will of individuals. These actual relations are in no way created by the state power; on the contrary they are the power creating it.",
+    "summary": "The state is not founded on a voluntary social contract or the arbitrary will of rulers; it arises necessarily from the division of labor, private property, and the material mode of production.",
+    "context": "Lenin cites this materialist theory of the state as the foundation for understanding why the working class cannot simply take over the bourgeois state machinery, but must smash it and establish the dictatorship of the proletariat.",
+    "topics": ["The State and Dictatorship of the Proletariat", "Historical Materialism", "Class Struggle"]
+  },
+  {
+    "id": "gi-5-4",
+    "targetText": "The modern state, the rule of the bourgeoisie, is based on freedom of labour .... Freedom of Labour is free competition of the workers among themselves.... Labor is free in all civilized countries; it is not a matter of freeing labor but of abolishing it.",
+    "summary": "Under capitalism, \"free labor\" means workers are legally free of feudal ties yet stripped of the means of production, forced to compete against one another to sell their labor power to capitalists.",
+    "context": "Unlike petty-bourgeois reformers who demand \"fairer\" wage labor, revolutionary communists aim to abolish the wage-labor system altogether by socializing the means of production.",
+    "topics": ["Wage Labor", "Class Struggle", "Political Economy"]
+  },
+  {
+    "id": "gi-5-5",
+    "targetText": "It is therefore obvious that as soon as the bourgeoisie has accumulated money, the state has to beg from the bourgeoisie and in the end it is actually bought up by the latter. This takes place in the period in which the bourgeoisie is still confronted by another class, and consequently the state can retain some appearance of independence in relation to both of them.",
+    "summary": "As capitalist wealth grows, the bourgeois state falls into debt and becomes financially and politically subordinate to the capitalist class, even while preserving an illusion of neutrality above competing classes.",
+    "context": "This explains the class nature of modern bourgeois democracies: public debt, bond markets, and corporate financing ensure the capitalist state serves monopoly and finance capital regardless of which party wins elections.",
+    "topics": ["The State and Dictatorship of the Proletariat", "Political Economy", "Democracy and Elections"]
+  }
+]

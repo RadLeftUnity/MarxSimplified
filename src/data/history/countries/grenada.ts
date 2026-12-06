@@ -14,6 +14,13 @@ export const grenadaData: CountryData = {
   governingParty: 'New JEWEL Movement (NJM)',
   governingIdeology: 'Marxism-Leninism',
   isHistoricState: true,
+  counterpartInfo: {
+    id: 'grenada-modern',
+    name: 'Grenada (Post-1983 Modern State)',
+    label: 'Modern Capitalist Counterpart',
+    contrastText:
+      'Compare Maurice Bishop\'s 1979 to 1983 People\'s Revolutionary Government with post-invasion Grenada under USAID privatization and foreign resort tourism.',
+  },
 
   overviewText: `Organized under British colonialism as a spice and cocoa monocrop plantation economy, Grenada suffered under centuries of sugar, nutmeg, and cocoa export exploitation that concentrated arable land in plantocracy estates and left the island dependent on Western commodity prices. On March 13, 1979, the New JEWEL Movement (Joint Endeavor for Welfare, Education, and Liberation) led by Maurice Bishop executed an almost bloodless socialist revolution, overthrowing Eric Gairy's corrupt, US-backed dictatorship and his murderous "Mongoose Gang" secret police. The People's Revolutionary Government (PRG) established popular democracy, nationalized financial monopolies, launched agro-industrial processing plants to break monocrop export dependency, slashed unemployment from 49% to 14%, guaranteed free healthcare and education, and constructed the Point Salines International Airport to develop sovereign tourism and trade.
 

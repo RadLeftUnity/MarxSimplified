@@ -69,6 +69,77 @@ import { egyptData } from './countries/egypt';
 import { georgiaData } from './countries/georgia';
 import { belarusData } from './countries/belarus';
 import { boliviaData } from './countries/bolivia';
+import { argentinaData } from './countries/argentina';
+import { brazilData } from './countries/brazil';
+import { chileData } from './countries/chile';
+import { ecuadorData } from './countries/ecuador';
+import { paraguayData } from './countries/paraguay';
+import { peruData } from './countries/peru';
+import { uruguayData } from './countries/uruguay';
+import { turkeyData } from './countries/turkey';
+import { iraqData } from './countries/iraq';
+import { indonesiaData } from './countries/indonesia';
+import { mexicoData } from './countries/mexico';
+import { madagascarData } from './countries/madagascar';
+import { drcData } from './countries/drc';
+import { kenyaData } from './countries/kenya';
+import { sudanData } from './countries/sudan';
+import { maliData } from './countries/mali';
+import { nigerData } from './countries/niger';
+import { guineaData } from './countries/guinea';
+import { guineaBissauData } from './countries/guineaBissau';
+import { namibiaData } from './countries/namibia';
+import { moroccoData } from './countries/morocco';
+import { tunisiaData } from './countries/tunisia';
+import { zambiaData } from './countries/zambia';
+import { ugandaData } from './countries/uganda';
+import { rwandaData } from './countries/rwanda';
+import { cameroonData } from './countries/cameroon';
+import { ivoryCoastData } from './countries/ivoryCoast';
+import { eritreaData } from './countries/eritrea';
+import { botswanaData } from './countries/botswana';
+import { chadData } from './countries/chad';
+import { liberiaData } from './countries/liberia';
+import { malawiData } from './countries/malawi';
+import { mauritaniaData } from './countries/mauritania';
+import { southSudanData } from './countries/southSudan';
+import { togoData } from './countries/togo';
+import { westernSaharaData } from './countries/westernSahara';
+import { burundiData } from './countries/burundi';
+import { carData } from './countries/car';
+import { djiboutiData } from './countries/djibouti';
+import { equatorialGuineaData } from './countries/equatorialGuinea';
+import { eswatiniData } from './countries/eswatini';
+import { gabonData } from './countries/gabon';
+import { gambiaData } from './countries/gambia';
+import { lesothoData } from './countries/lesotho';
+import { capeVerdeData } from './countries/capeVerde';
+import { comorosData } from './countries/comoros';
+import { mauritiusData } from './countries/mauritius';
+import { saoTomeAndPrincipeData } from './countries/saoTomeAndPrincipe';
+import { seychellesData } from './countries/seychelles';
+import { newZealandData } from './countries/newZealand';
+import { papuaNewGuineaData } from './countries/papuaNewGuinea';
+import { fijiData } from './countries/fiji';
+import { solomonIslandsData } from './countries/solomonIslands';
+import { vanuatuData } from './countries/vanuatu';
+import { newCaledoniaData } from './countries/newCaledonia';
+import { elSalvadorData } from './countries/elSalvador';
+import { kazakhstanData } from './countries/kazakhstan';
+import { uzbekistanData } from './countries/uzbekistan';
+import { turkmenistanData } from './countries/turkmenistan';
+import { kyrgyzstanData } from './countries/kyrgyzstan';
+import { tajikistanData } from './countries/tajikistan';
+import { azerbaijanData } from './countries/azerbaijan';
+import { armeniaData } from './countries/armenia';
+import { omanData } from './countries/oman';
+import { somalilandData } from './countries/somaliland';
+import { bhutanData } from './countries/bhutan';
+import { thailandData } from './countries/thailand';
+import { sriLankaData } from './countries/sriLanka';
+import { jordanData } from './countries/jordan';
+import { portugalData } from './countries/portugal';
+import { falklandIslandsData } from './countries/falklandIslands';
 import { russiaData } from './countries/russia';
 import { serbiaData } from './countries/serbia';
 import { swedenData } from './countries/sweden';
@@ -91,7 +162,10 @@ import { czechiaData } from './countries/czechia';
 import { yemenModernData } from './countries/yemenModern';
 import { parisCommuneData } from './countries/parisCommune';
 import { congoPRData } from './countries/congoPR';
+import { congoModernData } from './countries/congoModern';
 import { somaliaHistoricData } from './countries/somaliaHistoric';
+import { somaliaModernData } from './countries/somaliaModern';
+import { grenadaModernData } from './countries/grenadaModern';
 import { barbadosData } from './countries/barbados';
 import { trinidadAndTobagoData } from './countries/trinidadAndTobago';
 import { guyanaData } from './countries/guyana';
@@ -122,8 +196,11 @@ export const allCountries: CountryData[] = [
   southYemenData,
   yemenModernData,
   grenadaData,
+  grenadaModernData,
   congoPRData,
+  congoModernData,
   somaliaHistoricData,
+  somaliaModernData,
   mongoliaData,
   cambodiaData,
   myanmarData,
@@ -202,6 +279,77 @@ export const allCountries: CountryData[] = [
   georgiaData,
   belarusData,
   boliviaData,
+  argentinaData,
+  brazilData,
+  chileData,
+  ecuadorData,
+  paraguayData,
+  peruData,
+  uruguayData,
+  turkeyData,
+  iraqData,
+  indonesiaData,
+  mexicoData,
+  madagascarData,
+  drcData,
+  kenyaData,
+  sudanData,
+  maliData,
+  nigerData,
+  guineaData,
+  guineaBissauData,
+  namibiaData,
+  moroccoData,
+  tunisiaData,
+  zambiaData,
+  ugandaData,
+  rwandaData,
+  cameroonData,
+  ivoryCoastData,
+  eritreaData,
+  botswanaData,
+  chadData,
+  liberiaData,
+  malawiData,
+  mauritaniaData,
+  southSudanData,
+  togoData,
+  westernSaharaData,
+  burundiData,
+  carData,
+  djiboutiData,
+  equatorialGuineaData,
+  eswatiniData,
+  gabonData,
+  gambiaData,
+  lesothoData,
+  capeVerdeData,
+  comorosData,
+  mauritiusData,
+  saoTomeAndPrincipeData,
+  seychellesData,
+  newZealandData,
+  papuaNewGuineaData,
+  fijiData,
+  solomonIslandsData,
+  vanuatuData,
+  newCaledoniaData,
+  elSalvadorData,
+  kazakhstanData,
+  uzbekistanData,
+  turkmenistanData,
+  kyrgyzstanData,
+  tajikistanData,
+  azerbaijanData,
+  armeniaData,
+  omanData,
+  somalilandData,
+  bhutanData,
+  thailandData,
+  sriLankaData,
+  jordanData,
+  portugalData,
+  falklandIslandsData,
   russiaData,
   serbiaData,
   swedenData,

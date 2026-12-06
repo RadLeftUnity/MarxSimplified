@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation, Routes, Route, Navigate } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
+import { Footer } from './components/Footer';
 import { Library } from './pages/Library';
 import { BookSummary } from './pages/BookSummary';
 import type { BookDetail } from './pages/BookSummary';
@@ -18,6 +19,7 @@ import { AccessibilityPanel, DEFAULT_A11Y_SETTINGS } from './components/Accessib
 import type { AccessibilitySettings, ReaderFontSize, Theme } from './components/AccessibilityPanel';
 import { Loader2, AlertTriangle } from 'lucide-react';
 import { fetchCachedJSON, prefetchBookSummaries, fetchCachedTopicIndex, fetchSearchIndex, getTopicSlug } from './utils/dataCache';
+import type { TopicGroup } from './utils/dataCache';
 import { DocumentHead } from './components/DocumentHead';
 
 export default function App() {
@@ -25,6 +27,9 @@ export default function App() {
   const location = useLocation();
 
   const [books, setBooks] = useState<Book[]>([]);
+  const [topicCategories, setTopicCategories] = useState<string[]>([]);
+  const [topicBookMap, setTopicBookMap] = useState<Record<string, Set<string>>>({});
+  const [bookTopicsMap, setBookTopicsMap] = useState<Record<string, string[]>>({});
   const [selectedBookId, setSelectedBookId] = useState<string | null>(null);
   const [selectedBookDetail, setSelectedBookDetail] = useState<BookDetail | null>(null);
   const [selectedChapterId, setSelectedChapterId] = useState<string | null>(null);
@@ -134,12 +139,45 @@ export default function App() {
       setLoading(true);
       setError(null);
       try {
-        const data = await fetchCachedJSON<{ books: Book[] }>('/data/manifest.json');
+        const [data, topicGroups] = await Promise.all([
+          fetchCachedJSON<{ books: Book[] }>('/data/manifest.json'),
+          fetchCachedTopicIndex().catch((): TopicGroup[] => []),
+        ]);
         setBooks(data.books);
 
-        // Background pre-fetch all book summaries, topic index, and search index in the catalog
+        const nextTopicBookMap: Record<string, Set<string>> = {};
+        const bookTopicCounts: Record<string, Record<string, number>> = {};
+        const nextCategories = topicGroups
+          .map((group) => {
+            const bookSet = new Set<string>();
+            group.annotations.forEach((ref) => {
+              if (ref.bookId) {
+                bookSet.add(ref.bookId);
+                if (!bookTopicCounts[ref.bookId]) {
+                  bookTopicCounts[ref.bookId] = {};
+                }
+                bookTopicCounts[ref.bookId][group.topic] =
+                  (bookTopicCounts[ref.bookId][group.topic] || 0) + 1;
+              }
+            });
+            nextTopicBookMap[group.topic] = bookSet;
+            return group.topic;
+          })
+          .sort((a, b) => a.localeCompare(b));
+
+        const nextBookTopicsMap: Record<string, string[]> = {};
+        Object.entries(bookTopicCounts).forEach(([bookId, counts]) => {
+          nextBookTopicsMap[bookId] = Object.keys(counts).sort(
+            (a, b) => counts[b] - counts[a] || a.localeCompare(b)
+          );
+        });
+
+        setTopicBookMap(nextTopicBookMap);
+        setTopicCategories(nextCategories);
+        setBookTopicsMap(nextBookTopicsMap);
+
+        // Background pre-fetch all book summaries and search index in the catalog
         prefetchBookSummaries(data.books);
-        fetchCachedTopicIndex().catch(() => {});
         fetchSearchIndex().catch(() => {});
 
         // Load reading progress
@@ -633,7 +671,14 @@ export default function App() {
               path="/"
               element={
                 rootSubView === 'library' ? (
-                  <Library books={books} onSelectBook={handleSelectBook} progressMap={progressMap} />
+                  <Library
+                    books={books}
+                    onSelectBook={handleSelectBook}
+                    progressMap={progressMap}
+                    topicCategories={topicCategories}
+                    topicBookMap={topicBookMap}
+                    bookTopicsMap={bookTopicsMap}
+                  />
                 ) : rootSubView === 'summary' && selectedBookDetail ? (
                   <BookSummary
                     book={selectedBookDetail}
@@ -663,7 +708,14 @@ export default function App() {
                     onOpenA11y={() => setA11yOpen(true)}
                   />
                 ) : (
-                  <Library books={books} onSelectBook={handleSelectBook} progressMap={progressMap} />
+                  <Library
+                    books={books}
+                    onSelectBook={handleSelectBook}
+                    progressMap={progressMap}
+                    topicCategories={topicCategories}
+                    topicBookMap={topicBookMap}
+                    bookTopicsMap={bookTopicsMap}
+                  />
                 )
               }
             />
@@ -700,7 +752,14 @@ export default function App() {
                     onOpenA11y={() => setA11yOpen(true)}
                   />
                 ) : (
-                  <Library books={books} onSelectBook={handleSelectBook} progressMap={progressMap} />
+                  <Library
+                    books={books}
+                    onSelectBook={handleSelectBook}
+                    progressMap={progressMap}
+                    topicCategories={topicCategories}
+                    topicBookMap={topicBookMap}
+                    bookTopicsMap={bookTopicsMap}
+                  />
                 )
               }
             />
@@ -792,6 +851,20 @@ export default function App() {
             </div>
           )}
         </main>
+      )}
+
+      {!loading && !error && (
+        <Footer
+          onGoHome={handleGoHome}
+          onGoToLearn={handleGoToLearn}
+          onGoToAuthors={handleGoToAuthors}
+          onGoToTopics={() => handleGoToTopics()}
+          onGoToGlossary={handleGoToGlossary}
+          onGoToHistory={handleGoToHistory}
+          onGoToFAQ={handleGoToFAQ}
+          onGoToSearch={handleGoToSearch}
+          onOpenA11y={() => setA11yOpen(true)}
+        />
       )}
 
       <AccessibilityPanel

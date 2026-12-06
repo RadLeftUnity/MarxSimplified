@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { Tag, BookOpen, Search, Sparkles, History, MessageCircle, ArrowRight, Loader2, Link as LinkIcon, Check } from 'lucide-react';
+import { Tag, BookOpen, Search, Sparkles, History, MessageCircle, ArrowRight, Loader2, Link as LinkIcon, Check, RotateCcw } from 'lucide-react';
 import { fetchCachedTopicIndex, clearTopicCache, getTopicSlug, canonicalTopic } from '../utils/dataCache';
 import type { TopicGroup } from '../utils/dataCache';
 import { FormattedText } from '../components/FormattedText';
-import { getAuthorImageUrl } from '../utils/authorImage';
+import { getAuthorImageUrl, getAuthorFramework } from '../utils/authorImage';
 import { CopyImageButton } from '../components/CopyImageButton';
 import { generateAnnotationCardCanvas } from '../utils/shareCardCanvas';
 
@@ -50,6 +50,8 @@ export const Topics: React.FC<TopicsProps> = ({
   const [topicGroups, setTopicGroups] = useState<TopicGroup[]>([]);
   const [selectedTopic, setSelectedTopic] = useState<string | null>(initialTopic || null);
   const [searchQuery, setSearchQuery] = useState<string>('');
+  const [filterAuthor, setFilterAuthor] = useState<string>('All');
+  const [filterIdeology, setFilterIdeology] = useState<string>('All');
   const [loading, setLoading] = useState<boolean>(true);
   const [copiedSlug, setCopiedSlug] = useState<string | null>(null);
 
@@ -120,25 +122,80 @@ export const Topics: React.FC<TopicsProps> = ({
     setTimeout(() => setCopiedSlug(null), 2500);
   };
 
+  const normalizeAuthor = (author: string) => author.replace(/V\.\s+I\./g, 'V.I.').trim();
+
+  const availableAuthors = useMemo(() => {
+    const set = new Set<string>();
+    topicGroups.forEach((g) => {
+      g.annotations.forEach((ref) => {
+        if (ref.bookAuthor) set.add(normalizeAuthor(ref.bookAuthor));
+      });
+    });
+    return ['All', ...Array.from(set).sort((a, b) => a.localeCompare(b))];
+  }, [topicGroups]);
+
+  const availableIdeologies = useMemo(() => {
+    const set = new Set<string>();
+    topicGroups.forEach((g) => {
+      g.annotations.forEach((ref) => {
+        const fw = getAuthorFramework(ref.bookAuthor || '');
+        if (fw) set.add(fw);
+      });
+    });
+    return ['All', ...Array.from(set).sort((a, b) => a.localeCompare(b))];
+  }, [topicGroups]);
+
+  const hasActiveFilters =
+    searchQuery.trim() !== '' || filterAuthor !== 'All' || filterIdeology !== 'All';
+
+  const resetFilters = () => {
+    setSearchQuery('');
+    setFilterAuthor('All');
+    setFilterIdeology('All');
+  };
+
   const filteredGroups = useMemo(() => {
-    if (!searchQuery.trim()) return topicGroups;
     const query = searchQuery.toLowerCase().trim();
-    return topicGroups.filter(
-      (g) =>
-        g.topic.toLowerCase().includes(query) ||
-        g.annotations.some(
-          (ref) =>
-            ref.annotation.targetText.toLowerCase().includes(query) ||
-            ref.annotation.summary.toLowerCase().includes(query) ||
-            ref.bookTitle.toLowerCase().includes(query)
-        )
-    );
-  }, [topicGroups, searchQuery]);
+    const hasSearch = query.length > 0;
+    const hasFacetFilters = filterAuthor !== 'All' || filterIdeology !== 'All';
+
+    if (!hasSearch && !hasFacetFilters) return topicGroups;
+
+    return topicGroups
+      .map((g) => {
+        const topicMatchesSearch = !hasSearch || g.topic.toLowerCase().includes(query);
+
+        const matchingAnnotations = g.annotations.filter((ref) => {
+          if (filterAuthor !== 'All' && normalizeAuthor(ref.bookAuthor || '') !== filterAuthor) {
+            return false;
+          }
+          if (filterIdeology !== 'All' && getAuthorFramework(ref.bookAuthor || '') !== filterIdeology) {
+            return false;
+          }
+          if (hasSearch && !topicMatchesSearch) {
+            const matchesText =
+              ref.annotation.targetText.toLowerCase().includes(query) ||
+              ref.annotation.summary.toLowerCase().includes(query) ||
+              ref.bookTitle.toLowerCase().includes(query) ||
+              (ref.bookAuthor || '').toLowerCase().includes(query);
+            if (!matchesText) return false;
+          }
+          return true;
+        });
+
+        return {
+          ...g,
+          count: matchingAnnotations.length,
+          annotations: matchingAnnotations,
+        };
+      })
+      .filter((g) => g.annotations.length > 0);
+  }, [topicGroups, searchQuery, filterAuthor, filterIdeology]);
 
   const currentGroup = useMemo(() => {
     if (!selectedTopic) return filteredGroups[0] || null;
-    return topicGroups.find((g) => g.topic === selectedTopic) || filteredGroups[0] || null;
-  }, [topicGroups, filteredGroups, selectedTopic]);
+    return filteredGroups.find((g) => g.topic === selectedTopic) || filteredGroups[0] || null;
+  }, [filteredGroups, selectedTopic]);
 
   return (
     <div className="topics-page-container">
@@ -156,25 +213,72 @@ export const Topics: React.FC<TopicsProps> = ({
           </p>
         </div>
 
-        <div className="topics-search-bar glass-panel">
-          <Search className="search-icon" />
-          <input
-            type="text"
-            placeholder="Filter topics or search quotes..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="search-input"
-            id="topics-search-input"
-          />
-          {searchQuery && (
-            <button
-              className="clear-search-btn"
-              onClick={() => setSearchQuery('')}
-              title="Clear search"
-            >
-              ×
-            </button>
-          )}
+        <div className="topics-controls-row">
+          <div className="topics-search-bar glass-panel">
+            <Search className="search-icon" />
+            <input
+              type="text"
+              placeholder="Filter topics or search quotes..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="search-input"
+              id="topics-search-input"
+            />
+            {searchQuery && (
+              <button
+                className="clear-search-btn"
+                onClick={() => setSearchQuery('')}
+                title="Clear search"
+              >
+                ×
+              </button>
+            )}
+          </div>
+
+          <div className="topics-filters-group">
+            <div className="filter-group">
+              <span className="filter-group-label">Author</span>
+              <select
+                className="filter-select"
+                value={filterAuthor}
+                onChange={(e) => setFilterAuthor(e.target.value)}
+                id="topics-filter-author-select"
+              >
+                {availableAuthors.map((author) => (
+                  <option key={author} value={author}>
+                    {author === 'All' ? 'All Authors' : author}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="filter-group">
+              <span className="filter-group-label">Ideology</span>
+              <select
+                className="filter-select"
+                value={filterIdeology}
+                onChange={(e) => setFilterIdeology(e.target.value)}
+                id="topics-filter-ideology-select"
+              >
+                {availableIdeologies.map((ideology) => (
+                  <option key={ideology} value={ideology}>
+                    {ideology === 'All' ? 'All Ideologies' : ideology}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {hasActiveFilters && (
+              <button
+                className="reset-filters-btn"
+                onClick={resetFilters}
+                id="topics-reset-filters-btn"
+                title="Reset search and filters"
+              >
+                <RotateCcw className="btn-small-icon" /> Reset
+              </button>
+            )}
+          </div>
         </div>
       </header>
 
@@ -251,9 +355,20 @@ export const Topics: React.FC<TopicsProps> = ({
                     const ann = ref.annotation;
                     const annId = ann.id || `ann-${idx}`;
                     const authorImgUrl = getAuthorImageUrl(ref.bookAuthor || '');
+                    const authorIdeology = getAuthorFramework(ref.bookAuthor || '');
+                    const ideologySlug = authorIdeology.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
                     return (
                       <article key={`${currentGroup.topic}-${ref.bookId}-${ref.chapterId}-${annId}-${idx}`} className="topic-annotation-card glass-panel">
+                        {authorIdeology && (
+                          <div
+                            className={`topic-ideology-ribbon ribbon-${ideologySlug}`}
+                            title={`Author school of thought: ${authorIdeology}`}
+                            aria-label={`Author ideology: ${authorIdeology}`}
+                          >
+                            <span>{authorIdeology}</span>
+                          </div>
+                        )}
                         <div 
                           className="topic-card-book-cover-wrap"
                           onClick={() => onSelectAnnotationInReader(ref.bookId, ref.chapterId, annId)}

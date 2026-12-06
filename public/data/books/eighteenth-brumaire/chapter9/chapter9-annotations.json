@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ann-eb-ch9-perfecting-state-machine",
+    "targetText": "All revolutions perfected\nthis machine instead of breaking it. The parties, which alternately\ncontended for domination, regarded the possession of this huge state\nstructure as the chief spoils of the victor.",
+    "summary": "Every previous French revolution merely seized and perfected the centralized bureaucratic-military state machine rather than smashing it.",
+    "explanation": "In this landmark passage of Marxist state theory, Marx traces the historical growth of the French executive apparatus from the absolute monarchy through the 1789 Revolution, Napoleon, and the Second Republic. Rather than dismantling this parasitic machinery of half a million bureaucrats and half a million soldiers, each victorious ruling faction expanded it as spoils of war. In the 1871 Preface to the Communist Manifesto and in The Civil War in France, Marx and Engels explicitly cited this insight to conclude that the working class cannot simply lay hold of the ready-made state machinery, but must smash it.",
+    "context": "Lenin made this exact sentence the cornerstone of The State and Revolution (1917), arguing that the core task of the proletarian revolution is to shatter the bourgeois bureaucratic-military state and replace it with Soviets.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Revolution",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ann-eb-ch9-sack-of-potatoes",
+    "targetText": "A small holding, the peasant\nand his family; beside it another small holding, another peasant and\nanother family. A few score of these constitute a village, and a few\nscore villages constitute a department. Thus the great mass of the\nFrench nation is formed by the simple addition of homologous\nmagnitudes, much as potatoes in a sack form a sack of potatoes.",
+    "summary": "Isolated small-holding peasants share identical economic conditions yet lack the collective organization to represent themselves as a class.",
+    "explanation": "Marx explains the social base of Bonapartism: the French small-holding peasantry. Because each peasant family cultivates an isolated plot with minimal division of labor or national communication, they form a class in their shared opposition to other classes, yet lack political cohesion. Unable to represent themselves in parliament, they look upward to an all-powerful executive authority (a 'Napoleon') to protect them and send rain and sunshine from above.",
+    "context": "This analysis of peasant atomization versus proletarian concentration became central to Marxist-Leninist strategy on the worker-peasant alliance: only under the leadership of the organized urban proletariat can the peasantry overcome its isolation and become a revolutionary force.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ann-eb-ch9-mortgage-and-pauperism",
+    "targetText": "The peasant's small\nholding is now only the pretext that allows the capitalist to draw\nprofits, interest, and rent from the soil, while leaving it to the\nagriculturist himself to see to it how he can extract his wages.",
+    "summary": "Under capitalism, small-holding peasant property is transformed from a shield against feudalism into a mechanism for usurers and tax collectors to extract surplus.",
+    "explanation": "Marx demonstrates the dialectics of property forms: while Napoleon's land division initially freed peasants from feudal lords in 1789-1815, two generations of capitalist development turned small holdings into traps of mortgage debt and heavy taxation. Driven into poverty and foreclosure, the peasantry's material interests now clash directly with capital, making the urban proletariat its natural revolutionary ally.",
+    "context": "Small family farmers across the modern world face the same squeeze between corporate agribusiness, bank mortgages, and state taxes, confirming Marx's thesis that small-scale private property cannot survive under monopoly capitalism.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ann-eb-ch9-bonaparte-contradictions",
+    "targetText": "Bonaparte would like to appear as the patriarchal benefactor of all\nclasses. But he cannot give to one without taking from another.",
+    "summary": "Bonapartism pretends to stand above class conflict as a universal benefactor, yet its policies inevitably expose its dependence on capital and lumpen plunder.",
+    "explanation": "Marx exposes the inherent contradiction of Bonapartist rule: to maintain his image as protector of the middle class, peasants, workers, and his own Society of December 10 simultaneously, Bonaparte must rob one group to subsidize another. He hands railroad concessions and tax breaks to capitalists, doubles retail wine taxes on workers, and sells state offices to enrich his cronies, uniting all classes against his regime over time.",
+    "context": "Modern populist authoritarian regimes face the exact same fiscal and class contradiction: rhetorical promises to every stratum collapse when state budgets and capitalist profit imperatives force them to serve big capital.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  }
+]

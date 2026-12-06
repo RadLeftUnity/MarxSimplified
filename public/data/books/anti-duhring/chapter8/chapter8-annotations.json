@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ad-8-1",
+    "targetText": "We now come to philosophy of nature. Here again Herr\nDühring has every cause for dissatisfaction with his predecessors.",
+    "summary": "Engels examines Dühring's philosophy of nature, exposing his confusion over infinity, time, space, and the conservation of motion.",
+    "context": "Dühring's static metaphysics cannot grasp infinite processes or qualitative change.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-8-2",
+    "targetText": "\"Thesis: The world has a beginning in time, and with regard\nto space is also limited. : Proof: For if it is assumed that the world\nhas no beginning in time, then an eternity must have elapsed up to every given\npoint of time, and consequently an infinite series of successive states of\nthings must have passed away in the world. The infinity of a series, however,\nconsists precisely in this, that it can never be completed by means of a\nsuccessive synthesis. Hence an infinite elapsed series of worlds is impossible,\nand consequently a beginning of the world is a necessary condition of its\nexistence. And this was the first thing to be proved. : With regard to\nthe second, if the opposite is again assumed, then the world must be an\ninfinite given total of co-existent things. Now we cannot conceive the\ndimensions of a quantum, which is not given within certain limits of an\nintuition, in any other way than by means of the synthesis of its parts, and\ncan conceive the total of such a quantum only by means of a completed\nsynthesis, or by the repeated addition of a unit to itself. Accordingly, to\nconceive the world, which fills all spaces, as a whole, the successive\nsynthesis of the parts of an infinite world would have to be looked upon as\ncompleted; that is, an infinite time would have to be regarded as elapsed in\nthe enumeration of all co-existing things. This is impossible. For this reason\nan infinite aggregate of actual things cannot be regarded as a given whole nor,\ntherefore, as given at the same time. Hence it follows that the world\nis not infinite, as regards extension in space, but enclosed in limits. And\nthis was the second thing\" (to be proved).",
+    "summary": "Dühring plagiarized Kant's antinomies on the finitude or infinity of the universe while missing the dialectical truth that infinity is an ongoing, contradictory process rather than a completed static number.",
+    "context": "Engels defends materialist infinity: matter in motion has no beginning or end in time.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-8-3",
+    "targetText": "The first sentence, it may be noted in passing, is a precious\nexample of Herr Dühring's axiomatic-tautological grandiloquence: where\nmagnitude does not change, it remains the same. Therefore the amount of\nmechanical force which exists in the world remains the same for all eternity.\nWe will overlook the fact that, in so far as this is correct, Descartes already\nknew and said it in philosophy nearly three hundred years ago; that in natural\nscience the theory of the conservation of energy has held sway for the last\ntwenty years; and that Herr Dühring, in limiting it to mechanical\nforce, does not in any way improve on it. But where was the mechanical force at\nthe time of the unchanging state? Herr Dühring obstinately refuses to give us\nany answer to this question.",
+    "summary": "Engels mocks Dühring's pompous tautologies (\"where magnitude does not change, it remains the same\") passed off as profound laws of nature.",
+    "context": "Empty verbal truisms cannot replace concrete scientific laws like the conservation of energy.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  }
+]

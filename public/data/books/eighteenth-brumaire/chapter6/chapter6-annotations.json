@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ann-eb-ch6-parasitic-state-machine",
+    "targetText": "But\nit is precisely with the maintenance of that extensive state machine in\nits numerous ramifications that the material interests of the French\nbourgeoisie are interwoven in the closest fashion. Here it finds posts\nfor its surplus population and makes up in the form of state salaries\nfor what it cannot pocket in the form of profit, interest, rents, and\nhonorariums.",
+    "summary": "The French bourgeoisie could not dismantle the bloated executive bureaucracy because its own class members depended on state salaries and repressive policing.",
+    "explanation": "Marx explains why the Party of Order was structurally incapable of curbing presidential power after Bonaparte dismissed the Barrot Ministry in November 1849. The centralized state machine with over half a million officials served both as a patronage jobs program for bourgeois sons and as a repressive weapon against the working class. By strengthening the executive to crush labor, the bourgeoisie forged the weapon that would destroy its own parliament.",
+    "context": "This passage directly anticipates Marx's conclusion in Chapter VII and The Civil War in France: because the bourgeois state bureaucracy is a parasitic organism serving capital, the proletariat cannot simply inherit it.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ann-eb-ch6-bourgeoisie-forfeits-crown",
+    "targetText": "that to preserve its social\npower intact its political power must be broken; that the individual\nbourgeois can continue to exploit the other classes and to enjoy\nundisturbed property, family, religion, and order only on condition\nthat their class be condemned along with the other classes to like\npolitical nullity",
+    "summary": "When parliamentary debate threatens capitalist stability, the bourgeoisie willingly sacrifices its own political rule to preserve its economic power to exploit.",
+    "explanation": "Marx uncovers the profound contradiction behind the Party of Order labeling even ordinary liberal reforms as 'socialistic.' Because parliamentary rule lives by public debate and majorities, it constantly invites popular agitation from below. To safeguard private property and capital accumulation, the bourgeoisie ultimately prefers authoritarian executive rule that silences all political life, including its own parliament.",
+    "context": "This explains the recurring historical pattern in which big capital backs fascist or military dictatorships (from Mussolini and Hitler to Pinochet) whenever parliamentary democracy becomes too risky for profit rates.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Democracy and Elections",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-eb-ch6-law-of-may-31",
+    "targetText": "The law of May 31, 1850, was the coup d'etat of the bourgeoisie.",
+    "summary": "By abolishing universal suffrage in May 1850, the bourgeoisie staged its own anti-democratic coup and severed parliament from popular support.",
+    "explanation": "Panic-stricken by social-democratic victories in the March 1850 Paris by-elections, the Party of Order passed the electoral law of May 31, disenfranchising roughly three million working-class voters through a three-year residency requirement. Marx calls this the bourgeoisie's own coup d'etat: by destroying universal suffrage, parliament forfeited its democratic legitimacy and left itself defenseless when Bonaparte posed as the champion of the disenfranchised.",
+    "context": "Voter suppression, residency barriers, and gerrymandering remain standard tools of bourgeois reaction whenever working-class turnout threatens to use parliamentary elections against capital.",
+    "topics": [
+      "Democracy and Elections",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

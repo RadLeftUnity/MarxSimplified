@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ann-rnsd-ch3-western-vs-eastern-europe",
+    "targetText": "The epoch of bourgeois-democratic revolutions in Western, continental Europe embraces a fairly definite period, approximately between 1789 and 1871. This was precisely the period of national movements and the creation of national states.",
+    "summary": "Western European socialist programs omit self-determination because their national states were already formed between 1789 and 1871, unlike Eastern Europe and Asia.",
+    "explanation": "Rosa Luxemburg pointed out that Western European socialist parties did not include the right to self-determination in their programs. Lenin explains why this comparison is anti-historical: Western Europe completed its bourgeois-democratic national revolutions by 1871, whereas Eastern Europe and Asia only entered that epoch with the 1905 Russian Revolution and the awakening of Persia, Turkey, China, and the Balkans.",
+    "context": "This geopolitical insight laid the groundwork for the Comintern's later strategy linking the European workers' movement with anti-colonial revolutions across Asia.",
+    "topics": [
+      "Historical Materialism",
+      "Imperialism and Colonialism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ann-rnsd-ch3-austria-vs-russia-structure",
+    "targetText": "The specific features of this national state are: first, that “subject peoples” (which, on the whole, comprise the majority of the entire population: 57 per cent) inhabit the border regions; secondly, the oppression of these subject peoples is much stronger here than in the neighbouring states (and not even in the European states alone); thirdly, in a number of cases the oppressed nationalities inhabiting the border regions have compatriots across the border, who enjoy greater national independence",
+    "summary": "Unlike Austria-Hungary, tsarist Russia was a centralized empire where Great Russians oppressed a 57 percent non-Russian majority along the borderlands.",
+    "explanation": "Lenin refutes Luxemburg's analogy with Austria-Hungary. Austria had already completed its 1848-1867 bourgeois-democratic transformation into a constitutional dual monarchy where small nations feared absorption by larger neighbors. By contrast, Russia remained an autocratic empire in which oppressed nationalities formed the majority (57 percent), suffered brutal tsarist repression, and often had more developed capitalism and kindred nations across the border.",
+    "context": "Analyzing these concrete features explained why the national question was explosive inside the Russian Empire and why Bolshevik support for self-determination was decisive in 1917.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-rnsd-ch3-brunn-congress-fact-check",
+    "targetText": "Hence, while the Austrian Social-Democrats did not include the right of nations to self-determination directly in their programme, they did nevertheless allow the demand for national independence to be advanced by sections of the party.",
+    "summary": "Even the Austrian Social-Democrats' 1899 Brunn Congress permitted Ukrainian and Polish sections to advocate national independence.",
+    "explanation": "Checking the actual minutes of the Brunn Congress, Lenin proves Luxemburg wrong even on the facts: Ukrainian (Ruthenian) and Polish delegates explicitly stated their aspiration for national unity and independence, showing that the Austrian party effectively recognized self-determination in practice.",
+    "context": "Lenin's rigorous verification of primary party documents models how Marxist polemics combine theoretical principle with factual precision.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Imperialism and Colonialism"
+    ]
+  }
+]

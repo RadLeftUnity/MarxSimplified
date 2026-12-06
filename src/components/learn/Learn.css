@@ -1495,13 +1495,46 @@
   justify-content: space-between;
   gap: 4px;
   width: 100%;
-  padding: 7px 9px;
+  padding: 0 9px 7px;
   border-radius: 9px;
   background: var(--bg-surface);
   border: 1.5px solid var(--border-subtle);
   text-align: center;
   cursor: pointer;
   transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, opacity 0.16s ease;
+}
+
+.fc-type-ribbon {
+  width: calc(100% + 18px);
+  margin: 0 -9px 2px;
+  padding: 3px 6px;
+  border-radius: 7.5px 7.5px 0 0;
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fc-type-ribbon.ribbon-antagonistic {
+  background: linear-gradient(90deg, #7f1d1d 0%, #991b1b 50%, #7f1d1d 100%);
+  color: #fee2e2;
+  border-bottom: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+.fc-type-ribbon.ribbon-dialogue {
+  background: linear-gradient(90deg, #78550a 0%, #9a6e03 50%, #78550a 100%);
+  color: #fef3c7;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.fc-type-ribbon.ribbon-emergent {
+  background: linear-gradient(90deg, #9a3412 0%, #c2410c 50%, #9a3412 100%);
+  color: #ffedd5;
+  border-bottom: 1px solid rgba(251, 146, 60, 0.45);
 }
 
 .fc-mini-node:hover,
@@ -2330,5 +2363,175 @@
 
   .css-arrow-shaft-v {
     height: 40px;
+  }
+}
+
+/* ============================================================================
+   MATERIALIST DIALECTICS THREE LAWS VISUALIZER ADDITIONS
+   ============================================================================ */
+
+.dm-basis-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.dm-node-basis {
+  max-width: 560px;
+  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(212, 175, 55, 0.06);
+}
+
+.dm-quantity-column {
+  width: 100%;
+  max-width: 560px;
+}
+
+.dm-quantity-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.02);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dm-quantity-box.is-leap {
+  border-color: rgba(220, 38, 38, 0.7);
+  box-shadow: 0 0 18px rgba(220, 38, 38, 0.18);
+}
+
+.dm-quantity-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dm-quantity-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.dm-qty-step-btn {
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.dm-qty-step-btn:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.dm-qty-step-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #141418;
+}
+
+.dm-qty-step-btn.is-nodal.active {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+.dm-qty-bar-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.dm-qty-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.28s ease, background 0.28s ease;
+}
+
+.dm-qty-bar-fill.is-leap {
+  background: linear-gradient(90deg, var(--accent), #ef4444);
+}
+
+.dm-qty-step-desc {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.dm-spiral-card {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.dm-sublation-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dm-sublation-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  text-align: left;
+}
+
+.dm-sublation-item.is-negated {
+  border-left: 3px solid #ef4444;
+}
+
+.dm-sublation-item.is-preserved {
+  border-left: 3px solid #22c55e;
+}
+
+.dm-sublation-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.dm-sublation-item.is-negated .dm-sublation-label {
+  color: #f87171;
+}
+
+.dm-sublation-item.is-preserved .dm-sublation-label {
+  color: #4ade80;
+}
+
+.dm-sublation-text {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .dm-quantity-steps,
+  .dm-sublation-grid {
+    grid-template-columns: 1fr;
   }
 }
