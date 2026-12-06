@@ -1,0 +1,75 @@
+{
+  "id": "the-mass-strike",
+  "title": "The Mass Strike, the Political Party and the Trade Unions",
+  "author": "Rosa Luxemburg",
+  "year": "1906",
+  "difficulty": "Medium",
+  "readingTime": "2.5 hours",
+  "coverGradient": "linear-gradient(135deg, #9c27b0 0%, #4a148c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/luxemburg/1906/mass-strike/index.htm",
+  "context": "Written in 1906 immediately after the 1905 Russian Revolution, Rosa Luxemburg challenges conservative German trade-union bureaucrats who treated the general strike as an anarchist fantasy or a purely mechanical tactic switched on and off by committee vote. Luxemburg demonstrates how economic strikes and political struggles fuse organically in revolutionary upsurges.",
+  "relatesToToday": "Illuminates how workplace strikes over wages and conditions rapidly escalate into political confrontations against the state, and why unions cannot separate economic struggles from political power.",
+  "keyTakeaways": [
+    "The mass strike is not an isolated tactic ordered from above, but the living movement of the working class during a revolutionary period.",
+    "Economic and political struggles constantly flow into one another, raising class consciousness across unorganized as well as unionized workers.",
+    "A revolutionary party must lead and educate the spontaneous upsurge politically rather than lagging behind it like trade-union bureaucrats."
+  ],
+  "chapters": [
+    {
+      "id": "the-russian-revolution-anarchism-and-the-general-strike",
+      "title": "The Russian Revolution, Anarchism and the General Strike",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "the-mass-strike-a-historical-and-not-an-artificial-product",
+      "title": "The Mass Strike, A Historical and Not an Artificial Product",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "development-of-the-mass-strike-movement-in-russia",
+      "title": "Development of the Mass Strike Movement in Russia",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "the-interaction-of-the-political-and-the-economic-struggle",
+      "title": "The Interaction of the Political and the Economic Struggle",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "lessons-of-the-working-class-movement-in-russia-applicable-to-germany",
+      "title": "Lessons of the Working-Class Movement in Russia Applicable to Germany",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "co-operation-of-organised-and-unorganised-workers-necessary-for-victory",
+      "title": "Co-operation of Organised and Unorganised Workers Necessary for Victory",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "the-role-of-the-mass-strike-in-the-revolution",
+      "title": "The Role of the Mass Strike in the Revolution",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "need-for-united-action-of-trade-unions-and-social-democracy",
+      "title": "Need for United Action of Trade Unions and Social Democracy",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    }
+  ]
+}

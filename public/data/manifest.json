@@ -25,7 +25,7 @@
       "title": "A Characterisation of Economic Romanticism",
       "author": "V.I. Lenin",
       "year": "1897",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "4.3 hours",
       "shortDescription": "Lenin's comprehensive critique of Sismondi and Russian Narodism, dismantling petty-bourgeois romantic economics and demonstrating how capitalism develops the home market through the ruination of subsistence producers.",
       "coverColor": "#8c1c1c",
@@ -46,7 +46,7 @@
       "title": "A United Front Against Debt",
       "author": "Thomas Sankara",
       "year": "1987",
-      "difficulty": "Introductory",
+      "difficulty": "Easy",
       "readingTime": "11 mins",
       "shortDescription": "Delivered in Addis Ababa, Ethiopia, on July 29, 1987, at the summit of the Organization of African Unity, this landmark speech by Captain Thomas Sankara calls for a continental refusal to pay foreign debt, exposing sovereign debt as an instrument of neocolonial reconquest.",
       "coverColor": "#8b1e0f",
@@ -62,7 +62,7 @@
       "title": "Analysis of the Classes in Chinese Society",
       "author": "Mao Zedong",
       "year": "1926",
-      "difficulty": "Easy-Medium",
+      "difficulty": "Medium",
       "readingTime": "21 mins",
       "shortDescription": "Written in March 1926 as the opening essay of Volume I of the Selected Works of Mao Zedong, Analysis of the Classes in Chinese Society poses the famous strategic question: 'Who are our enemies? Who are our friends?' Written to combat both Chen Duxiu's Right opportunism and Zhang Guotao's 'Left' opportunism, Mao conducts a concrete materialist class analysis of semi-colonial, semi-feudal China, identifying the industrial proletariat as the leading force and the vast semi-proletarian peasantry as its closest revolutionary ally.",
       "coverColor": "#4e1a3b",
@@ -93,11 +93,27 @@
       ]
     },
     {
+      "id": "anti-duhring",
+      "title": "Anti-Dühring",
+      "author": "Friedrich Engels",
+      "year": "1877",
+      "difficulty": "Advanced",
+      "readingTime": "11.6 hours",
+      "shortDescription": "Published in 1877-1878 as a polemic against Eugen Dühring's rival philosophical system inside German Social-Democracy, Friedrich Engels wrote Anti-Dühring in close collaboration with Karl Marx. It remains the most comprehensive single-volume exposition of the three component parts of Marxism: dialectical and historical materialism, Marxist political economy, and scientific socialism.",
+      "coverColor": "#2b2d42",
+      "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
       "id": "blacks-must-take-responsibility-for-their-own-history",
       "title": "Blacks Must Take Responsibility for Their Own History",
       "author": "Thomas Sankara",
       "year": "1986",
-      "difficulty": "Introductory",
+      "difficulty": "Easy",
       "readingTime": "7 mins",
       "shortDescription": "Delivered in Ouagadougou on April 21, 1986, at the opening of the International Symposium for the Creation of the Black Institute (Institut des peuples noirs), this speech by Captain Thomas Sankara honors historian Cheikh Anta Diop and outlines a Pan-African framework for cultural decolonization, historical agency, and global solidarity.",
       "coverColor": "#8b1e0f",
@@ -145,7 +161,7 @@
       "title": "The Civil War in France",
       "author": "Karl Marx",
       "year": "1871",
-      "difficulty": "Medium-Hard",
+      "difficulty": "Advanced",
       "readingTime": "2.5 hours",
       "shortDescription": "Written by Karl Marx between April and May 1871 as an official address to the General Council of the International Workingmen's Association, The Civil War in France is Marx's seminal historical materialist analysis of the Paris Commune. Written while Communards were defending Paris against Versaillist troops, Marx synthesizes the lessons of the first working-class government in history, establishing the core Marxist proposition that the working class cannot simply lay hold of the ready-made state machinery and wield it for its own purposes, but must smash the bourgeois state apparatus and replace it with genuine proletarian democracy.",
       "coverColor": "#8b0000",
@@ -157,6 +173,22 @@
         "Paris Commune",
         "Class Struggle",
         "Karl Marx"
+      ]
+    },
+    {
+      "id": "class-struggles-in-france",
+      "title": "The Class Struggles in France, 1848 to 1850",
+      "author": "Karl Marx",
+      "year": "1850",
+      "difficulty": "Medium",
+      "readingTime": "4.0 hours",
+      "shortDescription": "Written in 1850 for the Neue Rheinische Zeitung, Karl Marx analyzes the 1848 French Revolution from the February uprising and the June 1848 workers' insurrection to the defeat of the petty-bourgeois democrats in 1849 and the 1850 electoral crisis. Here Marx first develops his materialist analysis of class alliances and explicitly formulates the concept of the dictatorship of the proletariat.",
+      "coverColor": "#7a152e",
+      "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
       ]
     },
     {
@@ -200,7 +232,7 @@
       "title": "The Communist Manifesto",
       "author": "Karl Marx & Friedrich Engels",
       "year": "1848",
-      "difficulty": "Easy-Medium",
+      "difficulty": "Medium",
       "readingTime": "1.5 hours",
       "shortDescription": "Commissioned by the Communist League and published in London in February 1848, this pamphlet was written during a period of massive political unrest across Europe. It explains the class struggle and critiques capitalism, serving as a call to action for the working class.",
       "coverColor": "#8b0000",
@@ -235,7 +267,7 @@
       "title": "Capital: Volume 1 (The Process of Production of Capital)",
       "author": "Karl Marx",
       "year": "1867",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "30.5 hours",
       "shortDescription": "First published in 1867, Volume 1 of Marx's magnum opus analyzes the capitalist mode of production, commodity fetishism, surplus value, wage labor, and primitive accumulation.",
       "coverColor": "#8b0000",
@@ -254,7 +286,7 @@
       "title": "Capital: Volume 2 (The Process of Circulation of Capital)",
       "author": "Karl Marx (ed. Friedrich Engels)",
       "year": "1885",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "30.9 hours",
       "shortDescription": "Edited by Friedrich Engels and published posthumously in 1885, Volume 2 examines the circulation of capital, turnover times, reproduction schemes, and macro-economic circuit dynamics.",
       "coverColor": "#2b2d42",
@@ -273,7 +305,7 @@
       "title": "Capital: Volume 3 (The Process of Capitalist Production as a Whole)",
       "author": "Karl Marx (ed. Friedrich Engels)",
       "year": "1894",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "32.9 hours",
       "shortDescription": "Published in 1894 by Engels, Volume 3 synthesizes production and circulation to explain profit equalization, the tendency of the rate of profit to fall, credit, fictitious capital, and ground rent.",
       "coverColor": "#1b263b",
@@ -285,6 +317,70 @@
         "Fictitious Capital",
         "Ground Rent",
         "Karl Marx"
+      ]
+    },
+    {
+      "id": "dialectical-and-historical-materialism",
+      "title": "Dialectical and Historical Materialism",
+      "author": "Joseph Stalin",
+      "year": "1938",
+      "difficulty": "Easy",
+      "readingTime": "58 mins",
+      "shortDescription": "Published in September 1938 as Section 2 of Chapter IV of the History of the Communist Party of the Soviet Union (Bolsheviks), Joseph Stalin presents a concise, systematic exposition of the philosophical foundations of Marxism-Leninism: the dialectical method, philosophical materialism, and historical materialism.",
+      "coverColor": "#7c1a22",
+      "coverGradient": "linear-gradient(135deg, #7c1a22 0%, #30080c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "economic-philosophic-manuscripts-1844",
+      "title": "Economic and Philosophic Manuscripts of 1844",
+      "author": "Karl Marx",
+      "year": "1844",
+      "difficulty": "Medium",
+      "readingTime": "1.5 hours",
+      "shortDescription": "Written in Paris between April and August 1844, these notebooks represent Karl Marx's earliest sustained critique of classical bourgeois political economy (Adam Smith, David Ricardo, and Jean-Baptiste Say). Marx uncovers how private property and wage-labor alienate workers from the product of their labor, the act of production, their human potential, and each other.",
+      "coverColor": "#7a152e",
+      "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "economic-problems-ussr",
+      "title": "Economic Problems of Socialism in the USSR",
+      "author": "Joseph Stalin",
+      "year": "1952",
+      "difficulty": "Advanced",
+      "readingTime": "2.3 hours",
+      "shortDescription": "Published in 1952 ahead of the 19th Congress of the CPSU, Joseph Stalin intervenes in Soviet political economy debates over planning, the law of value, commodity production, and the transition from socialism to communism. Stalin insists that economic laws remain objective under socialism and cannot be abolished by state decree.",
+      "coverColor": "#7c1a22",
+      "coverGradient": "linear-gradient(135deg, #7c1a22 0%, #30080c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "eighteenth-brumaire",
+      "title": "The Eighteenth Brumaire of Louis Bonaparte",
+      "author": "Karl Marx",
+      "year": "1852",
+      "difficulty": "Medium",
+      "readingTime": "3.5 hours",
+      "shortDescription": "Written between December 1851 and March 1852, Karl Marx analyzes the 1848 French Revolution, the Second Republic, and Louis Bonaparte's December 1851 coup d'etat. Marx traces how competing fractions of the bourgeoisie, petty bourgeoisie, peasantry, and proletariat interacted through shifting parliamentary coalitions until the capitalist class sacrificed its own parliamentary rule to a Bonapartist military-bureaucratic executive in order to crush working-class power.",
+      "coverColor": "#7a152e",
+      "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
       ]
     },
     {
@@ -338,11 +434,27 @@
       ]
     },
     {
+      "id": "german-ideology",
+      "title": "The German Ideology",
+      "author": "Karl Marx & Friedrich Engels",
+      "year": "1845",
+      "difficulty": "Medium",
+      "readingTime": "2.2 hours",
+      "shortDescription": "Written between 1845 and 1846, Karl Marx and Friedrich Engels break decisively with Young Hegelian idealism and formulate the materialist conception of history. Starting from real, living individuals and their material production of life, they explain how the division of labor, property relations, and class rule generate the ruling ideas of every epoch.",
+      "coverColor": "#7a152e",
+      "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
       "id": "gotha-programme",
       "title": "Critique of the Gotha Programme",
       "author": "Karl Marx",
       "year": "1875",
-      "difficulty": "Medium-Hard",
+      "difficulty": "Advanced",
       "readingTime": "1.2 hours",
       "shortDescription": "Written by Karl Marx in 1875 as marginal notes on the draft program of the united German Social Democratic Workers' Party, this seminal text details the transition from capitalism to lower and higher phases of communist society.",
       "coverColor": "#4a154b",
@@ -361,7 +473,7 @@
       "title": "Grundrisse",
       "author": "Karl Marx",
       "year": "1857",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "4 hours (Extracts)",
       "shortDescription": "Written in 1857-1858, the Grundrisse (German for 'Outlines') is a massive set of raw, private notebooks where Marx worked out his economic theories before writing Capital. Left unpublished until 1939, it contains Marx's most futuristic speculations on automation, technology, and the liberation of human free time.",
       "coverColor": "#4a154b",
@@ -447,7 +559,7 @@
       "title": "Imperialism, the Highest Stage of Capitalism",
       "author": "V.I. Lenin",
       "year": "1916",
-      "difficulty": "Medium-Hard",
+      "difficulty": "Advanced",
       "readingTime": "4.5 hours",
       "shortDescription": "Written in Zurich in early 1916, during World War I, and first published as a pamphlet in mid-1917 in Petrograd. Lenin wrote it under tsarist censorship, forcing him to use cautious, 'Aesopian' language and focus on purely economic analysis. The work builds on J.A. Hobson's and Rudolf Hilferding's studies of imperialism and finance capital, synthesising their data into a Marxist framework that explains imperialism as a necessary stage of capitalist development, not merely a policy choice.",
       "coverColor": "#8b0000",
@@ -466,7 +578,7 @@
       "title": "Imperialism and World Economy",
       "author": "Nikolai Bukharin",
       "year": "1917",
-      "difficulty": "Medium-Hard",
+      "difficulty": "Advanced",
       "readingTime": "4.6 hours",
       "shortDescription": "Written in 1915 during World War I with an introduction by V.I. Lenin and published in 1917, Imperialism and World Economy is Nikolai Bukharin's landmark Marxist study of global monopoly capitalism. Bukharin analyzes the dual dialectical process of the internationalization of economic life and the nationalization (statification) of capital into competing 'state-capitalist trusts', demonstrating why monopoly competition inevitably escalates from protective tariffs and capital export into militarism and world war.",
       "coverColor": "#2b4c7e",
@@ -548,11 +660,27 @@
       ]
     },
     {
+      "id": "marxism-and-the-national-question",
+      "title": "Marxism and the National Question",
+      "author": "Joseph Stalin",
+      "year": "1913",
+      "difficulty": "Medium",
+      "readingTime": "1.7 hours",
+      "shortDescription": "Written in Vienna in early 1913 at Lenin's encouragement, Joseph Stalin presents the Bolshevik materialist definition of a nation and critiques Austro-Marxist 'cultural-national autonomy' (Otto Bauer and Karl Renner). Stalin shows why territorial autonomy, full equality of languages, and the right of secession unite workers across national lines.",
+      "coverColor": "#7c1a22",
+      "coverGradient": "linear-gradient(135deg, #7c1a22 0%, #30080c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
       "id": "materialism-and-empirio-criticism",
       "title": "Materialism and Empirio-criticism",
       "author": "V.I. Lenin",
       "year": "1908",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "14 hours",
       "shortDescription": "Written by Lenin between February and October 1908 during his Geneva exile following the defeat of the 1905 Russian Revolution, this major philosophical work combats subjective idealist and neo-Kantian tendencies (Machism, Empirio-criticism, and Bogadanov's Empirio-monism) that infected the Russian Social-Democratic party under the guise of 'modernizing' Marxism with contemporary physics.",
       "coverColor": "#8c1c1c",
@@ -619,7 +747,7 @@
       "title": "On Authority",
       "author": "Friedrich Engels",
       "year": "1872",
-      "difficulty": "Beginner",
+      "difficulty": "Easy",
       "readingTime": "8 mins",
       "shortDescription": "Written in 1872 for the Italian socialist publication Almanacco Repubblicano, Friedrich Engels directly confronts the anti-authoritarian currents within the First International, particularly Mikhail Bakunin and the anarchists. Engels demonstrates through practical examples of mechanized industry, railways, and navigation that modern production requires coordination and authority regardless of social form, and that revolution itself is an inherently authoritarian act of class suppression.",
       "coverColor": "#4e1a3b",
@@ -669,7 +797,7 @@
       "title": "On Practice",
       "author": "Mao Zedong",
       "year": "1937",
-      "difficulty": "Easy-Medium",
+      "difficulty": "Medium",
       "readingTime": "31 mins",
       "shortDescription": "Delivered in July 1937 as a lecture at the Anti-Japanese Military and Political College in Yan'an alongside On Contradiction, On Practice: On the Relation Between Knowledge and Practice, Between Knowing and Doing is Mao Zedong's classic treatise on the Marxist theory of knowledge (epistemology). Written to combat both dogmatism and empiricism inside the Communist Party, Mao explains how human knowledge arises from social practice (production, class struggle, and scientific experiment), leaps from perceptual to rational knowledge, and returns to revolutionary practice to change the world.",
       "coverColor": "#4e1a3b",
@@ -743,7 +871,7 @@
       "title": "The Origin of the Family, Private Property and the State",
       "author": "Friedrich Engels",
       "year": "1884",
-      "difficulty": "Medium-Hard",
+      "difficulty": "Advanced",
       "readingTime": "5.7 hours",
       "shortDescription": "Published in 1884 following Karl Marx's death, this landmark work draws on Lewis H. Morgan's anthropological research into Indigenous societies to demonstrate that social institutions like the monogamous family, private property, and the state are not eternal features of human existence, but historical developments that arose alongside class division.",
       "coverColor": "#2b2d42",
@@ -778,7 +906,7 @@
       "title": "The Principles of Communism",
       "author": "Friedrich Engels",
       "year": "1847",
-      "difficulty": "Easy-Medium",
+      "difficulty": "Easy",
       "readingTime": "0.8 hours",
       "shortDescription": "Drafted by Friedrich Engels in 1847 as a 25-question catechism for the Communist League, this foundational work provides clear, accessible answers explaining the core principles of Marxism.",
       "coverColor": "#1b263b",
@@ -844,6 +972,38 @@
         "Anti-Revisionism",
         "Class Struggle",
         "Marxist Economics"
+      ]
+    },
+    {
+      "id": "renegade-kautsky",
+      "title": "The Proletarian Revolution and the Renegade Kautsky",
+      "author": "V.I. Lenin",
+      "year": "1918",
+      "difficulty": "Medium",
+      "readingTime": "3.2 hours",
+      "shortDescription": "Written in October and November 1918, V.I. Lenin answers Karl Kautsky's attack on the Bolshevik Revolution and Soviet power. Lenin exposes how Kautsky abandoned Marx's theory of the state by treating bourgeois parliamentary democracy as 'pure democracy' above classes, ignoring how capitalist wealth, courts, media, and armies disenfranchise the working majority.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "right-of-nations-self-determination",
+      "title": "The Right of Nations to Self-Determination",
+      "author": "V.I. Lenin",
+      "year": "1914",
+      "difficulty": "Medium",
+      "readingTime": "1.9 hours",
+      "shortDescription": "Written between February and May 1914 on the eve of World War I, V.I. Lenin defends the Bolshevik program on the national question against Rosa Luxemburg's objections and bourgeois-nationalist opportunism. Lenin explains why socialists in oppressor nations must unconditionally defend the right of oppressed nations to political secession and independent statehood.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
       ]
     },
     {
@@ -955,7 +1115,7 @@
       "title": "Socialism: Utopian and Scientific",
       "author": "Friedrich Engels",
       "year": "1880",
-      "difficulty": "Intermediate",
+      "difficulty": "Medium",
       "readingTime": "2.5 hours",
       "shortDescription": "Published in 1880 and adapted from three chapters of Friedrich Engels' larger polemical work Anti-Dühring, this short book served as one of the most popular and influential introductions to Marxism in the late nineteenth century. Engels traces the development of socialist thought from early visionary reformers to a scientific analysis grounded in historical materialism and the economic laws of capitalist accumulation.",
       "coverColor": "#1b4332",
@@ -1037,7 +1197,7 @@
       "title": "Summary of Dialectics",
       "author": "V.I. Lenin",
       "year": "1914 - 1915",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "15 mins",
       "shortDescription": "Written between 1914 and 1915 in Bern, Switzerland, following the outbreak of World War I and the collapse of the Second International, these philosophical notebooks record Lenin's deep study of Hegel's Science of Logic, formulating the 16 elements of dialectics and the famous fragment 'On the Question of Dialectics'.",
       "coverColor": "#8c1c1c",
@@ -1053,7 +1213,7 @@
       "title": "The 1936-39 Revolt in Palestine",
       "author": "Ghassan Kanafani",
       "year": "1972",
-      "difficulty": "Intermediate",
+      "difficulty": "Medium",
       "readingTime": "1.8 hours",
       "shortDescription": "Written in 1972 by Marxist-Leninist author and PFLP leader Ghassan Kanafani, this foundational text applies historical materialism to dissect the great 1936-1939 Palestinian rebellion against British imperial rule and Zionist settler-colonial expansion. Kanafani analyzes the class contradictions between the militant rural peasantry, the emerging urban working class, and the compromising feudal-clerical Arab leadership.",
       "coverColor": "#1f4027",
@@ -1104,7 +1264,7 @@
       "title": "The Courage to Criticize Imperialism",
       "author": "Thomas Sankara",
       "year": "1987",
-      "difficulty": "Introductory",
+      "difficulty": "Easy",
       "readingTime": "6 mins",
       "shortDescription": "Conducted in January 1987 by TASS special envoy Boris Chabaev following the 1986 Reykjavik summit between Mikhail Gorbachev and Ronald Reagan, this interview presents Captain Thomas Sankara’s vision of Pan-African anti-imperialism, global disarmament, and national sovereignty for Burkina Faso and the Global South.",
       "coverColor": "#8b1e0f",
@@ -1138,7 +1298,7 @@
       "title": "The Holy Family",
       "author": "Karl Marx & Friedrich Engels",
       "year": "1845",
-      "difficulty": "Hard",
+      "difficulty": "Advanced",
       "readingTime": "6.0 hours",
       "shortDescription": "Published in 1845, The Holy Family, or Critique of Critical Critique was the first major collaborative work by Karl Marx and Friedrich Engels. Written as a polemic against Bruno Bauer and the Young Hegelian 'Critical Critics', the text marks a decisive turning point in the development of scientific socialism. Marx and Engels demolish speculative Hegelian idealism, formulate the historic mission of the proletariat to abolish private property, trace the philosophical roots of socialism to 18th-century French materialism, and establish Charles Fourier's principle that women's emancipation is the natural measure of general social freedom.",
       "coverColor": "#8b0000",
@@ -1153,6 +1313,22 @@
       ]
     },
     {
+      "id": "the-housing-question",
+      "title": "The Housing Question",
+      "author": "Friedrich Engels",
+      "year": "1872",
+      "difficulty": "Easy",
+      "readingTime": "3.1 hours",
+      "shortDescription": "Written in 1872 as a series of three articles in Der Volksstaat, Friedrich Engels refutes petty-bourgeois Proudhonist schemes and bourgeois philanthropic proposals for solving the urban housing crisis. Engels demonstrates that housing shortages and high rents are structural symptoms of capitalist urbanization and wage-labor, not isolated anomalies solvable through home-ownership credit plans.",
+      "coverColor": "#2b2d42",
+      "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
       "id": "the-impending-catastrophe",
       "title": "The Impending Catastrophe and How to Combat It",
       "author": "V.I. Lenin",
@@ -1162,6 +1338,22 @@
       "shortDescription": "First published in 1917, this work by V.I. Lenin examines foundational principles of scientific socialism and revolutionary political theory.",
       "coverColor": "#8c1c1c",
       "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "the-mass-strike",
+      "title": "The Mass Strike, the Political Party and the Trade Unions",
+      "author": "Rosa Luxemburg",
+      "year": "1906",
+      "difficulty": "Medium",
+      "readingTime": "2.5 hours",
+      "shortDescription": "Written in 1906 immediately after the 1905 Russian Revolution, Rosa Luxemburg challenges conservative German trade-union bureaucrats who treated the general strike as an anarchist fantasy or a purely mechanical tactic switched on and off by committee vote. Luxemburg demonstrates how economic strikes and political struggles fuse organically in revolutionary upsurges.",
+      "coverColor": "#9c27b0",
+      "coverGradient": "linear-gradient(135deg, #9c27b0 0%, #4a148c 100%)",
       "subject": "Theory and Philosophy",
       "tags": [
         "Theory",
@@ -1347,6 +1539,22 @@
       ]
     },
     {
+      "id": "two-tactics",
+      "title": "Two Tactics of Social-Democracy in the Democratic Revolution",
+      "author": "V.I. Lenin",
+      "year": "1905",
+      "difficulty": "Medium",
+      "readingTime": "4.1 hours",
+      "shortDescription": "Written in June and July 1905 during the first Russian Revolution, V.I. Lenin contrasts the Bolshevik strategy for a revolutionary-democratic dictatorship of the proletariat and peasantry against the Menshevik policy of trailing behind the liberal bourgeoisie. Lenin explains how the working class must lead the democratic revolution to victory rather than handing power back to capitalists.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
       "id": "value-price-profit",
       "title": "Value, Price and Profit",
       "author": "Karl Marx",
@@ -1442,7 +1650,7 @@
       "title": "Zionism and Racism",
       "author": "Hasan Sa'b",
       "year": "1968",
-      "difficulty": "Intermediate",
+      "difficulty": "Medium",
       "readingTime": "1.2 hours",
       "shortDescription": "Published in January 1968 as Essay No. 2 by the Palestine Liberation Organization (PLO) Research Center in Beirut, this foundational monograph by Lebanese scholar and diplomat Dr. Hasan Sa'b provides an incisive critique of political Zionism as a racialist ideology, analyzing its roots in 19th-century European nationalist chauvinism and its settler-colonial practices of displacement and racial discrimination.",
       "coverColor": "#1b3a4b",

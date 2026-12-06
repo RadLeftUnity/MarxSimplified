@@ -14,6 +14,13 @@ export const congoPRData: CountryData = {
   governingParty: "Congolese Party of Labour (PCT)",
   governingIdeology: "Marxism-Leninism",
   isHistoricState: true,
+  counterpartInfo: {
+    id: 'congo-modern',
+    name: 'Republic of the Congo (Post-1992)',
+    label: 'Modern Capitalist Counterpart',
+    contrastText:
+      'Compare the 1969 to 1992 Marxist-Leninist People\'s Republic of the Congo with the post-1992 Republic of the Congo under IMF debt programs and foreign oil monopolies.',
+  },
 
   overviewText: `The People's Republic of the Congo (1969–1992) was Africa's first officially declared Marxist-Leninist state, proclaimed on December 31, 1969, by Commandant Marien Ngouabi and the Congolese Party of Labour (PCT).
 

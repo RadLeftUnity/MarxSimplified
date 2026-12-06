@@ -69,3 +69,31 @@ export const getAuthorCoverGradient = (author: string): string => {
 
   return 'linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)';
 };
+
+export const getAuthorFramework = (author: string): string => {
+  if (!author) return '';
+  const lower = author.toLowerCase();
+
+  const match = authorsData.find((a) => {
+    const aNameLower = a.name.toLowerCase();
+    return lower.includes(aNameLower);
+  });
+
+  if (match?.framework) {
+    return match.framework;
+  }
+
+  if (lower.includes('marx') || lower.includes('engels') || lower.includes('luxemburg') || lower.includes('bebel')) {
+    return 'Classical Marxism';
+  }
+  if (lower.includes('mao')) return 'Maoism';
+  if (lower.includes('lenin') || lower.includes('kollontai') || lower.includes('zetkin') || lower.includes('bukharin') || lower.includes('stalin')) {
+    return 'Marxism-Leninism';
+  }
+  if (lower.includes('guevara') || lower.includes('che') || lower.includes('sankara') || lower.includes('nkrumah') || lower.includes('kanafani') || lower.includes("sa'b") || lower.includes('sab') || lower.includes('saab')) {
+    return 'Anti-Colonial Socialism';
+  }
+  if (lower.includes('trotsky')) return 'Trotskyism';
+
+  return '';
+};

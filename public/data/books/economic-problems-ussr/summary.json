@@ -1,0 +1,117 @@
+{
+  "id": "economic-problems-ussr",
+  "title": "Economic Problems of Socialism in the USSR",
+  "author": "Joseph Stalin",
+  "year": "1952",
+  "difficulty": "Advanced",
+  "readingTime": "2.3 hours",
+  "coverGradient": "linear-gradient(135deg, #7c1a22 0%, #30080c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/archive/stalin/works/1951/economic-problems/index.htm",
+  "context": "Published in 1952 ahead of the 19th Congress of the CPSU, Joseph Stalin intervenes in Soviet political economy debates over planning, the law of value, commodity production, and the transition from socialism to communism. Stalin insists that economic laws remain objective under socialism and cannot be abolished by state decree.",
+  "relatesToToday": "Essential for understanding debates over central planning, state-owned enterprises, commodity exchange, and socialist economic construction.",
+  "keyTakeaways": [
+    "Economic laws reflect objective material processes and cannot be invented or abolished at will even by a socialist state.",
+    "As long as two forms of socialist property exist (state and collective-farm), commodity production and the law of value continue to operate within bounded limits.",
+    "The basic economic law of socialism is securing the maximum satisfaction of society's material and cultural needs through continuous expansion of production."
+  ],
+  "chapters": [
+    {
+      "id": "remarks-on-economic-questions-connected-with-the-november-1951-discussion",
+      "title": "Remarks on Economic Questions Connected with the November 1951 Discussion",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "1",
+      "title": "1",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "2",
+      "title": "2",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "3",
+      "title": "3",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "4",
+      "title": "4",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "5",
+      "title": "5",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "6",
+      "title": "6",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "7",
+      "title": "7",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "8",
+      "title": "8",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "9",
+      "title": "9",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "10",
+      "title": "10",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    },
+    {
+      "id": "reply-to-comrade-alexander-ilyich-notkin",
+      "title": "Reply to Comrade Alexander Ilyich Notkin",
+      "textFile": "chapter12/chapter12.txt",
+      "annotationFile": "chapter12/chapter12-annotations.json",
+      "summaryFile": "chapter12/chapter12-summary.txt"
+    },
+    {
+      "id": "concerning-the-errors-of-comrade-l-d-yaroshenko",
+      "title": "Concerning the Errors of Comrade L.D. Yaroshenko",
+      "textFile": "chapter13/chapter13.txt",
+      "annotationFile": "chapter13/chapter13-annotations.json",
+      "summaryFile": "chapter13/chapter13-summary.txt"
+    },
+    {
+      "id": "reply-to-comrades-a-v-sanina-and-v-g-venzher",
+      "title": "Reply to Comrades A.V. Sanina and V.G. Venzher",
+      "textFile": "chapter14/chapter14.txt",
+      "annotationFile": "chapter14/chapter14-annotations.json",
+      "summaryFile": "chapter14/chapter14-summary.txt"
+    }
+  ]
+}

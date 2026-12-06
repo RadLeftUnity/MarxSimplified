@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ann-rnsd-ch2-historical-limits-requirement",
+    "targetText": "The categorical requirement of Marxist theory in investigating any social question is that it be examined within definite historical limits, and, if it refers to a particular country (e. g., the national programme for a given country), that account be taken of the specific features distinguishing that country from others in the same historical epoch.",
+    "summary": "Marxist method demands examining the national question within specific historical epochs and concrete national conditions.",
+    "explanation": "Lenin lays down the methodological rule of historical materialism: communists cannot apply a single timeless template to all countries. One must distinguish between the epoch of rising capitalism (when bourgeois-democratic revolutions smash feudalism and mobilize the peasantry into national movements) and the epoch of mature capitalism on the eve of socialist revolution.",
+    "context": "This principle of concrete historical analysis became a hallmark of Leninism, guiding how communist parties adapted strategy in Europe versus colonized Asia and Africa.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "ann-rnsd-ch2-two-periods-capitalism",
+    "targetText": "On the one hand, there is the period of the collapse of feudalism and absolutism, the period of the formation of the bourgeois-democratic society and state, when the national movements for the first time become mass movements and in one way or another draw all classes of the population into politics through the press, participation in representative institutions, etc. On the other hand, there is the period of fully formed capitalist states with a long-established constitutional regime and a highly developed antagonism between the proletariat and the bourgeoisie: a period that may be called the eve of capitalism’s downfall.",
+    "summary": "Lenin distinguishes two historical stages of capitalism: the early epoch of mass national-democratic awakening, and the mature epoch of direct proletarian-bourgeois polarization.",
+    "explanation": "By separating these two historical periods, Lenin explains why national movements look different in Western Europe (where bourgeois-democratic revolutions were already completed) versus Eastern Europe and Asia (where absolutism and feudalism still blocked national development). Failing to identify which stage a country is passing through leads to abstract, anti-dialectical errors.",
+    "context": "In colonized and semi-feudal nations, this distinction explained why the proletariat had to champion unfinished bourgeois-democratic and national-liberation tasks rather than skipping them.",
+    "topics": [
+      "Historical Materialism",
+      "Imperialism and Colonialism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ann-rnsd-ch2-luxemburg-abstract-contradiction",
+    "targetText": "she preaches eloquently and angrily the need for a concrete historical analysis of the national question in different countries at different times, but she does not make the least attempt to determine what historical stage in the development of capitalism Russia is passing through at the beginning of the twentieth century, or what the specific features of the national question in this country are.",
+    "summary": "Lenin exposes Rosa Luxemburg's failure to apply her own call for concrete historical analysis to early twentieth-century Russia.",
+    "explanation": "Although Luxemburg accused the Bolshevik program of being 'metaphysical' and cited Marx and Engels on 1848 Poland and Bohemia, she never actually analyzed the concrete stage of Russian capitalism or tsarist absolutism. Even worse, by arguing that Poland's capitalist development conflicted with Russia's 'Asiatic despotism,' she inadvertently supplied a material argument for why progressive borderlands might seek separation from tsarism.",
+    "context": "Lenin's critique illustrates how citing classical Marxist quotes without analyzing current concrete conditions turns Marxism into dogma.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism",
+      "Revolutionary Strategy and Party"
+    ]
+  }
+]

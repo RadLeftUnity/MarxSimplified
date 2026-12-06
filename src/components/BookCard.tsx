@@ -11,16 +11,23 @@ export interface Book {
   shortDescription: string;
   coverGradient: string;
   subject?: string;
-  tags?: string[];
 }
 
 interface BookCardProps {
   book: Book;
   progress?: 'not-started' | 'reading' | 'completed';
+  topicTags?: string[];
   onSelect: (id: string) => void;
 }
 
-export const BookCard: React.FC<BookCardProps> = ({ book, progress = 'not-started', onSelect }) => {
+const MAX_PREVIEW_TOPICS = 4;
+
+export const BookCard: React.FC<BookCardProps> = ({
+  book,
+  progress = 'not-started',
+  topicTags = [],
+  onSelect,
+}) => {
   const getProgressLabel = () => {
     switch (progress) {
       case 'completed': return 'Completed';
@@ -62,11 +69,19 @@ export const BookCard: React.FC<BookCardProps> = ({ book, progress = 'not-starte
         <p className="book-card-author-year">By {book.author} • {book.year}</p>
         <p className="book-card-desc">{book.shortDescription}</p>
 
-        {book.tags && book.tags.length > 0 && (
+        {topicTags.length > 0 && (
           <div className="book-card-tags">
-            {book.tags.map((tag) => (
+            {topicTags.slice(0, MAX_PREVIEW_TOPICS).map((tag) => (
               <span key={tag} className="book-tag-pill">{tag}</span>
             ))}
+            {topicTags.length > MAX_PREVIEW_TOPICS && (
+              <span
+                className="book-tag-pill"
+                title={topicTags.slice(MAX_PREVIEW_TOPICS).join(', ')}
+              >
+                +{topicTags.length - MAX_PREVIEW_TOPICS} more
+              </span>
+            )}
           </div>
         )}
         

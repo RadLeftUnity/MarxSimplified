@@ -70,8 +70,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Independence won.',
         rollover: {
           blocked: '',
-          active: 'Principal Blocker: Foreign troops and colonial laws control the country. Lift this first to unlock the main branches.',
-          resolved: 'Lifted: Colonial rule is over, unlocking domestic class and regional tasks.',
+          active: 'Foreign troops and colonial laws control the country. Lift this first to unlock the main branches.',
+          resolved: 'Colonial rule is over, unlocking domestic class and regional tasks.',
         },
       },
       {
@@ -89,8 +89,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'United strategy agreed.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: Allies disagree on tactics. Until united by dialogue, this blocks the Worker-Peasant Alliance (N5).',
-          resolved: 'Resolved: Shared strategy unblocks the Worker-Peasant Alliance below.',
+          active: 'Allies disagree on tactics. Until united by dialogue, this blocks the Worker-Peasant Alliance (N5).',
+          resolved: 'Shared strategy unblocks the Worker-Peasant Alliance below.',
         },
       },
       {
@@ -109,7 +109,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: 'Local comprador elites rely on foreign troops, weapons, and colonial courts to stay in power, so their rule cannot be broken while the empire still occupies the country.',
           active: 'Now Principal! With foreign rulers gone, workers confront local elites for state power.',
-          resolved: 'Lifted: Removing elite control opens banks and land to the public.',
+          resolved: 'Removing elite control opens banks and land to the public.',
         },
       },
       {
@@ -127,8 +127,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Equal regional union formed.',
         rollover: {
           blocked: 'Colonial borders and divide-and-rule administration actively pit provinces against each other, preventing equal regional unity until foreign rule is expelled.',
-          active: 'Non-Antagonistic Blocker: Regions must negotiate equal autonomy before Land Reform (N7) and Schools (N8) can proceed.',
-          resolved: 'Resolved: Regional unity unblocks nationwide land and school programs.',
+          active: 'Regions must negotiate equal autonomy before Land Reform (N7) and Schools (N8) can proceed.',
+          resolved: 'Regional unity unblocks nationwide land and school programs.',
         },
       },
       {
@@ -146,8 +146,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Democratic councils formed.',
         rollover: {
           blocked: 'Workers and peasants cannot govern together through joint councils while urban-rural organizers remain divided on tactics and comprador elites control the state.',
-          active: 'Non-Antagonistic Blocker: Workers and farmers must agree on fair grain-for-goods exchange to unlock Planned Industry (N9).',
-          resolved: 'Resolved: Solid alliance anchors democratic economic planning.',
+          active: 'Workers and farmers must agree on fair grain-for-goods exchange to unlock Planned Industry (N9).',
+          resolved: 'Solid alliance anchors democratic economic planning.',
         },
       },
       {
@@ -165,8 +165,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Banks nationalized.',
         rollover: {
           blocked: 'Private and foreign banks remain protected by comprador ministers and imperial treaties, draining public wealth until elite rule is broken.',
-          active: 'Unlocked! Public control of banking stops capital flight.',
-          resolved: 'Lifted: Credit now funds domestic industry instead of foreign banks.',
+          active: 'Public control of banking stops capital flight.',
+          resolved: 'Credit now funds domestic industry instead of foreign banks.',
         },
       },
       {
@@ -184,8 +184,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Land distributed to farmers.',
         rollover: {
           blocked: 'Plantation owners use regional divisions and elite police to defend land monopolies, blocking nationwide land reform until both are overcome.',
-          active: 'Unlocked! Peasants can now break up plantations and form public and collective farms.',
-          resolved: 'Lifted: Food sovereignty replaces cash-crop dependency.',
+          active: 'Peasants can now break up plantations and form public and collective farms.',
+          resolved: 'Food sovereignty replaces cash-crop dependency.',
         },
       },
       {
@@ -203,8 +203,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Schools, clinics, and roads constructed.',
         rollover: {
           blocked: 'Provincial governments lack the shared administration and public treasury funds needed to build schools, clinics, and roads across the country.',
-          active: 'Non-Antagonistic Blocker: State funds build physical schools and clinics needed to launch Mass Literacy (N9) and Healthcare (N11).',
-          resolved: 'Resolved: Physical schools and clinics now stand ready across every province.',
+          active: 'State funds build physical schools and clinics needed to launch Mass Literacy (N9) and Healthcare (N11).',
+          resolved: 'Physical schools and clinics now stand ready across every province.',
         },
       },
       {
@@ -222,8 +222,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Universal literacy campaign succeeds.',
         rollover: {
           blocked: 'A mass literacy drive cannot reach the population without physical school buildings, funded teachers, and basic roads connecting the provinces.',
-          active: 'Non-Antagonistic Blocker: Educating workers and youth is required before Planned Industry (N10) and Universal Healthcare (N11) can scale.',
-          resolved: 'Resolved: Educated citizens staff factories, clinics, and local councils.',
+          active: 'Educating workers and youth is required before Planned Industry (N10) and Universal Healthcare (N11) can scale.',
+          resolved: 'Educated citizens staff factories, clinics, and local councils.',
         },
       },
       {
@@ -241,8 +241,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Self-reliant public economy built.',
         rollover: {
           blocked: 'Planned public industry cannot function while private banks drain credit, plantations control food supplies, and workers lack literacy and joint councils.',
-          active: 'Unlocked! All prerequisites are ready for democratic five-year planning.',
-          resolved: 'Achieved: Domestic industry produces goods for human needs.',
+          active: 'All prerequisites are ready for democratic five-year planning.',
+          resolved: 'Domestic industry produces goods for human needs.',
         },
       },
       {
@@ -260,8 +260,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Free healthcare for all.',
         rollover: {
           blocked: 'Free universal healthcare cannot operate without public treasury funding, steady food supplies, clinic buildings, and literate medical staff.',
-          active: 'Unlocked! Funded clinics and newly educated doctors deliver free care everywhere.',
-          resolved: 'Achieved: Life expectancy rises rapidly across town and countryside.',
+          active: 'Funded clinics and newly educated doctors deliver free care everywhere.',
+          resolved: 'Life expectancy rises rapidly across town and countryside.',
         },
       },
       {
@@ -279,8 +279,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Non-aligned trade and defense ties built.',
         rollover: {
           blocked: 'A newly independent state cannot sustain sovereign foreign alliances while internal class rule is unsettled and foreign banks control its finances.',
-          active: 'Unlocked! Newly liberated states share doctors, trade, and diplomatic support to resist re-colonization.',
-          resolved: 'Achieved: International solidarity shields the young republic from isolation.',
+          active: 'Newly liberated states share doctors, trade, and diplomatic support to resist re-colonization.',
+          resolved: 'International solidarity shields the young republic from isolation.',
         },
       },
       {
@@ -298,8 +298,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Alternative supply lines and domestic workshops break the embargo.',
         rollover: {
           blocked: 'Breaking an imperialist trade embargo is impossible without public treasury financing and non-aligned trade partners willing to defy sanctions.',
-          active: 'Unlocked! State workshops manufacture spare parts and generic medicine while non-aligned partners supply fuel and equipment.',
-          resolved: 'Lifted: Sanctions can no longer paralyze national industry or clinics.',
+          active: 'State workshops manufacture spare parts and generic medicine while non-aligned partners supply fuel and equipment.',
+          resolved: 'Sanctions can no longer paralyze national industry or clinics.',
         },
       },
       {
@@ -324,8 +324,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         },
         rollover: {
           blocked: 'Elite media smears keep finding an audience as long as urban students and rural farmers remain divided on tactics and distrust each other.',
-          active: 'Now Unlocked! With City-Rural tactics united (N2), the people press can expose and defeat the elite smear campaign.',
-          resolved: 'Lifted: People press and mass meetings exposed the elite disinformation campaign.',
+          active: 'With City-Rural tactics united (N2), the people press can expose and defeat the elite smear campaign.',
+          resolved: 'People press and mass meetings exposed the elite disinformation campaign.',
         },
       },
       {
@@ -351,7 +351,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Unresolved regional divisions (N4) allowed financiers to shift assets across provincial borders.',
-          resolved: 'Lifted: Unified treasury controls halted capital flight.',
+          resolved: 'Unified treasury controls halted capital flight.',
         },
       },
       {
@@ -375,8 +375,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         },
         rollover: {
           blocked: 'Retaliatory shipping bans and asset freezes cannot be bypassed alone while the young state lacks non-aligned trade partners (N12).',
-          active: 'Now Unlocked! With non-aligned partners (N12), barter agreements and friendly shipping bypass the imperialist embargo.',
-          resolved: 'Lifted: Alternative trade routes keep factories and hospitals supplied.',
+          active: 'With non-aligned partners (N12), barter agreements and friendly shipping bypass the imperialist embargo.',
+          resolved: 'Alternative trade routes keep factories and hospitals supplied.',
         },
       },
       {
@@ -395,8 +395,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Full national and social liberation achieved.',
         rollover: {
           blocked: 'Consolidating a sovereign socialist republic is impossible until planned industry, free healthcare, international solidarity, and blockade resistance are all secured.',
-          active: 'End Goal Unlocked! With industry, healthcare, solidarity, and blockade resistance in place, proclaim the sovereign socialist republic.',
-          resolved: 'Goal Achieved: Political independence and economic justice are united.',
+          active: 'With industry, healthcare, solidarity, and blockade resistance in place, proclaim the sovereign socialist republic.',
+          resolved: 'Political independence and economic justice are united.',
         },
       },
     ],
@@ -423,8 +423,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Invader defeated.',
         rollover: {
           blocked: '',
-          active: 'Principal Blocker: National survival overrides all other tasks until occupation is defeated.',
-          resolved: 'Lifted: Victory over Japan reopens domestic social transformation.',
+          active: 'National survival overrides all other tasks until occupation is defeated.',
+          resolved: 'Victory over Japan reopens domestic social transformation.',
         },
       },
       {
@@ -442,8 +442,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Truce coordinated resistance.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: Coordinating resistance forces is needed to organize Collective Farms (N5) in liberated zones.',
-          resolved: 'Resolved: Joint resistance weakened the invader and built rural bases.',
+          active: 'Coordinating resistance forces is needed to organize Collective Farms (N5) in liberated zones.',
+          resolved: 'Joint resistance weakened the invader and built rural bases.',
         },
       },
       {
@@ -462,7 +462,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: 'Waging full-scale land confiscation while Japanese armies occupy the country would fracture the national defense front and push patriotic landlords toward the invader.',
           active: 'Now Principal! With invasion defeated, peasants confront feudal landlords directly.',
-          resolved: 'Lifted: Land goes to the tillers.',
+          resolved: 'Land goes to the tillers.',
         },
       },
       {
@@ -480,8 +480,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'National unity restored.',
         rollover: {
           blocked: 'Local warlords thrive in the chaos of foreign invasion, making nationwide administrative unity impossible until Japanese forces are driven out.',
-          active: 'Unlocked! Popular armies can now unify fragmented provinces.',
-          resolved: 'Lifted: Unified governance allows national reconstruction.',
+          active: 'Popular armies can now unify fragmented provinces.',
+          resolved: 'Unified governance allows national reconstruction.',
         },
       },
       {
@@ -499,8 +499,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Voluntary collective farms formed.',
         rollover: {
           blocked: 'Small farmers cannot pool tools or share harvests in collective farms while landlords still seize half the crop in rent and resistance forces lack a coordinated truce.',
-          active: 'Non-Antagonistic Blocker: Farmers must organize collective farming to supply food for Heavy Industry (N9) and Clinics (N10).',
-          resolved: 'Resolved: Higher harvests feed growing cities and fund village clinics.',
+          active: 'Farmers must organize collective farming to supply food for Heavy Industry (N9) and Clinics (N10).',
+          resolved: 'Higher harvests feed growing cities and fund village clinics.',
         },
       },
       {
@@ -518,8 +518,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Key industries nationalized.',
         rollover: {
           blocked: 'Bureaucrat-capitalist monopolies in banking and rail remain entrenched as long as the old landlord-backed social order survives in the countryside.',
-          active: 'Unlocked! Workers take over major banks, railways, and mines.',
-          resolved: 'Lifted: State-owned industry anchors socialist construction.',
+          active: 'Workers take over major banks, railways, and mines.',
+          resolved: 'State-owned industry anchors socialist construction.',
         },
       },
       {
@@ -537,8 +537,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: '1950 Marriage Law ends forced marriage.',
         rollover: {
           blocked: 'Patriarchal clan authority remains tied to landlord property and warlord courts, keeping women economically trapped until land reform and unified laws pass.',
-          active: 'Non-Antagonistic Blocker: Outlawing arranged marriage and granting women equal land rights unlocks mass education (N12) and clinics (N11).',
-          resolved: 'Resolved: Women enter public leadership, factories, and village councils equally.',
+          active: 'Outlawing arranged marriage and granting women equal land rights unlocks mass education (N12) and clinics (N11).',
+          resolved: 'Women enter public leadership, factories, and village councils equally.',
         },
       },
       {
@@ -556,8 +556,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Peasant night schools and simplified script funded.',
         rollover: {
           blocked: 'Villages cannot fund or staff public night schools while landlord rents drain every surplus and warlords tax the countryside.',
-          active: 'Non-Antagonistic Blocker: Building village schools and training teachers is required before Mass Literacy (N10) can break superstition.',
-          resolved: 'Resolved: Village classrooms and simplified characters open education to everyone.',
+          active: 'Building village schools and training teachers is required before Mass Literacy (N10) can break superstition.',
+          resolved: 'Village classrooms and simplified characters open education to everyone.',
         },
       },
       {
@@ -575,8 +575,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Currency and grain stabilized.',
         rollover: {
           blocked: 'Currency speculators and grain hoarders exploit fragmented warlord territories, making price stability impossible until provinces are unified.',
-          active: 'Unlocked! Unified state distribution crushes grain speculation.',
-          resolved: 'Lifted: Stable prices protect workers wages.',
+          active: 'Unified state distribution crushes grain speculation.',
+          resolved: 'Stable prices protect workers wages.',
         },
       },
       {
@@ -594,8 +594,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Hundreds of millions learn to read and write.',
         rollover: {
           blocked: 'Mass literacy campaigns cannot reach hundreds of millions of peasants without village classrooms, simplified materials, and women participating freely.',
-          active: 'Non-Antagonistic Blocker: Teaching peasants to read, count, and study science is needed to break Mysticism and Superstition (N11).',
-          resolved: 'Resolved: Literate workers and peasants master accounting and scientific thinking.',
+          active: 'Teaching peasants to read, count, and study science is needed to break Mysticism and Superstition (N11).',
+          resolved: 'Literate workers and peasants master accounting and scientific thinking.',
         },
       },
       {
@@ -613,8 +613,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Secular science replaces feudal fatalism.',
         rollover: {
           blocked: 'Fortune-tellers, clan temples, and fatalistic myths keep their grip on village life until public schools and mass literacy give peasants scientific tools.',
-          active: 'Non-Antagonistic Blocker: Breaking superstitious fatalism through mass education is needed before Barefoot Doctors (N13) are trusted.',
-          resolved: 'Resolved: Peasants trust evidence, hygiene, and collective organizing over omens.',
+          active: 'Breaking superstitious fatalism through mass education is needed before Barefoot Doctors (N13) are trusted.',
+          resolved: 'Peasants trust evidence, hygiene, and collective organizing over omens.',
         },
       },
       {
@@ -632,8 +632,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Industrial base established.',
         rollover: {
           blocked: 'Heavy industrialization cannot take off without agricultural surpluses from collective farms, state-owned banks, stable prices, and a literate workforce.',
-          active: 'Unlocked! Planned investment builds steel, tractors, and power plants.',
-          resolved: 'Achieved: Rapid industrial growth lifts the whole economy.',
+          active: 'Planned investment builds steel, tractors, and power plants.',
+          resolved: 'Rapid industrial growth lifts the whole economy.',
         },
       },
       {
@@ -651,8 +651,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Life expectancy doubles.',
         rollover: {
           blocked: 'Barefoot doctors cannot win trust or receive supplies while superstitious fears block modern medicine and villages lack public funding and women medics.',
-          active: 'Unlocked! Public funds and educated villagers build clinics and materialist health care.',
-          resolved: 'Achieved: Healthcare reaches every village.',
+          active: 'Public funds and educated villagers build clinics and materialist health care.',
+          resolved: 'Healthcare reaches every village.',
         },
       },
       {
@@ -678,7 +678,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Remaining warlord arms let ousted landlords form counter-revolutionary bands.',
-          resolved: 'Lifted: Organized peasant militias disarmed the counter-revolutionaries.',
+          resolved: 'Organized peasant militias disarmed the counter-revolutionaries.',
         },
       },
       {
@@ -703,7 +703,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Skipping United Front coordination (N2) alarmed patriotic allies and disrupted rural organizing.',
-          resolved: 'Resolved: Renewed truce agreements stabilized liberated rural zones.',
+          resolved: 'Renewed truce agreements stabilized liberated rural zones.',
         },
       },
       {
@@ -727,8 +727,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         },
         rollover: {
           blocked: 'Reactionary sects can still frighten villagers with omens and fatalism until mass education and science literacy break the hold of superstition.',
-          active: 'Now Unlocked! With science literacy spreading (N11), villagers can expose the sects and restore trust in clinics.',
-          resolved: 'Resolved: Public demonstrations of science and village education broke the sects hold.',
+          active: 'With science literacy spreading (N11), villagers can expose the sects and restore trust in clinics.',
+          resolved: 'Public demonstrations of science and village education broke the sects hold.',
         },
       },
       {
@@ -747,8 +747,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Socialist New China consolidated.',
         rollover: {
           blocked: 'End Goal Locked: Consolidating New China requires heavy industry (N12) and village healthcare (N13).',
-          active: 'End Goal Unlocked! With industry and rural health built, consolidate the socialist republic.',
-          resolved: 'Goal Achieved: China has stood up as a unified socialist nation.',
+          active: 'With industry and rural health built, consolidate the socialist republic.',
+          resolved: 'China has stood up as a unified socialist nation.',
         },
       },
     ],
@@ -775,8 +775,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Union recognized.',
         rollover: {
           blocked: '',
-          active: 'Principal Blocker: Owners hold total veto over pay and rules. Win recognition to unlock downstream gains.',
-          resolved: 'Lifted: Collective bargaining breaks unilateral boss rule.',
+          active: 'Owners hold total veto over pay and rules. Win recognition to unlock downstream gains.',
+          resolved: 'Collective bargaining breaks unilateral boss rule.',
         },
       },
       {
@@ -794,8 +794,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Fair rotation agreed.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: Until both crews align their schedule demands, Safety Rules (N5) stay stalled.',
-          resolved: 'Resolved: Shift solidarity unblocks unified safety enforcement.',
+          active: 'Until both crews align their schedule demands, Safety Rules (N5) stay stalled.',
+          resolved: 'Shift solidarity unblocks unified safety enforcement.',
         },
       },
       {
@@ -814,7 +814,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: 'Without a recognized union to bargain collectively, management can fire or isolate any individual worker who challenges low pay or wage tiers.',
           active: 'Now Principal! With recognition won, workers bargain collectively for living wages.',
-          resolved: 'Lifted: Higher base pay reduces financial stress.',
+          resolved: 'Higher base pay reduces financial stress.',
         },
       },
       {
@@ -832,8 +832,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Equal rights for all staff.',
         rollover: {
           blocked: 'As long as corporate owners hold unilateral authority, they use temp agencies to keep a wedge between permanent and contract workers.',
-          active: 'Non-Antagonistic Blocker: Permanent staff must vote to include temps on equal terms before Leave (N7) and Training (N8) can unlock.',
-          resolved: 'Resolved: Unified bargaining unit closes the temp loophole.',
+          active: 'Permanent staff must vote to include temps on equal terms before Leave (N7) and Training (N8) can unlock.',
+          resolved: 'Unified bargaining unit closes the temp loophole.',
         },
       },
       {
@@ -851,8 +851,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Safety committees enforced.',
         rollover: {
           blocked: 'Safe staffing and line-speed limits cannot be enforced when day and night crews are divided over schedules and workers lack wage bargaining power.',
-          active: 'Unlocked! Shop stewards enforce safe line speeds and break times.',
-          resolved: 'Lifted: Workplace injuries drop sharply.',
+          active: 'Shop stewards enforce safe line speeds and break times.',
+          resolved: 'Workplace injuries drop sharply.',
         },
       },
       {
@@ -870,8 +870,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Punishing quotas banned.',
         rollover: {
           blocked: 'Management imposes algorithmic tracking and punishing quotas unilaterally until workers have won collective bargaining leverage over pay and conditions.',
-          active: 'Unlocked! Workers restrict surveillance and ban automated firings.',
-          resolved: 'Lifted: New tools assist workers instead of policing them.',
+          active: 'Workers restrict surveillance and ban automated firings.',
+          resolved: 'New tools assist workers instead of policing them.',
         },
       },
       {
@@ -889,8 +889,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Paid leave and health won.',
         rollover: {
           blocked: 'Paid sick leave and healthcare benefits are easily withheld as long as management can play excluded temp workers against permanent staff.',
-          active: 'Unlocked! Unified staff win paid family and sick leave for all.',
-          resolved: 'Lifted: Workers no longer lose pay when sick.',
+          active: 'Unified staff win paid family and sick leave for all.',
+          resolved: 'Workers no longer lose pay when sick.',
         },
       },
       {
@@ -908,8 +908,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Paid training for all.',
         rollover: {
           blocked: 'Employers restrict technical training to favored staff and exclude temp workers until the bargaining unit is unified.',
-          active: 'Non-Antagonistic Blocker: Sharing skills across departments is required before Workers Council Control (N10) can succeed.',
-          resolved: 'Resolved: Shared skills strengthen worker control.',
+          active: 'Sharing skills across departments is required before Workers Council Control (N10) can succeed.',
+          resolved: 'Shared skills strengthen worker control.',
         },
       },
       {
@@ -927,8 +927,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: '32-hour week at full pay.',
         rollover: {
           blocked: 'A shorter 32-hour workweek fails in practice if unsafe staffing forces overtime, quotas punish workers, or low benefits force extra shifts.',
-          active: 'Unlocked! With pay, safety, and tech secured, productivity funds shorter hours.',
-          resolved: 'Achieved: Workers gain an extra day of rest every week.',
+          active: 'With pay, safety, and tech secured, productivity funds shorter hours.',
+          resolved: 'Workers gain an extra day of rest every week.',
         },
       },
       {
@@ -946,8 +946,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Rank-and-file steward councils lead the shop floor.',
         rollover: {
           blocked: 'Rank-and-file steward democracy cannot hold management accountable while surveillance quotas intimidate workers and skills are gatekept.',
-          active: 'Unlocked! Trained workers elect recallable shop stewards to enforce contracts and challenge management authority.',
-          resolved: 'Achieved: Workers control their own union democratically and contest management power.',
+          active: 'Trained workers elect recallable shop stewards to enforce contracts and challenge management authority.',
+          resolved: 'Workers control their own union democratically and contest management power.',
         },
       },
       {
@@ -972,8 +972,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         },
         rollover: {
           blocked: 'Management consultants keep turning excluded temp workers into strikebreakers until permanent and temp staff unite in one bargaining unit.',
-          active: 'Now Unlocked! With temp and permanent staff united (N4), workers can expose and defeat the union-busting drive.',
-          resolved: 'Lifted: Solidarity meetings won over temp workers and defeated the union-busting drive.',
+          active: 'With temp and permanent staff united (N4), workers can expose and defeat the union-busting drive.',
+          resolved: 'Solidarity meetings won over temp workers and defeated the union-busting drive.',
         },
       },
       {
@@ -998,7 +998,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Unresolved shift friction (N2) let managers shift quota pressure onto night workers.',
-          resolved: 'Resolved: A joint assembly united both shifts behind one workload cap.',
+          resolved: 'A joint assembly united both shifts behind one workload cap.',
         },
       },
       {
@@ -1017,8 +1017,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Shop-floor power connects to broader working-class politics.',
         rollover: {
           blocked: 'Workplace victories stay isolated and vulnerable to corporate lobbying unless workers link shop-floor power to broader working-class politics.',
-          active: 'End Goal Unlocked! As Lenin argued, union victories must connect to independent working-class political organization.',
-          resolved: 'Goal Achieved: Workers unite economic defense with political struggle to transform society.',
+          active: 'As Lenin argued, union victories must connect to independent working-class political organization.',
+          resolved: 'Workers unite economic defense with political struggle to transform society.',
         },
       },
     ],
@@ -1045,8 +1045,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'National sovereignty won.',
         rollover: {
           blocked: '',
-          active: 'Principal Blocker: Foreign powers control ports, resources, and treaties. Winning state power unlocks domestic construction.',
-          resolved: 'Lifted: A sovereign workers and peasants state now holds political power.',
+          active: 'Foreign powers control ports, resources, and treaties. Winning state power unlocks domestic construction.',
+          resolved: 'A sovereign workers and peasants state now holds political power.',
         },
       },
       {
@@ -1064,8 +1064,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Unified party leadership built.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: City and rural organizers must align priorities before State Capitalism (N5) can be supervised cleanly.',
-          resolved: 'Resolved: Democratic centralism unites town and countryside.',
+          active: 'City and rural organizers must align priorities before State Capitalism (N5) can be supervised cleanly.',
+          resolved: 'Democratic centralism unites town and countryside.',
         },
       },
       {
@@ -1084,7 +1084,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: 'Foreign-backed saboteurs and intelligence networks operate openly through colonial treaties and ports until the nation wins full sovereignty.',
           active: 'Now Principal! Overthrown elites and foreign intelligence launch sabotage and sanctions; the state must defend the revolution.',
-          resolved: 'Lifted: Internal sabotage is defeated, securing space to build the economy.',
+          resolved: 'Internal sabotage is defeated, securing space to build the economy.',
         },
       },
       {
@@ -1102,8 +1102,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Balanced regional investment.',
         rollover: {
           blocked: 'Colonial trade patterns channel wealth exclusively to coastal ports, leaving inland provinces impoverished until a sovereign state can redirect investment.',
-          active: 'Non-Antagonistic Blocker: Regions must coordinate shared infrastructure before Engineers (N7) and Grain Supply (N8) can scale.',
-          resolved: 'Resolved: Coastal surpluses help fund inland roads, grids, and schools.',
+          active: 'Regions must coordinate shared infrastructure before Engineers (N7) and Grain Supply (N8) can scale.',
+          resolved: 'Coastal surpluses help fund inland roads, grids, and schools.',
         },
       },
       {
@@ -1121,8 +1121,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Productive forces grow under state control.',
         rollover: {
           blocked: 'Using regulated private capital turns into looting and capital flight unless party cadres are united in oversight and internal sabotage is defeated.',
-          active: 'Non-Antagonistic Blocker: Keep commanding heights (banks, rail, steel) public while using regulated capital to build productive forces.',
-          resolved: 'Resolved: Regulated markets transfer technology and jobs without surrendering state power.',
+          active: 'Keep commanding heights (banks, rail, steel) public while using regulated capital to build productive forces.',
+          resolved: 'Regulated markets transfer technology and jobs without surrendering state power.',
         },
       },
       {
@@ -1140,8 +1140,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Self-reliant power and fuel achieved.',
         rollover: {
           blocked: 'Saboteurs and foreign blockades target power plants and fuel lines, preventing a reliable national grid until internal security is stabilized.',
-          active: 'Unlocked! State investment builds domestic hydro, coal, solar, and national grids to end foreign energy blackmail.',
-          resolved: 'Lifted: Energy sovereignty powers factories and rural electrification.',
+          active: 'State investment builds domestic hydro, coal, solar, and national grids to end foreign energy blackmail.',
+          resolved: 'Energy sovereignty powers factories and rural electrification.',
         },
       },
       {
@@ -1159,8 +1159,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Millions of engineers trained.',
         rollover: {
           blocked: 'Polytechnics and engineering institutes cannot expand nationwide while sabotage disrupts cities and inland provinces lack schools and funding.',
-          active: 'Non-Antagonistic Blocker: Training working-class scientists and engineers is essential to run Heavy Industry (N9).',
-          resolved: 'Resolved: Domestic technical cadres replace reliance on foreign experts.',
+          active: 'Training working-class scientists and engineers is essential to run Heavy Industry (N9).',
+          resolved: 'Domestic technical cadres replace reliance on foreign experts.',
         },
       },
       {
@@ -1178,8 +1178,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Food security guaranteed.',
         rollover: {
           blocked: 'Poor rail links and regional hoarding keep grain from reaching cities until balanced provincial investment connects farming regions to urban centers.',
-          active: 'Unlocked! State grain purchasing and rural rail networks eliminate famine.',
-          resolved: 'Resolved: Steady food supplies support rapid urban growth.',
+          active: 'State grain purchasing and rural rail networks eliminate famine.',
+          resolved: 'Steady food supplies support rapid urban growth.',
         },
       },
       {
@@ -1197,8 +1197,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Modern industrial base built.',
         rollover: {
           blocked: 'Advanced domestic manufacturing cannot scale without capital goods, reliable electricity from a national grid, and trained domestic engineers.',
-          active: 'Unlocked! Domestic factories produce machinery, chips, clean energy, and rail.',
-          resolved: 'Achieved: High productive forces eliminate extreme poverty.',
+          active: 'Domestic factories produce machinery, chips, clean energy, and rail.',
+          resolved: 'High productive forces eliminate extreme poverty.',
         },
       },
       {
@@ -1216,8 +1216,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Public sector leads toward socialism.',
         rollover: {
           blocked: 'Expanding public socialist planning beyond lower-phase markets requires a strong industrial base, trained cadres, and reliable food supplies.',
-          active: 'Unlocked! With productive forces built, the state expands public housing, healthcare, and planned social wealth.',
-          resolved: 'Achieved: Productive forces serve human needs as society advances toward higher socialism.',
+          active: 'With productive forces built, the state expands public housing, healthcare, and planned social wealth.',
+          resolved: 'Productive forces serve human needs as society advances toward higher socialism.',
         },
       },
       {
@@ -1235,8 +1235,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Roads, housing, and power reach every village.',
         rollover: {
           blocked: 'Remote villages cannot receive paved roads, broadband, and modern housing without industrial building materials and stable grain logistics.',
-          active: 'Unlocked! State planners build paved roads, clean water, broadband, and public housing in every remote county.',
-          resolved: 'Achieved: Extreme poverty is eliminated nationwide.',
+          active: 'State planners build paved roads, clean water, broadband, and public housing in every remote county.',
+          resolved: 'Extreme poverty is eliminated nationwide.',
         },
       },
       {
@@ -1261,7 +1261,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Contradiction! Even well-regulated markets generate private wealth that tries to corrupt cadres and influence policy.',
-          resolved: 'Lifted: Strict anti-corruption discipline keeps private capital subordinate to the workers state.',
+          resolved: 'Strict anti-corruption discipline keeps private capital subordinate to the workers state.',
         },
       },
       {
@@ -1286,7 +1286,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Market investment flowed overwhelmingly to coastal cities while inland regions fell behind.',
-          resolved: 'Resolved: State-directed inland infrastructure and tax transfers balanced national growth.',
+          resolved: 'State-directed inland infrastructure and tax transfers balanced national growth.',
         },
       },
       {
@@ -1305,8 +1305,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Advanced socialist society achieved.',
         rollover: {
           blocked: 'End Goal Locked: Completing the transition requires higher socialist planning (N10) and ending extreme poverty (N11).',
-          active: 'End Goal Unlocked! High productive forces now support full socialist planning and shared prosperity.',
-          resolved: 'Goal Achieved: Poverty is eradicated and public wealth serves everyone.',
+          active: 'High productive forces now support full socialist planning and shared prosperity.',
+          resolved: 'Poverty is eradicated and public wealth serves everyone.',
         },
       },
     ],
@@ -1333,8 +1333,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Iskra network links local circles.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: Small local reading groups cannot challenge a national state until an underground newspaper links them.',
-          resolved: 'Resolved: A shared press turns scattered circles into a coordinated national organization.',
+          active: 'Small local reading groups cannot challenge a national state until an underground newspaper links them.',
+          resolved: 'A shared press turns scattered circles into a coordinated national organization.',
         },
       },
       {
@@ -1352,8 +1352,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Workers embrace political struggle.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: Limiting organizing to small wage demands leaves political power untouched and blocks Factory Committees (N5).',
-          resolved: 'Resolved: Organizers connect shop-floor grievances to overthrowing the state.',
+          active: 'Limiting organizing to small wage demands leaves political power untouched and blocks Factory Committees (N5).',
+          resolved: 'Organizers connect shop-floor grievances to overthrowing the state.',
         },
       },
       {
@@ -1372,7 +1372,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: 'Isolated local reading circles lack shared security protocols and are easily infiltrated and rolled up by Tsarist secret police.',
           active: 'Now Principal! Police spies raid meetings; strict security and small cells are needed to protect organizers.',
-          resolved: 'Lifted: Underground security keeps the party intact through repression.',
+          resolved: 'Underground security keeps the party intact through repression.',
         },
       },
       {
@@ -1390,8 +1390,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Unified party structure built.',
         rollover: {
           blocked: 'Amateur circle habits cannot give way to nationwide democratic centralism until a shared underground press connects local groups.',
-          active: 'Non-Antagonistic Blocker: Debate must end in unified action; loose clubs stall legal work (N6), military outreach (N7), and mass press (N8).',
-          resolved: 'Resolved: Democratic centralism turns members into disciplined organizers.',
+          active: 'Debate must end in unified action; loose clubs stall legal work (N6), military outreach (N7), and mass press (N8).',
+          resolved: 'Democratic centralism turns members into disciplined organizers.',
         },
       },
       {
@@ -1409,8 +1409,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Militant factory cells rooted.',
         rollover: {
           blocked: 'Shop-floor agitation collapses into arrests or narrow wage disputes without political direction against economism and secure underground cells.',
-          active: 'Unlocked! Organizers build trusted cells inside major factories and lead political strikes.',
-          resolved: 'Lifted: Factories become strongholds of revolutionary leadership.',
+          active: 'Organizers build trusted cells inside major factories and lead political strikes.',
+          resolved: 'Factories become strongholds of revolutionary leadership.',
         },
       },
       {
@@ -1428,8 +1428,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Unions and Duma used effectively.',
         rollover: {
           blocked: 'Entering legal trade unions and the Tsarist Duma without a disciplined, secure underground core exposes organizers to police traps and opportunism.',
-          active: 'Non-Antagonistic Blocker: Ultra-left boycotters must be won over so organizers reach millions inside legal unions and parliament.',
-          resolved: 'Resolved: Legal platforms amplify underground organizing to millions.',
+          active: 'Ultra-left boycotters must be won over so organizers reach millions inside legal unions and parliament.',
+          resolved: 'Legal platforms amplify underground organizing to millions.',
         },
       },
       {
@@ -1447,8 +1447,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Barracks and villages organized.',
         rollover: {
           blocked: 'Organizing inside army barracks and villages requires coordinated, security-tested cadres who can operate under harsh military discipline.',
-          active: 'Unlocked! Agitators build soldier and peasant committees demanding peace and land.',
-          resolved: 'Lifted: Armed forces refuse to fire on striking workers.',
+          active: 'Agitators build soldier and peasant committees demanding peace and land.',
+          resolved: 'Armed forces refuse to fire on striking workers.',
         },
       },
       {
@@ -1466,8 +1466,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Pravda reaches tens of thousands.',
         rollover: {
           blocked: 'Publishing and distributing a daily legal workers newspaper across Russia is impossible without coordinated dues and centralized distribution.',
-          active: 'Non-Antagonistic Blocker: Sustaining a daily worker-funded paper is needed to win Soviet Majorities (N9).',
-          resolved: 'Resolved: Workers read, write, and fund their own daily press.',
+          active: 'Sustaining a daily worker-funded paper is needed to win Soviet Majorities (N9).',
+          resolved: 'Workers read, write, and fund their own daily press.',
         },
       },
       {
@@ -1485,8 +1485,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Majorities won in Petrograd and Moscow.',
         rollover: {
           blocked: 'Winning elected majorities in the Soviets requires deep factory roots, legal union agitation, and a mass daily press to counter reformists.',
-          active: 'Unlocked! Disciplined fractions win workers trust and lead the Soviets.',
-          resolved: 'Achieved: Workers vote for All Power to the Soviets.',
+          active: 'Disciplined fractions win workers trust and lead the Soviets.',
+          resolved: 'Workers vote for All Power to the Soviets.',
         },
       },
       {
@@ -1504,8 +1504,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Soviet power established in October.',
         rollover: {
           blocked: 'An armed insurrection would fail prematurely without organized soldier committees in the garrisons and elected Bolshevik majorities in the Soviets.',
-          active: 'Unlocked! The Military Revolutionary Committee, Red Guards, and garrison committees act together at the decisive hour.',
-          resolved: 'Achieved: Organized workers and peasants take state power.',
+          active: 'The Military Revolutionary Committee, Red Guards, and garrison committees act together at the decisive hour.',
+          resolved: 'Organized workers and peasants take state power.',
         },
       },
       {
@@ -1523,8 +1523,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Nationwide strike paralyzes the regime.',
         rollover: {
           blocked: 'A synchronized all-Russia general strike cannot hold across railways and factories without rooted shop cells and a mass daily press.',
-          active: 'Unlocked! Rail workers, telegraphers, and factories coordinate mass political strikes across major cities.',
-          resolved: 'Achieved: Coordinated strikes prove the working class can halt the entire empire.',
+          active: 'Rail workers, telegraphers, and factories coordinate mass political strikes across major cities.',
+          resolved: 'Coordinated strikes prove the working class can halt the entire empire.',
         },
       },
       {
@@ -1550,7 +1550,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Reactionary officers inside unorganized garrisons launched an armed counter-revolution.',
-          resolved: 'Lifted: Workers militias and loyal regiments defeated the White Guard threat.',
+          resolved: 'Workers militias and loyal regiments defeated the White Guard threat.',
         },
       },
       {
@@ -1575,8 +1575,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         },
         rollover: {
           blocked: 'Local factory strikes remain isolated and easily crushed one by one until organizers adopt unified democratic centralism.',
-          active: 'Now Unlocked! With democratic centralism adopted (N4), shop cells can synchronize strikes citywide.',
-          resolved: 'Resolved: Unified party discipline synchronized strikes across the city.',
+          active: 'With democratic centralism adopted (N4), shop cells can synchronize strikes citywide.',
+          resolved: 'Unified party discipline synchronized strikes across the city.',
         },
       },
       {
@@ -1595,8 +1595,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Soviet Republic proclaimed.',
         rollover: {
           blocked: 'Proclaiming all-Russia Soviet state power requires both a coordinated insurrection in the capitals and nationwide general strike backing.',
-          active: 'End Goal Unlocked! Convene the Congress of Soviets and proclaim the workers state.',
-          resolved: 'Goal Achieved: Peace, land, and bread become the law of the new Soviet republic.',
+          active: 'Convene the Congress of Soviets and proclaim the workers state.',
+          resolved: 'Peace, land, and bread become the law of the new Soviet republic.',
         },
       },
     ],
@@ -1623,8 +1623,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Unipolar veto weakened.',
         rollover: {
           blocked: '',
-          active: 'Principal Blocker: One superpower sets global trade, currency, and military rules. Challenging its monopoly opens regional alternatives.',
-          resolved: 'Lifted: Nations assert independent foreign policy without waiting for permission.',
+          active: 'One superpower sets global trade, currency, and military rules. Challenging its monopoly opens regional alternatives.',
+          resolved: 'Nations assert independent foreign policy without waiting for permission.',
         },
       },
       {
@@ -1642,8 +1642,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Peaceful regional diplomacy agreed.',
         rollover: {
           blocked: '',
-          active: 'Non-Antagonistic Blocker: Neighboring nations must resolve border tensions diplomatically before South-South Trade Blocs (N5) can hold.',
-          resolved: 'Resolved: Regional peace prevents outside powers from playing divide-and-rule.',
+          active: 'Neighboring nations must resolve border tensions diplomatically before South-South Trade Blocs (N5) can hold.',
+          resolved: 'Regional peace prevents outside powers from playing divide-and-rule.',
         },
       },
       {
@@ -1662,7 +1662,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: 'Countries hesitate to bypass dollar clearing while a single superpower can enforce unilateral sanctions without regional pushback.',
           active: 'Now Principal! Settling oil and goods in local currencies breaks financial sanctions leverage.',
-          resolved: 'Lifted: Trade continues even when Western banks impose unilateral freezes.',
+          resolved: 'Trade continues even when Western banks impose unilateral freezes.',
         },
       },
       {
@@ -1680,8 +1680,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Alternative development lending won.',
         rollover: {
           blocked: 'Without challenging unipolar financial dominance, indebted nations have no alternative credit and are forced to accept IMF austerity.',
-          active: 'Unlocked! Nations reject austerity traps and seek non-conditional development credit.',
-          resolved: 'Lifted: Public budgets shift from debt service back to domestic investment.',
+          active: 'Nations reject austerity traps and seek non-conditional development credit.',
+          resolved: 'Public budgets shift from debt service back to domestic investment.',
         },
       },
       {
@@ -1699,8 +1699,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'BRICS+ and regional blocs grow.',
         rollover: {
           blocked: 'South-South trade blocs stall when neighboring countries clash over border disputes or still rely on dollar clearing to settle trade.',
-          active: 'Non-Antagonistic Blocker: Coordinating tariffs and standards across diverse members is needed for Scaled Industry (N9).',
-          resolved: 'Resolved: Expanded South-South markets reduce reliance on Western buyers.',
+          active: 'Coordinating tariffs and standards across diverse members is needed for Scaled Industry (N9).',
+          resolved: 'Expanded South-South markets reduce reliance on Western buyers.',
         },
       },
       {
@@ -1718,8 +1718,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Cross-border payment systems live.',
         rollover: {
           blocked: 'Independent central-bank payment rails cannot gain real volume until countries begin settling energy and goods in local currencies.',
-          active: 'Unlocked! Central banks connect direct digital payment rails outside SWIFT.',
-          resolved: 'Lifted: Financial transactions are shielded from unilateral freezing.',
+          active: 'Central banks connect direct digital payment rails outside SWIFT.',
+          resolved: 'Financial transactions are shielded from unilateral freezing.',
         },
       },
       {
@@ -1737,8 +1737,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Resources refined domestically.',
         rollover: {
           blocked: 'IMF austerity and dollar pricing trap developing nations into exporting raw ores cheaply instead of financing domestic refineries.',
-          active: 'Unlocked! Nations ban raw mineral exports and build domestic processing plants.',
-          resolved: 'Lifted: Resource wealth stays at home to fund industry and jobs.',
+          active: 'Nations ban raw mineral exports and build domestic processing plants.',
+          resolved: 'Resource wealth stays at home to fund industry and jobs.',
         },
       },
       {
@@ -1756,8 +1756,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Ports, rail, and power linked.',
         rollover: {
           blocked: 'Shared rail, port, and power corridors cannot be built while IMF austerity bans public capital investment in infrastructure.',
-          active: 'Non-Antagonistic Blocker: Neighboring countries must coordinate gauges and customs to unlock a Multipolar Order (N10).',
-          resolved: 'Resolved: Overland rail and ports bypass chokepoints controlled by old empires.',
+          active: 'Neighboring countries must coordinate gauges and customs to unlock a Multipolar Order (N10).',
+          resolved: 'Overland rail and ports bypass chokepoints controlled by old empires.',
         },
       },
       {
@@ -1775,8 +1775,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Self-reliant tech supply chains built.',
         rollover: {
           blocked: 'Domestic high-tech industry cannot survive chip embargoes without large regional markets, independent payment rails, and locally refined materials.',
-          active: 'Unlocked! Partner nations pool research to build clean energy, chips, and machinery.',
-          resolved: 'Achieved: Technology embargoes can no longer halt national development.',
+          active: 'Partner nations pool research to build clean energy, chips, and machinery.',
+          resolved: 'Technology embargoes can no longer halt national development.',
         },
       },
       {
@@ -1794,8 +1794,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Multipolar diplomacy and trade established.',
         rollover: {
           blocked: 'A balanced multipolar order remains out of reach while nations still export raw materials, lack overland corridors, and depend on foreign tech.',
-          active: 'Unlocked! Multiple sovereign centers negotiate trade and security on equal footing.',
-          resolved: 'Achieved: No single power can dictate terms to the rest of the world.',
+          active: 'Multiple sovereign centers negotiate trade and security on equal footing.',
+          resolved: 'No single power can dictate terms to the rest of the world.',
         },
       },
       {
@@ -1820,8 +1820,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         },
         rollover: {
           blocked: 'Foreign-funded destabilization campaigns keep gaining traction as long as neighboring states remain divided over border disputes.',
-          active: 'Now Unlocked! With regional borders settled (N2), united neighbors defeat sanctions and destabilization.',
-          resolved: 'Lifted: Regional solidarity and public transparency defeated the destabilization attempt.',
+          active: 'With regional borders settled (N2), united neighbors defeat sanctions and destabilization.',
+          resolved: 'Regional solidarity and public transparency defeated the destabilization attempt.',
         },
       },
       {
@@ -1846,7 +1846,7 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         rollover: {
           blocked: '',
           active: 'Emergent Pushback! Old buyers boycotted locally refined goods because South-South trade blocs (N5) were not built first.',
-          resolved: 'Lifted: New bilateral contracts and emerging markets absorbed domestic production.',
+          resolved: 'New bilateral contracts and emerging markets absorbed domestic production.',
         },
       },
       {
@@ -1865,8 +1865,8 @@ export const CONTRADICTION_SCENARIOS: ContradictionScenario[] = [
         resolvedOutcome: 'Multipolarity weakens single-hegemon coercion.',
         rollover: {
           blocked: 'Breaking single-hegemon coercion permanently requires both sovereign technological depth and balanced multipolar diplomacy.',
-          active: 'End Goal Unlocked! Multipolarity does not by itself end capitalism, but it breaks unipolar blackmail and gives nations room for socialist development.',
-          resolved: 'Goal Achieved: Single-superpower coercion is broken, opening space for sovereign development.',
+          active: 'Multipolarity does not by itself end capitalism, but it breaks unipolar blackmail and gives nations room for socialist development.',
+          resolved: 'Single-superpower coercion is broken, opening space for sovereign development.',
         },
       },
     ],

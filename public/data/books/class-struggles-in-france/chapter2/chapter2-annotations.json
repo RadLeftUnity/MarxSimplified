@@ -1,0 +1,30 @@
+[
+  {
+    "id": "csf-1-1",
+    "targetText": "It was not the French bourgeoisie that ruled under Louis Philippe, but one\nfaction of it: bankers, stock-exchange kings, railway kings, owners of\ncoal and iron mines and forests, a part of the landed proprietors associated\nwith them : the so-called financial aristocracy.",
+    "summary": "Marx distinguishes between fractions within the capitalist class: under the July Monarchy, finance capital and speculative bankers dominated the state at the expense of both workers and industrialists.",
+    "context": "This class-fraction analysis explains how different wings of capital fight over state policy while uniting against the working class.",
+    "topics": ["Class Struggle", "Monopoly and Finance Capital", "The State and Dictatorship of the Proletariat"]
+  },
+  {
+    "id": "csf-2-2",
+    "targetText": "On the contrary, the faction of the bourgeoisie that ruled and legislated\nthrough the Chambers had a direct interest in the indebtedness of\nthe state. The state deficit was really the main object of its\nspeculation and the chief source of its enrichment.",
+    "summary": "Under the July Monarchy, the ruling financial aristocracy profited directly from public debt, turning state deficits and bond speculation into mechanisms for plundering public wealth.",
+    "context": "Marx reveals how bourgeois state finance is not neutral public administration, but a field of class enrichment for bankers and bondholders at the expense of working people.",
+    "topics": ["Political Economy", "Monopoly and Finance Capital", "The State and Dictatorship of the Proletariat"]
+  },
+  {
+    "id": "csf-2-3",
+    "targetText": "The Provisional Government which emerged from the February\nbarricades necessarily mirrored in its composition the different parties which\nshared in the victory. It could not be anything but a compromise between\nthe different classes which together had overturned the July throne, but\nwhose interests were mutually antagonistic.",
+    "summary": "The February 1848 Provisional Government was an unstable class compromise in which bourgeois and petty-bourgeois representatives held the decisive majority while offering token seats to labor.",
+    "context": "Lenin later drew directly on this lesson in 1917: a bourgeois-democratic provisional government cannot resolve the antagonistic contradiction between capital and labor, and workers must build independent dual power through Soviets.",
+    "topics": ["Class Struggle", "Revolution", "Revolutionary Strategy and Party"]
+  },
+  {
+    "id": "csf-2-4",
+    "targetText": "The workers were left no choice; they had to starve or let fly. They\nanswered on June 22 with the tremendous insurrection in which the first great\nbattle was fought between the two classes that split modern society. It was a\nfight for the preservation or annihilation of the bourgeois order. The\nveil that shrouded the republic was torn asunder.",
+    "summary": "The June 1848 uprising stripped away the illusion of a classless \"universal\" republic, revealing the first open armed civil war between the modern proletariat and the bourgeoisie.",
+    "context": "Marx marks June 1848 as the turning point where bourgeois republicanism dropped its democratic mask and unleashed military terror to defend capitalist property.",
+    "topics": ["Class Struggle", "Revolution", "The State and Dictatorship of the Proletariat"]
+  }
+]

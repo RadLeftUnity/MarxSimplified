@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ann-eb-ch4-constitutional-liberties-trap",
+    "targetText": "For each paragraph of the constitution contains its own\nantithesis, its own upper and lower house, namely, liberty in the\ngeneral phrase, abrogation of liberty in the marginal note.",
+    "summary": "Bourgeois constitutions proclaim universal rights in abstract phrases while quietly nullifying them through 'public safety' exceptions and police laws.",
+    "explanation": "Marx dissects the 1848 French Constitution to expose the structural hypocrisy of bourgeois legality. Every democratic right (free speech, assembly, press, inviolability of the home) is proclaimed as an absolute principle, only to be subordinated in the very next clause to 'public safety' and future 'organic laws.' This allows the capitalist state to suppress working-class organization legally whenever bourgeois order is threatened.",
+    "context": "Lenin later drew directly on this analysis in The State and Revolution, demonstrating that bourgeois democracy always remains restricted and hypocritical in practice because the state apparatus serves the ruling class.",
+    "topics": [
+      "Democracy and Elections",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-eb-ch4-two-heads-constitution",
+    "targetText": "Articles 45-70 of\nthe Constitution are so worded that the National Assembly can remove\nthe President constitutionally, whereas the President can remove the\nNational Assembly only unconstitutionally, only by setting aside the\nconstitution itself.",
+    "summary": "The 1848 Constitution concentrated armed executive power in a directly elected President while leaving Parliament with only paper authority.",
+    "explanation": "Marx identifies the fatal structural contradiction of the 1848 Constitution: it placed an indissoluble 750-member Assembly opposite a single President elected by direct universal suffrage who commanded the entire military and 500,000 state officials. By giving the President a personal mandate from 'the nation' along with monopoly control of armed force, the constitution practically invited a Bonapartist coup.",
+    "context": "Whenever bourgeois states concentrate vast military, intelligence, and patronage powers in an executive presidency, parliamentary checks become fragile paper barriers during acute political crises.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Democracy and Elections"
+    ]
+  },
+  {
+    "id": "ann-eb-ch4-state-of-siege",
+    "targetText": "The state of siege of\nParis was the midwife of the Constituent Assembly in its travail of\nrepublican creation. If the constitution is subsequently put out of\nexistence by bayonets, it must not be forgotten that it was likewise by\nbayonets, and these turned against the people, that it had to be\nprotected in its mother's womb",
+    "summary": "By relying on military states of siege to crush the workers in June 1848, the bourgeois republicans trained the very army that later overthrew them.",
+    "explanation": "Marx exposes the poetic justice of bourgeois counter-revolution. The moderate 'pure republicans' celebrated General Cavaignac's state of siege when it slaughtered Parisian workers in June 1848; yet normalizing military rule over civil society taught the army that it was the true arbiter of the nation, paving the way for Louis Bonaparte's military coup in December 1851.",
+    "context": "Historical experience across Latin America and Europe confirms Marx's warning: when liberal governments deploy emergency military powers against labor and the left, they strengthen the repressive apparatus that later turns against democracy itself.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ann-eb-ch4-bourgeois-republic-capital",
+    "targetText": "Here, in the bourgeois republic,\nwhich bore neither the name Bourbon nor the name Orleans, but the name\ncapital, they had found the form of state in which they could rule\nconjointly.",
+    "summary": "The parliamentary republic is the most complete political form of bourgeois class rule because it unites rival capitalist factions under the anonymous rule of capital.",
+    "explanation": "Marx explains why the Legitimist (landed) and Orleanist (finance and industrial) monarchists initially accepted the bourgeois republic after December 1848. Under a monarchy, one faction ruled at the expense of the other; under a parliamentary republic, all fractions of the propertied class could govern jointly in the name of 'the people' while suppressing the proletariat.",
+    "context": "This insight underpins Marxist state theory: multi-party parliamentary republics are not neutral arenas above class, but the preferred political shell for managing competing fractions of capital.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "id": "eighteenth-brumaire",
+  "title": "The Eighteenth Brumaire of Louis Bonaparte",
+  "author": "Karl Marx",
+  "year": "1852",
+  "difficulty": "Medium",
+  "readingTime": "3.5 hours",
+  "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/index.htm",
+  "context": "Written between December 1851 and March 1852, Karl Marx analyzes the 1848 French Revolution, the Second Republic, and Louis Bonaparte's December 1851 coup d'etat. Marx traces how competing fractions of the bourgeoisie, petty bourgeoisie, peasantry, and proletariat interacted through shifting parliamentary coalitions until the capitalist class sacrificed its own parliamentary rule to a Bonapartist military-bureaucratic executive in order to crush working-class power.",
+  "relatesToToday": "Explains why liberal parliamentary democracies turn toward authoritarian executive power, emergency decrees, and nationalist strongmen when capitalist crises sharpen class conflict and threaten bourgeois property.",
+  "keyTakeaways": [
+    "People make their own history, but only under material and historical conditions inherited from the past.",
+    "Parliamentary republics become expendable to the bourgeoisie whenever democratic institutions threaten private property.",
+    "The working class cannot simply take over the existing bureaucratic-military state machine; it must smash and replace it."
+  ],
+  "chapters": [
+    {
+      "id": "preface",
+      "title": "Preface",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "chapter-i",
+      "title": "Chapter I",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "chapter-ii",
+      "title": "Chapter II",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "chapter-iii",
+      "title": "Chapter III",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "chapter-iv",
+      "title": "Chapter IV",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "chapter-v",
+      "title": "Chapter V",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "chapter-vi",
+      "title": "Chapter VI",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "chapter-vii",
+      "title": "Chapter VII",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    }
+  ]
+}

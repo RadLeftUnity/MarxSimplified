@@ -1,0 +1,47 @@
+{
+  "id": "the-housing-question",
+  "title": "The Housing Question",
+  "author": "Friedrich Engels",
+  "year": "1872",
+  "difficulty": "Easy",
+  "readingTime": "3.1 hours",
+  "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1872/housing-question/index.htm",
+  "context": "Written in 1872 as a series of three articles in Der Volksstaat, Friedrich Engels refutes petty-bourgeois Proudhonist schemes and bourgeois philanthropic proposals for solving the urban housing crisis. Engels demonstrates that housing shortages and high rents are structural symptoms of capitalist urbanization and wage-labor, not isolated anomalies solvable through home-ownership credit plans.",
+  "relatesToToday": "Directly explains modern rent crises, gentrification, corporate landlordism, and why market-based 'affordable housing' subsidies fail to secure universal housing as a social right.",
+  "keyTakeaways": [
+    "The relationship between tenant and landlord is a secondary commercial transaction, not the primary source of surplus-value extraction.",
+    "Turning workers into indebted homeowners ties them to local employers and depresses wages rather than liberating them.",
+    "Ending the housing crisis requires abolishing the capitalist mode of production and placing housing under social ownership."
+  ],
+  "chapters": [
+    {
+      "id": "preface-to-the-second-german-edition",
+      "title": "Preface to the second German edition",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "part-1",
+      "title": "Part 1",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "part-2",
+      "title": "Part 2",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "part-3",
+      "title": "Part 3",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    }
+  ]
+}

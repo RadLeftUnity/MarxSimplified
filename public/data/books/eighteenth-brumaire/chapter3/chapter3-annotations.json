@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ann-eb-ch3-men-make-history",
+    "targetText": "Men make their own history, but they do not make it as they please; they do\nnot make it under self-selected circumstances, but under circumstances existing\nalready, given and transmitted from the past.",
+    "summary": "Human agency is real and decisive, yet always conditioned and constrained by inherited material conditions and class relations.",
+    "explanation": "This famous formulation captures the dialectical unity of objective material conditions and subjective human action in historical materialism. Rejecting both fatalism (which denies human agency) and voluntarism (which ignores material constraints), Marx shows that revolutionaries must work with the productive forces, class structures, and political traditions inherited from previous generations.",
+    "context": "Lenin and later Marxist-Leninist theorists built on this insight to stress that while objective capitalist crises create revolutionary situations, only an organized vanguard party can transform those conditions into a victorious socialist revolution.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ann-eb-ch3-poetry-from-future",
+    "targetText": "The social revolution of the nineteenth century cannot take its poetry from\nthe past but only from the future. It cannot begin with itself before it has\nstripped away all superstition about the past.",
+    "summary": "Unlike bourgeois revolutions that disguised their narrow class goals in ancient Roman or biblical costumes, the proletarian revolution must break cleanly with past illusions.",
+    "explanation": "Marx explains why earlier bourgeois revolutions (like England in the 1640s and France in 1789) borrowed heroic imagery from the Roman Republic or the Old Testament: they needed grand illusions to hide the limited, exploitative bourgeois content of their victory. Because the proletarian revolution aims to abolish all class exploitation rather than replace one ruling class with another, it requires complete ideological clarity and cannot rely on nostalgic myths.",
+    "context": "In modern politics, bourgeois and petty-bourgeois movements routinely appeal to mythic golden ages or founding fathers to obscure class inequality, whereas socialist movements must ground their program in scientific analysis of the future.",
+    "topics": [
+      "Revolution",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-eb-ch3-proletarian-self-criticism",
+    "targetText": "On the other hand, proletarian revolutions, like those of the\nnineteenth century, constantly criticize themselves, constantly interrupt\nthemselves in their own course, return to the apparently accomplished, in order\nto begin anew; they deride with cruel thoroughness the half-measures,\nweaknesses, and paltriness of their first attempts",
+    "summary": "Proletarian revolutions advance through ruthless self-criticism and repeated struggles until turning back becomes impossible.",
+    "explanation": "Marx contrasts the quick, theatrical triumphs and subsequent hangovers of bourgeois revolutions with the protracted, self-critical character of proletarian revolutions. Because the working class seeks to dismantle the entire apparatus of class rule rather than merely capture existing state offices, it must continually test, critique, and overcome its own half-measures and illusions.",
+    "context": "Marx's emphasis on proletarian self-criticism became a foundational principle of Leninist party organization: Bolshevik practice treated open criticism and self-criticism as essential mechanisms for correcting strategic errors.",
+    "topics": [
+      "Revolution",
+      "Revolutionary Strategy and Party",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ann-eb-ch3-party-of-order",
+    "targetText": "They had given out the watchwords of the old society,\n\"property, family, religion, order,\" to their army as passwords and\nhad proclaimed to the counterrevolutionary crusaders: \"In this sign thou\nshalt conquer!\"",
+    "summary": "When threatened by working-class insurrection in June 1848, all rival bourgeois fractions united under the reactionary banner of 'property, family, religion, order.'",
+    "explanation": "Following the Paris proletariat's June 1848 uprising, the bourgeoisie dropped its liberal rhetoric and forged the Party of Order. Marx demonstrates that whenever capitalist property is threatened from below, rival factions of capital immediately close ranks and weaponize moralistic slogans about family, religion, and law and order to justify brutal state violence, ultimately paving the way for military dictatorship.",
+    "context": "Every subsequent capitalist counter-revolution, from the crushing of the Paris Commune in 1871 to twentieth-century fascist coups, has mobilized the exact same ideological triad of property, family, and order to crush labor.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat",
+      "Democracy and Elections"
+    ]
+  }
+]

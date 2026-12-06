@@ -120,8 +120,8 @@ async function main() {
       title = titleMatch[1].replace(/<[^>]*>/g, '').trim().replace(/\s+/g, ' ');
     }
   }
-  // Remove em-dashes from Title
-  title = title.replace(/—|--/g, '; ');
+  // Decode HTML entities and remove em-dashes from Title
+  title = decodeAllHtmlEntities(title).replace(/—|--/g, '; ');
   // Strip leading author prefixes like "Lenin: " or "Che Guevara: "
   title = title.replace(/^(?:V\.\s*I\.\s*)?Lenin\s*:\s*/i, '');
   title = title.replace(/^(?:Ghassan\s+)?Kanafani\s*:\s*/i, '');

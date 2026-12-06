@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ann-hq-ch2-surplus-value-basic-evil",
+    "targetText": "The cornerstone of the capitalist mode of production is,\nhowever, the fact that our present social order enables the capitalists\nto buy the labour power of the worker at its value, but to extract from\nit much more than its value by making the worker work longer than is necessary\nin order to reproduce the price paid for the labour power.",
+    "summary": "The primary source of capitalist exploitation is surplus value extracted at the point of production, not secondary overcharging by landlords or merchants.",
+    "explanation": "Engels begins Part One by distinguishing between the fundamental exploitation of wage labor and secondary evils like high urban rents or retail cheating. Even if a worker pays fair value for groceries and housing, the capitalist still appropriates unpaid surplus labor in the factory. That surplus value is then split among industrialists, landlords, bankers, and the state.",
+    "context": "Understanding this distinction prevents workers from being diverted into purely consumer or tenant campaigns that leave capitalist production and wage-slavery untouched.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ann-hq-ch2-haussmannization",
+    "targetText": "Through its Haussmann\nin Paris, Bonapartism exploited this tendency tremendously for swindling\nand private enrichment.",
+    "summary": "Capitalist 'urban renewal' (Haussmannization) tears down central working-class housing for real-estate profit and pushes workers to the urban periphery.",
+    "explanation": "Engels identifies Baron Haussmann's reconstruction of Paris under Napoleon III as the classic model of capitalist urban restructuring. As central city land rises in value, working-class tenements are demolished for commercial boulevards, luxury flats, and strategic military avenues, driving workers into overcrowded outskirts while developers pocket speculative windfalls.",
+    "context": "From nineteenth-century Paris to contemporary 'urban revitalization' projects, capitalist city planning consistently prioritizes real-estate speculation and social control over working-class housing needs.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "ann-hq-ch2-tenant-not-wage-worker",
+    "targetText": "In the rent transaction the situation is quite different. No matter how\nmuch the landlord may overreach the tenant it is still only a transfer\nof already existing, previously produced value, and the total sum of values\npossessed by the landlord and the tenant together remains the same after\nas it was before.",
+    "summary": "Renting a dwelling is an ordinary commodity transaction (transferring existing value), not the production of new surplus value like wage labor.",
+    "explanation": "Refuting the German Proudhonist Arthur Mülberger, Engels shows why the tenant-landlord relation cannot be equated with the worker-capitalist relation. When a worker sells labor power, new surplus value is created; when a worker rents an apartment, they simply buy the temporary use of a commodity with wages already earned. Abolishing rent interest alone would not reduce the total mass of unpaid labor extracted by capital.",
+    "context": "While tenant organizing is vital for immediate working-class defense, Marxist-Leninist strategy emphasizes that housing cannot be permanently solved without socializing production and abolishing wage labor.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Petty Bourgeoisie"
+    ]
+  },
+  {
+    "id": "ann-hq-ch2-proletarian-solution-expropriation",
+    "targetText": "But one thing\nis certain: there are already in existence sufficient buildings for dwellings\nin the big towns to remedy immediately any real \"housing shortage,\" given\nrational utilization of them. This can naturally only take place by the\nexpropriation of the present owners and by quartering in their houses the\nhomeless or those workers excessively overcrowded in their former houses.",
+    "summary": "The immediate socialist solution to urban housing shortages is not building-credit schemes, but expropriating surplus housing stock and allocating it rationally.",
+    "explanation": "After dismantling Proudhon's scheme to turn every tenant into an installment homeowner, Engels outlines how a victorious workers' state addresses housing scarcity immediately. Because capitalist cities already contain vast luxury residences and underutilized buildings alongside homelessness, proletarian state power can expropriate large landlords and house workers directly, while beginning the long-term abolition of the division between town and country.",
+    "context": "After the 1917 October Revolution, the Bolsheviks implemented this exact policy of municipalizing urban housing and redistributing rooms from bourgeois mansions to working-class families.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Revolution",
+      "Political Economy"
+    ]
+  }
+]

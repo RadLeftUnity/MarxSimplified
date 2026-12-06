@@ -1,0 +1,16 @@
+[
+  {
+    "id": "gi-2-1",
+    "targetText": "I. Feuerbach: Opposition of the Materialist and Idealist Outlooks\n\nA. Idealism and Materialism",
+    "summary": "This section establishes the foundational divide in philosophy between materialism, which grounds consciousness in real human labor and social existence, and idealism, which treats ideas as the independent driving force of history.",
+    "context": "In the Marxist-Leninist tradition, this opposition is the starting point of dialectical and historical materialism, demonstrating that revolution requires transforming the mode of production rather than merely reforming consciousness.",
+    "topics": ["Historical Materialism", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "gi-2-2",
+    "targetText": "C. The Real Basis of Ideology\n\nDivision of Labor: Town and Country\n\nThe Rise of Manufacturing\n\nThe Relation of State and Law to Property",
+    "summary": "Marx and Engels trace how the division of labor between town and country and the rise of manufacturing generate distinct property forms, proving that the state and legal systems arise from and protect specific class property relations.",
+    "context": "This outline maps the historical-materialist method later developed by Lenin in The State and Revolution: the state is not an impartial arbiter above society, but an organ of class rule rooted in material production.",
+    "topics": ["Historical Materialism", "The State and Dictatorship of the Proletariat", "Political Economy"]
+  }
+]

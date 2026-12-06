@@ -1,0 +1,23 @@
+[
+  {
+    "id": "rk-9-1",
+    "targetText": "The Bolsheviks formulated the alignment of class forces in the bourgeois revolution as follows: the proletariat, winning over the peasants, will neutralise the liberal bourgeoisie and utterly destroy the monarchy, medievalism and the landlord system.",
+    "summary": "Lenin summarizes the Bolshevik strategy since 1905: unlike Mensheviks who subordinated workers to the liberal bourgeoisie, Bolsheviks led the peasantry to carry the democratic revolution through to the end.",
+    "context": "This class alignment laid the groundwork for the uninterrupted transition from the bourgeois-democratic revolution in February 1917 to the socialist revolution in October 1917.",
+    "topics": ["Revolutionary Strategy and Party", "Class Struggle", "Revolution"]
+  },
+  {
+    "id": "rk-9-2",
+    "targetText": "Yes, our revolution is a bourgeois revolution as long as we march with the peasants as a whole. This has been as clear as clear can be to us; we have said it hundreds and thousands of times since 1905, and we have never attempted to skip this necessary stage of the historical process or abolish it by decrees.",
+    "summary": "Lenin clarifies that the Bolsheviks never skipped the democratic agrarian stage; marching with the peasantry as a whole completed the anti-feudal tasks before class differentiation in the countryside advanced the socialist stage.",
+    "context": "This refutes Kautsky's caricature of Bolshevism as \"Blanquist\" adventurism, showing how Marxist-Leninist strategy combines stages of revolution with concrete class alliances.",
+    "topics": ["Revolution", "Historical Materialism", "Revolutionary Strategy and Party"]
+  },
+  {
+    "id": "rk-9-3",
+    "targetText": "The poor peasants learned, not from books or newspapers, but from life itself, that their interests were irreconcilably antagonistic to those of the kulaks, the rich, the rural bourgeoisie.",
+    "summary": "By mid-1918, kulak grain hoarding and counterrevolutionary revolts taught the poor peasantry through direct material experience that their class interests lay with the urban proletariat against rural capitalists.",
+    "context": "Lenin shows how the Committees of Poor Peasants solidified the worker-peasant alliance and carried the socialist revolution into the Russian countryside.",
+    "topics": ["Class Struggle", "Revolutionary Strategy and Party", "Political Economy"]
+  }
+]

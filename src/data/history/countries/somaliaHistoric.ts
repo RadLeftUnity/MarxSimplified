@@ -14,6 +14,13 @@ export const somaliaHistoricData: CountryData = {
   governingParty: "Somali Revolutionary Socialist Party (SRSP)",
   governingIdeology: "Socialism",
   isHistoricState: true,
+  counterpartInfo: {
+    id: 'somalia-modern',
+    name: 'Somalia (Post-1991 Modern State)',
+    label: 'Modern Counterpart',
+    contrastText:
+      'Compare the 1969 to 1991 Somali Democratic Republic\'s mass literacy campaigns and drought relief with post-1991 state fragmentation and foreign military intervention.',
+  },
 
   overviewText: `The Somali Democratic Republic (1969–1991) was a major East African socialist state established on October 21, 1969, following a bloodless revolutionary coup led by General Mohamed Siad Barre and the Supreme Revolutionary Council (SRC).
 

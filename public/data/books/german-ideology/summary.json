@@ -1,0 +1,68 @@
+{
+  "id": "german-ideology",
+  "title": "The German Ideology",
+  "author": "Karl Marx & Friedrich Engels",
+  "year": "1845",
+  "difficulty": "Medium",
+  "readingTime": "2.2 hours",
+  "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm",
+  "context": "Written between 1845 and 1846, Karl Marx and Friedrich Engels break decisively with Young Hegelian idealism and formulate the materialist conception of history. Starting from real, living individuals and their material production of life, they explain how the division of labor, property relations, and class rule generate the ruling ideas of every epoch.",
+  "relatesToToday": "Explains why dominant media, legal norms, and common-sense ideologies reflect the material interests of the ruling economic class rather than neutral universal truths.",
+  "keyTakeaways": [
+    "Social consciousness does not determine material life; material life and production determine social consciousness.",
+    "The ideas of the ruling class are in every epoch the ruling ideas because that class controls the means of mental production.",
+    "Communism is not an abstract ideal to be imposed on reality, but the real movement that abolishes the present state of things."
+  ],
+  "chapters": [
+    {
+      "id": "preface",
+      "title": "Preface",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "i-feuerbach-opposition-of-the-materialist-and-idealist-outlooks",
+      "title": "I. Feuerbach: Opposition of the Materialist and Idealist Outlooks",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "ii-the-leipzig-council-saint-bruno",
+      "title": "II. The Leipzig Council: Saint Bruno",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "iii-the-leipzig-council-saint-max",
+      "title": "III. The Leipzig Council: Saint Max",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "abstract-of-chapter-iii",
+      "title": "Abstract of Chapter III",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "true-socialism",
+      "title": "True Socialism",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "highlights-of-the-german-ideology",
+      "title": "'Highlights' of The German Ideology",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    }
+  ]
+}

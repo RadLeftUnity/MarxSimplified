@@ -1,0 +1,33 @@
+{
+  "id": "economic-philosophic-manuscripts-1844",
+  "title": "Economic and Philosophic Manuscripts of 1844",
+  "author": "Karl Marx",
+  "year": "1844",
+  "difficulty": "Medium",
+  "readingTime": "1.5 hours",
+  "coverGradient": "linear-gradient(135deg, #7a152e 0%, #4a0b1a 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1844/manuscripts/index.htm",
+  "context": "Written in Paris between April and August 1844, these notebooks represent Karl Marx's earliest sustained critique of classical bourgeois political economy (Adam Smith, David Ricardo, and Jean-Baptiste Say). Marx uncovers how private property and wage-labor alienate workers from the product of their labor, the act of production, their human potential, and each other.",
+  "relatesToToday": "Illuminates why modern workers feel burnout, powerlessness, and estrangement even amidst unprecedented technological productivity.",
+  "keyTakeaways": [
+    "Under capitalism, the worker becomes poorer the more wealth they produce.",
+    "Alienated labor estranges workers from their product, their creative activity, their species-being, and fellow workers.",
+    "Private property is the result, not merely the cause, of alienated labor."
+  ],
+  "chapters": [
+    {
+      "id": "progress-publishers-translation-by-martin-milligan",
+      "title": "Progress Publishers translation by Martin Milligan",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "wages-of-labour",
+      "title": "Wages of Labour",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    }
+  ]
+}

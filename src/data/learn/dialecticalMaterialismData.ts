@@ -3,25 +3,32 @@ export interface DialecticalScenario {
   label: string;
   era: string;
   summary: string;
-  thesis: {
+  materialBasis: {
     title: string;
     detail: string;
   };
-  antithesis: {
+  dominantPole: {
     title: string;
     detail: string;
   };
-  contradictions: {
+  opposingPole: {
     title: string;
     detail: string;
   };
-  change: {
+  internalContradiction: {
     title: string;
     detail: string;
   };
-  synthesis: {
+  quantityToQuality: {
     title: string;
     detail: string;
+    quantitativeSteps: [string, string, string];
+  };
+  negationOfNegation: {
+    title: string;
+    detail: string;
+    negated: string;
+    preserved: string;
   };
 }
 
@@ -29,183 +36,223 @@ export const DIALECTICAL_SCENARIOS: DialecticalScenario[] = [
   {
     id: 'basics',
     label: 'How It Works',
-    era: 'Core Pattern',
-    summary: 'Every system carries internal tensions that eventually transform it into something new.',
-    thesis: {
-      title: 'Existing System',
-      detail: 'The starting social order, economy, or way people produce what they need.',
+    era: 'Three Laws of Dialectics',
+    summary: 'Matter is primary: internal contradictions drive quantitative buildup until a qualitative leap advances society on a higher spiral.',
+    materialBasis: {
+      title: 'Material Reality Comes First',
+      detail: 'Ideas, laws, and politics grow out of real material production and human practice, rather than floating above them.',
     },
-    antithesis: {
-      title: 'Opposing Force',
-      detail: 'A new class or force that grows inside the old system and challenges it.',
+    dominantPole: {
+      title: 'Old Ruling Force',
+      detail: 'The dominant side of a contradiction that defends existing property relations and power.',
     },
-    contradictions: {
-      title: 'Built-in Clash',
-      detail: 'The old rules and the new reality cannot coexist peacefully for long.',
+    opposingPole: {
+      title: 'Rising Opposing Force',
+      detail: 'The new force generated inside the very same conditions that struggles to transform them.',
     },
-    change: {
-      title: 'Turning Point',
-      detail: 'Tension builds until a crisis, struggle, or revolution breaks the stalemate.',
+    internalContradiction: {
+      title: 'Unity and Struggle of Opposites',
+      detail: 'Lenin called this the core of dialectics: both poles depend on each other to exist as a system, yet their material interests collide.',
     },
-    synthesis: {
-      title: 'New System',
-      detail: 'A higher stage that resolves the old clash and becomes the next Thesis.',
+    quantityToQuality: {
+      title: 'Quantity into Quality (Nodal Leap)',
+      detail: 'Gradual quantitative changes accumulate silently until they cross a tipping point and trigger a sudden qualitative transformation.',
+      quantitativeSteps: [
+        'Small contradictions and daily frictions accumulate inside the old order.',
+        'Crisis sharpens: compromises fail and opposing forces organize openly.',
+        'Tipping point reached: a qualitative leap breaks the old system.',
+      ],
+    },
+    negationOfNegation: {
+      title: 'Negation of the Negation (Spiral)',
+      detail: 'Not a mechanical blend or compromise: the new stage overcomes old relations while carrying forward real material gains.',
+      negated: 'Old exploiting property relations and class rule are dismantled.',
+      preserved: 'Productive technology, knowledge, and social cooperation advance to a higher level.',
+    },
+  },
+  {
+    id: 'water-phase-shift',
+    label: 'Water to Steam',
+    era: 'Engels: Natural Dialectics',
+    summary: 'Engels used boiling water to show how steady quantitative heating causes a sudden qualitative leap in state.',
+    materialBasis: {
+      title: 'Molecular Motion and Heat Energy',
+      detail: 'Water is matter in constant motion: attractive molecular bonds and kinetic thermal energy act on each other.',
+    },
+    dominantPole: {
+      title: 'Molecular Cohesion',
+      detail: 'Intermolecular attraction holds H2O molecules together in liquid form.',
+    },
+    opposingPole: {
+      title: 'Thermal Kinetic Energy',
+      detail: 'Added heat speeds up molecular vibration, pushing molecules apart.',
+    },
+    internalContradiction: {
+      title: 'Attraction vs. Repulsion',
+      detail: 'Liquid water exists as a temporary balance between cohesive bonds and thermal motion.',
+    },
+    quantityToQuality: {
+      title: '100 Degrees Celsius Tipping Point',
+      detail: 'Raising temperature degree by degree is purely quantitative until 100 C, where water suddenly leaps into steam.',
+      quantitativeSteps: [
+        '20 C to 60 C: Water gets warmer, but remains liquid (quantitative change).',
+        '80 C to 99 C: Rapid convection and bubbles form near the threshold.',
+        '100 C Nodal Point: Cohesion breaks and liquid leaps into gas (qualitative change).',
+      ],
+    },
+    negationOfNegation: {
+      title: 'New State of Matter',
+      detail: 'Steam negates the liquid state while preserving the exact same H2O matter at higher energy and volume.',
+      negated: 'Rigid liquid volume and tight surface cohesion are overcome.',
+      preserved: 'The H2O molecules and energy are conserved and capable of driving steam turbines.',
     },
   },
   {
     id: 'feudalism-to-capitalism',
     label: 'Feudalism to Capitalism',
     era: '15th to 18th Century',
-    summary: 'Growing trade and workshops outgrew medieval kings, lords, and serfdom.',
-    thesis: {
-      title: 'Feudal Order',
-      detail: 'Kings and landlords protected inherited land rents and serfdom because their wealth and status depended on keeping peasants tied to estates.',
+    summary: 'Growing trade and workshops outgrew medieval landlords and serfdom, culminating in bourgeois revolutions.',
+    materialBasis: {
+      title: 'Town Workshops and Atlantic Trade',
+      detail: 'Expanding commodity trade, watermills, and early manufactories shifted wealth from rural estates to urban markets.',
     },
-    antithesis: {
-      title: 'Merchant Class',
-      detail: 'Town merchants and factory owners (the bourgeoisie) needed free wage labor, open markets, and an end to royal taxes to grow their businesses.',
+    dominantPole: {
+      title: 'Feudal Landlords and Crown',
+      detail: 'Monarchs and nobles defended inherited land rents, guild restrictions, and serfdom to protect estate wealth.',
     },
-    contradictions: {
-      title: 'Land vs. Commerce',
-      detail: 'Feudal tolls, royal monopolies, and serfdom blocked factories and trade from expanding.',
+    opposingPole: {
+      title: 'Rising Bourgeoisie',
+      detail: 'Town merchants and factory owners needed free wage labor, unified national markets, and an end to feudal tolls.',
     },
-    change: {
-      title: 'Bourgeois Revolutions',
-      detail: 'Uprisings like the French Revolution (1789) stripped away feudal privileges.',
+    internalContradiction: {
+      title: 'Commodity Markets vs. Serfdom',
+      detail: 'Feudal lords taxed and relied on town trade, yet feudal land monopolies and serfdom blocked industrial growth.',
     },
-    synthesis: {
-      title: 'Capitalist Society',
-      detail: 'Wage labor, private factories, and market competition replaced feudal rule.',
+    quantityToQuality: {
+      title: '1789 Bourgeois Revolution',
+      detail: 'Decades of growing merchant wealth and peasant bread riots crossed a tipping point in revolutionary France.',
+      quantitativeSteps: [
+        'Town guilds and merchant banking steadily expand inside feudal kingdoms.',
+        'Royal debt, crop failures, and tax revolts paralyze the old monarchy.',
+        '1789 Leap: Popular uprising abolishes feudal dues and noble privileges.',
+      ],
+    },
+    negationOfNegation: {
+      title: 'Capitalist Mode of Production',
+      detail: 'Capitalism negated feudal bondage while preserving and vastly expanding workshops, science, and national markets.',
+      negated: 'Hereditary serfdom, noble tax exemptions, and feudal estate monopolies.',
+      preserved: 'Craft technology, unified markets, and concentrated workplaces scaled into modern industry.',
     },
   },
   {
     id: 'capitalism-to-socialism',
     label: 'Capitalism to Socialism',
     era: 'Industrial Era to Today',
-    summary: 'Workers create wealth together, yet private owners capture the profits.',
-    thesis: {
-      title: 'Capitalist Rule',
-      detail: 'Owners protect private control over workplaces and profits because their wealth grows by paying workers less than the value they create.',
+    summary: 'Millions of workers produce wealth socially, clashing with private ownership of workplaces and profit.',
+    materialBasis: {
+      title: 'Socialized Production and Tech',
+      detail: 'Modern factories, supply chains, and digital networks already operate through collective social labor.',
     },
-    antithesis: {
-      title: 'Working Class',
-      detail: 'Workers (the proletariat) need fair wages, safe hours, and democratic control over workplaces because they rely on their labor to survive.',
+    dominantPole: {
+      title: 'Capitalist Class and Profit',
+      detail: 'Private owners and financiers defend monopoly control over workplaces, land, and unpaid surplus value.',
     },
-    contradictions: {
-      title: 'Social Work, Private Profit',
-      detail: 'Production is collective, but profits go to private owners while workers face low pay and crises.',
+    opposingPole: {
+      title: 'Organized Working Class',
+      detail: 'Wage workers create all value collectively and need secure livelihoods, shorter hours, and democratic control.',
     },
-    change: {
-      title: 'Class Struggle',
-      detail: 'Strikes, unions, and political movements challenge private ownership of the economy.',
+    internalContradiction: {
+      title: 'Social Labor vs. Private Capture',
+      detail: 'Capitalists cannot accumulate profit without hiring workers, yet concentrating workers together builds their collective power.',
     },
-    synthesis: {
-      title: 'Socialist Economy',
-      detail: 'Workers democratically own workplaces and plan production for human needs.',
+    quantityToQuality: {
+      title: 'Crisis and Workers Revolution',
+      detail: 'Repeated economic crises, union organizing, and political education build toward a qualitative break with private property.',
+      quantitativeSteps: [
+        'Unions, tenant leagues, and worker solidarity grow inside daily wage struggles.',
+        'Overproduction crises, inflation, and war expose capitalist instability.',
+        'Qualitative Leap: Organized workers take state power and socialize key industry.',
+      ],
+    },
+    negationOfNegation: {
+      title: 'Socialist Planning (Higher Spiral)',
+      detail: 'Socialism negates private capitalist property while preserving modern industry and directing it to human needs.',
+      negated: 'Private monopoly ownership of factories, banks, and landlord rent extraction.',
+      preserved: 'Industrial machinery, science, and collective cooperation (restoring common ownership on a modern basis).',
     },
   },
   {
     id: 'russian-revolution',
     label: 'Tsarist Russia to USSR',
     era: '1917',
-    summary: 'War, hunger, and factory exploitation pushed workers and peasants to overthrow the old state.',
-    thesis: {
-      title: 'Tsarist Empire',
-      detail: 'The Tsar, landlords, and factory owners defended autocracy and war profits to preserve their estates, cheap labor, and noble privileges.',
+    summary: 'Imperialist war, peasant land hunger, and factory exploitation pushed Soviets to overthrow the Tsarist order.',
+    materialBasis: {
+      title: 'Semi-Feudal Empire in Total War',
+      detail: 'Concentrated heavy factories in Petrograd and Moscow coexisted with starving peasant villages and World War I collapse.',
     },
-    antithesis: {
+    dominantPole: {
+      title: 'Tsar, Landlords, and Capitalists',
+      detail: 'The autocracy and Provisional Government kept Russia in World War I to protect foreign loans and landlord estates.',
+    },
+    opposingPole: {
       title: 'Worker and Peasant Soviets',
-      detail: 'Workers, soldiers, and peasants needed peace, land, and bread because they carried the weight of war and hunger with no political power.',
+      detail: 'Elected councils of workers, soldiers, and peasants demanded Peace, Land, and Bread.',
     },
-    contradictions: {
-      title: 'War vs. Survival',
-      detail: 'Millions starved and died in World War I while landlords and industrialists protected their wealth.',
+    internalContradiction: {
+      title: 'Imperial War vs. Mass Survival',
+      detail: 'The state mobilized millions of armed workers and peasants for war, giving them the organization to overthrow their rulers.',
     },
-    change: {
-      title: 'October Revolution',
-      detail: 'In 1917, organized Soviets led by the Bolsheviks took state power.',
+    quantityToQuality: {
+      title: 'February to October 1917',
+      detail: 'Years of strikes, desertions, and Bolshevik organizing leaped from dual power to Soviet state power.',
+      quantitativeSteps: [
+        '1905 to 1916: Strikes, mutinies, and underground party networks expand.',
+        'Feb to Sept 1917: Dual power; Kornilov coup attempt radicalizes the Soviets.',
+        'October 1917 Leap: Soviets led by the Bolsheviks seize state power.',
+      ],
     },
-    synthesis: {
-      title: 'Soviet Republic',
-      detail: 'Land was given to peasants, factories became public property, and planned development began.',
+    negationOfNegation: {
+      title: 'First Workers State',
+      detail: 'The Soviet Republic negated landlordism and capitalist war rule while mobilizing industry for literacy and electrification.',
+      negated: 'Tsarist autocracy, noble estates, and foreign imperialist debt control.',
+      preserved: 'Railways, factories, and scientific capacity reorganized under planned public ownership.',
     },
   },
   {
     id: 'anti-colonialism',
     label: 'Colonialism to Independence',
     era: '20th Century',
-    summary: 'Empires relied on colonized workers for wealth, sparking movements that won sovereignty.',
-    thesis: {
-      title: 'Colonial Extraction',
-      detail: 'Foreign empires protected monopolies over mines, land, and cheap local labor to keep raw materials and profits flowing back home.',
+    summary: 'Imperial extraction depended on colonized labor, forging national liberation movements that won sovereignty.',
+    materialBasis: {
+      title: 'Colonial Plantations, Mines, and Ports',
+      detail: 'Foreign empires built railroads, mines, and ports solely to drain raw materials and super-profits.',
     },
-    antithesis: {
-      title: 'Liberation Movements',
-      detail: 'Colonized workers, farmers, and students needed sovereignty and socialism so local resources would fund their own land, schools, and freedom.',
+    dominantPole: {
+      title: 'Imperialist Metropole',
+      detail: 'Colonial governors, foreign monopolies, and military bases enforced forced labor and unequal trade.',
     },
-    contradictions: {
-      title: 'Empire Built on Local Labor',
-      detail: 'Empires depended on local populations to run farms and ports, giving locals collective power.',
+    opposingPole: {
+      title: 'National Liberation Fronts',
+      detail: 'Colonized workers, peasants, and students united to reclaim land, resources, and self-determination.',
     },
-    change: {
-      title: 'National Liberation',
-      detail: 'Mass strikes and anti-colonial revolutions forced imperial powers out.',
+    internalContradiction: {
+      title: 'Extraction Built on Local Labor',
+      detail: 'Empires relied on local workers to run mines and docks, concentrating the very people capable of shutting extraction down.',
     },
-    synthesis: {
-      title: 'Sovereign States',
-      detail: 'Nations reclaimed their resources, built schools and healthcare, and charted independent paths.',
+    quantityToQuality: {
+      title: 'Protracted Liberation Struggle',
+      detail: 'Boycotts, general strikes, and guerrilla defense accumulated until colonial rule became unsustainable.',
+      quantitativeSteps: [
+        'Dock strikes, peasant tax resistance, and anti-colonial newspapers spread.',
+        'Mass fronts unite urban workers with rural liberation campaigns.',
+        'Qualitative Leap: Colonial administration collapses and independence is declared.',
+      ],
     },
-  },
-  {
-    id: 'multipolar-world',
-    label: 'Unipolar to Multipolar World',
-    era: '1991 to Today',
-    summary: 'Unipolar dominance sparked debt and sanctions, pushing the Global South toward new alliances.',
-    thesis: {
-      title: 'Unipolar Hegemony',
-      detail: 'The dominant superpower defends dollar reserves, debt rules, and military alliances to keep global trade and resources flowing on its terms.',
-    },
-    antithesis: {
-      title: 'Global South Cooperation',
-      detail: 'Developing nations need fair trade, debt relief, and local-currency settlement to invest in their own industries and national sovereignty.',
-    },
-    contradictions: {
-      title: 'Extraction vs. Sovereignty',
-      detail: 'Sanctions, debt traps, and unequal trade drain resources from nations that produce real goods.',
-    },
-    change: {
-      title: 'Multipolar Realignment',
-      detail: 'BRICS expansion and new trade corridors reduce reliance on Western financial monopolies.',
-    },
-    synthesis: {
-      title: 'Multipolar Order',
-      detail: 'Global trade and diplomacy shift toward independent regional centers and shared development.',
-    },
-  },
-  {
-    id: 'settler-colonialism',
-    label: 'Settler Colonialism',
-    era: '16th Century to Today',
-    summary: 'Settler states seize indigenous land permanently, sparking ongoing struggles for land and sovereignty.',
-    thesis: {
-      title: 'Settler Colonial State',
-      detail: 'Settlers and imperial backers protect stolen land, resource extraction, and exclusive rule because their wealth and status depend on displacing indigenous people.',
-    },
-    antithesis: {
-      title: 'Indigenous Liberation',
-      detail: 'Indigenous communities and allies need land return, self-determination, and equal rights because their survival and dignity depend on ending dispossession.',
-    },
-    contradictions: {
-      title: 'Dispossession vs. Survival',
-      detail: 'The settler economy expands by confining and erasing indigenous populations who refuse to surrender their homeland.',
-    },
-    change: {
-      title: 'Anti-Colonial Resistance',
-      detail: 'Land defense, solidarity strikes, international boycotts, and national liberation struggles.',
-    },
-    synthesis: {
-      title: 'Decolonized Society',
-      detail: 'Dismantling apartheid rule, returning stolen land, and building equal rights with indigenous sovereignty.',
+    negationOfNegation: {
+      title: 'Sovereign Development',
+      detail: 'Independence negated direct colonial rule while inheriting ports and infrastructure to build national schools and clinics.',
+      negated: 'Direct foreign governor rule, colonial racial laws, and overt land seizure.',
+      preserved: 'Transport links and productive labor redirected toward national literacy, health, and sovereignty.',
     },
   },
 ];

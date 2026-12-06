@@ -1,0 +1,89 @@
+{
+  "id": "renegade-kautsky",
+  "title": "The Proletarian Revolution and the Renegade Kautsky",
+  "author": "V.I. Lenin",
+  "year": "1918",
+  "difficulty": "Medium",
+  "readingTime": "3.2 hours",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1918/prrk/index.htm",
+  "context": "Written in October and November 1918, V.I. Lenin answers Karl Kautsky's attack on the Bolshevik Revolution and Soviet power. Lenin exposes how Kautsky abandoned Marx's theory of the state by treating bourgeois parliamentary democracy as 'pure democracy' above classes, ignoring how capitalist wealth, courts, media, and armies disenfranchise the working majority.",
+  "relatesToToday": "Clarifies the fundamental divide between bourgeois electoralism and working-class democracy, answering modern social-democratic critiques of socialist states.",
+  "keyTakeaways": [
+    "There is no 'pure democracy' above classes: every state is either a dictatorship of the bourgeoisie or a dictatorship of the proletariat.",
+    "Soviet (workers' council) democracy expands real participation for the working majority far beyond parliamentary elections.",
+    "Opportunists turn Marx into a harmless liberal by erasing the revolutionary necessity of smashing the bourgeois state apparatus."
+  ],
+  "chapters": [
+    {
+      "id": "preface",
+      "title": "Preface",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "how-kautsky-turned-marx-into-a-common-liberal",
+      "title": "How Kautsky Turned Marx Into a Common Liberal",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "bourgeois-and-proletarian-democracy",
+      "title": "Bourgeois and Proletarian Democracy",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "can-there-be-equality-between-the-exploited-and-the-exploiter",
+      "title": "Can There Be Equality Between the Exploited and the Exploiter?",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "the-soviets-dare-not-become-state-organisations",
+      "title": "The Soviets Dare Not Become State Organisations",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "the-constituent-assembly-and-the-soviet-republic",
+      "title": "The Constituent Assembly and the Soviet Republic",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "the-soviet-constitution",
+      "title": "The Soviet Constitution",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "what-is-internationalism",
+      "title": "What is Internationalism?",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "subservience-to-the-bourgeoisie-in-the-guise-of-economic-analysis",
+      "title": "Subservience to the Bourgeoisie in the Guise of \"Economic Analysis\"",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "vandervelde-s-new-book-on-the-state",
+      "title": "Vandervelde's New Book on the State",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    }
+  ]
+}
