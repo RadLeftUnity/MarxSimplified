@@ -24,6 +24,7 @@ interface FooterProps {
   onGoToGlossary: () => void;
   onGoToHistory: () => void;
   onGoToFAQ: () => void;
+  onGoToCitations: () => void;
   onGoToSearch: () => void;
   onOpenA11y: () => void;
 }
@@ -52,6 +53,7 @@ export const Footer: React.FC<FooterProps> = ({
   onGoToGlossary,
   onGoToHistory,
   onGoToFAQ,
+  onGoToCitations,
   onGoToSearch,
   onOpenA11y,
 }) => {
@@ -246,6 +248,16 @@ export const Footer: React.FC<FooterProps> = ({
                 >
                   <HelpCircle className="site-footer-link-icon" />
                   <span>FAQ and Misconceptions</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  className="site-footer-link-btn"
+                  onClick={() => handleNavAndScroll(onGoToCitations)}
+                >
+                  <FileText className="site-footer-link-icon" />
+                  <span>All Citations Archive</span>
                 </button>
               </li>
             </ul>

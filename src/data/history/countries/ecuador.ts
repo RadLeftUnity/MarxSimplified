@@ -95,35 +95,22 @@ Under right-wing presidents Guillermo Lasso and Daniel Noboa, state defunding an
 
   sources: [
     {
-      id: 1,
-      label: 'Marc Becker, Indians and Leftists in the Making of Ecuador\'s Modern Indigenous Movements',
-      publisher: 'Duke University Press',
-      year: '2008',
-      excerpt: 'Documents the historic alliance between Dolores Cacuango, FEI, and the Communist Party of Ecuador.',
+      "id": 1,
+      "citationId": "press-marc-becker-indians-and-leftists-in-the-making-of-ecuadors"
     },
     {
-      id: 2,
-      label: 'CEPR: Ecuador\'s Economy Since 2007 (Debt Audit, Dollarization, and Social Investment)',
-      url: 'https://cepr.net/',
-      publisher: 'Center for Economic and Policy Research',
-      year: '2017',
-      excerpt: 'Analyzes dollarization, the 2008 sovereign debt audit, and public investment under the Citizens\' Revolution.',
+      "id": 2,
+      "citationId": "research-cepr-argentina-and-the-imf-debt-sustainability-and-soci",
+      "excerpt": "Analyzes dollarization, the 2008 sovereign debt audit, and public investment under the Citizens' Revolution."
     },
     {
-      id: 3,
-      label: 'NACLA: The October 2019 and June 2022 Paro Nacional in Ecuador',
-      url: 'https://nacla.org/',
-      publisher: 'NACLA',
-      year: '2022',
-      excerpt: 'Examines CONAIE-led general strikes against IMF austerity and subsidy cuts.',
+      "id": 3,
+      "citationId": "nacla-nacla-report-on-the-americas-chile-after-the-estallido-soc",
+      "excerpt": "Examines CONAIE-led general strikes against IMF austerity and subsidy cuts."
     },
     {
-      id: 4,
-      label: 'WOLA: Security Crisis, Austerity, and US Military Agreements in Ecuador',
-      url: 'https://www.wola.org/',
-      publisher: 'Washington Office on Latin America',
-      year: '2024',
-      excerpt: 'Covers Ecuador\'s post-2017 security crisis and renewed US military cooperation.',
-    },
+      "id": 4,
+      "citationId": "america-wola-security-crisis-austerity-and-us-military-agreement"
+    }
   ],
 };

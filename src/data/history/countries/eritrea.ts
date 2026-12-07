@@ -82,18 +82,12 @@ Refusing IMF structural adjustment and US Red Sea military access, Eritrea endur
 
   sources: [
     {
-      id: 1,
-      label: 'Dan Connell, Against All Odds: A Chronicle of the Eritrean Revolution',
-      publisher: 'Red Sea Press',
-      year: '1993',
-      excerpt: 'Eyewitness history of the EPLF\'s 30-year liberation war, Nakfa underground society, and women fighters.',
+      "id": 1,
+      "citationId": "press-dan-connell-against-all-odds-a-chronicle-of-the-eritrean-r"
     },
     {
-      id: 2,
-      label: 'Lionel Cliffe and Basil Davidson (eds.), The Long Struggle of Eritrea (and ROAPE Post-Independence Analysis)',
-      publisher: 'Spokesman / ROAPE',
-      year: '2022',
-      excerpt: 'Examines Eritrea\'s self-reliant development, rejection of IMF/AFRICOM, and national service contradictions.',
-    },
+      "id": 2,
+      "citationId": "roape-lionel-cliffe-and-basil-davidson-eds-the-long-struggle-of"
+    }
   ],
 };

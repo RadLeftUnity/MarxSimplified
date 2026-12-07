@@ -137,32 +137,20 @@ Under PM Shehbaz Sharif, Pakistan faces severe IMF debt conditions and inflation
 
   sources: [
     {
-      id: 1,
-      label: 'The Creation of Pakistan: British Partition and Feudal Landlord Power',
-      publisher: 'Tariq Ali / Verso Books (Can Pakistan Survive?)',
-      year: '1983',
-      excerpt: 'Definitive historical materialist study of 1947 British Partition, Jagirdar feudal land monopoly, and early US military alliances.',
+      "id": 1,
+      "citationId": "survive-the-creation-of-pakistan-british-partition-and-feudal-la"
     },
     {
-      id: 2,
-      label: 'Zulfikar Ali Bhutto, PPP Socialist Nationalizations and the 1977 Zia Coup',
-      publisher: 'Stanley Wolpert / Oxford University Press (Zulfi Bhutto of Pakistan)',
-      year: '1993',
-      excerpt: 'Historical account of 1968 student-worker revolution, 1973 socialist constitution, bank nationalization, and 1977 Zia coup.',
+      "id": 2,
+      "citationId": "pakistan-zulfikar-ali-bhutto-ppp-socialist-nationalizations-and"
     },
     {
-      id: 3,
-      label: 'Ghost Wars: The Secret History of the CIA, Operation Cyclone and Afghanistan',
-      publisher: 'Steve Coll / Penguin Books',
-      year: '2004',
-      excerpt: 'Documentary investigation of CIA Operation Cyclone, Zia-ul-Haq\'s staging ground, and post-1988 IMF structural adjustment.',
+      "id": 3,
+      "citationId": "books-ghost-wars-the-secret-history-of-the-cia-operation-cyclone"
     },
     {
-      id: 4,
-      label: 'China-Pakistan Economic Corridor (CPEC), Gwadar Port and South-South Integration',
-      publisher: 'Siegfried O. Wolf / Springer (The China-Pakistan Economic Corridor of the Belt and Road Initiative)',
-      year: '2019',
-      excerpt: 'Political economy analysis of $62B CPEC infrastructure, Gwadar deep-sea port, and Pakistan\'s strategic partnership with China.',
-    },
+      "id": 4,
+      "citationId": "initiative-china-pakistan-economic-corridor-cpec-gwadar-port-and"
+    }
   ],
 };

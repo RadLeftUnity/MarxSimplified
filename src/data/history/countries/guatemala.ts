@@ -137,32 +137,20 @@ When corrupt prosecutorial cartels (*Pacto de Corruptos*) attempted to block his
 
   sources: [
     {
-      id: 1,
-      label: 'Guatemala: Tyranny on Trial & The Ten Years of Spring (1944-1954)',
-      publisher: 'Susanne Jonas / Westview Press',
-      year: '1991',
-      excerpt: 'Definitive historical political economy of Arévalo and Árbenz\'s progressive reforms, Decree 900 land distribution, and United Fruit Company monopolies.',
+      "id": 1,
+      "citationId": "press-guatemala-tyranny-on-trial-the-ten-years-of-spring-1944-19"
     },
     {
-      id: 2,
-      label: 'Bitter Fruit: The Story of the American Coup in Guatemala (Operation PBSUCCESS)',
-      publisher: 'Stephen Schlesinger & Stephen Kinzer / Harvard University Press',
-      year: '1982',
-      excerpt: 'Documentary investigation of the 1954 CIA coup, Allen Dulles, United Fruit Company corporate lobbying, and Árbenz\'s overthrow.',
+      "id": 2,
+      "citationId": "press-bitter-fruit-the-story-of-the-american-coup-in-guatemala-o"
     },
     {
-      id: 3,
-      label: 'Guatemala: Memory of Silence (Report of the UN Commission for Historical Clarification)',
-      publisher: 'United Nations CEH / CEH Report',
-      year: '1999',
-      excerpt: 'Official UN report documenting 200,000 civil war deaths, 83% Mayan casualties, and legal finding of US-backed military genocide under Ríos Montt.',
+      "id": 3,
+      "citationId": "report-guatemala-memory-of-silence-report-of-the-un-commission-f"
     },
     {
-      id: 4,
-      label: 'I, Rigoberta Menchú: An Indian Woman in Guatemala & 48 Cantones Resistance',
-      publisher: 'Rigoberta Menchú & Elisabeth Burgos-Debray / Verso Books',
-      year: '1984',
-      excerpt: 'Testimonial account of Mayan peasant labor, military massacres, 1992 Nobel Peace Prize, and 2023 Semilla democratic defense.',
-    },
+      "id": 4,
+      "citationId": "books-i-rigoberta-mench-an-indian-woman-in-guatemala-48-cantones"
+    }
   ],
 };

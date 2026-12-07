@@ -35,6 +35,13 @@ Although Iceland gained full republican independence in 1944, its ruling elite b
     'Rising tourism speculation and short-term rental platforms have driven severe housing inflation and cost-of-living pressures in Reykjavik.'
   ],
 
+  geopolitics: {
+    imperialismDetails: 'After throwing off Denmark\'s 1602 to 1787 Crown trade monopoly and defending its 200-mile coastal waters against British Royal Navy warships during the 1958 to 1976 Cod Wars, Iceland remains militarily subordinated to Washington under the 1951 Bilateral Defense Agreement anchoring US Arctic surveillance at Keflavik Air Base.',
+    allies: ['Nordic Labor Movements', 'Nordic Council Partners'],
+    enemies: ['United States (1951 Keflavik Defense Agreement)', 'Denmark (Historic Royal Trade Monopoly)', 'United Kingdom (1940 Occupation and Cod Wars)'],
+    regionalBlocs: ['NATO', 'European Economic Area (EEA)', 'EFTA', 'Nordic Council'],
+  },
+
   quickFacts: [
     { label: '1930 Communist Party Founding', value: 'KPÍ united radical dockworkers, fishers, and socialist intellectuals in Reykjavik [1]' },
     { label: '1949 Anti-NATO Uprising', value: 'Mass workers protested parliament\'s vote to join NATO without a public referendum [2]' },
@@ -95,32 +102,20 @@ In October 2008, all three major banks collapsed in days, wiping out savings and
 
   sources: [
     {
-      id: 1,
-      label: 'Gunnar Karlsson, The History of Iceland',
-      publisher: 'University of Minnesota Press',
-      year: '2000',
-      excerpt: 'Covers the Danish trade monopoly, early labor organizing, and twentieth-century political development.',
+      "id": 1,
+      "citationId": "press-gunnar-karlsson-the-history-of-iceland"
     },
     {
-      id: 2,
-      label: 'Valur Ingimundarson, The Rebellious Ally: Iceland, the United States, and the Politics of Empire',
-      publisher: 'Republic of Letters',
-      year: '2011',
-      excerpt: 'Examines the 1949 anti-NATO protests, socialist opposition, and the US Keflavik military base.',
+      "id": 2,
+      "citationId": "letters-valur-ingimundarson-the-rebellious-ally-iceland-the-unit"
     },
     {
-      id: 3,
-      label: 'Guðni Th. Jóhannesson, Troubled Waters: Cod War, Fishing Disputes, and Britain\'s Fight for the Freedom of the High Seas',
-      publisher: 'Northumbria University Press',
-      year: '2007',
-      excerpt: 'Documents the maritime confrontations between Icelandic coast guard crews and British naval forces.',
+      "id": 3,
+      "citationId": "press-gu-ni-th-j-hannesson-troubled-waters-cod-war-fishing-dispu"
     },
     {
-      id: 4,
-      label: 'Robert Wade and Silla Sigurgeirsdóttir, Iceland\'s Meltdown and Recovery (New Left Review)',
-      publisher: 'New Left Review',
-      year: '2011',
-      excerpt: 'Analyzes neoliberal banking deregulation, the 2008 collapse, and the Pots and Pans protests.',
-    },
+      "id": 4,
+      "citationId": "review-robert-wade-and-silla-sigurgeirsd-ttir-icelands-meltdown"
+    }
   ],
 };

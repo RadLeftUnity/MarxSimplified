@@ -72,26 +72,17 @@ In 2023, Somalia completed the IMF and World Bank HIPC debt-relief process, eras
 
   sources: [
     {
-      id: 1,
-      label: 'Ioan Lewis, Understanding Somalia and Somaliland',
-      publisher: 'Columbia University Press',
-      year: '2008',
-      excerpt: 'Historical overview of the 1991 state collapse, warlordism, and international interventions.',
+      "id": 1,
+      "citationId": "press-ioan-lewis-understanding-somalia-and-somaliland"
     },
     {
-      id: 2,
-      label: 'Jeremy Scahill, Dirty Wars (CIA Warlords, 2006 Invasion, and US AFRICOM in Somalia)',
-      publisher: 'Nation Books',
-      year: '2013',
-      excerpt: 'Investigates covert US funding of Mogadishu warlords, the 2006 Ethiopian invasion, and drone warfare.',
+      "id": 2,
+      "citationId": "books-jeremy-scahill-dirty-wars-cia-warlords-2006-invasion-and-u"
     },
     {
-      id: 3,
-      label: 'IMF / World Bank: Somalia HIPC Completion Point and Maritime Economy Reports',
-      url: 'https://www.imf.org/',
-      publisher: 'IMF',
-      year: '2024',
-      excerpt: 'Covers Somalia\'s 2023 debt relief conditions and coastal fishery pressures.',
-    },
+      "id": 3,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria",
+      "excerpt": "Covers Somalia's 2023 debt relief conditions and coastal fishery pressures."
+    }
   ],
 };

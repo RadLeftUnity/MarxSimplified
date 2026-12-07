@@ -4,6 +4,7 @@ import { HelpCircle, Search, BookOpen, Tag, Check, Link as LinkIcon, ArrowRight,
 import { FAQ_ITEMS, FAQ_CATEGORIES } from '../data/faq/faqData';
 import type { FAQItem } from '../data/faq/faqData';
 import { FormattedText } from '../components/FormattedText';
+import { resolveFaqSource } from '../data/citations/citationsData';
 import { getAuthorImageUrl } from '../utils/authorImage';
 import { glossary, getTermSlug } from '../data/glossary';
 import { getTopicSlug } from '../utils/dataCache';
@@ -399,34 +400,41 @@ export const FAQ: React.FC<FAQProps> = ({
                     </h3>
                   </div>
                   <div className="faq-citations-list">
-                    {activeQuestion.sources.map((src, idx) => (
-                      <div
-                        key={idx}
-                        id={`faq-citation-${idx + 1}`}
-                        className="faq-citation-card"
-                      >
-                        <div className="citation-header-row">
-                          <div className="citation-title-wrapper">
-                            <span className="citation-index-badge">[{idx + 1}]</span>
-                            <a
-                              href={src.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="citation-title-link"
-                            >
-                              <span>{src.title}</span>
-                              <ExternalLink className="icon-tiny text-gold" />
-                            </a>
+                    {activeQuestion.sources.map((rawSrc, idx) => {
+                      const src = resolveFaqSource(rawSrc);
+                      return (
+                        <div
+                          key={idx}
+                          id={`faq-citation-${idx + 1}`}
+                          className="faq-citation-card"
+                        >
+                          <div className="citation-header-row">
+                            <div className="citation-title-wrapper">
+                              <span className="citation-index-badge">[{idx + 1}]</span>
+                              {src.url ? (
+                                <a
+                                  href={src.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="citation-title-link"
+                                >
+                                  <span>{src.title}</span>
+                                  <ExternalLink className="icon-tiny text-gold" />
+                                </a>
+                              ) : (
+                                <span className="citation-title-link">{src.title}</span>
+                              )}
+                            </div>
+                            {src.authorOrPublisher && (
+                              <span className="citation-publisher-badge">
+                                {src.authorOrPublisher}
+                              </span>
+                            )}
                           </div>
-                          {src.authorOrPublisher && (
-                            <span className="citation-publisher-badge">
-                              {src.authorOrPublisher}
-                            </span>
-                          )}
+                          {src.note && <p className="citation-note-text">{src.note}</p>}
                         </div>
-                        {src.note && <p className="citation-note-text">{src.note}</p>}
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
               )}

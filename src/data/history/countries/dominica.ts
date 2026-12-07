@@ -137,32 +137,20 @@ However, Dominica remains severely impacted by climate imperialism and global tr
 
   sources: [
     {
-      id: 1,
-      label: 'The Cultural Maroonage and Kalinago Resistance in Dominica',
-      publisher: 'Lennox Honychurch / University of the West Indies Press',
-      year: '1995',
-      excerpt: 'Definitive historical study of Kalinago land defense, Chief Jacko\'s Maroon mountain resistance, and British sugar colonialism.',
+      "id": 1,
+      "citationId": "press-the-cultural-maroonage-and-kalinago-resistance-in-dominica"
     },
     {
-      id: 2,
-      label: 'Dominica: A History of a Caribbean Island',
-      publisher: 'Lennox Honychurch / Macmillan Caribbean',
-      year: '1995',
-      excerpt: 'Comprehensive history of the 1838 Black-majority assembly, the 1932 Roseau West Indian Conference, and 1978 independence.',
+      "id": 2,
+      "citationId": "caribbean-dominica-a-history-of-a-caribbean-island"
     },
     {
-      id: 3,
-      label: 'The KKK Mercenary Invasion of Dominica: Operation Red Dog Uncovered',
-      publisher: 'Stewart Bell / Doubleday Canada (Bayou of Pigs)',
-      year: '2008',
-      excerpt: 'Investigative reporting detailing the 1981 defeat of US white supremacist mercenaries and Ku Klux Klan coup conspirators.',
+      "id": 3,
+      "citationId": "pigs-the-kkk-mercenary-invasion-of-dominica-operation-red-dog-un"
     },
     {
-      id: 4,
-      label: 'ALBA and Regional Integration: Dominica\'s Anti-Imperialist Foreign Policy',
-      publisher: 'Norman Girvan / Monthly Review Press',
-      year: '2011',
-      excerpt: 'Political economy analysis of Roosevelt Skerrit\'s DLP government joining ALBA, Cuban healthcare brigades, and climate resilience.',
-    },
+      "id": 4,
+      "citationId": "press-alba-and-regional-integration-dominicas-anti-imperialist-f"
+    }
   ],
 };

@@ -35,6 +35,13 @@ During the Cold War, Washington turned northern Greenland into a nuclear bomber 
     'Rapid Arctic ice melt accelerates imperialist competition over northern shipping lanes and untapped fossil fuel reserves.'
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Greenland endures ongoing Danish sovereign authority over foreign affairs, defense, and monetary structures alongside US military occupation at Pituffik Space Base (Thule), built after the 1953 forced eviction of Inughuit hunters from Uummannaq and scarred by the 1968 B-52 nuclear bomber crash.',
+    allies: ['Inuit Circumpolar Council (ICC)', 'Indigenous Anti-Colonial Movements'],
+    enemies: ['Denmark (Colonial Authority and KGH Legacy)', 'United States (Pituffik Space Base and Annexation Pressure)', 'Transnational Rare-Earth Mining Corporations'],
+    regionalBlocs: ['Inuit Circumpolar Council (ICC)', 'Nordic Council Associate'],
+  },
+
   quickFacts: [
     { label: '1776 KGH Trade Monopoly', value: 'Danish Crown monopoly controlled all trade with Greenland until 1950 [1]' },
     { label: '1953 Thule Eviction', value: 'Inughuit families were forcibly relocated from Uummannaq for US nuclear airbase expansion [2]' },
@@ -95,33 +102,20 @@ In 2021, voters elected an **Inuit Ataqatigiit** government that halted the cont
 
   sources: [
     {
-      id: 1,
-      label: 'Søren Rud, Colonialism in Greenland: Tradition, Governance and Legacy',
-      publisher: 'Palgrave Macmillan',
-      year: '2017',
-      excerpt: 'Examines the Royal Greenland Trading Department monopoly and twentieth-century Danish assimilation policies.',
+      "id": 1,
+      "citationId": "macmillan-s-ren-rud-colonialism-in-greenland-tradition-governanc"
     },
     {
-      id: 2,
-      label: 'Mikkel Runge Olesen, The History of US-Greenland Relations and Thule Air Base',
-      publisher: 'Danish Institute for International Studies',
-      year: '2018',
-      excerpt: 'Documents the 1951 Defense Agreement, 1953 Inughuit eviction, and 1968 B-52 nuclear crash.',
+      "id": 2,
+      "citationId": "studies-mikkel-runge-olesen-the-history-of-us-greenland-relation"
     },
     {
-      id: 3,
-      label: 'Naalakkersuisut (Government of Greenland): Home Rule (1979), EEC Exit (1985), and Self-Government Act (2009)',
-      url: 'https://naalakkersuisut.gl/',
-      publisher: 'Government of Greenland',
-      year: '2024',
-      excerpt: 'Official constitutional milestones of Greenlandic self-determination and resource sovereignty.',
+      "id": 3,
+      "citationId": "greenland-naalakkersuisut-government-of-greenland-home-rule-1979"
     },
     {
-      id: 4,
-      label: 'Mark Nuttall, Climate, Society and Subsurface Politics in Greenland',
-      publisher: 'Routledge',
-      year: '2017',
-      excerpt: 'Analyzes rare-earth mining conflicts, Arctic geopolitics, and debates over full independence.',
-    },
+      "id": 4,
+      "citationId": "routledge-mark-nuttall-climate-society-and-subsurface-politics-i"
+    }
   ],
 };

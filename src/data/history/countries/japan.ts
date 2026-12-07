@@ -137,32 +137,20 @@ Under late Prime Minister Shinzo Abe and subsequent LDP administrations, Japan r
 
   sources: [
     {
-      id: 1,
-      label: 'Peasant Protest and Social Change in Colonial Korea and Imperial Japan',
-      publisher: 'Gi-Wook Shin / University of Washington Press',
-      year: '1996',
-      excerpt: 'Historical study of Zaibatsu land dispossession, Japanese colonial extraction in Korea, and JCP underground resistance.',
+      "id": 1,
+      "citationId": "press-peasant-protest-and-social-change-in-colonial-korea-and-im"
     },
     {
-      id: 2,
-      label: 'The Rape of Nanking: The Forgotten Holocaust of World War II',
-      publisher: 'Iris Chang / Basic Books',
-      year: '1997',
-      excerpt: 'Landmark documentary history of the 1937 Nanjing Massacre and Imperial Japanese war crimes in China.',
+      "id": 2,
+      "citationId": "books-the-rape-of-nanking-the-forgotten-holocaust-of-world-war-i"
     },
     {
-      id: 3,
-      label: 'Embracing Defeat: Japan in the Wake of World War II',
-      publisher: 'John W. Dower / W.W. Norton & Company',
-      year: '1999',
-      excerpt: 'Pulitzer Prize-winning analysis of US GHQ occupation, the "Reverse Course," and CIA funding of the LDP.',
+      "id": 3,
+      "citationId": "company-embracing-defeat-japan-in-the-wake-of-world-war-ii"
     },
     {
-      id: 4,
-      label: 'The Imperial Unsinkable Aircraft Carrier: US Military Base Occupation of Okinawa & Imperial Hegemony',
-      publisher: 'Chalmers Johnson / Metropolitan Books',
-      year: '2004',
-      excerpt: 'Critical study detailing US military base burdens in Okinawa, the 1985 Plaza Accord economic sabotage, and Japanese remilitarization.',
-    },
+      "id": 4,
+      "citationId": "books-the-imperial-unsinkable-aircraft-carrier-us-military-base"
+    }
   ],
 };

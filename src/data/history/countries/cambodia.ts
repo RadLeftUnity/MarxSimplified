@@ -97,32 +97,20 @@ In September 1989, Vietnamese troops completed their full withdrawal. In October
 
   sources: [
     {
-      id: 1,
-      label: 'Manufacturing Consent: The Political Economy of the Mass Media (Cambodia Bombing and UN Recognition)',
-      publisher: 'Edward S. Herman & Noam Chomsky / Pantheon Books',
-      year: '1988',
-      excerpt: 'Documentary exposure of US carpet-bombing of Cambodia and US/UK diplomatic backing for Khmer Rouge UN seating.',
+      "id": 1,
+      "citationId": "books-manufacturing-consent-the-political-economy-of-the-mass-me"
     },
     {
-      id: 2,
-      label: 'Cambodia 1975-1982: Marxist Analysis of Democratic Kampuchea and the PRK Reconstruction',
-      publisher: 'Michael Vickery / South End Press',
-      year: '1984',
-      excerpt: 'Landmark historical materialist analysis of Pol Pot\'s anti-Marxist agrarian experiment and PRK state rebuilding.',
+      "id": 2,
+      "citationId": "press-cambodia-1975-1982-marxist-analysis-of-democratic-kampuche"
     },
     {
-      id: 3,
-      label: 'The Political Economy of Modern Cambodia: From UNTAC to the Cambodian People\'s Party',
-      publisher: 'Routledge Asian Studies',
-      year: '2011',
-      excerpt: 'Comprehensive study of post-1993 state building, CPP governance, and UNTAC transition.',
+      "id": 3,
+      "citationId": "studies-the-political-economy-of-modern-cambodia-from-untac-to-t"
     },
     {
-      id: 4,
-      label: 'Cambodia: 1975–1982',
-      publisher: 'Michael Vickery / South End Press (Boston)',
-      year: '1984',
-      excerpt: 'Definitive Marxist study establishing that Pol Pot\'s regime was an anti-Marxist peasant-chauvinist dictatorship, and documenting the heroic socialist reconstruction by the PRK and Vietnamese forces.',
-    },
+      "id": 4,
+      "citationId": "boston-cambodia-1975-1982"
+    }
   ],
 };

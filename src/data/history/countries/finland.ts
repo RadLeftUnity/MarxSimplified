@@ -29,6 +29,13 @@ Following the 1939–1940 Winter War and WWII, Finland pursued **Finlandization*
     "Public social services face budget cuts as national defense expenditures rise to meet NATO spending targets."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'After 1918 imperial German military intervention crushed the Finnish Socialist Workers\' Republic and the post-WWII Paasikivi-Kekkonen line anchored industrial prosperity on balanced Soviet trade, Finland joined NATO in April 2023 and opened fifteen bases to US troops while Finnish forestry monopolies UPM and Stora Enso extract eucalyptus cellulose inside tax-free zones in Uruguay.',
+    allies: ['United States (NATO and 15-Base DCA)', 'European Union', 'Nordic NATO States'],
+    enemies: ['Imperial Germany (1918 Intervention and Lapland Occupation)', 'Labor Union Strike Movements (Domestic Austerity)'],
+    regionalBlocs: ['NATO', 'European Union (EU)', 'Nordic Council'],
+  },
+
   quickFacts: [
     { label: '1918 Finnish Civil War', value: 'White Guard Mannerheim crushed socialist Red Guard; 20,000+ Red workers executed in White terror [1]' },
     { label: 'Paasikivi-Kekkonen Neutrality', value: 'Post-WWII "Finlandization" neutrality pact with USSR driving high-tech industrial trade [2]' },
@@ -77,32 +84,20 @@ In April 2023, ending 75 years of military non-alignment, Finland officially joi
 
   sources: [
     {
-      id: 1,
-      label: 'The Red Insurrection in Finland 1918: A Study in Class Warfare',
-      publisher: 'Anthony F. Upton / University of Minnesota Press',
-      year: '1980',
-      excerpt: 'Definitive historical study of the 1918 Finnish Civil War, Red Guard revolution, and White Guard terror.',
+      "id": 1,
+      "citationId": "press-the-red-insurrection-in-finland-1918-a-study-in-class-warf"
     },
     {
-      id: 2,
-      label: 'Finland in the Twentieth Century: History and Politics',
-      publisher: 'D.G. Kirby / Hurst & Company',
-      year: '1979',
-      excerpt: 'Analysis of the Paasikivi-Kekkonen line, Soviet trade agreements, and post-war neutrality.',
+      "id": 2,
+      "citationId": "company-finland-in-the-twentieth-century-history-and-politics"
     },
     {
-      id: 3,
-      label: 'The Nordic Model and Finnish High-Tech Capitalism',
-      publisher: 'Pekka Ylä-Anttila / ETLA Institute for Economic Research',
-      year: '2005',
-      excerpt: 'Economic analysis of Nokia\'s role in Finnish exports and post-1990 neoliberal structural adjustments.',
+      "id": 3,
+      "citationId": "research-the-nordic-model-and-finnish-high-tech-capitalism"
     },
     {
-      id: 4,
-      label: 'Finland\'s NATO Accession & Border Security Report',
-      publisher: 'Finnish Institute of International Affairs (FIIA)',
-      year: '2023',
-      excerpt: 'Official record of April 2023 NATO accession, 1,300 km eastern border defense, and military spending.',
-    },
+      "id": 4,
+      "citationId": "fiia-finlands-nato-accession-border-security-report"
+    }
   ],
 };

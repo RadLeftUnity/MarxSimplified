@@ -72,26 +72,17 @@ At the same time, strategic partnerships with China funded the Pointe-Noire port
 
   sources: [
     {
-      id: 1,
-      label: 'John F. Clark, The Failure of Democracy in the Republic of Congo',
-      publisher: 'Lynne Rienner Publishers',
-      year: '2008',
-      excerpt: 'Analyzes the 1991 transition from Marxism-Leninism, oil politics, and the 1997 civil war.',
+      "id": 1,
+      "citationId": "publishers-john-f-clark-the-failure-of-democracy-in-the-republic"
     },
     {
-      id: 2,
-      label: 'IMF Country Report: Republic of the Congo Extended Credit Facility',
-      url: 'https://www.imf.org/',
-      publisher: 'International Monetary Fund',
-      year: '2024',
-      excerpt: 'Documents oil-revenue volatility, external debt restructuring, and public spending conditions.',
+      "id": 2,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria",
+      "excerpt": "Documents oil-revenue volatility, external debt restructuring, and public spending conditions."
     },
     {
-      id: 3,
-      label: 'Afrobarometer and Forum on China-Africa Cooperation (FOCAC) Reports on Congo-Brazzaville',
-      publisher: 'FOCAC',
-      year: '2023',
-      excerpt: 'Overview of Chinese-financed transport, energy, and port infrastructure in the Republic of the Congo.',
-    },
+      "id": 3,
+      "citationId": "focac-afrobarometer-and-forum-on-china-africa-cooperation-focac"
+    }
   ],
 };

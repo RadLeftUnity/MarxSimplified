@@ -137,32 +137,20 @@ Domestically, Indian trade unions (CITU, AITUC) and peasant organizations contin
 
   sources: [
     {
-      id: 1,
-      label: 'Inglorious Empire: What the British Did to India ($45 Trillion Extraction)',
-      publisher: 'Shashi Tharoor / Penguin Random House',
-      year: '2017',
-      excerpt: 'Definitive historical political economy documenting $45 trillion British plunder, deindustrialization, and manufactured famines.',
+      "id": 1,
+      "citationId": "house-inglorious-empire-what-the-british-did-to-india-45-trillio"
     },
     {
-      id: 2,
-      label: 'Bhagat Singh and the Revolutionary Movement in India',
-      publisher: 'Bipan Chandra / Vikas Publishing',
-      year: '1979',
-      excerpt: 'Historical study of Marxist revolutionary Bhagat Singh, 1946 Royal Indian Navy mutiny, and 1947 British Partition.',
+      "id": 2,
+      "citationId": "publishing-bhagat-singh-and-the-revolutionary-movement-in-india"
     },
     {
-      id: 3,
-      label: 'India After Gandhi: The History of the World\'s Largest Democracy & The Naxalbari Movement',
-      publisher: 'Ramachandra Guha / HarperCollins',
-      year: '2007',
-      excerpt: 'Comprehensive account of Nehru\'s non-alignment, Soviet industrial aid, Naxalbari peasant uprising, and 1991 LPG reforms.',
+      "id": 3,
+      "citationId": "harpercollins-india-after-gandhi-the-history-of-the-worlds-large"
     },
     {
-      id: 4,
-      label: 'The Historic 2020-2021 Indian Farmers\' Revolt and Corporate Hindutva Monopoly Capital',
-      publisher: 'Prabhat Patnaik & Utsa Patnaik / Tulika Books',
-      year: '2021',
-      excerpt: 'Marxist political economy analysis of 250M-strong general strike, repeal of farm laws, Adani/Ambani monopolies, and BRICS trade.',
-    },
+      "id": 4,
+      "citationId": "books-the-historic-2020-2021-indian-farmers-revolt-and-corporate"
+    }
   ],
 };

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import type { TimelinePhase, Citation } from '../data/history/types';
+import { resolveHistoryCitation } from '../data/citations/citationsData';
 import { FormattedText } from './FormattedText';
 import {
   ArrowLeft,
@@ -172,7 +173,7 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
                     summary: phase.summary,
                     details: phase.details,
                     keyFigures: phase.keyFigures,
-                    sources: _sources,
+                    sources: _sources?.map(resolveHistoryCitation),
                     citationIds: phase.citationIds,
                   })
                 }

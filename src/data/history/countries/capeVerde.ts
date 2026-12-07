@@ -78,18 +78,12 @@ Born of Cape Verdean heritage, **Amílcar Cabral** co-founded the **PAIGC** in 1
 
   sources: [
     {
-      id: 1,
-      label: 'Basil Davidson, The Fortunate Isles: A Study in African Transformation (Cabo Verde)',
-      publisher: 'Africa World Press',
-      year: '1989',
-      excerpt: 'Documents colonial famines, PAIGC liberation politics, and post-1975 land and literacy reforms.',
+      "id": 1,
+      "citationId": "press-basil-davidson-the-fortunate-isles-a-study-in-african-tran"
     },
     {
-      id: 2,
-      label: 'Richard Lobban, Cape Verde: Crioulo Colony to Independent Nation',
-      publisher: 'Westview Press',
-      year: '1995',
-      excerpt: 'Analyzes PAICV social programs, 1991 liberalization, and diaspora remittance economy.',
-    },
+      "id": 2,
+      "citationId": "press-richard-lobban-cape-verde-crioulo-colony-to-independent-na"
+    }
   ],
 };

@@ -1,4 +1,14 @@
 import type { CountryData, CountryCategory } from './types';
+export { IMPERIALISM_RELATIONS, getImperialismForCountry } from './imperialismRelations';
+export { ALLIED_RELATIONS, getAlliedForCountry } from './alliedRelations';
+export type {
+  ImperialismRelation,
+  AlliedRelation,
+  ImperialismStatus,
+  ImperialismMechanismItem,
+  ImperialismMechanismSector,
+  ImperialismMetric,
+} from './types';
 import { ussrData } from './countries/ussr';
 import { cubaData } from './countries/cuba';
 import { chinaData } from './countries/china';
@@ -176,6 +186,17 @@ import { stLuciaData } from './countries/stLucia';
 import { stVincentAndTheGrenadinesData } from './countries/stVincentAndTheGrenadines';
 import { antiguaAndBarbudaData } from './countries/antiguaAndBarbuda';
 import { bahamasData } from './countries/bahamas';
+import { estoniaData } from './countries/estonia';
+import { latviaData } from './countries/latvia';
+import { lithuaniaData } from './countries/lithuania';
+import { moldovaData } from './countries/moldova';
+import { slovakiaData } from './countries/slovakia';
+import { bosniaAndHerzegovinaData } from './countries/bosniaAndHerzegovina';
+import { croatiaData } from './countries/croatia';
+import { montenegroData } from './countries/montenegro';
+import { sloveniaData } from './countries/slovenia';
+import { northMacedoniaData } from './countries/northMacedonia';
+import { frenchGuianaData } from './countries/frenchGuiana';
 
 export * from './types';
 export * from './continents';
@@ -358,18 +379,44 @@ export const allCountries: CountryData[] = [
   denmarkData,
   greenlandData,
   israelData,
+  estoniaData,
+  latviaData,
+  lithuaniaData,
+  moldovaData,
+  slovakiaData,
+  bosniaAndHerzegovinaData,
+  croatiaData,
+  montenegroData,
+  sloveniaData,
+  northMacedoniaData,
+  frenchGuianaData,
 ];
 
 export const getCountryById = (id: string): CountryData | undefined => {
   return allCountries.find((c) => c.id.toLowerCase() === id.toLowerCase());
 };
 
-export const getCountriesByCategory = (category: CountryCategory | 'all'): CountryData[] => {
+export const SETTLER_STATE_IDS = new Set([
+  'usa',
+  'canada',
+  'australia',
+  'new-zealand',
+  'israel',
+  'falkland-islands',
+  'south-africa',
+]);
+
+export const isSettlerState = (country: CountryData): boolean => {
+  return SETTLER_STATE_IDS.has(country.id.toLowerCase());
+};
+
+export const getCountriesByCategory = (category: CountryCategory | 'all' | 'settler'): CountryData[] => {
   if (category === 'all') return allCountries;
+  if (category === 'settler') return allCountries.filter((c) => isSettlerState(c));
   return allCountries.filter((c) => c.category === category);
 };
 
-export const CATEGORY_LABELS: Record<CountryCategory | 'all', { label: string; description: string; icon: string }> = {
+export const CATEGORY_LABELS: Record<CountryCategory | 'all' | 'settler', { label: string; description: string; icon: string }> = {
   all: {
     label: 'All Nations',
     description: 'Explore all 73 socialist, Global South, and Global North state histories.',
@@ -380,6 +427,11 @@ export const CATEGORY_LABELS: Record<CountryCategory | 'all', { label: string; d
     description: 'Currently existing and historical socialist states (Actually Existing Socialism).',
     icon: '',
   },
+  'anti-imperialist': {
+    label: 'Anti-Imperialist States',
+    description: 'Sovereign states actively resisting Western imperialism, sanctions, and neocolonial domination without necessarily operating a Marxist-Leninist socialist system.',
+    icon: '',
+  },
   'global-south': {
     label: 'Global South / Dependent Nations',
     description: 'Developing and semi-colonial nations, anti-colonial liberation histories, and non-aligned sovereignty movements.',
@@ -388,6 +440,11 @@ export const CATEGORY_LABELS: Record<CountryCategory | 'all', { label: string; d
   'global-north': {
     label: 'Global North / Imperial Core',
     description: 'Capitalist superpower economies, NATO partners, and Western imperial core states.',
+    icon: '',
+  },
+  settler: {
+    label: 'Settler States',
+    description: 'States founded through settler-colonial land dispossession and replacement of Indigenous populations.',
     icon: '',
   },
 };

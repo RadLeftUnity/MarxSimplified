@@ -137,32 +137,20 @@ Simultaneously, transnational resort cartels and cruise line monopolies extract 
 
   sources: [
     {
-      id: 1,
-      label: 'The Maroons of Jamaica: 1655-1796 (Anti-Colonial Resistance)',
-      publisher: 'Mavis C. Campbell / Africa World Press',
-      year: '1990',
-      excerpt: 'Comprehensive study of Nanny of the Maroons, guerrilla warfare, and the 1739 Maroon Peace Treaty.',
+      "id": 1,
+      "citationId": "press-the-maroons-of-jamaica-1655-1796-anti-colonial-resistance"
     },
     {
-      id: 2,
-      label: 'The Morant Bay Rebellion and the 1938 Jamaican Labor Revolts',
-      publisher: 'Gad Heuman / University of North Carolina Press',
-      year: '1994',
-      excerpt: 'Historical study of Paul Bogle\'s 1865 uprising, Governor Eyre\'s massacres, and Marcus Garvey\'s labor legacy.',
+      "id": 2,
+      "citationId": "press-the-morant-bay-rebellion-and-the-1938-jamaican-labor-revol"
     },
     {
-      id: 3,
-      label: 'Ststruggle in the Periphery: Michael Manley and the Democratic Socialist Experiment in Jamaica',
-      publisher: 'Evelyne Huber Stephens & John D. Stephens / Westview Press',
-      year: '1986',
-      excerpt: 'Political economy analysis of Michael Manley\'s bauxite levy, worker co-ops, and anti-imperialist diplomacy.',
+      "id": 3,
+      "citationId": "press-ststruggle-in-the-periphery-michael-manley-and-the-democra"
     },
     {
-      id: 4,
-      label: 'Covert Action in the Caribbean: CIA Destabilization of Michael Manley\'s Jamaica',
-      publisher: 'Ernest Volkman & John Cummings / Penthouse & Pluto Press',
-      year: '1977',
-      excerpt: 'Investigative report detailing US State Dept and CIA covert arms smuggling, economic blockades, and 1980 election violence in Jamaica.',
-    },
+      "id": 4,
+      "citationId": "press-covert-action-in-the-caribbean-cia-destabilization-of-mich"
+    }
   ],
 };

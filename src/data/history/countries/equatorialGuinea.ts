@@ -77,26 +77,17 @@ While prestige airports and empty conference centers were built in Malabo and Oy
 
   sources: [
     {
-      id: 1,
-      label: 'Ibrahim Sundiata, Equatorial Guinea: Colonialism, State Terror, and the Search for Stability',
-      publisher: 'Westview Press',
-      year: '1990',
-      excerpt: 'Covers Spanish Bioko cocoa plantations, 1968 independence, and Macías Nguema\'s regime.',
+      "id": 1,
+      "citationId": "press-ibrahim-sundiata-equatorial-guinea-colonialism-state-terro"
     },
     {
-      id: 2,
-      label: 'Ken Silverstein and US Senate Permanent Subcommittee on Investigations: ExxonMobil, Riggs Bank, and Equatorial Guinea',
-      publisher: 'Harper\'s / US Senate',
-      year: '2004',
-      excerpt: 'Documents US oil company payments, secret Riggs Bank accounts, and Obiang kleptocracy.',
+      "id": 2,
+      "citationId": "senate-ken-silverstein-and-us-senate-permanent-subcommittee-on-i"
     },
     {
-      id: 3,
-      label: 'Human Rights Watch and IMF: Equatorial Guinea\'s Resource Curse and Post-Oil Crisis',
-      url: 'https://www.hrw.org/',
-      publisher: 'HRW / IMF',
-      year: '2024',
-      excerpt: 'Analyzes poverty amid oil wealth, the 2021 Bata blast, and repression of dissent.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-human-rights-watch-and-eurasianet-azerbaijans-2023-ka",
+      "excerpt": "Analyzes poverty amid oil wealth, the 2021 Bata blast, and repression of dissent."
+    }
   ],
 };

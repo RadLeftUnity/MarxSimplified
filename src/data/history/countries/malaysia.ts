@@ -137,32 +137,20 @@ Under Prime Minister Anwar Ibrahim (Pakatan Harapan), Malaysia balances trade re
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Malaysia: Tin, Rubber Monopolies and Colonial Division of Labor',
-      publisher: 'Barbara Watson Andaya & Leonard Y. Andaya / Palgrave Macmillan',
-      year: '2016',
-      excerpt: 'Comprehensive historical survey of Malacca spice trade, British rubber plantations, and colonial labor structures.',
+      "id": 1,
+      "citationId": "macmillan-a-history-of-malaysia-tin-rubber-monopolies-and-coloni"
     },
     {
-      id: 2,
-      label: 'My Side of History: The Malayan Communist Party and Anti-British Liberation War',
-      publisher: 'Chin Peng / Media Masters',
-      year: '2003',
-      excerpt: 'Autobiographical account of Chin Peng, the MPAJA anti-fascist resistance, and the 1948-1960 Malayan Emergency.',
+      "id": 2,
+      "citationId": "masters-my-side-of-history-the-malayan-communist-party-and-anti"
     },
     {
-      id: 3,
-      label: 'The Malayan Emergency: British Counter-Insurgency, "New Villages" and Colonial State Power',
-      publisher: 'Karl Hack / Oxford University Press',
-      year: '2001',
-      excerpt: 'Documentary investigation of British counter-insurgency tactics, forced internment camps, defoliants, and 1957 independence.',
+      "id": 3,
+      "citationId": "press-the-malayan-emergency-british-counter-insurgency-new-villa"
     },
     {
-      id: 4,
-      label: 'Defying the IMF: Mahathir Mohamad, Capital Controls and the 1997 Asian Financial Crisis',
-      publisher: 'Jomo Kwame Sundaram / Zed Books',
-      year: '2001',
-      excerpt: 'Political economy analysis of Malaysia\'s New Economic Policy (NEP), the 1997 Asian Crisis, and resistance to IMF austerity.',
-    },
+      "id": 4,
+      "citationId": "books-defying-the-imf-mahathir-mohamad-capital-controls-and-the"
+    }
   ],
 };

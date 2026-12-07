@@ -29,6 +29,13 @@ In June 1950, US President Truman deployed the US Navy's Seventh Fleet to the Ta
     "Working-class residents face skyrocketing housing costs and stagnant wages while political discourse is dominated by US-aligned geopolitical narratives."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Colonized by Imperial Japan from 1895 to 1945 under zaibatsu sugar and rice monopolies, Taiwan was partitioned from the Chinese mainland in 1950 when the US Seventh Fleet blocked reunification, received decades of US backing during KMT White Terror martial law, and now faces billions in US arms obligations and CHIPS Act pressure on TSMC.',
+    allies: ['United States (1954 to 1979 Defense Pact and Taiwan Relations Act)', 'Japanese Zaibatsu Legacy Ties'],
+    enemies: ['Imperial Japan (1895 to 1945 Colonial Occupation)', 'United States (Seventh Fleet Partition and Arms-CHIPS Dependency)'],
+    regionalBlocs: ['APEC', 'WTO'],
+  },
+
   quickFacts: [
     { label: '228 Massacre (1947)', value: 'KMT military slaughtered 28,000 Taiwanese citizens during anti-corruption uprising [1]' },
     { label: '38-Year White Terror Martial Law', value: 'Over 140,000 trade unionists and leftists executed or imprisoned by KMT dictatorship [2]' },
@@ -137,32 +144,20 @@ Simultaneously, US pressure forced TSMC to invest $40 billion building advanced 
 
   sources: [
     {
-      id: 1,
-      label: 'Taiwan: A Radical History & The 228 Massacre',
-      publisher: 'Su Beng / Taiwan Inter-System Cultural Enterprise',
-      year: '1980',
-      excerpt: 'Landmark historical materialist study of 50-year Japanese colonialism and KMT\'s 1947 228 Massacre of 28,000 Taiwanese.',
+      "id": 1,
+      "citationId": "enterprise-taiwan-a-radical-history-the-228-massacre"
     },
     {
-      id: 2,
-      label: 'The Formosa Betrayed & The White Terror Martial Law (1949-1987)',
-      publisher: 'George H. Kerr / Houghton Mifflin',
-      year: '1965',
-      excerpt: 'Eyewitness account documenting KMT military repression, 38 years of martial law, and extrajudicial executions.',
+      "id": 2,
+      "citationId": "mifflin-the-formosa-betrayed-the-white-terror-martial-law-1949-1"
     },
     {
-      id: 3,
-      label: 'The United States and the Taiwan Strait: Imperial Interventions and Diplomatic Communiqués',
-      publisher: 'Harvard University Press & Foreign Relations of the United States (FRUS)',
-      year: '2003',
-      excerpt: 'Documentary history of US Seventh Fleet intervention, the 1954 Mutual Defense Treaty, and the 1979 One China Policy.',
+      "id": 3,
+      "citationId": "frus-the-united-states-and-the-taiwan-strait-imperial-interventi"
     },
     {
-      id: 4,
-      label: 'Chip War: The Fight for the World\'s Most Critical Technology & TSMC Hegemony',
-      publisher: 'Chris Miller / Scribner',
-      year: '2022',
-      excerpt: 'Comprehensive political economy analysis of TSMC\'s global semiconductor monopoly and US imperialist weaponization of Taiwan chip supply chains.',
-    },
+      "id": 4,
+      "citationId": "scribner-chip-war-the-fight-for-the-worlds-most-critical-technol"
+    }
   ],
 };

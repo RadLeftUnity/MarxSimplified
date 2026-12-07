@@ -6,7 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const workspaceRoot = path.join(__dirname, '..');
 const topicCategoriesPath = path.join(workspaceRoot, 'src', 'data', 'topicCategories.json');
 const topicsIndexPath = path.join(workspaceRoot, 'public', 'data', 'topics-index.json');
-const faqDataPath = path.join(workspaceRoot, 'src', 'data', 'faq', 'faqData.ts');
+const faqDirPath = path.join(workspaceRoot, 'src', 'data', 'faq');
 
 function getTopicSlug(topic) {
   return topic
@@ -50,7 +50,12 @@ export function checkFaqTopics() {
 
   console.log(`Loaded ${validSlugs.size} valid topic slugs across catalog.`);
 
-  const faqContent = fs.readFileSync(faqDataPath, 'utf8');
+  const faqFiles = fs
+    .readdirSync(faqDirPath)
+    .filter((f) => f.endsWith('.ts') && f !== 'types.ts' && f !== 'faqData.ts');
+  const faqContent = faqFiles
+    .map((f) => fs.readFileSync(path.join(faqDirPath, f), 'utf8'))
+    .join('\n');
 
   // Simple parser to extract FAQ items and their relatedTopics
   // Regex to extract items with relatedTopics

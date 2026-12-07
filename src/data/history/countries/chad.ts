@@ -83,26 +83,17 @@ Yet amid growing regional anti-French sentiment across the Sahel, N'Djamena surp
 
   sources: [
     {
-      id: 1,
-      label: 'Robert Buijtenhuijs, Le Frolinat et les révoltes populaires du Tchad, 1965 to 1976',
-      publisher: 'Mouton',
-      year: '1978',
-      excerpt: 'Historical study of FROLINAT, Ibrahim Abatcha, and northern anti-colonial resistance.',
+      "id": 1,
+      "citationId": "mouton-robert-buijtenhuijs-le-frolinat-et-les-r-voltes-populaire"
     },
     {
-      id: 2,
-      label: 'Human Rights Watch and Celestine N. Musembi: Hissène Habré, Operation Épervier, and Doba Oil',
-      publisher: 'HRW / ROAPE',
-      year: '2016',
-      excerpt: 'Documents US/French backing of Habré, Idriss Déby\'s regime, and oil-revenue diversion.',
+      "id": 2,
+      "citationId": "roape-human-rights-watch-and-celestine-n-musembi-hiss-ne-habr-op"
     },
     {
-      id: 3,
-      label: 'Africanews and ROAPE: Chad Terminates French Defense Pact (2024)',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE',
-      year: '2024',
-      excerpt: 'Analyzes Chad\'s post-2021 transition and the November 2024 end of French military basing.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes Chad's post-2021 transition and the November 2024 end of French military basing."
+    }
   ],
 };

@@ -25,7 +25,7 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '051': ['armenia', 'ussr'],
   '064': ['bhutan'],
   '068': ['bolivia'],
-  '070': ['yugoslavia'], // Bosnia and Herzegovina (former Yugoslavia)
+  '070': ['bosnia-and-herzegovina', 'yugoslavia'], // Bosnia and Herzegovina (former Yugoslavia)
   '072': ['botswana'],
   '076': ['brazil'],
   '084': ['belize'],
@@ -47,7 +47,7 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '178': ['congo-modern', 'congo-pr'], // Republic of the Congo / PR Congo
   '180': ['drc'],
   '188': ['costa-rica'],
-  '191': ['yugoslavia'], // Croatia (former Yugoslavia)
+  '191': ['croatia', 'yugoslavia'], // Croatia (former Yugoslavia)
   '192': ['cuba'],
   '203': ['czechia', 'czechoslovakia'],
   '204': ['benin'],
@@ -58,11 +58,12 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '226': ['equatorial-guinea'],
   '231': ['ethiopia'],
   '232': ['eritrea'],
-  '233': ['ussr'], // Estonia (former Soviet republic)
+  '233': ['estonia', 'ussr'], // Estonia (former Soviet republic)
   '238': ['falkland-islands'],
   '242': ['fiji'],
   '246': ['finland'],
   '250': ['france', 'paris-commune'],
+  '254': ['french-guiana'],
   '262': ['djibouti'],
   '266': ['gabon'],
   '268': ['georgia', 'ussr'],
@@ -98,10 +99,10 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '418': ['laos'],
   '422': ['lebanon'],
   '426': ['lesotho'],
-  '428': ['ussr'], // Latvia (former Soviet republic)
+  '428': ['latvia', 'ussr'], // Latvia (former Soviet republic)
   '430': ['liberia'],
   '434': ['libya'],
-  '440': ['ussr'], // Lithuania (former Soviet republic)
+  '440': ['lithuania', 'ussr'], // Lithuania (former Soviet republic)
   '450': ['madagascar'],
   '454': ['malawi'],
   '458': ['malaysia'],
@@ -109,8 +110,8 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '478': ['mauritania'],
   '484': ['mexico'],
   '496': ['mongolia'],
-  '498': ['ussr'], // Moldova (former Soviet republic)
-  '499': ['yugoslavia'], // Montenegro (former Yugoslavia)
+  '498': ['moldova', 'ussr'], // Moldova (former Soviet republic)
+  '499': ['montenegro', 'yugoslavia'], // Montenegro (former Yugoslavia)
   '504': ['morocco'],
   '508': ['mozambique'],
   '512': ['oman'],
@@ -140,9 +141,9 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '686': ['senegal'],
   '688': ['serbia', 'yugoslavia'],
   '694': ['sierra-leone'],
-  '703': ['czechoslovakia'], // Slovakia (former Czechoslovakia)
+  '703': ['slovakia', 'czechoslovakia'], // Slovakia (former Czechoslovakia)
   '704': ['vietnam'],
-  '705': ['yugoslavia'], // Slovenia (former Yugoslavia)
+  '705': ['slovenia', 'yugoslavia'], // Slovenia (former Yugoslavia)
   '706': ['somalia-modern', 'somalia-historic'],
   '710': ['south-africa'],
   '716': ['zimbabwe'],
@@ -164,7 +165,7 @@ export const GEO_ID_TO_COUNTRY_IDS: Record<string, string[]> = {
   '795': ['turkmenistan', 'ussr'],
   '800': ['uganda'],
   '804': ['ukraine', 'ussr'],
-  '807': ['yugoslavia'], // North Macedonia (former Yugoslavia)
+  '807': ['north-macedonia', 'yugoslavia'], // North Macedonia (former Yugoslavia)
   '818': ['egypt'],
   '826': ['uk', 'scotland'],
   '834': ['tanzania'],

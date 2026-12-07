@@ -80,32 +80,20 @@ Furthermore, foreign real estate developers purchase prime coastal parcels, driv
 
   sources: [
     {
-      id: 1,
-      label: 'A History of St. Kitts: 2000 Years of People, Place and Progress',
-      publisher: 'Brian Dyde / Macmillan Caribbean',
-      year: '2005',
-      excerpt: 'Comprehensive history of Saint Kitts from native Kalinago settlement through 350 years of British sugar monoculture.',
+      "id": 1,
+      "citationId": "caribbean-a-history-of-st-kitts-2000-years-of-people-place-and-p"
     },
     {
-      id: 2,
-      label: 'The 1935 Buckley\'s Uprising and the Labor Movement in St. Kitts',
-      publisher: 'St. Kitts and Nevis Trades and Labour Union',
-      year: '1985',
-      excerpt: 'Historical account of the 1935 sugar worker rebellion at Buckley\'s Estate that launched modern Caribbean trade unionism.',
+      "id": 2,
+      "citationId": "union-the-1935-buckleys-uprising-and-the-labor-movement-in-st-ki"
     },
     {
-      id: 3,
-      label: 'Robert Llewellyn Bradshaw and the Struggle for St. Kitts',
-      publisher: 'Whitman Browne / Ian Randle Publishers',
-      year: '1998',
-      excerpt: 'Biographical study of labor leader Robert Bradshaw and the 1975 state nationalization of plantocracy sugar lands.',
+      "id": 3,
+      "citationId": "publishers-robert-llewellyn-bradshaw-and-the-struggle-for-st-kit"
     },
     {
-      id: 4,
-      label: 'Transitioning from Sugar: Economic Diversification in St. Kitts and Nevis',
-      publisher: 'Caribbean Development Bank (CDB)',
-      year: '2006',
-      excerpt: 'Economic report detailing the 2005 closure of the 350-year sugar industry and post-monocrop agricultural transition.',
-    },
+      "id": 4,
+      "citationId": "cdb-transitioning-from-sugar-economic-diversification-in-st-kitt"
+    }
   ],
 };

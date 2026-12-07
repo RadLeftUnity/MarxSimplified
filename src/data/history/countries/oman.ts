@@ -69,19 +69,13 @@ Under Sultan **Haitham bin Tariq** (since 2020), Muscat introduced VAT and cut s
 
   sources: [
     {
-      id: 1,
-      label: 'Fred Halliday, Arabia Without Sultans (and Abdel Razzaq Takriti, Monsoon Revolution: Republicans, Sultans, and Empires in Oman, 1965 to 1976)',
-      publisher: 'Oxford University Press / Saqi',
-      year: '2013',
-      excerpt: 'Definitive historical study of the Dhofar Revolution, PFLOAG, and the 1970 British coup.',
+      "id": 1,
+      "citationId": "saqi-fred-halliday-arabia-without-sultans-and-abdel-razzaq-takri"
     },
     {
-      id: 2,
-      label: 'MERIP and Marc Valeri: Oman\'s 2011 Sohar Protests, Kafala Labor, and Post-Qaboos Reforms',
-      url: 'https://merip.org/',
-      publisher: 'MERIP',
-      year: '2023',
-      excerpt: 'Analyzes oil dependency, migrant worker conditions, and youth unemployment protests.',
-    },
+      "id": 2,
+      "citationId": "project-merip-jordans-2018-anti-imf-strike-teachers-syndicate-an",
+      "excerpt": "Analyzes oil dependency, migrant worker conditions, and youth unemployment protests."
+    }
   ],
 };

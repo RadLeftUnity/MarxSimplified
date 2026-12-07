@@ -108,32 +108,20 @@ Simultaneously, the Rama administration revised environmental protection laws to
 
   sources: [
     {
-      id: 1,
-      label: 'The Albanian Revolution and Anti-Feudal Transformation',
-      publisher: 'Enver Hoxha / Workers\' Publishing House',
-      year: '1975',
-      excerpt: 'First-hand account of the 1944 Partisan liberation, agrarian reform laws, and the total eradication of illiteracy.',
+      "id": 1,
+      "citationId": "house-the-albanian-revolution-and-anti-feudal-transformation"
     },
     {
-      id: 2,
-      label: 'Albania: Defending Socialism against Imperialism and Revisionism',
-      publisher: 'William Ash / November 8th Publishing House',
-      year: '1974',
-      excerpt: 'Historical materialist study of the Soviet-Albanian split, 100% rural electrification, and Sino-Albanian economic cooperation.',
+      "id": 2,
+      "citationId": "house-albania-defending-socialism-against-imperialism-and-revisi"
     },
     {
-      id: 3,
-      label: 'From Autarky to Anarchy: IMF Shock Therapy and the 1997 Pyramid Scheme Crisis in Albania',
-      publisher: 'Cambridge University Press',
-      year: '2001',
-      excerpt: 'Comprehensive study of post-1991 privatization, financial deregulation, and the 1997 armed revolt.',
+      "id": 3,
+      "citationId": "press-from-autarky-to-anarchy-imf-shock-therapy-and-the-1997-pyr"
     },
     {
-      id: 4,
-      label: 'Emigration, Remittances and NATO Integration in Modern Albania',
-      publisher: 'Routledge Balkan Studies',
-      year: '2018',
-      excerpt: 'Investigation of worker emigration to Italy and Greece, Kuçovë NATO airbase, and modern political economy.',
-    },
+      "id": 4,
+      "citationId": "studies-emigration-remittances-and-nato-integration-in-modern-al"
+    }
   ],
 };

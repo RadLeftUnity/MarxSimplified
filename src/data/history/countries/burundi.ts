@@ -83,26 +83,17 @@ Under President **Évariste Ndayishimiye**, Burundi restored regional ties with 
 
   sources: [
     {
-      id: 1,
-      label: 'René Lemarchand, Burundi: Ethnic Conflict and Genocide (Louis Rwagasore and 1972)',
-      publisher: 'Cambridge University Press',
-      year: '1994',
-      excerpt: 'Documents Rwagasore\'s anti-colonial UPRONA movement, Belgian colonial meddling, and 1972 massacres.',
+      "id": 1,
+      "citationId": "press-ren-lemarchand-burundi-ethnic-conflict-and-genocide-louis"
     },
     {
-      id: 2,
-      label: 'Patricia Daley, Gender and Genocide in Burundi: The Search for Spaces of Peace',
-      publisher: 'James Currey',
-      year: '2008',
-      excerpt: 'Analyzes the 1993 assassination of Melchior Ndadaye, civil war, and political economy.',
+      "id": 2,
+      "citationId": "currey-patricia-daley-gender-and-genocide-in-burundi-the-search"
     },
     {
-      id: 3,
-      label: 'World Bank and ROAPE: Burundi\'s Agrarian Economy and Foreign-Exchange Crisis',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE',
-      year: '2024',
-      excerpt: 'Covers coffee/tea export dependency, aid sanctions, and post-2015 economic pressures.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Covers coffee/tea export dependency, aid sanctions, and post-2015 economic pressures."
+    }
   ],
 };

@@ -137,32 +137,20 @@ Domestically, militarized RCMP tactical squads systematically invade sovereign W
 
   sources: [
     {
-      id: 1,
-      label: 'Clearing the Plains: Disease, Politics of Starvation, and the Loss of Aboriginal Life',
-      publisher: 'James Daschuk / University of Regina Press',
-      year: '2013',
-      excerpt: 'Landmark historical study documenting Canadian state starvation policies, Indian Act dispossession, and Residential School genocide.',
+      "id": 1,
+      "citationId": "press-clearing-the-plains-disease-politics-of-starvation-and-the"
     },
     {
-      id: 2,
-      label: 'Soldiers and Strikers: The 1919 Winnipeg General Strike and Canadian Working-Class History',
-      publisher: 'Norman Penner / James Lorimer & Company',
-      year: '1975',
-      excerpt: 'Definitive account of the 1919 Winnipeg General Strike, RCMP state repression, and the founding of the Communist Party of Canada.',
+      "id": 2,
+      "citationId": "company-soldiers-and-strikers-the-1919-winnipeg-general-strike-a"
     },
     {
-      id: 3,
-      label: 'Tommy Douglas and the Fight for Medicare in Saskatchewan',
-      publisher: 'A.W. Johnson / University of Toronto Press',
-      year: '2004',
-      excerpt: 'Historical study of North America\'s first single-payer public healthcare victory against corporate doctor cartel strikes.',
+      "id": 3,
+      "citationId": "press-tommy-douglas-and-the-fight-for-medicare-in-saskatchewan"
     },
     {
-      id: 4,
-      label: 'Imperial Canada: Mining Cartels, Settler Colonialism and NATO Proxy Warfare',
-      publisher: 'Yves Engler / Fernwood Publishing (Imperialist Canada)',
-      year: '2010',
-      excerpt: 'Critical political economy detailing Canadian mining cartel dominance in the Global South, NATO interventions, and Wet\'suwet\'en land defense.',
-    },
+      "id": 4,
+      "citationId": "canada-imperial-canada-mining-cartels-settler-colonialism-and-na"
+    }
   ],
 };

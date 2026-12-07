@@ -101,32 +101,20 @@ The Egyptian military's economic empire continued expanding through mega-project
 
   sources: [
     {
-      id: 1,
-      label: 'Nasser: The Last Arab',
-      publisher: 'Said Aburish / St. Martin\'s Press',
-      year: '2004',
-      excerpt: 'Comprehensive biography documenting Nasser\'s land reform program, Suez nationalization, and pan-Arab socialist leadership.',
+      "id": 1,
+      "citationId": "press-nasser-the-last-arab"
     },
     {
-      id: 2,
-      label: 'Egypt: The Moment of Change',
-      publisher: 'Rabab El-Mahdi & Philip Marfleet / Zed Books',
-      year: '2009',
-      excerpt: 'Historical materialist analysis of Sadat\'s Infitah neoliberalism, Camp David class betrayal, and military-capitalist state formation under Mubarak.',
+      "id": 2,
+      "citationId": "books-egypt-the-moment-of-change"
     },
     {
-      id: 3,
-      label: 'The Army and the Economy in Egypt',
-      publisher: 'Robert Springborg / Survival: Global Politics and Strategy',
-      year: '2023',
-      excerpt: 'Documenting the Egyptian Armed Forces\' 30-40% control of the economy through 3,000+ enterprises using conscript labor and tax exemptions.',
+      "id": 3,
+      "citationId": "strategy-the-army-and-the-economy-in-egypt"
     },
     {
-      id: 4,
-      label: 'Egypt\'s Coup, the Rabaa Massacre & IMF Debt Trap',
-      publisher: 'Human Rights Watch & International Monetary Fund Country Reports',
-      year: '2024',
-      excerpt: 'Documentation of the 2013 Sisi coup, Rabaa Square massacre of 800+ protesters, $12B Saudi-UAE bailout, and IMF structural adjustment driving 35%+ inflation.',
-    },
+      "id": 4,
+      "citationId": "reports-egypts-coup-the-rabaa-massacre-imf-debt-trap"
+    }
   ],
 };

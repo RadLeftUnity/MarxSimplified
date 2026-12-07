@@ -70,25 +70,16 @@ Transitioning to a constitutional monarchy in 2008, Bhutan expanded rural clinic
 
   sources: [
     {
-      id: 1,
-      label: 'Karma Phuntsho, The History of Bhutan (Monarchy, Serfdom Abolition, and India Treaties)',
-      publisher: 'Random House India',
-      year: '2013',
-      excerpt: 'Comprehensive history of the Wangchuck monarchy, 1950s land reform, and Indo-Bhutan relations.',
+      "id": 1,
+      "citationId": "india-karma-phuntsho-the-history-of-bhutan-monarchy-serfdom-abol"
     },
     {
-      id: 2,
-      label: 'Michael Hutt, Unbecoming Citizens: Culture, Nationhood, and the Flight of Refugees from Bhutan',
-      publisher: 'Oxford University Press',
-      year: '2003',
-      excerpt: 'Documents the 1988 to 1992 expulsion of ~100,000 Lhotshampa farmers from southern Bhutan.',
+      "id": 2,
+      "citationId": "press-michael-hutt-unbecoming-citizens-culture-nationhood-and-th"
     },
     {
-      id: 3,
-      label: 'World Bank and The Diplomat: Bhutan\'s Hydropower Debt and Youth Emigration Crisis',
-      publisher: 'The Diplomat / World Bank',
-      year: '2024',
-      excerpt: 'Analyzes hydropower dependency on India and large-scale youth emigration.',
-    },
+      "id": 3,
+      "citationId": "bank-world-bank-and-the-diplomat-bhutans-hydropower-debt-and-you"
+    }
   ],
 };

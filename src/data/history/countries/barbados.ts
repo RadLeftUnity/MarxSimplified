@@ -80,32 +80,20 @@ Furthermore, Barbados suffers from climate imperialism: Western industrialized n
 
   sources: [
     {
-      id: 1,
-      label: 'Capitalism and Slavery',
-      publisher: 'Eric Williams / University of North Carolina Press',
-      year: '1944',
-      excerpt: 'Landmark Marxist economic study demonstrating how Barbadian and West Indian sugar monoculture generated the primary capital accumulation that financed the British Industrial Revolution.',
+      "id": 1,
+      "citationId": "press-capitalism-and-slavery"
     },
     {
-      id: 2,
-      label: 'The 1661 Barbados Slave Act Historical Record',
-      publisher: 'Colonial Assembly of Barbados / British Public Record Office',
-      year: '1661',
-      excerpt: 'Historical legal documentation defining enslaved Africans as chattel property, providing the legal template for British colonial slave codes.',
+      "id": 2,
+      "citationId": "office-the-1661-barbados-slave-act-historical-record"
     },
     {
-      id: 3,
-      label: 'Bussa\'s Rebellion and the Abolition of British Slavery',
-      publisher: 'Hilary Beckles / Caribbean Universities Press',
-      year: '1998',
-      excerpt: 'Historical study of the 1816 Barbadian slave insurrection led by Bussa and its role in forcing the abolition of British chattel slavery.',
+      "id": 3,
+      "citationId": "press-bussas-rebellion-and-the-abolition-of-british-slavery"
     },
     {
-      id: 4,
-      label: 'Official Proclamation of the Republic of Barbados',
-      publisher: 'Government of Barbados',
-      year: '2021',
-      excerpt: 'Official state documentation severing constitutional ties with the British Crown and establishing a parliamentary republic.',
-    },
+      "id": 4,
+      "citationId": "barbados-official-proclamation-of-the-republic-of-barbados"
+    }
   ],
 };

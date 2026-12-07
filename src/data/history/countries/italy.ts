@@ -137,32 +137,20 @@ To crush mounting labor and student dissent, the Meloni administration introduce
 
   sources: [
     {
-      id: 1,
-      label: 'Selections from the Prison Notebooks of Antonio Gramsci',
-      publisher: 'Antonio Gramsci / International Publishers',
-      year: '1971',
-      excerpt: 'Foundational Western Marxist and Neo-Marxist text developing concepts of cultural hegemony, war of position, organic intellectuals, and passive revolution.',
+      "id": 1,
+      "citationId": "publishers-selections-from-the-prison-notebooks-of-antonio-grams"
     },
     {
-      id: 2,
-      label: 'The Italian Communist Party (PCI) and the Anti-Fascist Resistance (1943-1945)',
-      publisher: 'Paul Ginsborg / Penguin Books (A History of Contemporary Italy)',
-      year: '1990',
-      excerpt: 'Comprehensive historical account of Garibaldi Partisan Brigades, Togliatti\'s mass PCI party, and post-war democratic statehood.',
+      "id": 2,
+      "citationId": "italy-the-italian-communist-party-pci-and-the-anti-fascist-resis"
     },
     {
-      id: 3,
-      label: 'NATO\'s Secret Armies: Operation Gladio and Terrorism in Western Europe and The Years of Lead',
-      publisher: 'Daniele Ganser / Frank Cass Publishers',
-      year: '2005',
-      excerpt: 'Documentary investigation of CIA and NATO stay-behind network Operation Gladio, 1969 Piazza Fontana bombing, and strategy of tension.',
+      "id": 3,
+      "citationId": "publishers-natos-secret-armies-operation-gladio-and-terrorism-in"
     },
     {
-      id: 4,
-      label: 'Enrico Berlinguer, Eurocommunism and the Political Economy of Modern Italy',
-      publisher: 'Donald Sassoon / I.B. Tauris (The Strategy of the Italian Communist Party)',
-      year: '1981',
-      excerpt: 'Analysis of Eurocommunism, Historic Compromise, 1984 Berlinguer funeral, and post-1991 neoliberal restructuring.',
-    },
+      "id": 4,
+      "citationId": "party-enrico-berlinguer-eurocommunism-and-the-political-economy"
+    }
   ],
 };

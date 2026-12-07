@@ -80,32 +80,20 @@ Furthermore, The Bahamas is severely impacted by climate imperialism. In Septemb
 
   sources: [
     {
-      id: 1,
-      label: 'Homeward Bound: A History of the Bahama Islands to 1838',
-      publisher: 'Michael Craton / University of Georgia Press',
-      year: '1986',
-      excerpt: 'Comprehensive historical analysis of Lucayan extermination, British plantation slavery, and Pompey\'s 1830 Exuma slave revolt.',
+      "id": 1,
+      "citationId": "press-homeward-bound-a-history-of-the-bahama-islands-to-1838"
     },
     {
-      id: 2,
-      label: 'Islanders in the Stream: A History of the Bahamian People',
-      publisher: 'Michael Craton and Gail Saunders / University of Georgia Press',
-      year: '1998',
-      excerpt: 'Two-volume history examining the Bay Street Boys merchant oligarchy, contraband trade, and working-class resistance.',
+      "id": 2,
+      "citationId": "press-islanders-in-the-stream-a-history-of-the-bahamian-people"
     },
     {
-      id: 3,
-      label: 'The Faith that Moved the Mountain: Sir Randol Fawkes',
-      publisher: 'Randol Fawkes / Memorial Publishing',
-      year: '1979',
-      excerpt: 'Autobiographical account of the 1958 Nassau General Strike and the labor movement\'s role in dismantling colonial oligarchy.',
+      "id": 3,
+      "citationId": "publishing-the-faith-that-moved-the-mountain-sir-randol-fawkes"
     },
     {
-      id: 4,
-      label: 'Pindling: The Making of the Father of the Nation',
-      publisher: 'Michael Craton / Macmillan Caribbean',
-      year: '2002',
-      excerpt: 'Biographical study of Lynden Pindling, the Quiet Revolution, and the achievement of Bahamian independence in 1973.',
-    },
+      "id": 4,
+      "citationId": "caribbean-pindling-the-making-of-the-father-of-the-nation"
+    }
   ],
 };

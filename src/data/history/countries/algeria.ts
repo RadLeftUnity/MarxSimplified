@@ -137,32 +137,20 @@ Algeria maintains an independent anti-imperialist foreign policy, refusing to no
 
   sources: [
     {
-      id: 1,
-      label: 'The Wretched of the Earth & The Algerian Revolution',
-      publisher: 'Frantz Fanon / Grove Press',
-      year: '1961',
-      excerpt: 'World-historic theoretical analysis of anti-colonial revolutionary violence, FLN armed struggle, and decolonization.',
+      "id": 1,
+      "citationId": "press-the-wretched-of-the-earth-the-algerian-revolution"
     },
     {
-      id: 2,
-      label: 'China and the Algerian War of Independence (1958-1962)',
-      publisher: 'Mohamed El-Khawas / Journal of Modern African Studies',
-      year: '1977',
-      excerpt: 'Archival study documenting China as 1st non-Arab state to arm and finance the FLN provisional government.',
+      "id": 2,
+      "citationId": "studies-china-and-the-algerian-war-of-independence-1958-1962"
     },
     {
-      id: 3,
-      label: 'A Savage War of Peace: Algeria 1954-1962 & Post-Independence Oil Nationalization',
-      publisher: 'Alistair Horne / New York Review Books',
-      year: '1977',
-      excerpt: 'Comprehensive history of FLN guerrilla war, 1971 Sonatrach oil nationalization, and Houari Boumédiène\'s NIEO leadership.',
+      "id": 3,
+      "citationId": "books-a-savage-war-of-peace-algeria-1954-1962-post-independence"
     },
     {
-      id: 4,
-      label: 'Algeria: Revolution Revisited, China BRI Infrastructure and the Hirak Movement',
-      publisher: 'Hugh Roberts / Verso Books',
-      year: '2017',
-      excerpt: 'Political economy analysis of post-1962 state development, China strategic partnership, and Hirak anti-oligarchic protests.',
-    },
+      "id": 4,
+      "citationId": "books-algeria-revolution-revisited-china-bri-infrastructure-and"
+    }
   ],
 };

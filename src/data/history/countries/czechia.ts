@@ -82,25 +82,16 @@ However, real estate privatization has created severe housing affordability cris
 
   sources: [
     {
-      id: 1,
-      label: 'Kupónová Privatizace: The Capitalist Transformation and Sale of Czech Industry',
-      publisher: 'Central European University Press',
-      year: '1998',
-      excerpt: 'Statistical analysis of voucher privatization, bank acquisition, and foreign corporate entry in Czechia.'
+      "id": 1,
+      "citationId": "press-kup-nov-privatizace-the-capitalist-transformation-and-sale"
     },
     {
-      id: 2,
-      label: 'The Velvet Divorce: The Dismantling of the Czechoslovak Socialist Federation',
-      publisher: 'Oxford University Press',
-      year: '1995',
-      excerpt: 'Detailed political study of the 1993 partition and its economic consequences.'
+      "id": 2,
+      "citationId": "press-the-velvet-divorce-the-dismantling-of-the-czechoslovak-soc"
     },
     {
-      id: 3,
-      label: 'German Capital and the Subcontracting Economy: Czechia in the EU Single Market',
-      publisher: 'Routledge Economic Archive',
-      year: '2012',
-      excerpt: 'Investigation of Czech automotive integration into German manufacturing chains.'
+      "id": 3,
+      "citationId": "archive-german-capital-and-the-subcontracting-economy-czechia-in"
     }
   ]
 };

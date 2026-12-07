@@ -70,26 +70,17 @@ In 2020, opposition coalition **LDS** led by **Wavel Ramkalawan** won the presid
 
   sources: [
     {
-      id: 1,
-      label: 'Kevin Shillington, Albert René: The Father of Modern Seychelles',
-      publisher: 'University of Western Australia Press',
-      year: '2014',
-      excerpt: 'Biography detailing the 1977 socialist revolution, free healthcare/education, and non-alignment.',
+      "id": 1,
+      "citationId": "press-kevin-shillington-albert-ren-the-father-of-modern-seychell"
     },
     {
-      id: 2,
-      label: 'Truth and Reconciliation Commission (South Africa) and UN Security Council Report on the 1981 Seychelles Mercenary Attack',
-      publisher: 'UNSC / TRC',
-      year: '1982',
-      excerpt: 'Documents apartheid South Africa\'s 1981 "Mad Mike" Hoare mercenary invasion attempt.',
+      "id": 2,
+      "citationId": "trc-truth-and-reconciliation-commission-south-africa-and-un-secu"
     },
     {
-      id: 3,
-      label: 'World Bank and IMF: Seychelles Blue Economy, 2008 Debt Restructuring, and Tourism',
-      url: 'https://www.imf.org/',
-      publisher: 'IMF',
-      year: '2024',
-      excerpt: 'Analyzes Seychelles\' human development gains, 2008 IMF program, and tourism vulnerability.',
-    },
+      "id": 3,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria",
+      "excerpt": "Analyzes Seychelles' human development gains, 2008 IMF program, and tourism vulnerability."
+    }
   ],
 };

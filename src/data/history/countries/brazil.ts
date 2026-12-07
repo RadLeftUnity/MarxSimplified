@@ -95,34 +95,21 @@ In 2016, right-wing elites ousted President Dilma Rousseff via a parliamentary c
 
   sources: [
     {
-      id: 1,
-      label: 'Clóvis Moura, Rebeliões da Senzala (Rebellions of the Slave Quarters)',
-      publisher: 'Editora Anita Garibaldi',
-      year: '1959',
-      excerpt: 'Pioneering Brazilian Marxist analysis of enslaved Afro-Brazilian resistance and Quilombo struggles.',
+      "id": 1,
+      "citationId": "garibaldi-cl-vis-moura-rebeli-es-da-senzala-rebellions-of-the-sl"
     },
     {
-      id: 2,
-      label: 'National Security Archive: Brazil Marks 50th Anniversary of 1964 Military Coup (Operation Brother Sam)',
-      url: 'https://nsarchive.gwu.edu/',
-      publisher: 'George Washington University',
-      year: '2014',
-      excerpt: 'Declassified White House tapes and Pentagon records detailing US logistical support for the 1964 coup.',
+      "id": 2,
+      "citationId": "university-national-security-archive-declassified-us-records-on",
+      "excerpt": "Declassified White House tapes and Pentagon records detailing US logistical support for the 1964 coup."
     },
     {
-      id: 3,
-      label: 'Sue Branford and Jan Rocha, Cutting the Wire: The Story of the Landless Movement in Brazil',
-      publisher: 'Latin America Bureau',
-      year: '2002',
-      excerpt: 'Documents the MST\'s land occupations, cooperative agriculture, and struggle against latifundio monopolies.',
+      "id": 3,
+      "citationId": "bureau-sue-branford-and-jan-rocha-cutting-the-wire-the-story-of"
     },
     {
-      id: 4,
-      label: 'New Development Bank (BRICS): Brazil Founding Membership and Multipolar Finance',
-      url: 'https://www.ndb.int/',
-      publisher: 'New Development Bank',
-      year: '2024',
-      excerpt: 'Overview of Brazil\'s role in building alternative Global South development finance.',
-    },
+      "id": 4,
+      "citationId": "bank-new-development-bank-brics-brazil-founding-membership-and-m"
+    }
   ],
 };

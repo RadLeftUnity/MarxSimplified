@@ -168,32 +168,20 @@ Between 2024 and 2026, the loss of affordable pipeline energy, soaring military 
 
   sources: [
     {
-      id: 1,
-      label: 'The German Revolution 1918-1923',
-      publisher: 'Pierre Broué / Haymarket Books',
-      year: '2006',
-      excerpt: 'Comprehensive history of the German November Revolution, the Workers\' and Soldiers\' Councils, Spartacist uprising, and the murder of Luxemburg and Liebknecht.',
+      "id": 1,
+      "citationId": "books-the-german-revolution-1918-1923"
     },
     {
-      id: 2,
-      label: 'Stasi State or Socialist Paradise? The German Democratic Republic Through the Eyes of Demystification',
-      publisher: 'Bruni de la Motte and John Green / Artery Publications',
-      year: '2015',
-      excerpt: 'Empirical analysis of social achievements, universal housing, women\'s rights, and economic planning in East Germany (GDR).',
+      "id": 2,
+      "citationId": "publications-stasi-state-or-socialist-paradise-the-german-democr"
     },
     {
-      id: 3,
-      label: 'The Capitalist Annexation of East Germany: The Treuhand Experience',
-      publisher: 'Victor Grossman / Monthly Review Press',
-      year: '2003',
-      excerpt: 'Detailed investigation of the Treuhand agency\'s liquidation of 14,000 East German state enterprises following the 1990 annexation.',
+      "id": 3,
+      "citationId": "press-the-capitalist-annexation-of-east-germany-the-treuhand-exp"
     },
     {
-      id: 4,
-      label: 'The Anti-Socialist Law and German Social Democracy',
-      publisher: 'Vernon L. Lidtke / Princeton University Press',
-      year: '1966',
-      excerpt: 'Historical study of Bismarck\'s anti-socialist laws and the underground struggle of the German working class.',
-    },
+      "id": 4,
+      "citationId": "press-the-anti-socialist-law-and-german-social-democracy"
+    }
   ],
 };

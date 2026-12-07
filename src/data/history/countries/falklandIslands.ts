@@ -78,26 +78,16 @@ After the British submarine sinking of the *ARA General Belgrano* outside the ex
 
   sources: [
     {
-      id: 1,
-      label: 'Lawrence Freedman, The Official History of the Falklands Campaign (1833 Seizure and Sovereignty Dispute)',
-      publisher: 'Routledge',
-      year: '2005',
-      excerpt: 'Covers the 1833 British seizure, the Falkland Islands Company, and 1960s UN Resolution 2065.',
+      "id": 1,
+      "citationId": "routledge-lawrence-freedman-the-official-history-of-the-falkland"
     },
     {
-      id: 2,
-      label: 'Anthony Barnett, Iron Britannia (Thatcher\'s 1982 War and Neoliberalism)',
-      publisher: 'Allison and Busby',
-      year: '1982',
-      excerpt: 'Classic British socialist analysis of how Thatcher weaponized the 1982 war to consolidate neoliberalism.',
+      "id": 2,
+      "citationId": "busby-anthony-barnett-iron-britannia-thatchers-1982-war-and-neol"
     },
     {
-      id: 3,
-      label: 'United Nations Special Committee on Decolonization: Question of the Falkland Islands (Malvinas)',
-      url: 'https://www.un.org/dppa/decolonization/',
-      publisher: 'United Nations',
-      year: '2024',
-      excerpt: 'Annual UN decolonization resolutions calling for bilateral sovereignty negotiations.',
-    },
+      "id": 3,
+      "citationId": "nations-united-nations-special-committee-on-decolonization-quest"
+    }
   ],
 };

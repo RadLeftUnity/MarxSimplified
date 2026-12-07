@@ -137,32 +137,20 @@ Today, the UK concentrates its entire Trident nuclear submarine fleet at Faslane
 
   sources: [
     {
-      id: 1,
-      label: 'The Highland Clearances: Landlord Capitalism and Gaelic Dispossession',
-      publisher: 'John Prebble / Penguin Books',
-      year: '1963',
-      excerpt: 'Landmark historical study of 18th-19th century landlord evictions, burning of crofts, and sheep pasture privatization in the Scottish Highlands.',
+      "id": 1,
+      "citationId": "books-the-highland-clearances-landlord-capitalism-and-gaelic-dis"
     },
     {
-      id: 2,
-      label: 'Red Clydeside: Class Struggle, John Maclean and the 1919 Battle of George Square',
-      publisher: 'Iain McLean / John Donald Publishers',
-      year: '1983',
-      excerpt: 'Definitive historical materialist study of Glasgow rent strikes, John Maclean\'s Marxist education, and British military tank deployments.',
+      "id": 2,
+      "citationId": "publishers-red-clydeside-class-struggle-john-maclean-and-the-191"
     },
     {
-      id: 3,
-      label: 'The UCS Work-In 1971: Workers\' Control on the River Clyde',
-      publisher: 'Willie Thompson & Finlay Hart / Lawrence & Wishart',
-      year: '1972',
-      excerpt: 'Documentary account of Jimmy Reid and Jimmy Airlie leading the 1971 Upper Clyde Shipbuilders occupation and workers\' control.',
+      "id": 3,
+      "citationId": "wishart-the-ucs-work-in-1971-workers-control-on-the-river-clyde"
     },
     {
-      id: 4,
-      label: 'North Sea Oil Plunder, Thatcherism and the 2014 Scottish Independence Struggle',
-      publisher: 'Tom Nairn / Verso Books (The Break-Up of Britain)',
-      year: '2014',
-      excerpt: 'Critical political economy detailing North Sea oil wealth drain to London financial capital, Faslane nuclear bases, and Scottish sovereignty.',
-    },
+      "id": 4,
+      "citationId": "britain-north-sea-oil-plunder-thatcherism-and-the-2014-scottish"
+    }
   ],
 };

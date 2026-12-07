@@ -35,6 +35,13 @@ In 1971, after a brief pro-communist officer coup failed, General Jaafar Nimeiry
     'IMF fuel and bread subsidy cuts under both Bashir and post-2019 transitional elites sparked mass working-class impoverishment.'
   ],
 
+  geopolitics: {
+    imperialismDetails: 'After British colonial rule built the Gezira Scheme cotton plantations and partitioned north and south under divide-and-rule, post-1971 Sudan faced IMF subsidy austerity, the 1998 US bombing of the Al-Shifa pharmaceutical plant, sweeping US sanctions, and post-2018 UAE gold extraction and arms backing for the Rapid Support Forces.',
+    allies: ['Sudanese Communist Party (Domestic Vanguard)', 'Resistance Committees (Domestic Mutual Aid)'],
+    enemies: ['United Kingdom (Historic Condominium)', 'United States (Sanctions and IMF Austerity)', 'United Arab Emirates (Gold Smuggling and RSF Backing)'],
+    regionalBlocs: ['African Union (AU)', 'IGAD', 'Arab League'],
+  },
+
   quickFacts: [
     { label: 'Atbara Railway Workers and SCP', value: 'Sudan\'s railway union and Communist Party led the 1964 October Revolution [1]' },
     { label: 'Fatima Ahmed Ibrahim (1952)', value: 'Co-founded the Sudanese Women\'s Union and became Africa\'s first female parliamentarian (1965) [1]' },
@@ -95,26 +102,17 @@ In April 2023, rivalry between the SAF and RSF over gold and military integratio
 
   sources: [
     {
-      id: 1,
-      label: 'Ahmad Sikainga, City of Steel and Fire: A Social History of Atbara, Sudan\'s Railway Town',
-      publisher: 'Heinemann',
-      year: '2002',
-      excerpt: 'Social history of Atbara\'s railway unions, the Sudanese Communist Party, and the 1964 revolution.',
+      "id": 1,
+      "citationId": "heinemann-ahmad-sikainga-city-of-steel-and-fire-a-social-history"
     },
     {
-      id: 2,
-      label: 'Tareq Y. Ismael, The Sudanese Communist Party: Ideology and Party Politics',
-      publisher: 'Routledge',
-      year: '2013',
-      excerpt: 'Documents the SCP\'s mass base, Fatima Ahmed Ibrahim\'s organizing, and the 1971 purges.',
+      "id": 2,
+      "citationId": "routledge-tareq-y-ismael-the-sudanese-communist-party-ideology-a"
     },
     {
-      id: 3,
-      label: 'ROAPE and Middle East Research and Information Project (MERIP): Sudan\'s Revolution and Counter-Revolutionary War',
-      url: 'https://merip.org/',
-      publisher: 'MERIP / ROAPE',
-      year: '2024',
-      excerpt: 'Analyzes the 2018 to 2019 Resistance Committees, IMF austerity, and the 2023 SAF-RSF war.',
-    },
+      "id": 3,
+      "citationId": "project-merip-jordans-2018-anti-imf-strike-teachers-syndicate-an",
+      "excerpt": "Analyzes the 2018 to 2019 Resistance Committees, IMF austerity, and the 2023 SAF-RSF war."
+    }
   ],
 };

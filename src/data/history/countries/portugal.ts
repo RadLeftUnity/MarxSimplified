@@ -83,26 +83,17 @@ From 2015 to 2021, a historic parliamentary agreement (*Geringonça*) between th
 
   sources: [
     {
-      id: 1,
-      label: 'Kenneth Maxwell, The Making of Portuguese Democracy (Estado Novo and Colonial Wars)',
-      publisher: 'Cambridge University Press',
-      year: '1995',
-      excerpt: 'Covers Salazar\'s dictatorship, PIDE repression, and the African colonial wars.',
+      "id": 1,
+      "citationId": "press-kenneth-maxwell-the-making-of-portuguese-democracy-estado"
     },
     {
-      id: 2,
-      label: 'Raquel Varela, A People\'s History of the Portuguese Revolution (1974 to 1975 PREC)',
-      publisher: 'Pluto Press',
-      year: '2019',
-      excerpt: 'Marxist people\'s history of factory commissions, Alentejo land occupations, and the November 1975 halt.',
+      "id": 2,
+      "citationId": "press-raquel-varela-a-peoples-history-of-the-portuguese-revoluti"
     },
     {
-      id: 3,
-      label: 'New Left Review and Jacobin: Portugal\'s Troika Austerity, Geringonça, and Housing Crisis',
-      url: 'https://jacobin.com/',
-      publisher: 'Jacobin / NLR',
-      year: '2024',
-      excerpt: 'Analyzes Eurozone privatization, the 2015 left parliamentary pact, and housing speculation.',
-    },
+      "id": 3,
+      "citationId": "jacobin-eurasianet-and-jacobin-kazakhstans-january-2022-uprising",
+      "excerpt": "Analyzes Eurozone privatization, the 2015 left parliamentary pact, and housing speculation."
+    }
   ],
 };

@@ -29,6 +29,13 @@ However, Danish welfare capitalism rests on deep capitalist concentration: globa
     "Danish sovereign control over Greenland faces imperialist pressure over Arctic mineral reserves and strategic radar installations."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'A founding 1949 NATO member integrated into the US-led imperialist bloc via the 1951 Greenland base accord and the 2023 Defense Cooperation Agreement, Denmark simultaneously exercises colonial authority over Greenland (historically through the Royal Greenland Trading Department and formerly via Iceland\'s Crown trade monopoly) while exporting global maritime capital through A.P. Moller-Maersk.',
+    allies: ['United States (NATO and 2023 Defense Pact)', 'United Kingdom', 'European Union', 'Nordic NATO States'],
+    enemies: ['Working-Class Anti-War Movements', 'Greenlandic Decolonization (Targeted Sovereignty)'],
+    regionalBlocs: ['NATO', 'European Union (EU)', 'Nordic Council'],
+  },
+
   quickFacts: [
     { label: '1933 Kanslergade Welfare Pact', value: 'Social Democratic compromise establishing universal healthcare, pensions & labor agreements [1]' },
     { label: 'Maersk & Novo Nordisk Monopolies', value: 'World\'s largest container shipping cartel (Maersk) & pharmaceutical giant driving GDP [2]' },
@@ -77,32 +84,20 @@ Economically, pharmaceutical giant **Novo Nordisk** (Ozempic/Wegovy) generated a
 
   sources: [
     {
-      id: 1,
-      label: 'The Danish Welfare State: From Kanslergade to the Modern Nordic Model',
-      publisher: 'Niels Finn Christiansen / Copenhagen University Press',
-      year: '2006',
-      excerpt: 'Historical study of the 1933 Kanslergade Agreement, Social Democracy, and labor market agreements.',
+      "id": 1,
+      "citationId": "press-the-danish-welfare-state-from-kanslergade-to-the-modern-no"
     },
     {
-      id: 2,
-      label: 'Maersk and the Globalization of Shipping Monopoly Capital',
-      publisher: 'Chris Jephson & Henning Morgen / Palgrave Macmillan',
-      year: '2014',
-      excerpt: 'Corporate economic history of A.P. Moller-Maersk container shipping and tax structure.',
+      "id": 2,
+      "citationId": "macmillan-maersk-and-the-globalization-of-shipping-monopoly-capi"
     },
     {
-      id: 3,
-      label: 'Greenland (*Kalaallit Nunaat*), Danish Colonial Sovereignty and US Base Agreements',
-      publisher: 'Arctic Institute & Nordic Council Reports',
-      year: '2022',
-      excerpt: 'Documentation of Danish constitutional relationship with Greenland, Pituffik Space Base, and Arctic rare earth mineral interests.',
+      "id": 3,
+      "citationId": "reports-greenland-kalaallit-nunaat-danish-colonial-sovereignty-a"
     },
     {
-      id: 4,
-      label: 'Danish Anti-Immigration Policy & Novo Nordisk Economic Impact Report',
-      publisher: 'Danish National Institute of Social Research & Danmarks Nationalbank',
-      year: '2024',
-      excerpt: 'Analysis of Social Democratic migration legislation and Novo Nordisk pharmaceutical market dominance.',
-    },
+      "id": 4,
+      "citationId": "nationalbank-danish-anti-immigration-policy-novo-nordisk-economi"
+    }
   ],
 };

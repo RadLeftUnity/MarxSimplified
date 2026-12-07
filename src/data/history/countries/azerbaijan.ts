@@ -76,26 +76,17 @@ Ahead of hosting the 2024 UN COP29 climate summit in Baku, authorities escalated
 
   sources: [
     {
-      id: 1,
-      label: 'Ronald Grigor Suny, The Baku Commune, 1917 to 1918: Class and Nationality in the Russian Revolution',
-      publisher: 'Princeton University Press',
-      year: '1972',
-      excerpt: 'Classic Marxist history of Baku\'s multi-ethnic oil workers and the 1918 Baku Commune.',
+      "id": 1,
+      "citationId": "press-ronald-grigor-suny-the-baku-commune-1917-to-1918-class-and"
     },
     {
-      id: 2,
-      label: 'Thomas de Waal, Black Garden: Armenia and Azerbaijan Through Peace and War',
-      publisher: 'NYU Press',
-      year: '2013',
-      excerpt: 'Covers the 1988 to 1994 Nagorno-Karabakh conflict, Heydar Aliyev, and the 1994 BP oil deal.',
+      "id": 2,
+      "citationId": "press-thomas-de-waal-black-garden-armenia-and-azerbaijan-through",
+      "excerpt": "Covers the 1988 to 1994 Nagorno-Karabakh conflict, Heydar Aliyev, and the 1994 BP oil deal."
     },
     {
-      id: 3,
-      label: 'Human Rights Watch and Eurasianet: Azerbaijan\'s 2023 Karabakh Offensive and Domestic Repression',
-      url: 'https://www.hrw.org/',
-      publisher: 'HRW / Eurasianet',
-      year: '2024',
-      excerpt: 'Documents the 2020 to 2023 Karabakh wars, gas deals with the EU, and pre-COP29 arrests.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-human-rights-watch-and-eurasianet-azerbaijans-2023-ka"
+    }
   ],
 };

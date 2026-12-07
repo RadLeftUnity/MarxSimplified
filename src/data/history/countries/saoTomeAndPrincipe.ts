@@ -80,18 +80,12 @@ However, departing Portuguese managers sabotaged machinery, global cocoa prices 
 
   sources: [
     {
-      id: 1,
-      label: 'Gerhard Seibert, Comrades, Clients and Cousins: Colonialism, Socialism and Democratization in São Tomé and Príncipe',
-      publisher: 'Brill',
-      year: '2006',
-      excerpt: 'Comprehensive political economy of Portuguese cocoa roças, the 1953 Batepá Massacre, and MLSTP.',
+      "id": 1,
+      "citationId": "brill-gerhard-seibert-comrades-clients-and-cousins-colonialism-s"
     },
     {
-      id: 2,
-      label: 'Tony Hodges and Malyn Newitt, São Tomé and Príncipe: From Plantation Colony to Microstate',
-      publisher: 'Westview Press',
-      year: '1988',
-      excerpt: 'Documents post-1975 roça nationalizations, Cuban solidarity, and 1980s cocoa-price crisis.',
-    },
+      "id": 2,
+      "citationId": "press-tony-hodges-and-malyn-newitt-s-o-tom-and-pr-ncipe-from-pla"
+    }
   ],
 };

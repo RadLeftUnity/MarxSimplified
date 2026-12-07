@@ -83,25 +83,16 @@ In November 2024, tens of thousands marched in the **Hīkoi mō te Tiriti** to P
 
   sources: [
     {
-      id: 1,
-      label: 'Ranginui Walker, Ka Whawhai Tonu Matou: Struggle Without End (Māori Resistance and Te Tiriti)',
-      publisher: 'Penguin',
-      year: '1990',
-      excerpt: 'Foundational Māori history of the Treaty of Waitangi, 1860s land confiscations, and modern activism.',
+      "id": 1,
+      "citationId": "penguin-ranginui-walker-ka-whawhai-tonu-matou-struggle-without-e"
     },
     {
-      id: 2,
-      label: 'Michael King, The Penguin History of New Zealand',
-      publisher: 'Penguin',
-      year: '2003',
-      excerpt: 'Documents the 1935 welfare state, 1951 Waterfront Lockout, and 1987 Nuclear-Free policy.',
+      "id": 2,
+      "citationId": "penguin-michael-king-the-penguin-history-of-new-zealand"
     },
     {
-      id: 3,
-      label: 'Jane Kelsey, The New Zealand Experiment: A World Model for Structural Adjustment? (Rogernomics)',
-      publisher: 'Auckland University Press',
-      year: '1995',
-      excerpt: 'Critical analysis of 1984 to 1994 neoliberal privatization, union collapse, and inequality.',
-    },
+      "id": 3,
+      "citationId": "press-jane-kelsey-the-new-zealand-experiment-a-world-model-for-s"
+    }
   ],
 };

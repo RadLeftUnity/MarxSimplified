@@ -1,17 +1,19 @@
 import React, { useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Calculator, GitCompareArrows, GraduationCap, Layers, Target } from 'lucide-react';
+import { Calculator, GitCompareArrows, GraduationCap, Layers, Target, Users } from 'lucide-react';
 import { DialecticalMaterialismWidget } from '../components/learn/DialecticalMaterialismWidget';
 import { HistoricalMaterialismWidget } from '../components/learn/HistoricalMaterialismWidget';
 import { SurplusValueWidget } from '../components/learn/SurplusValueWidget';
 import { ContradictionsWidget } from '../components/learn/ContradictionsWidget';
+import { ClassAnalysisWidget } from '../components/learn/ClassAnalysisWidget';
 import '../components/learn/Learn.css';
 
 export type LearnWidgetId =
   | 'dialectical-materialism'
   | 'contradictions'
   | 'historical-materialism'
-  | 'capital-and-surplus-value';
+  | 'capital-and-surplus-value'
+  | 'class-analysis';
 
 export interface LearnWidgetItem {
   id: LearnWidgetId;
@@ -44,6 +46,12 @@ export const LEARN_WIDGETS: LearnWidgetItem[] = [
     label: 'Capital and Surplus Value',
     description: 'Interactive calculator for Constant Capital, Variable Capital, Surplus Value, and Rate of Exploitation.',
     icon: <Calculator size={16} />,
+  },
+  {
+    id: 'class-analysis',
+    label: 'Class Analysis Quiz',
+    description: 'Interactive quiz identifying Bourgeoisie, Petty Bourgeoisie, Proletariat, and Lumpenproletariat positions and subversions based on relation to production.',
+    icon: <Users size={16} />,
   },
 ];
 
@@ -96,6 +104,7 @@ export const Learn: React.FC = () => {
           {activeWidget === 'contradictions' && <ContradictionsWidget />}
           {activeWidget === 'historical-materialism' && <HistoricalMaterialismWidget />}
           {activeWidget === 'capital-and-surplus-value' && <SurplusValueWidget />}
+          {activeWidget === 'class-analysis' && <ClassAnalysisWidget />}
         </div>
       </div>
     </main>

@@ -75,27 +75,17 @@ Today, Kazakhstan holds the world's largest uranium output (Kazatomprom) and ser
 
   sources: [
     {
-      id: 1,
-      label: 'Martha Brill Olcott, Kazakhstan: Unfulfilled Promise (1991 Referendum and Privatization)',
-      publisher: 'Carnegie Endowment',
-      year: '2010',
-      excerpt: 'Covers the March 1991 Soviet referendum, post-1991 asset privatization, and Nazarbayev\'s state.',
+      "id": 1,
+      "citationId": "endowment-martha-brill-olcott-kazakhstan-unfulfilled-promise-199"
     },
     {
-      id: 2,
-      label: 'Human Rights Watch: Striking Oil, Striking Workers (2011 Zhanaozen Massacre in Kazakhstan)',
-      url: 'https://www.hrw.org/',
-      publisher: 'HRW',
-      year: '2012',
-      excerpt: 'Documents oil-worker strikes, Western oil consortia, and police shootings in Zhanaozen.',
+      "id": 2,
+      "citationId": "eurasianet-human-rights-watch-and-eurasianet-azerbaijans-2023-ka",
+      "excerpt": "Documents oil-worker strikes, Western oil consortia, and police shootings in Zhanaozen."
     },
     {
-      id: 3,
-      label: 'Eurasianet and Jacobin: Kazakhstan\'s January 2022 Uprising and Fuel-Price Shock',
-      url: 'https://jacobin.com/',
-      publisher: 'Jacobin',
-      year: '2022',
-      excerpt: 'Analyzes working-class origins of the January 2022 protests and oligarchic wealth concentration.',
-    },
+      "id": 3,
+      "citationId": "jacobin-eurasianet-and-jacobin-kazakhstans-january-2022-uprising"
+    }
   ],
 };

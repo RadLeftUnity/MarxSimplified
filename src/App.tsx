@@ -14,11 +14,13 @@ import { Search } from './pages/Search';
 import { Authors } from './pages/Authors';
 import { History } from './pages/History';
 import { FAQ } from './pages/FAQ';
+import { Citations } from './pages/Citations';
 import { Learn, LEARN_WIDGETS } from './pages/Learn';
 import { AccessibilityPanel, DEFAULT_A11Y_SETTINGS } from './components/AccessibilityPanel';
 import type { AccessibilitySettings, ReaderFontSize, Theme } from './components/AccessibilityPanel';
 import { Loader2, AlertTriangle } from 'lucide-react';
 import { fetchCachedJSON, prefetchBookSummaries, fetchCachedTopicIndex, fetchSearchIndex, getTopicSlug } from './utils/dataCache';
+import { registerBooks } from './data/bookRegistry';
 import type { TopicGroup } from './utils/dataCache';
 import { DocumentHead } from './components/DocumentHead';
 
@@ -144,6 +146,7 @@ export default function App() {
           fetchCachedTopicIndex().catch((): TopicGroup[] => []),
         ]);
         setBooks(data.books);
+        registerBooks(data.books);
 
         const nextTopicBookMap: Record<string, Set<string>> = {};
         const bookTopicCounts: Record<string, Record<string, number>> = {};
@@ -301,12 +304,24 @@ export default function App() {
       navigate(slug ? `/glossary/${slug}` : '/glossary');
     };
 
+    const handleNavToBook = (e: Event) => {
+      const customEvent = e as CustomEvent<{ bookId?: string }>;
+      const bookId = customEvent.detail?.bookId;
+      if (bookId) {
+        setSelectedBookId(bookId);
+        setRootSubView('summary');
+        navigate(`/books/${bookId}`);
+      }
+    };
+
     window.addEventListener('hashchange', handleHashChange);
     window.addEventListener('navigate-to-glossary', handleNavToGlossary);
+    window.addEventListener('navigate-to-book', handleNavToBook);
 
     return () => {
       window.removeEventListener('hashchange', handleHashChange);
       window.removeEventListener('navigate-to-glossary', handleNavToGlossary);
+      window.removeEventListener('navigate-to-book', handleNavToBook);
     };
   }, []);
 
@@ -796,6 +811,17 @@ export default function App() {
             <Route path="/learn/:widgetSlug" element={<Learn />} />
 
             <Route
+              path="/citations"
+              element={
+                <Citations
+                  onSelectFaq={(faqId) => navigate(`/faq/${faqId}`)}
+                  onSelectCountry={(countryId) => navigate(`/history/${countryId}`)}
+                  onBack={handleGoHome}
+                />
+              }
+            />
+
+            <Route
               path="/faq/*"
               element={
                 <FAQ
@@ -862,6 +888,7 @@ export default function App() {
           onGoToGlossary={handleGoToGlossary}
           onGoToHistory={handleGoToHistory}
           onGoToFAQ={handleGoToFAQ}
+          onGoToCitations={() => navigate('/citations')}
           onGoToSearch={handleGoToSearch}
           onOpenA11y={() => setA11yOpen(true)}
         />

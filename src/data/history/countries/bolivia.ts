@@ -91,33 +91,20 @@ In October 2020, mass strikes and highway blockades by indigenous trade unions f
 
   sources: [
     {
-      id: 1,
-      label: 'Rebellion in the Veins: Political Struggle in Bolivia 1952-1982',
-      publisher: 'James Dunkerley / Verso Books',
-      year: '1984',
-      excerpt: 'Classic history of the 1952 Revolution, tin miners\' unionism, and anti-communist military dictatorships.',
+      "id": 1,
+      "citationId": "books-rebellion-in-the-veins-political-struggle-in-bolivia-1952"
     },
     {
-      id: 2,
-      label: 'Revolution at the Gates: The MAS and the Transformation of Bolivia',
-      publisher: 'Ben Dangl / Duke University Press',
-      year: '2010',
-      excerpt: 'In-depth account of the Water War, Gas War, and Evo Morales\'s social-communitarian economic model.',
+      "id": 2,
+      "citationId": "press-revolution-at-the-gates-the-mas-and-the-transformation-of"
     },
     {
-      id: 3,
-      label: 'The OAS & The 2019 Military Coup in Bolivia: Statistical Analysis',
-      publisher: 'Center for Economic and Policy Research (CEPR) - Mark Weisbrot & David Rosnick',
-      year: '2020',
-      url: 'https://cepr.net/report/observing-the-observers-the-oas-in-bolivia-2019/',
-      excerpt: 'Definitive statistical proof showing the OAS audit claims of fraud were completely fabricated to justify the military overthrow.',
+      "id": 3,
+      "citationId": "rosnick-the-oas-the-2019-military-coup-in-bolivia-statistical-an"
     },
     {
-      id: 4,
-      label: 'Elon Musk Twitter Admission on Bolivian Lithium Coup & Sacaba/Senkata Massacre Reports',
-      publisher: 'Inter-American Commission on Human Rights (IACHR) & Reuters Archives',
-      year: '2020',
-      excerpt: 'Documentation of the Sacaba and Senkata massacres under the Áñez dictatorship and Elon Musk\'s public confession regarding Western corporate lithium interests.',
-    },
+      "id": 4,
+      "citationId": "archives-elon-musk-twitter-admission-on-bolivian-lithium-coup-sa"
+    }
   ],
 };

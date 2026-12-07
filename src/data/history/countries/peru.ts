@@ -94,34 +94,21 @@ On December 7, 2022, after Castillo attempted to dissolve Congress, lawmakers im
 
   sources: [
     {
-      id: 1,
-      label: 'José Carlos Mariátegui, Seven Interpretive Essays on Peruvian Reality (1928)',
-      url: 'https://www.marxists.org/archive/mariateg/works/7-interpretive-essays/index.htm',
-      publisher: 'Marxists Internet Archive',
-      year: '1928',
-      excerpt: 'Classic Marxist analysis of Peru\'s semi-feudal land system, imperialism, and Indigenous communalism.',
+      "id": 1,
+      "citationId": "archive-jos-carlos-mari-tegui-seven-interpretive-essays-on-peruv"
     },
     {
-      id: 2,
-      label: 'Abraham Lowenthal, The Peruvian Experiment: Continuity and Change under Military Rule',
-      publisher: 'Princeton University Press',
-      year: '1975',
-      excerpt: 'Examines the 1968 to 1975 Velasco Alvarado oil nationalization and agrarian reform.',
+      "id": 2,
+      "citationId": "press-abraham-lowenthal-the-peruvian-experiment-continuity-and-c"
     },
     {
-      id: 3,
-      label: 'Jo-Marie Burt, Political Violence and the Authoritarian State in Peru',
-      publisher: 'Palgrave Macmillan',
-      year: '2007',
-      excerpt: 'Analyzes Fujimori\'s 1992 self-coup, neoliberal restructuring, and popular resistance.',
+      "id": 3,
+      "citationId": "macmillan-jo-marie-burt-political-violence-and-the-authoritarian"
     },
     {
-      id: 4,
-      label: 'NACLA: Peru\'s Crisis After the 2022 Ouster of Pedro Castillo',
-      url: 'https://nacla.org/',
-      publisher: 'NACLA',
-      year: '2023',
-      excerpt: 'Documents congressional obstruction, southern Andean protests, and state repression.',
-    },
+      "id": 4,
+      "citationId": "nacla-nacla-report-on-the-americas-chile-after-the-estallido-soc",
+      "excerpt": "Documents congressional obstruction, southern Andean protests, and state repression."
+    }
   ],
 };

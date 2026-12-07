@@ -1,5 +1,6 @@
 import React from 'react';
 import { highlightJargon } from '../data/glossary';
+import { renderTextWithBookReferences } from '../data/bookRegistry';
 
 interface FormattedTextProps {
   text: string;
@@ -224,19 +225,24 @@ function renderLeafText(
   citationRenderer?: ((citationNum: string) => React.ReactNode) | null
 ): React.ReactNode {
   if (!rawText) return null;
+  const renderHighlighted = (segment: string) =>
+    shouldHighlight
+      ? renderTextWithBookReferences(segment, (plain) => highlightJargon(plain))
+      : segment;
+
   if (!citationRenderer) {
-    return shouldHighlight ? highlightJargon(rawText) : rawText;
+    return renderHighlighted(rawText);
   }
   const parts = rawText.split(/(\[\d+\])/g);
   if (parts.length <= 1) {
-    return shouldHighlight ? highlightJargon(rawText) : rawText;
+    return renderHighlighted(rawText);
   }
   return parts.map((part, i) => {
     const match = part.match(/^\[(\d+)\]$/);
     if (match) {
       return <React.Fragment key={i}>{citationRenderer(match[1])}</React.Fragment>;
     }
-    return shouldHighlight ? highlightJargon(part) : part;
+    return <React.Fragment key={i}>{renderHighlighted(part)}</React.Fragment>;
   });
 }
 

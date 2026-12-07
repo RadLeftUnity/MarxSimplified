@@ -82,26 +82,16 @@ In 2023, the reformist **Move Forward Party** won first place, only to be blocke
 
   sources: [
     {
-      id: 1,
-      label: 'Chris Baker and Pasuk Phongpaichit, A History of Thailand (1932 Revolution and US Cold War Bases)',
-      publisher: 'Cambridge University Press',
-      year: '2022',
-      excerpt: 'Covers Pridi Banomyong, US Vietnam-War military basing, and 1997 IMF crisis.',
+      "id": 1,
+      "citationId": "press-chris-baker-and-pasuk-phongpaichit-a-history-of-thailand-1"
     },
     {
-      id: 2,
-      label: 'Thongchai Winichakul, Moments of Silence: The Unforgetting of the October 6, 1976 Massacre in Bangkok',
-      publisher: 'University of Hawaii Press',
-      year: '2020',
-      excerpt: 'Documents the 1976 Thammasat University massacre and the CPT rural insurgency.',
+      "id": 2,
+      "citationId": "press-thongchai-winichakul-moments-of-silence-the-unforgetting-o"
     },
     {
-      id: 3,
-      label: 'Giles Ji Ungpakorn and New Left Review: Thailand\'s Red Shirts, 2014 Coup, and 2020 Youth Protests',
-      url: 'https://newleftreview.org/',
-      publisher: 'New Left Review',
-      year: '2024',
-      excerpt: 'Marxist class analysis of Thai royalist-military coups, Thaksin, and Move Forward\'s 2024 dissolution.',
-    },
+      "id": 3,
+      "citationId": "review-giles-ji-ungpakorn-and-new-left-review-thailands-red-shir"
+    }
   ],
 };

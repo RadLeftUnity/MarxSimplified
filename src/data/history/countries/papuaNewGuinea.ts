@@ -81,26 +81,16 @@ In 2019, Bougainville voted 97.7 percent for independence, still awaiting Port M
 
   sources: [
     {
-      id: 1,
-      label: 'Hank Nelson and Donald Denoon, A Trial Separation: Australia and the Decolonisation of Papua New Guinea',
-      publisher: 'ANU Press',
-      year: '2005',
-      excerpt: 'Covers Australian colonial administration, indentured labor, and 1975 independence.',
+      "id": 1,
+      "citationId": "press-hank-nelson-and-donald-denoon-a-trial-separation-australia"
     },
     {
-      id: 2,
-      label: 'Kristian Lasslett, State Crime on the Margins of Empire (Rio Tinto and the Bougainville War)',
-      publisher: 'Pluto Press',
-      year: '2014',
-      excerpt: 'Marxist criminological study of Rio Tinto\'s Panguna mine and the Bougainville liberation struggle.',
+      "id": 2,
+      "citationId": "press-kristian-lasslett-state-crime-on-the-margins-of-empire-rio"
     },
     {
-      id: 3,
-      label: 'Jubilee Australia: On Shaky Ground (ExxonMobil PNG LNG) and 2023 US-PNG Defense Agreement',
-      url: 'https://www.jubileeaustralia.org/',
-      publisher: 'Jubilee Australia',
-      year: '2023',
-      excerpt: 'Documents how PNG LNG enriched foreign shareholders while leaving local communities impoverished.',
-    },
+      "id": 3,
+      "citationId": "australia-jubilee-australia-on-shaky-ground-exxonmobil-png-lng-a"
+    }
   ],
 };

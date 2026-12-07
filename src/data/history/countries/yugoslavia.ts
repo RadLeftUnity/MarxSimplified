@@ -35,6 +35,13 @@ Following the 1948 Tito-Stalin split, Yugoslavia pioneered **Workers' Self-Manag
     "Germany passed foreign assistance laws conditioning aid on republic-level independence elections, actively fueling ethnic chauvinism. In 1999, NATO launched a 78-day illegal bombing campaign to partition the remaining federal state and privatize its public enterprises."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'After liberating itself from Axis occupation in 1945 and co-founding the Non-Aligned Movement in 1961, socialist Yugoslavia was dismantled through 1980s IMF structural adjustment austerity, Western backing for separatist fracturing, and the illegal 78-day 1999 NATO bombing campaign.',
+    allies: ['Egypt', 'India', 'Algeria', 'Ethiopia', 'Non-Aligned Movement Nations'],
+    enemies: ['NATO', 'IMF and World Bank Structural Adjustment', 'Axis Powers (Historic)'],
+    regionalBlocs: ['Non-Aligned Movement (NAM Founding Member)'],
+  },
+
   quickFacts: [
     { label: 'Partisan Self-Liberation (1945)', value: 'Tito\'s Partisans liberated Yugoslavia without foreign military occupation [1]' },
     { label: 'Workers\' Self-Management (1950)', value: 'Pioneered direct workplace democracy through elected Workers\' Councils [2]' },
@@ -153,39 +160,24 @@ Citizens across the region face high unemployment, mass youth brain-drain emigra
 
   sources: [
     {
-      id: 1,
-      label: 'Yugoslavia as History: Twice There Was a Country',
-      publisher: 'John R. Lampe / Cambridge University Press',
-      year: '2000',
-      excerpt: 'Comprehensive historical survey of interwar kingdom, WWII Partisan anti-fascist liberation, and post-war socialist development.',
+      "id": 1,
+      "citationId": "press-yugoslavia-as-history-twice-there-was-a-country"
     },
     {
-      id: 2,
-      label: 'Socialist Self-Management in Yugoslavia: Economic Theory and Practice',
-      publisher: 'Branko Horvat / M.E. Sharpe',
-      year: '1982',
-      excerpt: 'Definitive economic study of Workers\' Self-Management, Workers\' Councils, and social property distribution in the SFRY.',
+      "id": 2,
+      "citationId": "sharpe-socialist-self-management-in-yugoslavia-economic-theory-a"
     },
     {
-      id: 3,
-      label: 'The Non-Aligned Movement: From Belgrade 1961 to Global Anti-Imperialism',
-      publisher: 'A.W. Singham & Shirley Hune / Zed Books',
-      year: '1986',
-      excerpt: 'Historical study of Tito\'s role in co-founding the Non-Aligned Movement and Global South anti-imperialist diplomacy.',
+      "id": 3,
+      "citationId": "books-the-non-aligned-movement-from-belgrade-1961-to-global-anti"
     },
     {
-      id: 4,
-      label: 'To Kill a Nation: The Attack on Yugoslavia, IMF Shock Therapy and NATO Imperialism',
-      publisher: 'Michael Parenti / Verso Books',
-      year: '2000',
-      excerpt: 'Critical political economy detailing IMF structural adjustment austerity, Western recognition of secessions, and the 1999 NATO bombing.',
+      "id": 4,
+      "citationId": "books-to-kill-a-nation-the-attack-on-yugoslavia-imf-shock-therap"
     },
     {
-      id: 5,
-      label: 'Bringing Down a Dictator (Otpor Documentary) & Canvas Revolution Export Network',
-      publisher: 'York Zimmermann Inc. / Steve York & Centre for Applied Nonviolent Action and Strategies',
-      year: '2002',
-      excerpt: 'Documentary and research documenting USAID/NED funding of Otpor!, Gene Sharp training methodology, and the subsequent export of the Bulldozer Revolution model to Georgia, Ukraine, and Kyrgyzstan.',
-    },
+      "id": 5,
+      "citationId": "strategies-bringing-down-a-dictator-otpor-documentary-canvas-rev"
+    }
   ],
 };

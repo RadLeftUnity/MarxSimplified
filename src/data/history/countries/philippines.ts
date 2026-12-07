@@ -137,32 +137,20 @@ Domestically, rural landlessness, mining extraction by foreign cartels, and poli
 
   sources: [
     {
-      id: 1,
-      label: 'The Revolt of the Masses: The Story of Andrés Bonifacio and the Katipunan',
-      publisher: 'Teodoro A. Agoncillo / University of the Philippines Press',
-      year: '1956',
-      excerpt: 'Definitive historical study of Andrés Bonifacio, the Katipunan secret society, and the 1896 Philippine Revolution against Spain.',
+      "id": 1,
+      "citationId": "press-the-revolt-of-the-masses-the-story-of-andr-s-bonifacio-and"
     },
     {
-      id: 2,
-      label: 'The Philippine-American War: 1899-1902 and US Imperial Conquest',
-      publisher: 'John M. Gates / Greenwood Press',
-      year: '1973',
-      excerpt: 'Documentary investigation of US imperialist invasion, scorched-earth military concentration camps, and 250,000+ civilian deaths.',
+      "id": 2,
+      "citationId": "press-the-philippine-american-war-1899-1902-and-us-imperial-conq"
     },
     {
-      id: 3,
-      label: 'Philippine Society and Revolution (PSR)',
-      publisher: 'Amado Guerrero (Jose Maria Sison) / Revolutionary School of Mao Tsetung Thought',
-      year: '1970',
-      excerpt: 'Landmark historical materialist analysis of semi-feudalism, semi-colonialism, US imperialism, and the CPP-NPA revolutionary struggle.',
+      "id": 3,
+      "citationId": "thought-philippine-society-and-revolution-psr"
     },
     {
-      id: 4,
-      label: 'The Marcos Dynasty: US Imperialism, Martial Law and the People Power Uprising',
-      publisher: 'Sterling Seagrave / Harper & Row',
-      year: '1988',
-      excerpt: 'Political economy account of Ferdinand Marcos\'s dictatorship, US military base treaties, EDSA revolution, and OFW labor export.',
-    },
+      "id": 4,
+      "citationId": "row-the-marcos-dynasty-us-imperialism-martial-law-and-the-people"
+    }
   ],
 };

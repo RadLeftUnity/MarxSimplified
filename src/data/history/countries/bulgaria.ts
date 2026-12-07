@@ -125,32 +125,20 @@ Between 2021 and 2025, chronic oligarchic corruption and deep polarization betwe
 
   sources: [
     {
-      id: 1,
-      label: 'Bulgaria: Problems and Politics of a Socialist State',
-      publisher: 'L.A.D. Dellin (Ed.) / Praeger Publishers',
-      year: '1979',
-      excerpt: 'Comprehensive study of socialist planning, agricultural cooperativization (TKZS), and post-war industrialization in Bulgaria.',
+      "id": 1,
+      "citationId": "publishers-bulgaria-problems-and-politics-of-a-socialist-state"
     },
     {
-      id: 2,
-      label: 'The Silicon Valley of the Eastern Bloc: High-Tech Microelectronics in Socialist Bulgaria',
-      publisher: 'MIT Press and East European Politics and Societies Journal',
-      year: '2016',
-      excerpt: 'Detailed economic history of Bulgaria\'s computer manufacturing leadership and Comecon technological specialization.',
+      "id": 2,
+      "citationId": "journal-the-silicon-valley-of-the-eastern-bloc-high-tech-microel"
     },
     {
-      id: 3,
-      label: 'Georgi Dimitrov: Selected Works and The Leipzig Trial Speeches',
-      publisher: 'Foreign Languages Press (Sofia) and Progress Publishers',
-      year: '1972',
-      excerpt: 'Collected speeches and court testimony of Georgi Dimitrov exposing Nazi fascism and defining the Popular Front.',
+      "id": 3,
+      "citationId": "publishers-georgi-dimitrov-selected-works-and-the-leipzig-trial"
     },
     {
-      id: 4,
-      label: 'The Post-Socialist Transition and Depopulation Crisis in Bulgaria',
-      publisher: 'Routledge and International Journal of Sociology',
-      year: '2020',
-      excerpt: 'Sociological and demographic study documenting the severe depopulation, industrial collapse, and healthcare crises following 1990 shock therapy.',
-    },
+      "id": 4,
+      "citationId": "sociology-the-post-socialist-transition-and-depopulation-crisis"
+    }
   ],
 };

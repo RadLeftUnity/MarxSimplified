@@ -7,7 +7,8 @@ export const nigerData: CountryData = {
   flagEmoji: '🇳🇪',
   flagUrl: '/images/flags/niger.svg',
   coverImage: '/images/history/niger.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   continent: 'Africa',
   era: '1960 to Present',
   capital: 'Niamey',
@@ -33,6 +34,13 @@ For decades, France and later the United States operated military bases and dron
     'Membership in the West African CFA franc zone historically tied monetary reserves to Paris, prompting AES plans for a sovereign currency.',
     'Severe Sahel droughts and Western ECOWAS sanctions after July 2023 tested domestic food and electricity supply chains.'
   ],
+
+  geopolitics: {
+    imperialismDetails: 'French state nuclear monopoly Orano extracted Nigerien uranium for half a century while French troops and the US Air Base 201 drone hub operated on Nigerien territory; after July 2023, ECOWAS and France imposed severe border closures and aid freezes.',
+    allies: ['Mali', 'Burkina Faso', 'Russia', 'Alliance of Sahel States (AES)'],
+    enemies: ['French Françafrique Neocolonialism (Orano)', 'United States AFRICOM (Expelled 2024)', 'ECOWAS Sanctions Bloc'],
+    regionalBlocs: ['Alliance of Sahel States (AES)', 'African Union (AU)'],
+  },
 
   quickFacts: [
     { label: 'Sawaba Party (1958)', value: 'Djibo Bakary led anti-colonial labor unions demanding immediate independence from France [1]' },
@@ -82,26 +90,17 @@ Niger's new government expelled French troops and diplomats in late 2023, ended 
 
   sources: [
     {
-      id: 1,
-      label: 'Klaas van Walraven, The Yearning for Relief: A History of the Sawaba Movement in Niger',
-      publisher: 'Brill',
-      year: '2013',
-      excerpt: 'Comprehensive history of Djibo Bakary\'s Sawaba socialist anti-colonial movement and French suppression.',
+      "id": 1,
+      "citationId": "brill-klaas-van-walraven-the-yearning-for-relief-a-history-of-th"
     },
     {
-      id: 2,
-      label: 'Gabrielle Hecht, Being Nuclear: Africans and the Global Uranium Trade',
-      publisher: 'MIT Press',
-      year: '2012',
-      excerpt: 'Documents French Cogema/Areva uranium extraction, worker radiation exposure, and neo-colonialism in Niger.',
+      "id": 2,
+      "citationId": "press-gabrielle-hecht-being-nuclear-africans-and-the-global-uran"
     },
     {
-      id: 3,
-      label: 'Tricontinental and ROAPE: Niger\'s 2023 Sovereign Break and the Alliance of Sahel States',
-      url: 'https://thetricontinental.org/',
-      publisher: 'Tricontinental / ROAPE',
-      year: '2024',
-      excerpt: 'Analyzes the expulsion of French and US bases, Orano permit revocation, and AES integration.',
-    },
+      "id": 3,
+      "citationId": "research-vijay-prashad-and-tricontinental-the-sahel-crisis-natos",
+      "excerpt": "Analyzes the expulsion of French and US bases, Orano permit revocation, and AES integration."
+    }
   ],
 };

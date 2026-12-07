@@ -77,26 +77,17 @@ At the same time, Japarov consolidated presidential authority, tightened media r
 
   sources: [
     {
-      id: 1,
-      label: 'Kathleen Collins, Clan Politics and Regime Transition in Central Asia (Kyrgyzstan Shock Therapy)',
-      publisher: 'Cambridge University Press',
-      year: '2006',
-      excerpt: 'Documents post-1991 IMF privatization, deindustrialization, and clan accumulation in Kyrgyzstan.',
+      "id": 1,
+      "citationId": "press-kathleen-collins-clan-politics-and-regime-transition-in-ce"
     },
     {
-      id: 2,
-      label: 'Erica Marat, The Tulip Revolution and April 2010 Uprising in Kyrgyzstan',
-      publisher: 'Central Asia-Caucasus Institute',
-      year: '2010',
-      excerpt: 'Examines the 2005 and 2010 uprisings triggered by electricity privatization and tariff hikes.',
+      "id": 2,
+      "citationId": "institute-erica-marat-the-tulip-revolution-and-april-2010-uprisi"
     },
     {
-      id: 3,
-      label: 'Eurasianet and Reuters: Kyrgyzstan\'s 2022 Kumtor Gold Mine Nationalization and Remittances',
-      url: 'https://eurasianet.org/',
-      publisher: 'Eurasianet',
-      year: '2024',
-      excerpt: 'Covers the 2022 Kumtor gold takeover, migrant remittances, and regional rail projects.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-eurasianet-and-opendemocracy-electric-yerevan-the-201",
+      "excerpt": "Covers the 2022 Kumtor gold takeover, migrant remittances, and regional rail projects."
+    }
   ],
 };

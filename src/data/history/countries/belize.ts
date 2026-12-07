@@ -80,32 +80,20 @@ Simultaneously, transnational agribusiness and real estate developers expanded i
 
   sources: [
     {
-      id: 1,
-      label: 'The Formation of a Colonial Society: Belize, From Conquest to Crown Colony',
-      publisher: 'O. Nigel Bolland / Johns Hopkins University Press',
-      year: '1977',
-      excerpt: 'Pioneering historical analysis of timber monoculture, slavery, land monopoly, and debt peonage under the Belize Estate and Produce Company.',
+      "id": 1,
+      "citationId": "press-the-formation-of-a-colonial-society-belize-from-conquest-t"
     },
     {
-      id: 2,
-      label: 'Belize: A New Nation in Central America',
-      publisher: 'Sunshine and Shadows / SPEAR Belize',
-      year: '1983',
-      excerpt: 'Historical study of Antonio Soberanis Gomez, the 1934 labor uprising, and the birth of the Belizean trade union movement.',
+      "id": 2,
+      "citationId": "belize-belize-a-new-nation-in-central-america"
     },
     {
-      id: 3,
-      label: 'Struggles for Freedom: Essays on Belize History',
-      publisher: 'O. Nigel Bolland / Angelus Press',
-      year: '1997',
-      excerpt: 'Essays examining anti-colonial worker strikes, Maya land resistance, and the political formation of the PUP.',
+      "id": 3,
+      "citationId": "press-struggles-for-freedom-essays-on-belize-history"
     },
     {
-      id: 4,
-      label: 'George Price: Leadership and the Making of Belize',
-      publisher: 'Godfrey Smith / Ian Randle Publishers',
-      year: '2011',
-      excerpt: 'Biographical study of George Cadle Price and the thirty-year diplomatic and political struggle for Belizean independence.',
-    },
+      "id": 4,
+      "citationId": "publishers-george-price-leadership-and-the-making-of-belize"
+    }
   ],
 };

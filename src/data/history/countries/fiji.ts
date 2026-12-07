@@ -81,26 +81,17 @@ In 2006, naval commander **Frank Bainimarama** seized power in a fourth coup, ab
 
   sources: [
     {
-      id: 1,
-      label: 'Brij V. Lal, Chalo Jahaji: On a Journey Through Indenture in Fiji',
-      publisher: 'ANU Press',
-      year: '2000',
-      excerpt: 'Documents the girmitiya indentured sugar-plantation system and early Fijian labor history.',
+      "id": 1,
+      "citationId": "press-brij-v-lal-chalo-jahaji-on-a-journey-through-indenture-in"
     },
     {
-      id: 2,
-      label: 'Wadan Narsey and Robbie Robertson, Fiji: The 1987 and 2000 Coups Against Labour',
-      publisher: 'Pluto / USP',
-      year: '1998',
-      excerpt: 'Analyzes the overthrow of Timoci Bavadra and Mahendra Chaudhry\'s Labour governments.',
+      "id": 2,
+      "citationId": "usp-wadan-narsey-and-robbie-robertson-fiji-the-1987-and-2000-cou"
     },
     {
-      id: 3,
-      label: 'Pacific Islands Forum and IMF: Fiji Tourism, Bottled Water, and Climate Relocation',
-      url: 'https://www.imf.org/',
-      publisher: 'IMF',
-      year: '2024',
-      excerpt: 'Covers Fiji\'s post-pandemic tourism reliance and coastal village climate relocation.',
-    },
+      "id": 3,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria",
+      "excerpt": "Covers Fiji's post-pandemic tourism reliance and coastal village climate relocation."
+    }
   ],
 };

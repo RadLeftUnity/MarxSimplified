@@ -7,7 +7,8 @@ export const burkinaFasoData: CountryData = {
   flagEmoji: '🇧🇫',
   flagUrl: '/images/flags/burkina-faso.svg',
   coverImage: '/images/history/burkina-faso.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   era: '1983 – Present',
   capital: 'Ouagadougou',
   keyLeaders: [
@@ -205,60 +206,36 @@ Following the September 2022 military revolution led by Captain Ibrahim Traoré,
 
   sources: [
     {
-      id: 1,
-      label: 'Thomas Sankara Speaks: The Burkina Faso Revolution 1983-1987',
-      publisher: 'Pathfinder Press',
-      year: '1988',
-      url: 'https://www.pathfinderpress.com/products/thomas-sankara-speaks_by-thomas-sankara'
+      "id": 1,
+      "citationId": "press-thomas-sankara-speaks-the-burkina-faso-revolution-1983-198"
     },
     {
-      id: 2,
-      label: 'SONASP and National Mining Code Reform Decrees',
-      publisher: 'SIG Burkina Faso Information Service',
-      year: '2024',
-      url: 'https://www.sig.gov.bf/'
+      "id": 2,
+      "citationId": "service-sonasp-and-national-mining-code-reform-decrees"
     },
     {
-      id: 3,
-      label: 'Rosatom-Burkina Faso Nuclear Power Plant Bilateral Accord Report',
-      publisher: 'Rosatom State Atomic Energy Corporation',
-      year: '2023',
-      url: 'https://rosatom.ru/en/'
+      "id": 3,
+      "citationId": "corporation-rosatom-burkina-faso-nuclear-power-plant-bilateral-a"
     },
     {
-      id: 4,
-      label: 'China-Burkina Faso Belt and Road Infrastructure Cooperation Report',
-      publisher: 'Forum on China-Africa Cooperation (FOCAC)',
-      year: '2024',
-      url: 'http://www.focac.org/eng/'
+      "id": 4,
+      "citationId": "focac-china-burkina-faso-belt-and-road-infrastructure-cooperatio"
     },
     {
-      id: 5,
-      label: 'Thomas Sankara: An African Revolutionary',
-      publisher: 'Ohio University Press',
-      year: '2014',
-      url: 'https://www.ohioswallow.com/book/Thomas+Sankara'
+      "id": 5,
+      "citationId": "press-thomas-sankara-an-african-revolutionary"
     },
     {
-      id: 6,
-      label: 'A Certain Amount of Madness: The Life, Politics and Legacies of Thomas Sankara',
-      publisher: 'Pluto Press',
-      year: '2018',
-      url: 'https://www.plutobooks.com/9780745337579/a-certain-amount-of-madness/'
+      "id": 6,
+      "citationId": "press-a-certain-amount-of-madness-the-life-politics-and-legacies"
     },
     {
-      id: 7,
-      label: 'The Alliance of Sahel States and Sovereign Transformation in West Africa',
-      publisher: 'Sahel Research Group',
-      year: '2024',
-      url: 'https://sahelresearch.org/'
+      "id": 7,
+      "citationId": "group-the-alliance-of-sahel-states-and-sovereign-transformation"
     },
     {
-      id: 8,
-      label: 'Françafrique and Neocolonial Subversion in Burkina Faso',
-      publisher: 'Monthly Review Press',
-      year: '2023',
-      url: 'https://monthlyreview.org/'
+      "id": 8,
+      "citationId": "press-socialist-cities-municipal-housing-in-the-soviet-union-and"
     }
   ]
 };

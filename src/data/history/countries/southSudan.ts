@@ -33,6 +33,13 @@ Armed and diplomatically backed in the 1980s by **Mengistu's socialist Ethiopia*
     'Repeated delays to national elections and severe climate flooding across the Sudd wetlands worsen food insecurity.'
   ],
 
+  geopolitics: {
+    imperialismDetails: 'British colonialism sealed southern Sudan under the 1930 Closed District Ordinance, withholding schools and roads until independence. Since 2011, reliance on export pipelines through Sudan, predatory commodity-backed loans from Western traders and Dubai-based financiers, and elite patronage over oil rents have trapped workers in austerity.',
+    allies: ['Mengistu Socialist Ethiopia (1983 to 1991 SPLM Backing)', 'East African Community (EAC)'],
+    enemies: ['United Kingdom (Historic Closed District Policy)', 'United States (Historic Chevron Concessions and Sanctions)', 'Dubai Oil-Backed Debt Lenders', 'Transnational Commodity Traders'],
+    regionalBlocs: ['African Union (AU)', 'East African Community (EAC)', 'IGAD'],
+  },
+
   quickFacts: [
     { label: 'John Garang\'s "New Sudan"', value: 'SPLM/A founder originally fought for a united, secular, anti-sectarian Sudan before his 2005 death [1]' },
     { label: '2011 Independence', value: '98.8 percent voted for secession under the 2005 Comprehensive Peace Agreement [1]' },
@@ -79,26 +86,17 @@ In December 2013, fighting broke out in Juba and spread rapidly across Upper Nil
 
   sources: [
     {
-      id: 1,
-      label: 'Douglas H. Johnson, The Root Causes of Sudan\'s Civil Wars (John Garang and the SPLM/A)',
-      publisher: 'James Currey',
-      year: '2003',
-      excerpt: 'Analyzes British colonial Closed District policy, oil discoveries, and Garang\'s New Sudan program.',
+      "id": 1,
+      "citationId": "currey-douglas-h-johnson-the-root-causes-of-sudans-civil-wars-jo"
     },
     {
-      id: 2,
-      label: 'Clemence Pinaud, War and Genocide in South Sudan',
-      publisher: 'Cornell University Press',
-      year: '2021',
-      excerpt: 'Examines military-elite accumulation of oil rents and the 2013 to 2018 civil war.',
+      "id": 2,
+      "citationId": "press-clemence-pinaud-war-and-genocide-in-south-sudan"
     },
     {
-      id: 3,
-      label: 'International Crisis Group and World Bank: South Sudan Oil Pipeline Crisis (2024)',
-      url: 'https://www.crisisgroup.org/',
-      publisher: 'ICG',
-      year: '2024',
-      excerpt: 'Documents how Sudan\'s war disrupted South Sudan\'s oil revenues and delayed elections.',
-    },
+      "id": 3,
+      "citationId": "icg-international-crisis-group-somalilands-2024-elections-and-la",
+      "excerpt": "Documents how Sudan's war disrupted South Sudan's oil revenues and delayed elections."
+    }
   ],
 };

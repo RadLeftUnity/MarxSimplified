@@ -82,27 +82,17 @@ Today, Lesotho's economy relies heavily on South African customs transfers and H
 
   sources: [
     {
-      id: 1,
-      label: 'Colin Murray, Families Divided: The Impact of Migrant Labour in Lesotho',
-      publisher: 'Cambridge University Press',
-      year: '1981',
-      excerpt: 'Classic Marxist-influenced political economy of South African mine-labor migration in Lesotho.',
+      "id": 1,
+      "citationId": "press-colin-murray-families-divided-the-impact-of-migrant-labour"
     },
     {
-      id: 2,
-      label: 'South African History Online: The 1982 Maseru Raid and 1986 Border Blockade Coup',
-      url: 'https://www.sahistory.org.za/',
-      publisher: 'SAHO',
-      year: '2023',
-      excerpt: 'Documents apartheid South African aggression against Lesotho\'s ANC solidarity.',
+      "id": 2,
+      "citationId": "saho-south-african-history-online-the-1982-maseru-raid-and-1986"
     },
     {
-      id: 3,
-      label: 'ROAPE and Clean Clothes Campaign: Garment Workers and the Lesotho Highlands Water Project',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE',
-      year: '2024',
-      excerpt: 'Examines AGOA textile labor struggles, water exports, and economic dependency.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Examines AGOA textile labor struggles, water exports, and economic dependency."
+    }
   ],
 };

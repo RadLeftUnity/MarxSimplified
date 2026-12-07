@@ -184,6 +184,86 @@ export const proCapitalistOrganizationTerms: GlossaryTerm[] = [
     "misconception": "A spontaneous, non-political student movement. Otpor! was an engineered instrument of US foreign policy created to overthrow the remaining socialist and non-aligned institutions in Yugoslavia and force neoliberal economic privatization.",
     "example": "An NGO using a stylized clenched-fist logo and flash-mob tactics funded by Western grants to organize anti-government street spectacles before an election.",
     "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "ECOWAS",
+    "pattern": "ecowas|economic community of west african states",
+    "definition": "The Economic Community of West African States, founded in 1975 as a fifteen-member regional economic and political bloc. While formed to promote West African trade integration, anti-imperialist movements in the Sahel criticized its 2023 border closures, electricity cutoffs, and threat of military intervention against Niger as enforcing French and Western interests, leading Mali, Burkina Faso, and Niger to withdraw and form the Alliance of Sahel States.",
+    "misconception": "That ECOWAS uniformly represents regional consensus. When Sahel governments expelled French troops and questioned neo-colonial monetary and uranium arrangements, ECOWAS punitive sanctions hit civilian food and power supplies while avoiding similar action against Western-aligned coups elsewhere.",
+    "example": "Mali, Burkina Faso, and Niger announcing their formal withdrawal from ECOWAS in favor of the Alliance of Sahel States confederation.",
+    "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "Rapid Support Forces",
+    "pattern": "rapid support forces|rsf paramilitary|hemedti",
+    "definition": "A Sudanese paramilitary force formed out of Darfur Janjaweed militias in 2013 under Mohamed Hamdan Dagalo (Hemedti) that captured lucrative gold mines, deployed mercenaries to Yemen for Gulf monarchies, participated in the 2021 military coup against civilian transition, and plunged Sudan into catastrophic civil war against the Sudanese Armed Forces in April 2023.",
+    "misconception": "That the RSF is an ordinary rebel faction fighting for democracy. Backed by gold smuggling networks routed through Dubai and foreign weapons supplies, both the RSF and rival military generals protect elite resource extraction at the expense of Sudanese civilians.",
+    "example": "Paramilitary units seizing Darfur gold mines and urban neighborhoods while grassroots Resistance Committees organize mutual-aid kitchens for displaced families.",
+    "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "Pituffik Space Base",
+    "pattern": "pituffik space base|thule air base",
+    "definition": "The northernmost US military installation in the world, located in northwestern Greenland under the 1951 US-Denmark Defense Agreement. Originally built as Thule Air Base after the 1953 forced eviction of Inughuit residents from Uummannaq, it operates missile-warning radar and Arctic airlift infrastructure and suffered the 1968 Project Crested Ice B-52 nuclear bomber crash.",
+    "misconception": "That US basing in Greenland operates neutrally with Indigenous consent. The 1951 agreement was signed over the heads of Kalaallit communities, forcibly displacing Inughuit families to Qaanaaq and turning Arctic hunting territory into a Cold War nuclear corridor.",
+    "example": "Inughuit families given days in 1953 to pack belongings and move 130 kilometers north while US forces expanded bomber runways at Thule.",
+    "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "Equinor",
+    "pattern": "equinor|statoil",
+    "definition": "Norway's state-majority-owned multinational petroleum monopoly, founded as Statoil in 1972 to capture North Sea oil rents. While funding Norway's domestic social-democratic model and $1.6 trillion sovereign wealth fund, Equinor operates deepwater oil concessions in countries such as Brazil and Angola.",
+    "misconception": "That Nordic state capitalism eliminates imperialist extraction. State-owned European energy monopolies still capture offshore hydrocarbon rents in the Global South to finance domestic welfare and global financial yields.",
+    "example": "Equinor operating offshore pre-salt and heavy crude concessions in Brazil while funneling dividends into Norway's Government Pension Fund Global.",
+    "theoryTags": ["Capitalist Theory", "Marxism-Leninism"]
+  },
+  {
+    "term": "Norsk Hydro",
+    "pattern": "norsk hydro|alunorte|paragominas",
+    "definition": "A Norwegian state-partially-owned aluminum and renewable power giant operating the Paragominas bauxite mine and the Alunorte alumina refinery in Pará, Brazil, where a February 2018 toxic red-mud overflow contaminated drinking water for Amazonian riverine and quilombola communities.",
+    "misconception": "That Norwegian industrial capital maintains spotless green standards abroad. Local communities in Barcarena brought years of environmental and health litigation against Norsk Hydro over toxic bauxite tailings spills.",
+    "example": "Quilombola residents in Barcarena testing wells for heavy metals after waste basins at Alunorte overflowed during 2018 rains.",
+    "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "A.P. Moller-Maersk",
+    "pattern": "a.p. moller-maersk|maersk",
+    "definition": "A Danish shipping and container port conglomerate commanding one of the largest shares of global maritime freight while operating US-flagged military sealift logistics for the Pentagon through Maersk Line, Limited.",
+    "misconception": "That Danish capitalism is purely domestic social welfare. Global monopolies like Maersk extract freight rents across international supply chains and rely on US-NATO naval policing of maritime chokepoints.",
+    "example": "Maersk container vessels using international registries and US defense logistics contracts while opposing maritime union militancy.",
+    "theoryTags": ["Capitalist Theory"]
+  },
+  {
+    "term": "UPM-Kymmene",
+    "pattern": "upm-kymmene|upm pulp|stora enso|montes del plata",
+    "definition": "Major Finnish (and Finnish-Swedish) forestry monopolies operating massive bleached eucalyptus pulp mills and industrial monoculture plantations across Uruguay (such as Fray Bentos, Paso de los Toros, and Montes del Plata) inside tax-free export zones backed by Uruguayan public infrastructure subsidies.",
+    "misconception": "That Nordic green-branded pulp investment brings pure local development. Trade unions and water-rights activists in Uruguay criticize billion-dollar railway subsidies, Zona Franca tax exemptions, and heavy Río Negro water withdrawals granted to UPM.",
+    "example": "Eucalyptus monoculture plantations displacing native prairie pastures to supply UPM pulp mills exporting cellulose duty-free through Uruguay.",
+    "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "Pora!",
+    "pattern": "pora!|it's time ukraine|international renaissance foundation",
+    "definition": "A Ukrainian youth organization founded in 2004 and trained by veterans of Serbia's US-funded Otpor! movement with backing from the National Endowment for Democracy, Freedom House, and Western foundations to spearhead the 2004 Orange Revolution.",
+    "misconception": "That color revolution youth campaigns arose purely from spontaneous local civic organizing. Training manuals, branding, polling, and coordination followed the same Western-backed regime-change template later scaled up in 2014.",
+    "example": "Western-funded NGO workshops coaching youth activists in coordinated street demonstrations during the 2004 election dispute in Kyiv.",
+    "theoryTags": ["Capitalist Theory", "Anti-Colonial Socialism"]
+  },
+  {
+    "term": "Kuomintang",
+    "pattern": "kuomintang|kmt|chiang kai-shek",
+    "definition": "The Chinese Nationalist Party originally co-founded in revolutionary alliance with Sun Yat-sen before Chiang Kai-shek launched the April 1927 Shanghai anti-communist massacre, plunging China into civil war. Defeated on the mainland in 1949, the KMT retreated to Taiwan and imposed 38 years of White Terror martial law with US military and economic backing until democratization in the late 1980s.",
+    "misconception": "That the KMT always represented Taiwan's democratic will. Upon retreating to Taiwan in 1949 after the 1947 February 28 massacre, Chiang Kai-shek's security apparatus imprisoned or executed over 140,000 trade unionists, leftists, and critics under martial law.",
+    "example": "The KMT garrison command outlawing independent strikes and executing suspected socialist organizers during Taiwan's White Terror.",
+    "theoryTags": ["Capitalist Theory", "Fascism Analysis", "Marxism-Leninism"]
+  },
+  {
+    "term": "TSMC",
+    "pattern": "tsmc|taiwan semiconductor manufacturing company",
+    "definition": "Taiwan Semiconductor Manufacturing Company, founded in 1987 with state-backed seed capital through Taiwan's Industrial Technology Research Institute (ITRI), which became the dominant global monopoly producer of leading-edge microchips before facing intense US CHIPS Act pressure to shift advanced fabrication capacity to Arizona.",
+    "misconception": "That TSMC emerged solely from laissez-faire private entrepreneurship. It was incubated by state industrial policy and public research subsidies, and now sits at the center of US-China semiconductor containment.",
+    "example": "Washington conditioning US market access and subsidies to pressure TSMC into building multibillion-dollar wafer fabs in the United States.",
+    "theoryTags": ["Capitalist Theory"]
   }
 ];
 

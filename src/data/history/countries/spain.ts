@@ -113,33 +113,21 @@ In late October 2024, catastrophic DANA flash floods struck Valencia, killing ov
 
   sources: [
     {
-      id: 1,
-      label: 'The Spanish Labyrinth and The 1934 Asturian Miners\' Commune',
-      publisher: 'Ronald Fraser / Pantheon Books (Blood of Spain: An Oral History of the Spanish Civil War)',
-      year: '1979',
-      excerpt: 'Oral and materialist history of the Second Spanish Republic, the October 1934 Asturian workers\' uprising, and class polarization.',
+      "id": 1,
+      "citationId": "war-the-spanish-labyrinth-and-the-1934-asturian-miners-commune"
     },
     {
-      id: 2,
-      label: 'They Shall Not Pass: The Autobiography of La Pasionaria and the Spanish Civil War',
-      publisher: 'Dolores Ibárruri / International Publishers',
-      year: '1966',
-      excerpt: 'First-hand Marxist account by PCE leader Dolores Ibárruri of the Popular Front, Soviet military aid, the International Brigades, and the defense of Madrid.',
+      "id": 2,
+      "citationId": "publishers-they-shall-not-pass-the-autobiography-of-la-pasionari"
     },
     {
-      id: 3,
-      label: 'The Spanish Holocaust: Inquisition and Extermination in Twentieth-Century Spain',
-      publisher: 'Paul Preston / W.W. Norton and Company',
-      year: '2012',
-      excerpt: 'Comprehensive documentation of Francoist fascist terror, mass executions, forced labor camps, and underground CCOO and PCE resistance.',
+      "id": 3,
+      "citationId": "company-the-spanish-holocaust-inquisition-and-extermination-in-t"
     },
     {
-      id: 4,
-      label: 'Vulture Funds, Tourist Speculation and the Spanish Housing and Labor Movements (2011 to 2026)',
-      publisher: 'Jaime Palomera / Verso Books and Sindicato de Inquilinas Reports',
-      year: '2025',
-      excerpt: 'Political economy analysis of Blackstone housing monopolization, the 2024 Valencia flood crisis, and the 2024 to 2026 tenant and general strikes.',
-    },
+      "id": 4,
+      "citationId": "reports-vulture-funds-tourist-speculation-and-the-spanish-housin"
+    }
   ],
 };
 

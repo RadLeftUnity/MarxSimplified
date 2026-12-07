@@ -82,32 +82,20 @@ Regionally, Abu Dhabi exercises aggressive subversion: funding the Rapid Support
 
   sources: [
     {
-      id: 1,
-      label: 'Dubai: The Story of the World\'s Fastest City',
-      publisher: 'Jim Krane / St. Martin\'s Press',
-      year: '2009',
-      excerpt: 'Historical study of British Trucial States, Abu Dhabi oil reserves, and Dubai\'s transformation into a global tax haven and commercial hub.',
+      "id": 1,
+      "citationId": "press-dubai-the-story-of-the-worlds-fastest-city"
     },
     {
-      id: 2,
-      label: 'City of Gold: Dubai and the Dream of Capitalism',
-      publisher: 'Jim Krane & Human Rights Watch Reports',
-      year: '2010',
-      excerpt: 'Documenting the extreme exploitation of South Asian migrant workers under the Kafala system in Sonapur labor camps.',
+      "id": 2,
+      "citationId": "reports-city-of-gold-dubai-and-the-dream-of-capitalism"
     },
     {
-      id: 3,
-      label: 'UAE Regional Interventions: Sudan RSF Gold Trade & DP World Maritime Ports',
-      publisher: 'Amnesty International & Stockholm International Peace Research Institute',
-      year: '2024',
-      excerpt: 'Documentation of UAE financial and armaments supply lines to Sudan\'s RSF paramilitary, Socotra port annexation, and military trade with Israel.',
+      "id": 3,
+      "citationId": "institute-uae-regional-interventions-sudan-rsf-gold-trade-dp-wor"
     },
     {
-      id: 4,
-      label: 'UAE Accession to BRICS+ & Abraham Accords Economic Impact',
-      publisher: 'Abu Dhabi Investment Authority & BRICS Financial Bulletin',
-      year: '2024',
-      excerpt: 'Official data on ADIA sovereign wealth management, Abraham Accords tech trade, and BRICS+ non-dollar trade integration.',
-    },
+      "id": 4,
+      "citationId": "bulletin-uae-accession-to-brics-abraham-accords-economic-impact"
+    }
   ],
 };

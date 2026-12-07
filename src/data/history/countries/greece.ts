@@ -137,32 +137,20 @@ In 2024, Prime Minister Kyriakos Mitsotakis's conservative New Democracy governm
 
   sources: [
     {
-      id: 1,
-      label: 'EAM-ELAS and the Anti-Fascist Resistance in Greece (1941-1944)',
-      publisher: 'Dominique Eudes / Monthly Review Press (The Kapetanios: Partisans and Civil War)',
-      year: '1972',
-      excerpt: 'Definitive historical study of Aris Velouchiotis, EAM-ELAS partisan liberation of 80% of Greece, and 1944 British Dekemvriana intervention.',
+      "id": 1,
+      "citationId": "war-eam-elas-and-the-anti-fascist-resistance-in-greece-1941-1944"
     },
     {
-      id: 2,
-      label: 'The Greek Civil War (1946-1949), Truman Doctrine and Post-War State Terror',
-      publisher: 'David Close / Longman (The Origins of the Greek Civil War)',
-      year: '1995',
-      excerpt: 'Documentary research on DSE guerrilla warfare, US Truman Doctrine napalm strikes, Makronisos concentration camps, and Nikos Beloyannis\'s execution.',
+      "id": 2,
+      "citationId": "war-the-greek-civil-war-1946-1949-truman-doctrine-and-post-war-s"
     },
     {
-      id: 3,
-      label: 'The US-Backed Junta of the Colonels (1967-1974) and the November 1973 Polytechnic Uprising',
-      publisher: 'C.M. Woodhouse / Faber and Faber (Modern Greece: A Short History)',
-      year: '1998',
-      excerpt: 'Historical political economy of Papadopoulos\'s military dictatorship, CIA backing, and November 17, 1973 student revolt.',
+      "id": 3,
+      "citationId": "history-the-us-backed-junta-of-the-colonels-1967-1974-and-the-no"
     },
     {
-      id: 4,
-      label: 'The EU Troika Debt Crisis, July 2015 OXI Referendum and China COSCO Piraeus Port BRI Gateway',
-      publisher: 'Costas Lapavitsas / Verso Books (Against the Euro)',
-      year: '2012',
-      excerpt: 'Critical political economy of European finance capital debt extraction, 61.3% OXI referendum vote, and China BRI maritime infrastructure at Piraeus.',
-    },
+      "id": 4,
+      "citationId": "euro-the-eu-troika-debt-crisis-july-2015-oxi-referendum-and-chin"
+    }
   ],
 };

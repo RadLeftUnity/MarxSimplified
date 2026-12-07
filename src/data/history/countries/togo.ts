@@ -81,26 +81,17 @@ In 2024, ruling **UNIR** lawmakers passed a new constitution abolishing direct p
 
   sources: [
     {
-      id: 1,
-      label: 'Fanny Pigeaud and Ndongo Samba Sylla, Africa\'s Last Colonial Currency: The CFA Franc Story (Sylvanus Olympio 1963)',
-      publisher: 'Pluto Press',
-      year: '2021',
-      excerpt: 'Documents Sylvanus Olympio\'s plan to exit the CFA franc and his January 1963 assassination.',
+      "id": 1,
+      "citationId": "press-fanny-pigeaud-and-ndongo-samba-sylla-africas-last-colonial"
     },
     {
-      id: 2,
-      label: 'Comi Toulabor, Le Togo sous Eyadéma',
-      publisher: 'Karthala',
-      year: '1986',
-      excerpt: 'Political economy of Eyadéma\'s Françafrique regime, phosphate revenues, and state repression.',
+      "id": 2,
+      "citationId": "karthala-comi-toulabor-le-togo-sous-eyad-ma"
     },
     {
-      id: 3,
-      label: 'Africanews and Amnesty International: Togo\'s 2024 Constitutional Overhaul',
-      url: 'https://www.amnesty.org/',
-      publisher: 'Amnesty International',
-      year: '2024',
-      excerpt: 'Covers the 2024 abolition of direct presidential elections and restrictions on assembly in Togo.',
-    },
+      "id": 3,
+      "citationId": "international-amnesty-international-and-human-rights-watch-eswat",
+      "excerpt": "Covers the 2024 abolition of direct presidential elections and restrictions on assembly in Togo."
+    }
   ],
 };

@@ -137,32 +137,20 @@ On the night of December 3, 2024, facing mounting corruption scandals and parlia
 
   sources: [
     {
-      id: 1,
-      label: 'Korea\'s Place in the Sun: A Modern History',
-      publisher: 'Bruce Cumings / W.W. Norton and Company',
-      year: '2005',
-      excerpt: 'Definitive historical materialist study of Japanese colonial rule, US military occupation (USAMGIK), and the Jeju April 3 massacre.',
+      "id": 1,
+      "citationId": "company-koreas-place-in-the-sun-a-modern-history"
     },
     {
-      id: 2,
-      label: 'The Korean War: A History and The Bodo League Massacres',
-      publisher: 'Bruce Cumings / Modern Library',
-      year: '2010',
-      excerpt: 'Detailed documentary investigation of US carpet-bombing devastation and Syngman Rhee\'s extrajudicial execution of 100,000+ leftists.',
+      "id": 2,
+      "citationId": "library-the-korean-war-a-history-and-the-bodo-league-massacres"
     },
     {
-      id: 3,
-      label: 'Gwangju: The May 18 Uprising and US Imperial Authorization',
-      publisher: 'George Katsiaficas / PM Press (Asia\'s Unknown Uprisings)',
-      year: '2012',
-      excerpt: 'Comprehensive study of the 1980 Gwangju popular democratic revolution and US Combined Forces Command authorization of the paratrooper massacre.',
+      "id": 3,
+      "citationId": "uprisings-gwangju-the-may-18-uprising-and-us-imperial-authorizat"
     },
     {
-      id: 4,
-      label: 'The IMF Crisis, Chaebol Hegemony and Labor Resistance in South Korea',
-      publisher: 'Martin Hart-Landsberg and Paul Burkett / Monthly Review Press',
-      year: '2001',
-      excerpt: 'Political economy analysis of state-directed Chaebol monopoly capital, 1997 IMF shock therapy, and KCTU trade union militancy.',
-    },
+      "id": 4,
+      "citationId": "press-the-imf-crisis-chaebol-hegemony-and-labor-resistance-in-so"
+    }
   ],
 };

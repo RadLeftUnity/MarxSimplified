@@ -95,34 +95,21 @@ State police blinded hundreds of protesters with rubber bullets, yet mass mobili
 
   sources: [
     {
-      id: 1,
-      label: 'Peter Winn, Weavers of Revolution: The Yarur Workers and Chile\'s Road to Socialism',
-      publisher: 'Oxford University Press',
-      year: '1986',
-      excerpt: 'Classic history of factory takeovers, Cordones Industriales, and Popular Unity.',
+      "id": 1,
+      "citationId": "press-peter-winn-weavers-of-revolution-the-yarur-workers-and-chi"
     },
     {
-      id: 2,
-      label: 'National Security Archive: Pinochet and the CIA: Declassified Documents on the 1973 Chilean Coup',
-      url: 'https://nsarchive.gwu.edu/',
-      publisher: 'George Washington University',
-      year: '2023',
-      excerpt: 'Declassified Nixon, Kissinger, and CIA records detailing economic sabotage and coup support.',
+      "id": 2,
+      "citationId": "university-national-security-archive-declassified-us-records-on",
+      "excerpt": "Declassified Nixon, Kissinger, and CIA records detailing economic sabotage and coup support."
     },
     {
-      id: 3,
-      label: 'Naomi Klein, The Shock Doctrine (Chile: The Chicago Boys Laboratory)',
-      publisher: 'Metropolitan Books',
-      year: '2007',
-      excerpt: 'Analyzes how military terror was paired with radical privatization in 1970s Chile.',
+      "id": 3,
+      "citationId": "books-naomi-klein-the-shock-doctrine-chile-the-chicago-boys-labo"
     },
     {
-      id: 4,
-      label: 'NACLA Report on the Americas: Chile After the Estallido Social',
-      url: 'https://nacla.org/',
-      publisher: 'NACLA',
-      year: '2024',
-      excerpt: 'Examines the 2019 uprising, constitutional referendums, and lithium nationalization debates.',
-    },
+      "id": 4,
+      "citationId": "nacla-nacla-report-on-the-americas-chile-after-the-estallido-soc"
+    }
   ],
 };

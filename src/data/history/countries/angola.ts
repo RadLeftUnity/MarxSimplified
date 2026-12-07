@@ -130,32 +130,20 @@ Under President João Lourenço, Angola seeks to diversify beyond raw petroleum 
 
   sources: [
     {
-      id: 1,
-      label: 'Queen Nzinga and the 400-Year Portuguese Slave Trade in Angola',
-      publisher: 'Linda M. Heywood / Harvard University Press',
-      year: '2017',
-      excerpt: 'Definitive historical study of Queen Nzinga Mbande, Mbundu resistance, and Portuguese slave extraction.',
+      "id": 1,
+      "citationId": "press-queen-nzinga-and-the-400-year-portuguese-slave-trade-in-an"
     },
     {
-      id: 2,
-      label: 'Agostinho Neto and the MPLA Armed Struggle for Angolan Liberation',
-      publisher: 'Basil Davidson / Penguin Books (In the Eye of the Storm)',
-      year: '1972',
-      excerpt: 'First-hand historical account of the MPLA armed liberation struggle, Chibalo forced labor, and Agostinho Neto\'s leadership.',
+      "id": 2,
+      "citationId": "storm-agostinho-neto-and-the-mpla-armed-struggle-for-angolan-lib"
     },
     {
-      id: 3,
-      label: 'Missions in Conflict: Havana, Washington and the Angolan War (1975-1991)',
-      publisher: 'Piero Gleijeses / University of North Carolina Press (Conflicting Missions)',
-      year: '2002',
-      excerpt: 'Landmark archival study of Cuban Operation Carlota, Fidel Castro\'s anti-imperialist intervention, and US CIA covert warfare.',
+      "id": 3,
+      "citationId": "missions-missions-in-conflict-havana-washington-and-the-angolan"
     },
     {
-      id: 4,
-      label: 'Visions of Freedom: Havana, Washington, Pretoria, and the Struggle for Southern Africa (1976-1991)',
-      publisher: 'Piero Gleijeses / University of North Carolina Press',
-      year: '2013',
-      excerpt: 'Comprehensive historical account of the Battle of Cuito Cuanavale, the defeat of the apartheid army, and Namibian/South African liberation.',
-    },
+      "id": 4,
+      "citationId": "press-visions-of-freedom-havana-washington-pretoria-and-the-stru"
+    }
   ],
 };

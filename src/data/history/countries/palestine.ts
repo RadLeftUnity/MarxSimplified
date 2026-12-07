@@ -204,49 +204,27 @@ In January 2024, the ICJ issued a provisional ruling finding it "plausible" that
 
   sources: [
     {
-      id: 1,
-      label: 'The Ethnic Cleansing of Palestine',
-      publisher: 'Ilan Pappe / Oneworld Publications',
-      year: '2006',
-      excerpt:
-        'Authoritative archival investigation of Plan Dalet, the 1948 Nakba massacres, and the systematic expulsion of 750,000 Palestinians.',
+      "id": 1,
+      "citationId": "publications-the-ethnic-cleansing-of-palestine",
+      "excerpt": "Authoritative archival investigation of Plan Dalet, the 1948 Nakba massacres, and the systematic expulsion of 750,000 Palestinians."
     },
     {
-      id: 2,
-      label: 'The 1936-39 Revolt in Palestine',
-      publisher: 'Ghassan Kanafani / Committee for Democratic Palestine',
-      year: '1972',
-      excerpt:
-        "Kanafani's Marxist historical analysis of the 1936 Great Revolt, peasant struggle, British imperialism, and feudal leadership betrayals.",
+      "id": 2,
+      "citationId": "palestine-the-1936-39-revolt-in-palestine"
     },
     {
-      id: 3,
-      label: 'Strategy for the Liberation of Palestine',
-      publisher:
-        'Popular Front for the Liberation of Palestine (PFLP) / Foreign Languages Press',
-      year: '1969',
-      excerpt:
-        'The foundational Marxist-Leninist theoretical document of the PFLP, outlining the strategy of anti-imperialist armed struggle and socialist revolution.',
+      "id": 3,
+      "citationId": "press-strategy-for-the-liberation-of-palestine"
     },
     {
-      id: 4,
-      label:
-        'A Threshold Crossed: Israeli Authorities and the Crimes of Apartheid and Persecution',
-      publisher: 'Human Rights Watch',
-      year: '2021',
-      url: 'https://www.hrw.org/report/2021/04/27/threshold-crossed/israeli-authorities-and-crimes-apartheid-and-persecution',
-      excerpt:
-        'Comprehensive legal documentation certifying Israeli government practices as committing the international crime of Apartheid.',
+      "id": 4,
+      "citationId": "watch-a-threshold-crossed-israeli-authorities-and-the-crimes-of",
+      "excerpt": "Comprehensive legal documentation certifying Israeli government practices as committing the international crime of Apartheid."
     },
     {
-      id: 5,
-      label:
-        "Israel's Apartheid Against Palestinians: Cruel System of Domination and Crime Against Humanity",
-      publisher: 'Amnesty International',
-      year: '2022',
-      url: 'https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians-a-cruel-system-of-domination-and-a-crime-against-humanity/',
-      excerpt:
-        'Amnesty International report detailing how Israeli policies constitute apartheid under international law.',
-    },
+      "id": 5,
+      "citationId": "international-israels-apartheid-against-palestinians",
+      "excerpt": "Amnesty International report detailing how Israeli policies constitute apartheid under international law."
+    }
   ],
 };

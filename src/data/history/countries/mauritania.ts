@@ -82,27 +82,16 @@ Today, BP and Kosmos Energy are launching major offshore liquefied natural gas e
 
   sources: [
     {
-      id: 1,
-      label: 'Pierre Bonte and Francis de Chassey, MIFERMA, Kadihine, and Mauritania\'s 1973 to 1974 Nationalizations',
-      publisher: 'Karthala / L\'Harmattan',
-      year: '2001',
-      excerpt: 'Documents the 1968 Zouérat miners\' strike, CFA exit, and SNIM nationalization.',
+      "id": 1,
+      "citationId": "lharmattan-pierre-bonte-and-francis-de-chassey-miferma-kadihine"
     },
     {
-      id: 2,
-      label: 'Anti-Slavery International and Human Rights Watch: Haratin Servitude and 1989 Expulsions in Mauritania',
-      url: 'https://www.antislavery.org/',
-      publisher: 'Anti-Slavery International',
-      year: '2022',
-      excerpt: 'Examines hereditary slavery, Biram Dah Abeid\'s IRA movement, and ethnic land dispossession.',
+      "id": 2,
+      "citationId": "international-anti-slavery-international-and-human-rights-watch"
     },
     {
-      id: 3,
-      label: 'Statewatch and EuroMed Rights: EU Migration Deal and Offshore Gas in Mauritania',
-      url: 'https://www.statewatch.org/',
-      publisher: 'Statewatch',
-      year: '2024',
-      excerpt: 'Analyzes the 2024 EU-Mauritania border externalization pact and Atlantic fishing/gas politics.',
-    },
+      "id": 3,
+      "citationId": "statewatch-statewatch-and-euromed-rights-eu-migration-deal-and-o"
+    }
   ],
 };

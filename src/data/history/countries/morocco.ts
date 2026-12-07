@@ -82,26 +82,17 @@ In 2020, Rabat normalized relations with Israel in exchange for US recognition o
 
   sources: [
     {
-      id: 1,
-      label: 'C.R. Pennell, A Country with a Government and a Flag: The Rif War in Morocco, 1921 to 1926',
-      publisher: 'Menas Press',
-      year: '1986',
-      excerpt: 'Historical study of Abd el-Krim\'s anti-colonial Rif Republic and French-Spanish intervention.',
+      "id": 1,
+      "citationId": "press-c-r-pennell-a-country-with-a-government-and-a-flag-the-rif"
     },
     {
-      id: 2,
-      label: 'Susan Gilson Miller, A History of Modern Morocco (Ben Barka, Years of Lead, and Ila al-Amam)',
-      publisher: 'Cambridge University Press',
-      year: '2013',
-      excerpt: 'Documents the 1965 Ben Barka abduction, Abraham Serfaty, and state repression.',
+      "id": 2,
+      "citationId": "press-susan-gilson-miller-a-history-of-modern-morocco-ben-barka"
     },
     {
-      id: 3,
-      label: 'MERIP: Morocco\'s IMF Riots, Hirak Rif, and Western Sahara',
-      url: 'https://merip.org/',
-      publisher: 'Middle East Research and Information Project',
-      year: '2024',
-      excerpt: 'Analyzes neoliberalism, Western Sahara phosphate extraction, and popular protest movements.',
-    },
+      "id": 3,
+      "citationId": "project-merip-jordans-2018-anti-imf-strike-teachers-syndicate-an",
+      "excerpt": "Analyzes neoliberalism, Western Sahara phosphate extraction, and popular protest movements."
+    }
   ],
 };

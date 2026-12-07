@@ -137,32 +137,20 @@ Nepalese working-class movements continue advocating for agricultural cooperativ
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Nepal: Shah Dynasty Unification and Rana Autocracy',
-      publisher: 'John Whelpton / Cambridge University Press',
-      year: '2005',
-      excerpt: 'Definitive historical survey of Himalayan unification, 1846 Kot massacre, and Rana feudal land tenure.',
+      "id": 1,
+      "citationId": "press-a-history-of-nepal-shah-dynasty-unification-and-rana-autoc"
     },
     {
-      id: 2,
-      label: 'The Nepalese People\'s War (1996-2006) and the Maoist Revolution',
-      publisher: 'Deepak Thapa & Arjun Karki / Martin Chautari (A Kingdom Under Siege)',
-      year: '2003',
-      excerpt: 'Documentary account of CPN(M) armed struggle, Prachanda\'s leadership, and rural base area liberation.',
+      "id": 2,
+      "citationId": "siege-the-nepalese-peoples-war-1996-2006-and-the-maoist-revoluti"
     },
     {
-      id: 3,
-      label: 'Jana Andolan II, Abolition of the Monarchy (2008) and Federal Republic Proclamation',
-      publisher: 'Prashant Jha / Aleph Book Company (Battles of the New Republic)',
-      year: '2014',
-      excerpt: 'Inside account of 2006 mass uprising, May 28, 2008 monarchy abolition vote, and communist constituent assembly victory.',
+      "id": 3,
+      "citationId": "republic-jana-andolan-ii-abolition-of-the-monarchy-2008-and-fede"
     },
     {
-      id: 4,
-      label: 'The 2015 Nepal Constitution, Indian Border Blockade and China BRI Trans-Himalayan Connectivity',
-      publisher: 'Amish Raj Mulmi / Hurst & Company (All Roads Lead North)',
-      year: '2021',
-      excerpt: 'Political economy analysis of 2015 constitution, Indian blockade resistance, and Trans-Himalayan rail partnership with China.',
-    },
+      "id": 4,
+      "citationId": "north-the-2015-nepal-constitution-indian-border-blockade-and-chi"
+    }
   ],
 };

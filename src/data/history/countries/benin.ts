@@ -126,32 +126,20 @@ Under President Patrice Talon, cotton processing and port operations were privat
 
   sources: [
     {
-      id: 1,
-      label: 'Dahomey and the Slave Trade: An Analysis of an Archaic Economy',
-      publisher: 'Karl Polanyi / University of Washington Press',
-      year: '1966',
-      excerpt: 'Landmark economic study of the Kingdom of Dahomey, European merchant capital, and the Ouidah slave trade.',
+      "id": 1,
+      "citationId": "press-dahomey-and-the-slave-trade-an-analysis-of-an-archaic-econ"
     },
     {
-      id: 2,
-      label: 'King Behanzin and the French Colonial Conquest of Dahomey',
-      publisher: 'Luc Garcia / Éditions Karthala',
-      year: '1988',
-      excerpt: 'Historical account of King Behanzin\'s resistance, the Mino female warriors, and French military annexation.',
+      "id": 2,
+      "citationId": "karthala-king-behanzin-and-the-french-colonial-conquest-of-dahom"
     },
     {
-      id: 3,
-      label: 'The People\'s Republic of Benin: A Marxist-Leninist Experiment in West Africa',
-      publisher: 'Chris Allen & Radhi Samatar / Pinter Publishers',
-      year: '1989',
-      excerpt: 'Political economy study of Mathieu Kérékou\'s 1972 revolution, Marxist nationalizations, and the 1990 National Conference.',
+      "id": 3,
+      "citationId": "publishers-the-peoples-republic-of-benin-a-marxist-leninist-expe"
     },
     {
-      id: 4,
-      label: 'Democratization and Neoliberal Capitalism in Benin',
-      publisher: 'Richard Banégas / Éditions Karthala',
-      year: '2003',
-      excerpt: 'Analysis of post-1990 multi-party democracy, Cotonou port transit trade, and Patrice Talon\'s commercial capitalism.',
-    },
+      "id": 4,
+      "citationId": "karthala-democratization-and-neoliberal-capitalism-in-benin"
+    }
   ],
 };

@@ -248,39 +248,24 @@ In response, American workers continue a historic trade union revival: Shawn Fai
 
   sources: [
     {
-      id: 1,
-      label: 'BlackRock, Vanguard & Financial Monopoly Capital (S&P 500 Stock Ownership Report)',
-      publisher: 'Jan Fichtner, Eelke M. Heemskerk & Javier Garcia-Bernardo / Business and Politics',
-      year: '2017',
-      excerpt: 'Documenting how BlackRock, Vanguard, and State Street constitute the dominant shareholder in 88% of S&P 500 corporations.',
+      "id": 1,
+      "citationId": "politics-blackrock-vanguard-financial-monopoly-capital-s-p-500-s"
     },
     {
-      id: 2,
-      label: 'Base Nation & US Defense Contractor Monopoly Reports (SIPRI Database)',
-      publisher: 'David Vine & Stockholm International Peace Research Institute',
-      year: '2023',
-      excerpt: 'Documenting $850B+ US military budget, 750+ foreign military bases, and defense contractor cartels (Lockheed Martin, Raytheon, Boeing, Northrop Grumman, General Dynamics).',
+      "id": 2,
+      "citationId": "institute-base-nation-us-defense-contractor-monopoly-reports-sip"
     },
     {
-      id: 3,
-      label: 'AI Monopolies, CHIPS Act US-China Tech War, Crypto Shadow Financialization & Palantir Warfare',
-      publisher: 'Elizabeth Dwoskin, Aaron Gregg, Intercept Investigations, Financial Times & MIT Technology Review',
-      year: '2024',
-      excerpt: 'Documenting Silicon Valley AI enclosure (Nvidia, OpenAI/Microsoft), CHIPS Act GPU embargoes against China, Bitcoin 2008 post-crash origins & FTX shadow banking, Palantir (Peter Thiel/Alex Karp) AI military targeting in Gaza, and police/sniper repression of student anti-war encampments.',
+      "id": 3,
+      "citationId": "review-ai-monopolies-chips-act-us-china-tech-war-crypto-shadow-f"
     },
     {
-      id: 4,
-      label: 'Capitalism and Slavery & Dialectic of Enlightenment (Frankfurt School)',
-      publisher: 'Eric Williams, Theodor Adorno & Max Horkheimer / UNC Press & Continuum',
-      year: '1947',
-      excerpt: 'Foundational analysis of chattel slavery primitive accumulation alongside the Neo-Marxist Frankfurt School critique of the Culture Industry.',
+      "id": 4,
+      "citationId": "continuum-capitalism-and-slavery-dialectic-of-enlightenment-fran"
     },
     {
-      id: 5,
-      label: 'The COINTELPRO Papers, Silicon Valley Bank Bailout & The 2020 George Floyd Rebellion',
-      publisher: 'Ward Churchill, Keeanga-Yamahtta Taylor & Asad Haider / South End Press & Haymarket Books',
-      year: '2021',
-      excerpt: 'Declassified documentary evidence of FBI COINTELPRO assassinations (Fred Hampton, Mark Clark), ICE deportation cartels, 2020 George Floyd uprising, SVB tech billionaire bailout, and the UAW trade union revival.',
-    },
+      "id": 5,
+      "citationId": "books-the-cointelpro-papers-silicon-valley-bank-bailout-the-2020"
+    }
   ],
 };

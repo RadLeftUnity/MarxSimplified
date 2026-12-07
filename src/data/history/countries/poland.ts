@@ -101,32 +101,20 @@ Beneath the bipartisan militarism shared by the conservative Law and Justice (Pi
 
   sources: [
     {
-      id: 1,
-      label: 'The Polish Economy: Post-War Reconstruction and Industrial Socialist Planning',
-      publisher: 'Włodzimierz Brus / Routledge',
-      year: '1982',
-      excerpt: 'Historical analysis of post-war Warsaw rebuilding, Nowa Huta steel construction, and 1956 Gomułka reforms.',
+      "id": 1,
+      "citationId": "routledge-the-polish-economy-post-war-reconstruction-and-industr"
     },
     {
-      id: 2,
-      label: 'Poland\'s Western Debt Crisis and the Rise of Solidarity',
-      publisher: 'George Blazyca / Macmillan Press',
-      year: '1985',
-      excerpt: 'Detailed investigation of 1970s Western bank loans, 1979 Volcker interest rate shock, and food export crises.',
+      "id": 2,
+      "citationId": "press-polands-western-debt-crisis-and-the-rise-of-solidarity"
     },
     {
-      id: 3,
-      label: 'Capitalist Restoration in Poland: The Economic and Social Impact of Balcerowicz Shock Therapy',
-      publisher: 'Routledge Academic Press',
-      year: '1998',
-      excerpt: 'Comprehensive study of 1990 Balcerowicz Plan, privatization of 8,000 state enterprises, wage drops, and hyperinflation.',
+      "id": 3,
+      "citationId": "press-capitalist-restoration-in-poland-the-economic-and-social-i"
     },
     {
-      id: 4,
-      label: 'Poland in NATO: Security Strategy and Imperialist Military Garrisoning',
-      publisher: 'Palgrave Macmillan',
-      year: '2006',
-      excerpt: 'Investigation of Polish NATO accession, permanent US military installations, and post-2004 EU worker emigration.',
-    },
+      "id": 4,
+      "citationId": "macmillan-poland-in-nato-security-strategy-and-imperialist-milit"
+    }
   ],
 };

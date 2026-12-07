@@ -203,34 +203,20 @@ In the July 2024 General Election, Nigel Farage's **Reform UK** won 4.1 million 
 
   sources: [
     {
-      id: 1,
-      label: 'How British Colonialism Plundered $45 Trillion From India',
-      publisher: 'Utsa Patnaik / Columbia University Press (Disintegrating Democracy at 50)',
-      year: '2018',
-      url: 'https://www.aljazeera.com/opinions/2018/12/19/how-britain-stole-45-trillion-from-india',
-      excerpt: 'Detailed economic calculation revealing that between 1765 and 1938, Britain drained $45 trillion from India through trade monopoly tax mechanisms.',
+      "id": 1,
+      "citationId": "50-how-british-colonialism-plundered-45-trillion-from-india"
     },
     {
-      id: 2,
-      label: 'Capital: Critique of Political Economy (Volume I, Part VIII: So-Called Primitive Accumulation)',
-      publisher: 'Karl Marx / Progress Publishers',
-      year: '1867',
-      excerpt: 'Marx\'s definitive analysis of Parliamentary Enclosures, peasant eviction, and capital accumulation in Great Britain.',
+      "id": 2,
+      "citationId": "publishers-capital-critique-of-political-economy-volume-i-part-v"
     },
     {
-      id: 3,
-      label: 'The Condition of the Working Class in England',
-      publisher: 'Friedrich Engels / Foreign Languages Publishing House',
-      year: '1845',
-      excerpt: 'Engels\' landmark empirical study of factory working conditions, child labor, health, and Chartist resistance in Manchester.',
+      "id": 3,
+      "citationId": "house-the-condition-of-the-working-class-in-england"
     },
     {
-      id: 4,
-      label: 'The Secretive US Embassy-Backed Group Cultivating the British Left and British Imperial Politics',
-      publisher: 'Declassified UK (Matt Kennard) and Pluto Press',
-      year: '2024',
-      url: 'https://www.declassifieduk.org/the-secretive-us-embassy-backed-group-cultivating-the-british-left/',
-      excerpt: 'Investigative reporting detailing the British American Project (BAP), CIA plots against Harold Wilson, Centene/Operose NHS acquisitions, and Elon Musk / Reform UK dark-money funding.',
-    },
+      "id": 4,
+      "citationId": "press-the-secretive-us-embassy-backed-group-cultivating-the-brit"
+    }
   ],
 };

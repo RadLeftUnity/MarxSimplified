@@ -121,32 +121,20 @@ Costa Rican trade unionists and environmental organizations continue organizing 
 
   sources: [
     {
-      id: 1,
-      label: 'Empire\'s Workshop: Minor Cooper Keith and the Founding of United Fruit in Costa Rica',
-      publisher: 'Greg Grandin / Metropolitan Books',
-      year: '2006',
-      excerpt: 'Historical political economy of Minor Keith\'s Limón railway, 800,000-acre land grants, and the founding of UFCO in 1899.',
+      "id": 1,
+      "citationId": "books-empires-workshop-minor-cooper-keith-and-the-founding-of-un"
     },
     {
-      id: 2,
-      label: 'Mamita Yunai and The 1934 Costa Rican Great Banana Strike',
-      publisher: 'Carlos Luis Fallas / Editorial Costa Rica',
-      year: '1940',
-      excerpt: 'Landmark historical novel and documentary account of the 1934 communist banana strike against United Fruit in Limón.',
+      "id": 2,
+      "citationId": "rica-mamita-yunai-and-the-1934-costa-rican-great-banana-strike"
     },
     {
-      id: 3,
-      label: 'The Abolition of the Military in Costa Rica (1948) and Social Democracy',
-      publisher: 'Charles D. Ameringer / Penn State University Press',
-      year: '1982',
-      excerpt: 'Historical study of the 1948 civil war, Don Pepe Figueres, anti-communist PVP bans, constitutional demilitarization, and social security.',
+      "id": 3,
+      "citationId": "press-the-abolition-of-the-military-in-costa-rica-1948-and-socia"
     },
     {
-      id: 4,
-      label: 'Esquipulas Peace Accords, China Diplomatic Relations and Neoliberal Structural Adjustment',
-      publisher: 'Mitchell A. Seligson and Edward J. Williams / Westview Press',
-      year: '1995',
-      excerpt: 'Analysis of Oscar Arias\'s 1987 peace plan, PLN neoliberal SAP implementation, and eco-tourism political economy.',
-    },
+      "id": 4,
+      "citationId": "press-esquipulas-peace-accords-china-diplomatic-relations-and-ne"
+    }
   ],
 };

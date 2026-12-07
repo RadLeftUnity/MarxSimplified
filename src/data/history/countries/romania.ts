@@ -99,32 +99,20 @@ In December 2024, Romania plunged into an unprecedented constitutional crisis wh
 
   sources: [
     {
-      id: 1,
-      label: 'The Industrialization of Socialist Romania: Heavy Petrochemicals and Planning',
-      publisher: 'Gheorghe Gheorghiu-Dej / State Publishing House (Bucharest)',
-      year: '1962',
-      excerpt: 'Historical documentation of post-WWII land reform, Ploiești oil nationalization, and early Five-Year Plans.',
+      "id": 1,
+      "citationId": "bucharest-the-industrialization-of-socialist-romania-heavy-petro"
     },
     {
-      id: 2,
-      label: 'The Romanian Debt Crisis: Ceaușescu\'s Austerity, IMF Loans, and Total Debt Repayment',
-      publisher: 'Oxford University Press',
-      year: '1991',
-      excerpt: 'Detailed investigation of 1970s IMF borrowing, 1980s export rationing, zero foreign debt by 1989, and social costs.',
+      "id": 2,
+      "citationId": "press-the-romanian-debt-crisis-ceau-escus-austerity-imf-loans-an"
     },
     {
-      id: 3,
-      label: 'The Political Economy of Post-Communist Romania: Privatization, Inflation, and IMF Restructuring',
-      publisher: 'Stanford University Press',
-      year: '2001',
-      excerpt: 'Comprehensive study of 1990s FSN policies, Jiu Valley mineriad miner strikes, and industrial combine sales.',
+      "id": 3,
+      "citationId": "press-the-political-economy-of-post-communist-romania-privatizat"
     },
     {
-      id: 4,
-      label: 'The Romanian Diaspora: Economic Migration, Remittances, and Demographic Decline',
-      publisher: 'Oxford University Press',
-      year: '2019',
-      excerpt: 'Statistical study of 4 million worker emigrations, post-2007 EU labor mobility, and NATO Black Sea base logistics.',
-    },
+      "id": 4,
+      "citationId": "press-the-romanian-diaspora-economic-migration-remittances-and-d"
+    }
   ],
 };

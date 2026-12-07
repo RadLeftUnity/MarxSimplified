@@ -35,6 +35,13 @@ During the catastrophic 1974 "Dabadheer" drought, the socialist government organ
     "Massive US foreign military aid provided to Siad Barre's late administration in exchange for Berbera naval base access fueled internal civil war and 1991 state collapse."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'After building Soviet-backed literacy and drought-resettlement programs from 1969 to 1977, the 1977 Ogaden War broke Somali ties with the socialist camp, opening the door to US military basing at Berbera and 1980s IMF structural adjustment privatization.',
+    allies: ['USSR (1969 to 1977)', 'Non-Aligned African States (Pre-1977)'],
+    enemies: ['IMF Structural Adjustment (1980s)', 'British and Italian Colonialism (Historic)'],
+    regionalBlocs: ['Organisation of African Unity (OAU)'],
+  },
+
   quickFacts: [
     { label: 'Oct 21, 1969 Socialist Revolution', value: 'Supreme Revolutionary Council proclaimed Scientific Socialism [1]' },
     { label: '1974 Mass Literacy Campaign', value: 'Raised national literacy from <5% to 55%+ in 2 years using new Somali script [2]' },
@@ -77,11 +84,8 @@ During the catastrophic 1974 "Dabadheer" drought, the socialist government organ
 
   sources: [
     {
-      id: 1,
-      label: 'Somalia: Revolution from Above (Basil Davidson)',
-      publisher: 'African Affairs',
-      year: '1975',
-      excerpt: 'The Somali literacy campaign and nomad resettlement stood as unprecedented achievements in African socialist transformation.'
+      "id": 1,
+      "citationId": "affairs-somalia-revolution-from-above-basil-davidson"
     }
   ]
 };

@@ -7,7 +7,8 @@ export const syriaData: CountryData = {
   flagEmoji: '🇸🇾',
   flagUrl: '/images/flags/syria.svg',
   coverImage: '/images/history/syria.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   era: '1920 – Present',
   capital: 'Damascus',
   keyLeaders: ['Shukri al-Quwatli', 'Gamal Abdel Nasser (UAR)', 'Hafez al-Assad', 'Bashar al-Assad', 'Ahmad al-Sharaa (HTS)'],
@@ -28,6 +29,13 @@ From 1970, the Assad governments (Hafez, then Bashar) maintained Syria as a core
     "Iran, and Hezbollah liberated key population centers, preserving state unity. However, ongoing Israeli airstrikes and Turkish military occupation in Northern Syria obstruct complete national territorial reunification.",
     "Sovereign anti-imperialist defense protects Syrian territory from imperialist regime-change, yet post-war economic reconstruction requires firm state control over private merchant black-market profiteering."
   ],
+
+  geopolitics: {
+    imperialismDetails: 'From 2011 onward, Syria faced a US, NATO, and Gulf monarchy proxy war (CIA Timber Sycamore), punitive US Caesar Act sanctions blocking reconstruction, and direct US military occupation of northeastern oil and wheat fields alongside Israeli airstrikes.',
+    allies: ['Iran (1980 to 2024)', 'Russia (2015 to 2024)', 'Axis of Resistance (Pre-2025)'],
+    enemies: ['United States (Caesar Act and Hasakah Oil Occupation)', 'Israel', 'NATO and CIA Proxy War'],
+    regionalBlocs: ['Axis of Resistance (Historical)', 'Non-Aligned Movement (NAM)'],
+  },
 
   quickFacts: [
     { label: 'French Colonial Sectarian Divide', value: 'France deliberately divided Syria into sectarian cantons (1920) to prevent unified resistance [1]' },
@@ -89,32 +97,20 @@ The resulting proxy war killed over 500,000 people, displaced 13 million, and de
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Syria in the Twentieth Century',
-      publisher: 'Sami Moubayed / Saqi Books',
-      year: '2006',
-      excerpt: 'Comprehensive history of French colonialism, Syrian independence, Ba\'ath Party land reform, and the Arab socialist state.',
+      "id": 1,
+      "citationId": "books-a-history-of-syria-in-the-twentieth-century"
     },
     {
-      id: 2,
-      label: 'Asad: The Struggle for the Middle East',
-      publisher: 'Patrick Seale / University of California Press',
-      year: '1989',
-      excerpt: 'Definitive analysis of Hafez al-Assad\'s consolidation of Ba\'athist state power and Syria\'s role in the Axis of Resistance.',
+      "id": 2,
+      "citationId": "press-asad-the-struggle-for-the-middle-east"
     },
     {
-      id: 3,
-      label: 'Syria Burning: A Short History of a Catastrophe',
-      publisher: 'Charles Glass / Verso Books',
-      year: '2015',
-      excerpt: 'Analysis of CIA Operation Timber Sycamore, Saudi-Qatari jihadi financing, and the destruction of Syrian sovereignty.',
+      "id": 3,
+      "citationId": "books-syria-burning-a-short-history-of-a-catastrophe"
     },
     {
-      id: 4,
-      label: 'The Fall of Damascus & HTS December 2024 Offensive',
-      publisher: 'Al Jazeera Investigations & Middle East Eye Reports',
-      year: '2024',
-      excerpt: 'Documentation of the December 2024 HTS offensive, Ahmad al-Sharaa\'s military campaign, and the fragmentation of the Axis of Resistance land corridor.',
-    },
+      "id": 4,
+      "citationId": "reports-the-fall-of-damascus-hts-december-2024-offensive"
+    }
   ],
 };

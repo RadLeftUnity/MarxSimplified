@@ -161,32 +161,20 @@ Today, Ireland faces a catastrophic housing crisis caused by vulture funds and p
 
   sources: [
     {
-      id: 1,
-      label: 'The Great Irish Famine: A History in Four Essays',
-      publisher: 'Karl Marx & Friedrich Engels / International Publishers',
-      year: '1971',
-      excerpt: 'Collection of Marx and Engels\' writings analyzing the 1845-1852 Irish famine as an outcome of colonial landlordism and forced grain export.',
+      "id": 1,
+      "citationId": "publishers-the-great-irish-famine-a-history-in-four-essays"
     },
     {
-      id: 2,
-      label: 'Labour in Irish History',
-      publisher: 'James Connolly / Maunsel & Company',
-      year: '1910',
-      excerpt: 'Connolly\'s masterwork analyzing Irish history from a historical materialist perspective, arguing that national liberation is inseparable from socialist revolution.',
+      "id": 2,
+      "citationId": "company-labour-in-irish-history"
     },
     {
-      id: 3,
-      label: 'The Lost Revolution: The Story of the Official IRA and the Workers\' Party',
-      publisher: 'Brian Hanley & Scott Millar / Penguin Ireland',
-      year: '2009',
-      excerpt: 'Detailed history of 20th-century Irish republicanism, anti-colonial guerrilla warfare, and socialist political movements.',
+      "id": 3,
+      "citationId": "ireland-the-lost-revolution-the-story-of-the-official-ira-and-th"
     },
     {
-      id: 4,
-      label: 'Ten Men Dead: The Story of the 1981 Irish Hunger Strike',
-      publisher: 'David Beresford / Atlantic Monthly Press',
-      year: '1987',
-      excerpt: 'Authoritative account of the 1981 Long Kesh hunger strike led by Bobby Sands against Margaret Thatcher\'s criminalization policy.',
-    },
+      "id": 4,
+      "citationId": "press-ten-men-dead-the-story-of-the-1981-irish-hunger-strike"
+    }
   ],
 };

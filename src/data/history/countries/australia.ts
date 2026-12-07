@@ -96,33 +96,20 @@ Australia now operates as a junior imperialist power in the Pacific, backing US 
 
   sources: [
     {
-      id: 1,
-      label: 'Henry Reynolds, The Other Side of the Frontier: Aboriginal Resistance to the European Invasion of Australia',
-      publisher: 'University of New South Wales Press',
-      year: '1981',
-      excerpt: 'Documents organized Indigenous resistance and frontier warfare across colonized Australia.',
+      "id": 1,
+      "citationId": "press-henry-reynolds-the-other-side-of-the-frontier-aboriginal-r"
     },
     {
-      id: 2,
-      label: 'Stuart Macintyre, The Reds: The Communist Party of Australia from Origins to Illegality',
-      publisher: 'Allen and Unwin',
-      year: '1998',
-      excerpt: 'Historical study of the 1920 founding of the CPA, Depression struggles, and union militancy.',
+      "id": 2,
+      "citationId": "unwin-stuart-macintyre-the-reds-the-communist-party-of-australia"
     },
     {
-      id: 3,
-      label: 'John Pilger, A Secret Country (and Declassified US/UK Diplomatic Records on the 1975 Dismissal)',
-      publisher: 'Vintage / National Archives',
-      year: '1989',
-      excerpt: 'Examines settler-colonial politics, Pine Gap, and imperial interference in the 1975 dismissal of Gough Whitlam.',
+      "id": 3,
+      "citationId": "archives-john-pilger-a-secret-country-and-declassified-us-uk-dip"
     },
     {
-      id: 4,
-      label: 'Marxists Internet Archive: Australian Labor History and Anti-Imperialist Archive',
-      url: 'https://www.marxists.org/history/australia/index.htm',
-      publisher: 'Marxists Internet Archive',
-      year: '2024',
-      excerpt: 'Primary documents from the Australian socialist and trade union movement.',
-    },
+      "id": 4,
+      "citationId": "archive-marxists-internet-archive-australian-labor-history-and-a"
+    }
   ],
 };
