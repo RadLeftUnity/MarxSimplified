@@ -29,6 +29,13 @@ In 1990, Norway established the Government Pension Fund Global—now the world's
     "Domestic high living standards depend partly on foreign capital yields and offshore energy exports to Western European markets."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'As a founding 1949 NATO anchor and host to twelve US-accessible Arctic military facilities, Norway pairs domestic social-democratic oil redistribution with aggressive foreign resource extraction via state-backed giants Equinor and Norsk Hydro (implicated in Amazon bauxite pollution in Brazil) and global finance capital via its $1.6 trillion Government Pension Fund Global.',
+    allies: ['United States (NATO and Expanded SDCA)', 'United Kingdom', 'European Union (EEA)', 'Nordic NATO States'],
+    enemies: ['Indigenous Sámi Land Defenders (Domestic Encroachment)', 'Anti-Imperialist Sovereignty Movements'],
+    regionalBlocs: ['NATO', 'European Economic Area (EEA)', 'Nordic Council'],
+  },
+
   quickFacts: [
     { label: '1969 North Sea Oil Boom', value: 'Discovered Ekofisk oil field; established state oil monopoly Statoil (Equinor) [1]' },
     { label: '$1.6 Trillion Wealth Fund', value: 'World\'s largest sovereign wealth fund investing North Sea oil surplus in global capital markets [2]' },
@@ -77,32 +84,20 @@ Following the 2022 Western sanctions on Russian gas, Norway became Europe's larg
 
   sources: [
     {
-      id: 1,
-      label: 'Norway in the Modern World: From Periphery to Wealthy Petro-State',
-      publisher: 'Helge Pharo / Scandinavian University Press',
-      year: '2008',
-      excerpt: 'Historical study of post-WWII Labour Party state planning, NATO founding, and industrial expansion.',
+      "id": 1,
+      "citationId": "press-norway-in-the-modern-world-from-periphery-to-wealthy-petro"
     },
     {
-      id: 2,
-      label: 'The Oil Fund: How Norway Created the World\'s Largest Sovereign Wealth Fund',
-      publisher: 'Norges Bank Investment Management (NBIM) Official Reports',
-      year: '2023',
-      excerpt: 'Official data on the $1.6+ trillion Sovereign Wealth Fund holding 1.5% of global equities.',
+      "id": 2,
+      "citationId": "reports-the-oil-fund-how-norway-created-the-worlds-largest-sover"
     },
     {
-      id: 3,
-      label: 'NATO Operations and Norwegian Defense Policy',
-      publisher: 'Norwegian Institute of International Affairs (NUPI)',
-      year: '2021',
-      excerpt: 'Analysis of Jens Stoltenberg\'s tenure as NATO Secretary-General and Norway\'s northern flank military posture.',
+      "id": 3,
+      "citationId": "nupi-nato-operations-and-norwegian-defense-policy"
     },
     {
-      id: 4,
-      label: 'European Energy Crisis & Norwegian Oil Gas Windfall Report',
-      publisher: 'International Energy Agency (IEA) & Statistics Norway',
-      year: '2023',
-      excerpt: 'Documentation of record $100B+ oil/gas revenues generated following 2022 European energy shifts.',
-    },
+      "id": 4,
+      "citationId": "norway-european-energy-crisis-norwegian-oil-gas-windfall-report"
+    }
   ],
 };

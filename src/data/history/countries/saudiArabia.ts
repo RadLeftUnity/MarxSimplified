@@ -109,32 +109,20 @@ Internationally, Saudi Arabia officially joined BRICS+ in January 2024, signed m
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Saudi Arabia',
-      publisher: 'Madawi Al-Rasheed / Cambridge University Press',
-      year: '2010',
-      excerpt: 'In-depth historical analysis of the Saud-Wahhab alliance, ARAMCO oil concessions, and rentier state formation.',
+      "id": 1,
+      "citationId": "press-a-history-of-saudi-arabia"
     },
     {
-      id: 2,
-      label: 'The Hidden Hand of American Hegemony: Petrodollar Recycling and International Markets',
-      publisher: 'David E. Spiro / Cornell University Press',
-      year: '1999',
-      excerpt: 'Documenting the 1974 Nixon-Kissinger petrodollar agreement locking OPEC oil sales into US dollar reserves.',
+      "id": 2,
+      "citationId": "press-the-hidden-hand-of-american-hegemony-petrodollar-recycling"
     },
     {
-      id: 3,
-      label: 'Kafala Migrant Exploitation & The War on Yemen',
-      publisher: 'Human Rights Watch & Amnesty International',
-      year: '2023',
-      excerpt: 'Documentation of unfree migrant labor conditions under the Kafala system, the Saudi-Qatar blockade, and US/UK arms sales fueling the Saudi coalition war on Yemen.',
+      "id": 3,
+      "citationId": "international-kafala-migrant-exploitation-the-war-on-yemen"
     },
     {
-      id: 4,
-      label: 'Saudi Arabia BRICS+ Accession & Vision 2030 Economic Report',
-      publisher: 'Saudi Public Investment Fund & BRICS Economic Bulletin',
-      year: '2024',
-      excerpt: 'Official data on the $900B PIF investments, NEOM megacity development, and non-dollar trade integration with China and BRICS+.',
-    },
+      "id": 4,
+      "citationId": "bulletin-saudi-arabia-brics-accession-vision-2030-economic-repor"
+    }
   ],
 };

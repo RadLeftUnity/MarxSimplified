@@ -80,26 +80,16 @@ Yet Marxist and opposition critics led by **Kenneth Koma** of the Botswana Natio
 
   sources: [
     {
-      id: 1,
-      label: 'Neil Parsons, Willie Henderson, and Thomas Tlou, Seretse Khama, 1921 to 1980',
-      publisher: 'Macmillan',
-      year: '1995',
-      excerpt: 'Covers British protectorate labor extraction, Seretse Khama\'s exile, and 1966 independence.',
+      "id": 1,
+      "citationId": "macmillan-neil-parsons-willie-henderson-and-thomas-tlou-seretse"
     },
     {
-      id: 2,
-      label: 'Kenneth Good, Diamonds, Dispossession and Democracy in Botswana',
-      publisher: 'James Currey',
-      year: '2008',
-      excerpt: 'Critical political economy analysis of De Beers, cattle oligarchy, San dispossession, and inequality.',
+      "id": 2,
+      "citationId": "currey-kenneth-good-diamonds-dispossession-and-democracy-in-bots"
     },
     {
-      id: 3,
-      label: 'ROAPE: Botswana\'s 2024 Watershed Election and Post-Diamond Transition',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2024',
-      excerpt: 'Analyzes youth unemployment, diamond market shifts, and the end of 58 years of BDP rule.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond"
+    }
   ],
 };

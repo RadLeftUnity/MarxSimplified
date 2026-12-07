@@ -79,26 +79,16 @@ French troops intervened in 1989 and 1995 after Denard overthrew subsequent gove
 
   sources: [
     {
-      id: 1,
-      label: 'Martin Ottenheimer and Harriet Ottenheimer, Historical Dictionary of the Comoro Islands (Ali Soilih 1975 to 1978)',
-      publisher: 'Scarecrow Press',
-      year: '1994',
-      excerpt: 'Documents Ali Soilih\'s anti-feudal reforms and France\'s 1975 retention of Mayotte.',
+      "id": 1,
+      "citationId": "press-martin-ottenheimer-and-harriet-ottenheimer-historical-dict"
     },
     {
-      id: 2,
-      label: 'François-Xavier Verschave, La Françafrique (Bob Denard and Mercenary Interventions in Comoros)',
-      publisher: 'Stock',
-      year: '1998',
-      excerpt: 'Exposes French intelligence links to Bob Denard\'s 1978 and 1995 mercenary coups.',
+      "id": 2,
+      "citationId": "stock-fran-ois-xavier-verschave-la-fran-afrique-bob-denard-and-m"
     },
     {
-      id: 3,
-      label: 'Al Jazeera and IMF: Mayotte Border Militarization and Comorian Political Economy',
-      url: 'https://www.imf.org/',
-      publisher: 'IMF',
-      year: '2024',
-      excerpt: 'Analyzes Mayotte migration deaths, vanilla/clove dependency, and domestic politics.',
-    },
+      "id": 3,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria"
+    }
   ],
 };

@@ -137,32 +137,20 @@ In June 2024, the Nigeria Labour Congress (NLC) and Trade Union Congress (TUC), 
 
   sources: [
     {
-      id: 1,
-      label: 'The Igbo Women\'s War of 1929: Anti-Colonial Insurrection in Nigeria',
-      publisher: 'Judith Van Allen / African Studies Review',
-      year: '1972',
-      excerpt: 'Landmark historical study of the 1929 Aba Women\'s War, resistance to Warrant Chiefs, and destruction of colonial tax infrastructure.',
+      "id": 1,
+      "citationId": "review-the-igbo-womens-war-of-1929-anti-colonial-insurrection-in"
     },
     {
-      id: 2,
-      label: 'A History of Nigeria and the Enugu Coal Miners\' Massacre',
-      publisher: 'Toyin Falola and Matthew M. Heaton / Cambridge University Press',
-      year: '2008',
-      excerpt: 'Comprehensive survey of Lord Lugard\'s 1914 amalgamation, 1949 Enugu coal strike, and the 1967 to 1970 Biafran War.',
+      "id": 2,
+      "citationId": "press-a-history-of-nigeria-and-the-enugu-coal-miners-massacre"
     },
     {
-      id: 3,
-      label: 'China-Nigeria Relations, Belt and Road Infrastructure and US Geopolitical Leverage',
-      publisher: 'Sa\'eed Husaini and Howard W. French / African Affairs and Foreign Policy',
-      year: '2021',
-      excerpt: 'Critical political economy analyzing China\'s BRI railway and port investments, Naira-Yuan currency swaps, and US geopolitical rhetoric.',
+      "id": 3,
+      "citationId": "policy-china-nigeria-relations-belt-and-road-infrastructure-and"
     },
     {
-      id: 4,
-      label: '#EndSARS, #EndBadGovernance, Petro-Capitalism and Working-Class Resistance in Nigeria',
-      publisher: 'Sa\'eed Husaini / ROAPE (Review of African Political Economy)',
-      year: '2024',
-      excerpt: 'Political economy analysis of the Lekki Toll Gate massacre, 2023 to 2024 IMF fuel subsidy removals, NLC general strikes, and the August 2024 #EndBadGovernance protests.',
-    },
+      "id": 4,
+      "citationId": "economy-endsars-endbadgovernance-petro-capitalism-and-working-cl"
+    }
   ],
 };

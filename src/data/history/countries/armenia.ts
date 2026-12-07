@@ -77,26 +77,16 @@ In autumn 2020, Azerbaijan launched a major Turkish-backed offensive, capturing 
 
   sources: [
     {
-      id: 1,
-      label: 'Ronald Grigor Suny, Looking Toward Ararat: Armenia in Modern History',
-      publisher: 'Indiana University Press',
-      year: '1993',
-      excerpt: 'Covers the 1915 Genocide, Soviet Armenian industrialization, and the 1991 transition.',
+      "id": 1,
+      "citationId": "press-ronald-grigor-suny-looking-toward-ararat-armenia-in-modern"
     },
     {
-      id: 2,
-      label: 'Thomas de Waal, Black Garden: Armenia and Azerbaijan Through Peace and War',
-      publisher: 'NYU Press',
-      year: '2013',
-      excerpt: 'Documents the 1988 to 1994 Karabakh war and post-Soviet economic blockade.',
+      "id": 2,
+      "citationId": "press-thomas-de-waal-black-garden-armenia-and-azerbaijan-through"
     },
     {
-      id: 3,
-      label: 'Eurasianet and OpenDemocracy: Electric Yerevan, the 2018 Velvet Revolution, and 2023 Karabakh Exodus',
-      url: 'https://eurasianet.org/',
-      publisher: 'Eurasianet',
-      year: '2024',
-      excerpt: 'Analyzes utility protests, oligarchic politics, and post-2023 refugee resettlement.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-eurasianet-and-opendemocracy-electric-yerevan-the-201"
+    }
   ],
 };

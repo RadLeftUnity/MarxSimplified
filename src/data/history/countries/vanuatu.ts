@@ -79,26 +79,16 @@ Devastated repeatedly by Category 5 cyclones, Vanuatu mobilized youth activists 
 
   sources: [
     {
-      id: 1,
-      label: 'Jeremy MacClancy, To Kill a Bird with Two Stones: A Short History of Vanuatu',
-      publisher: 'Vanuatu Cultural Centre',
-      year: '2002',
-      excerpt: 'Covers the Anglo-French Condominium, Phoenix Foundation plot, and 1980 independence.',
+      "id": 1,
+      "citationId": "centre-jeremy-macclancy-to-kill-a-bird-with-two-stones-a-short-h"
     },
     {
-      id: 2,
-      label: 'Howard Van Trease, Melanesian Politics: Stael Blong Vanuatu (Walter Lini\'s Melanesian Socialism)',
-      publisher: 'Macmillan Brown Centre / USP',
-      year: '1995',
-      excerpt: 'Documents the 1980 land restoration, Non-Aligned Movement entry, and Kanak solidarity.',
+      "id": 2,
+      "citationId": "usp-howard-van-trease-melanesian-politics-stael-blong-vanuatu-wa"
     },
     {
-      id: 3,
-      label: 'ICJ and Pacific Islands Climate Action Network: Vanuatu\'s Historic Climate Justice Campaign',
-      url: 'https://www.icj-cij.org/',
-      publisher: 'ICJ / PICAN',
-      year: '2024',
-      excerpt: 'Examines cyclone devastation, customary land pressures, and Vanuatu\'s UN ICJ climate initiative.',
-    },
+      "id": 3,
+      "citationId": "pican-icj-and-pacific-islands-climate-action-network-vanuatus-hi"
+    }
   ],
 };

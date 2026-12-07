@@ -29,6 +29,13 @@ Under Prime Minister **Olof Palme** (1969–1976, 1982–1986), Sweden maintaine
     "Domestic arms manufacturing monopolies export advanced weaponry to foreign militaries engaged in regional conflicts."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Historically non-aligned during Olof Palme\'s anti-imperialist diplomacy supporting Vietnam and the ANC, Sweden abandoned two centuries of neutrality to join NATO in March 2024 and open seventeen bases to US forces, while Wallenberg-controlled arms and industrial monopolies (Saab, Ericsson), H&M fast-fashion supply chains in Bangladesh, and Lundin Oil\'s historic South Sudan operations extract global surplus.',
+    allies: ['United States (2023 DCA and NATO)', 'United Kingdom', 'European Union', 'Wallenberg Defense-Industrial Complex'],
+    enemies: ['Non-Aligned Sovereignty Movements (Post-2024 Realignment)'],
+    regionalBlocs: ['NATO', 'European Union (EU)', 'Nordic Council'],
+  },
+
   quickFacts: [
     { label: 'Folkhemmet Welfare Model', value: 'Social democratic compromises (1938 Saltsjöbaden Agreement) creating universal public welfare [1]' },
     { label: 'Wallenberg Monopoly Cartel', value: 'Billionaire dynasty controlling 40%+ of Stockholm stock market (Saab, Ericsson, ABB) [2]' },
@@ -77,32 +84,20 @@ In March 2024, under Prime Minister Ulf Kristersson, Sweden officially joined NA
 
   sources: [
     {
-      id: 1,
-      label: 'The Social Democratic Image of Society',
-      publisher: 'Francis Castles / Routledge',
-      year: '1978',
-      excerpt: 'Classic study of Swedish Social Democracy, the Saltsjöbaden pact, and Folkhemmet welfare planning.',
+      "id": 1,
+      "citationId": "routledge-the-social-democratic-image-of-society"
     },
     {
-      id: 2,
-      label: 'Monopoly Capital and the Wallenberg Empire',
-      publisher: 'C-H Hermansson / Progress Publishers & Stockholm University',
-      year: '1989',
-      excerpt: 'Marxist study by Communist Party leader C-H Hermansson on financial concentration in Sweden.',
+      "id": 2,
+      "citationId": "university-monopoly-capital-and-the-wallenberg-empire"
     },
     {
-      id: 3,
-      label: 'Olof Palme and the Politics of International Solidarity',
-      publisher: 'Piero Gleijeses & Pluto Press',
-      year: '2006',
-      excerpt: 'Historical record of Palme\'s anti-imperialist foreign policy, opposition to the Vietnam War, and anti-apartheid funding.',
+      "id": 3,
+      "citationId": "press-olof-palme-and-the-politics-of-international-solidarity"
     },
     {
-      id: 4,
-      label: 'Sweden NATO Accession & Defense Industrial Report',
-      publisher: 'Stockholm International Peace Research Institute (SIPRI)',
-      year: '2024',
-      excerpt: 'Official data on Sweden\'s March 2024 NATO accession and Saab military exports.',
-    },
+      "id": 4,
+      "citationId": "sipri-sweden-nato-accession-defense-industrial-report"
+    }
   ],
 };

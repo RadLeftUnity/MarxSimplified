@@ -130,32 +130,20 @@ In August 2022, mass spontaneous anti-austerity protests erupted in Freetown ove
 
   sources: [
     {
-      id: 1,
-      label: 'Bai Bureh and the 1898 Hut Tax War in Sierra Leone',
-      publisher: 'Arthur Abraham / Sierra Leone University Press',
-      year: '1974',
-      excerpt: 'Definitive historical account of Temne chief Bai Bureh, anti-colonial guerrilla tactics, and resistance to British dwelling taxes.',
+      "id": 1,
+      "citationId": "press-bai-bureh-and-the-1898-hut-tax-war-in-sierra-leone"
     },
     {
-      id: 2,
-      label: 'Sierra Leone: A Modern History and Diamond Monopoly Capital',
-      publisher: 'Christopher Fyfe / Longman',
-      year: '1962',
-      excerpt: 'Comprehensive study of Krio settlement, British Crown Colony rule, SLST diamond concessions, and 1961 independence.',
+      "id": 2,
+      "citationId": "longman-sierra-leone-a-modern-history-and-diamond-monopoly-capit"
     },
     {
-      id: 3,
-      label: 'Diamonds, Corruption and War in Sierra Leone',
-      publisher: 'Ian Smillie, Lansana Gberie & Ralph Hazleton / Partnership Africa Canada',
-      year: '2000',
-      excerpt: 'Political economy investigation of De Beers diamond monopolies, Siaka Stevens\' APC one-party state, and RUF blood diamond trade.',
+      "id": 3,
+      "citationId": "canada-diamonds-corruption-and-war-in-sierra-leone"
     },
     {
-      id: 4,
-      label: 'The Political Economy of Post-War Sierra Leone: Minerals, IMF Austerity and Ebola',
-      publisher: 'Kandeh K. Yumkella / Palgrave Macmillan',
-      year: '2016',
-      excerpt: 'Analysis of post-2002 foreign mining concessions, the 2014 Ebola healthcare collapse, and anti-austerity protests.',
-    },
+      "id": 4,
+      "citationId": "macmillan-the-political-economy-of-post-war-sierra-leone-mineral"
+    }
   ],
 };

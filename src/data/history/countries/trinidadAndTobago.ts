@@ -79,32 +79,21 @@ Under post-1980s neoliberal adjustment and IMF guidance, successive governments 
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Modern Trinidad 1783–1962',
-      publisher: 'Bridget Brereton / Heinemann',
-      year: '1981',
-      excerpt: 'Comprehensive historical analysis of sugar monoculture, slave emancipation, and Indian indentured labor in Trinidad.',
+      "id": 1,
+      "citationId": "heinemann-a-history-of-modern-trinidad-1783-1962"
     },
     {
-      id: 2,
-      label: 'The Butler Revolts and the Modern Labor Movement',
-      publisher: 'Oilfields Workers\' Trade Union (OWTU)',
-      year: '1977',
-      excerpt: 'Historical study of the 1937 oilfield strikes led by Uriah Butler and the unification of working-class resistance.',
+      "id": 2,
+      "citationId": "owtu-the-butler-revolts-and-the-modern-labor-movement"
     },
     {
-      id: 3,
-      label: 'Capitalism and Slavery',
-      publisher: 'Eric Williams / University of North Carolina Press',
-      year: '1944',
-      excerpt: 'Pioneering Marxist political economy text exposing how British industrial capital was accumulated through transatlantic slave plantations.',
+      "id": 3,
+      "citationId": "press-capitalism-and-slavery",
+      "excerpt": "Pioneering Marxist political economy text exposing how British industrial capital was accumulated through transatlantic slave plantations."
     },
     {
-      id: 4,
-      label: 'The Black Power Revolution 1970: A Historical Perspective',
-      publisher: 'Selwyn Ryan / University of the West Indies Press',
-      year: '1995',
-      excerpt: 'Detailed study of the 1970 NJAC Black Power Uprising and the subsequent state nationalization of oil and banking assets.',
-    },
+      "id": 4,
+      "citationId": "press-the-black-power-revolution-1970-a-historical-perspective"
+    }
   ],
 };

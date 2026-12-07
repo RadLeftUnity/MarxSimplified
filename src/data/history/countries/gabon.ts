@@ -82,26 +82,17 @@ Unlike the Sahel states, Libreville maintained diplomatic ties with Paris while 
 
   sources: [
     {
-      id: 1,
-      label: 'Douglas Yates, The Rentier State in Africa: Oil Rent Dependency and Neocolonialism in the Republic of Gabon',
-      publisher: 'Africa World Press',
-      year: '1996',
-      excerpt: 'Analyzes the 1964 French intervention, Elf Aquitaine oil rents, and Omar Bongo\'s state.',
+      "id": 1,
+      "citationId": "press-douglas-yates-the-rentier-state-in-africa-oil-rent-depende"
     },
     {
-      id: 2,
-      label: 'François-Xavier Verschave, Noir Silence (Elf Aquitaine and the Bongo Dynasty)',
-      publisher: 'Les Arènes',
-      year: '2000',
-      excerpt: 'Exposes the Elf Aquitaine corruption trials and Françafrique networks in Gabon.',
+      "id": 2,
+      "citationId": "ar-nes-fran-ois-xavier-verschave-noir-silence-elf-aquitaine-and"
     },
     {
-      id: 3,
-      label: 'ROAPE and Africanews: Gabon\'s 2023 Coup and Post-Bongo Political Economy',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE',
-      year: '2024',
-      excerpt: 'Examines the fall of the Bongo dynasty and state buyback of oil assets.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Examines the fall of the Bongo dynasty and state buyback of oil assets."
+    }
   ],
 };

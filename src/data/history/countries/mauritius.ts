@@ -82,26 +82,17 @@ In November 2024, the opposition **Alliance du Changement** (uniting Navin Ramgo
 
   sources: [
     {
-      id: 1,
-      label: 'Marina Carter, Servants, Sirdars and Settlers: Indians in Mauritius, 1834 to 1874',
-      publisher: 'Oxford University Press',
-      year: '1995',
-      excerpt: 'Documents indentured labor exploitation and early estate resistance in colonial Mauritius.',
+      "id": 1,
+      "citationId": "press-marina-carter-servants-sirdars-and-settlers-indians-in-mau"
     },
     {
-      id: 2,
-      label: 'David Vine, Island of Shame: The Secret History of the U.S. Military Base on Diego Garcia',
-      publisher: 'Princeton University Press',
-      year: '2009',
-      excerpt: 'Exposes the 1965 to 1973 US-UK forced expulsion of Chagossians and Diego Garcia militarization.',
+      "id": 2,
+      "citationId": "press-david-vine-island-of-shame-the-secret-history-of-the-u-s-m"
     },
     {
-      id: 3,
-      label: 'ROAPE: Mauritius\'s Welfare State, Offshore Finance, and 2024 Chagos Agreement',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2024',
-      excerpt: 'Analyzes MMM labor militancy, EPZ industrialization, and the 2024 Chagos treaty.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes MMM labor militancy, EPZ industrialization, and the 2024 Chagos treaty."
+    }
   ],
 };

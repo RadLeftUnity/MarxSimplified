@@ -82,26 +82,17 @@ In 2007, massive general strikes shook Conté's regime over soaring rice and fue
 
   sources: [
     {
-      id: 1,
-      label: 'Elizabeth Schmidt, Cold War and Decolonization in Guinea, 1946 to 1958',
-      publisher: 'Ohio University Press',
-      year: '2007',
-      excerpt: 'Documents the union-led PDG mass movement, the 1958 "No" vote, and anti-colonial mobilization.',
+      "id": 1,
+      "citationId": "press-elizabeth-schmidt-cold-war-and-decolonization-in-guinea-19"
     },
     {
-      id: 2,
-      label: 'Martin Meredith, The Fate of Africa (Guinea, Operation Persil, and Camp Boiro)',
-      publisher: 'PublicAffairs',
-      year: '2005',
-      excerpt: 'Covers French sabotage after 1958, Operation Green Sea, and Sékou Touré\'s later years.',
+      "id": 2,
+      "citationId": "publicaffairs-martin-meredith-the-fate-of-africa-guinea-operatio"
     },
     {
-      id: 3,
-      label: 'Human Rights Watch and ROAPE: Bauxite Mining and Popular Strikes in Guinea',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE / HRW',
-      year: '2023',
-      excerpt: 'Examines transnational bauxite extraction, Simandou iron ore, and labor struggles in Guinea.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Examines transnational bauxite extraction, Simandou iron ore, and labor struggles in Guinea."
+    }
   ],
 };

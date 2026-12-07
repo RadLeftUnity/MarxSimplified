@@ -83,26 +83,17 @@ Meanwhile, Cameroon faces aging autocratic rule, soaring living costs, and growi
 
   sources: [
     {
-      id: 1,
-      label: 'Thomas Deltombe, Manuel Domergue, and Jacob Tatsitsa, Kamerun! Une guerre cachée aux origines de la Françafrique (1948 to 1971)',
-      publisher: 'La Découverte',
-      year: '2011',
-      excerpt: 'Investigative history of France\'s secret counterinsurgency war against Ruben Um Nyobé and the UPC.',
+      "id": 1,
+      "citationId": "d-couverte-thomas-deltombe-manuel-domergue-and-jacob-tatsitsa-ka"
     },
     {
-      id: 2,
-      label: 'Piet Konings, Neoliberal Bandwagonism: Civil Society and the Politics of Belonging in Anglophone Cameroon',
-      publisher: 'African Studies Centre',
-      year: '2009',
-      excerpt: 'Analyzes IMF structural adjustment, privatization, and the 2008 social protests in Cameroon.',
+      "id": 2,
+      "citationId": "centre-piet-konings-neoliberal-bandwagonism-civil-society-and-th"
     },
     {
-      id: 3,
-      label: 'International Crisis Group and ROAPE: Cameroon\'s Anglophone Crisis and Françafrique Continuity',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE / ICG',
-      year: '2024',
-      excerpt: 'Documents the post-2016 Anglophone conflict and political economy of Paul Biya\'s rule.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Documents the post-2016 Anglophone conflict and political economy of Paul Biya's rule."
+    }
   ],
 };

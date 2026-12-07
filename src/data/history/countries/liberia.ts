@@ -84,26 +84,17 @@ The 2014 Ebola outbreak exposed how decades of war and IMF public-health austeri
 
   sources: [
     {
-      id: 1,
-      label: 'Robert Clower et al., Growth Without Development: An Economic Survey of Liberia (Firestone Enclave)',
-      publisher: 'Northwestern University Press',
-      year: '1966',
-      excerpt: 'Documents how Firestone rubber and foreign iron concessions produced export growth without local development.',
+      "id": 1,
+      "citationId": "press-robert-clower-et-al-growth-without-development-an-economic"
     },
     {
-      id: 2,
-      label: 'Stephen Ellis, The Mask of Anarchy: Liberia\'s 1979 Rice Riots, Samuel Doe, and Civil War',
-      publisher: 'New York University Press',
-      year: '1999',
-      excerpt: 'Analyzes the 1979 uprising, US Cold War backing of Doe, and the 1989 to 2003 wars.',
+      "id": 2,
+      "citationId": "press-stephen-ellis-the-mask-of-anarchy-liberias-1979-rice-riots"
     },
     {
-      id: 3,
-      label: 'ProPublica and ROAPE: Firestone Labor Exploitation and Post-War Concessions in Liberia',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE / ProPublica',
-      year: '2023',
-      excerpt: 'Examines Firestone plantation conditions, Ebola health collapse, and IMF austerity.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Examines Firestone plantation conditions, Ebola health collapse, and IMF austerity."
+    }
   ],
 };

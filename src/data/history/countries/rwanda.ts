@@ -82,25 +82,16 @@ At the same time, critics and regional observers point to severe limits on polit
 
   sources: [
     {
-      id: 1,
-      label: 'Mahmood Mamdani, When Victims Become Killers: Colonialism, Nativism, and the Genocide in Rwanda',
-      publisher: 'Princeton University Press',
-      year: '2001',
-      excerpt: 'Analyzes Belgian colonial racialization of Hutu/Tutsi identities and the political economy of 1994.',
+      "id": 1,
+      "citationId": "press-mahmood-mamdani-when-victims-become-killers-colonialism-na"
     },
     {
-      id: 2,
-      label: 'Pritish Behuria, The Political Economy of Post-Genocide Rwanda',
-      publisher: 'ROAPE / Oxford',
-      year: '2018',
-      excerpt: 'Examines RPF state-owned enterprises, health insurance expansion, and developmental capitalism.',
+      "id": 2,
+      "citationId": "oxford-pritish-behuria-the-political-economy-of-post-genocide-rw"
     },
     {
-      id: 3,
-      label: 'Jason Stearns, The War That Doesn\'t Say Its Name (Rwanda and Eastern DRC)',
-      publisher: 'Princeton University Press',
-      year: '2022',
-      excerpt: 'Documents regional resource networks and armed conflict across eastern DR Congo and Rwanda.',
-    },
+      "id": 3,
+      "citationId": "press-jason-stearns-the-war-that-doesnt-say-its-name-rwanda-and"
+    }
   ],
 };

@@ -94,26 +94,17 @@ In 2008, progressive former bishop **Fernando Lugo** won the presidency, expandi
 
   sources: [
     {
-      id: 1,
-      label: 'Eduardo Galeano, Open Veins of Latin America (Paraguay and the Triple Alliance)',
-      publisher: 'Monthly Review Press',
-      year: '1971',
-      excerpt: 'Analyzes nineteenth-century Paraguay\'s debt-free state development and its destruction by British-backed rivals.',
+      "id": 1,
+      "citationId": "press-eduardo-galeano-open-veins-of-latin-america-paraguay-and-t"
     },
     {
-      id: 2,
-      label: 'Nick Lambert, The Shadow of Operation Condor in Paraguay',
-      publisher: 'Latin America Bureau',
-      year: '2019',
-      excerpt: 'Documents the Stroessner dictatorship, tierras malhabidas land grabs, and repression of the PCP.',
+      "id": 2,
+      "citationId": "bureau-nick-lambert-the-shadow-of-operation-condor-in-paraguay"
     },
     {
-      id: 3,
-      label: 'NACLA: The 2012 Parliamentary Coup in Paraguay and Soy Agribusiness',
-      url: 'https://nacla.org/',
-      publisher: 'NACLA',
-      year: '2013',
-      excerpt: 'Examines the Curuguaty massacre, Fernando Lugo\'s removal, and campesino land struggles.',
-    },
+      "id": 3,
+      "citationId": "nacla-nacla-report-on-the-americas-chile-after-the-estallido-soc",
+      "excerpt": "Examines the Curuguaty massacre, Fernando Lugo's removal, and campesino land struggles."
+    }
   ],
 };

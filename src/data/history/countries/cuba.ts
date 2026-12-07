@@ -29,6 +29,13 @@ Understanding socialist Cuba requires looking beyond imperialist media narrative
     "Integrating agricultural cooperatives and small-scale private enterprises (cuentapropistas) builds productive forces under Miguel Díaz-Canel, yet introduces micro-capitalist property relations. The Communist Party of Cuba (PCC) maintains strict anti-corruption vigilance to prevent private wealth from capturing state regulatory policy."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Since 1960, Cuba has endured an illegal comprehensive US trade and financial blockade enforced by the Helms-Burton Act, Bay of Pigs and Operation Mongoose sabotage, and wrongful placement on the US State Sponsors of Terrorism list blocking fuel and medicine imports.',
+    allies: ['China', 'Russia', 'Venezuela', 'Nicaragua', 'Vietnam', 'Algeria', 'DPRK', 'Angola', 'ALBA-TCP'],
+    enemies: ['United States', 'CIA and NED', 'Helms-Burton Extraterritorial Blockade'],
+    regionalBlocs: ['ALBA-TCP', 'CELAC', 'Non-Aligned Movement (NAM)', 'BRICS Partner Country'],
+  },
+
   quickFacts: [
     { label: 'Literacy Rate', value: '99.8% (Literacy Campaign 1961)' },
     { label: 'Infant Mortality Rate', value: '4.0 per 1,000 (Lower than US per UNICEF [1])' },
@@ -133,33 +140,20 @@ In response to the imperialist siege, international solidarity from Global South
 
   sources: [
     {
-      id: 1,
-      label: 'UNICEF Country Statistics: Cuba Infant Health & Literacy Metrics',
-      publisher: 'UNICEF Data & Analytics Division',
-      year: '2022',
-      url: 'https://data.unicef.org/country/cub/',
-      excerpt: 'Cuba maintains near-universal child literacy (99.8%) and infant mortality rate under 5 per 1,000 live births.',
+      "id": 1,
+      "citationId": "division-unicef-country-statistics-cuba-infant-health-literacy-m"
     },
     {
-      id: 2,
-      label: 'World Health Organization (WHO) Global Health Observatory: Doctor Density',
-      publisher: 'World Health Organization',
-      year: '2021',
-      excerpt: 'Cuba has the highest density of physicians relative to population globally (~8.4 medical doctors per 1,000 people).',
+      "id": 2,
+      "citationId": "organization-world-health-organization-who-global-health-observa"
     },
     {
-      id: 3,
-      label: 'The Economic Transformation of Cuba',
-      publisher: 'Edward Boorstein / Monthly Review Press',
-      year: '1968',
-      excerpt: 'Detailed analysis of pre-revolutionary US corporate dominance over Cuban land and sugar, and the socialist planning response.',
+      "id": 3,
+      "citationId": "press-the-economic-transformation-of-cuba"
     },
     {
-      id: 4,
-      label: 'How Cuba Helped End Apartheid in South Africa',
-      publisher: 'Piero Gleijeses / University of North Carolina Press',
-      year: '2002',
-      excerpt: 'Historical study of Cuban military internationalism in Angola and the decisive Battle of Cuito Cuanavale.',
-    },
+      "id": 4,
+      "citationId": "press-how-cuba-helped-end-apartheid-in-south-africa"
+    }
   ],
 };

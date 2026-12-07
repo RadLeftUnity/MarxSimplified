@@ -80,32 +80,20 @@ In 2021, facing severe foreign debt defaults, Suriname agreed to a 690 million d
 
   sources: [
     {
-      id: 1,
-      label: 'The Boni Maroon Wars in Suriname',
-      publisher: 'Wim Hoogbergen / Brill Publishers',
-      year: '1990',
-      excerpt: 'Historical study of the 18th-century Maroon wars led by Boni against Dutch colonial plantation forces.',
+      "id": 1,
+      "citationId": "publishers-the-boni-maroon-wars-in-suriname"
     },
     {
-      id: 2,
-      label: 'We Slaves of Suriname',
-      publisher: 'Anton de Kom / Left Book Club (Translated 2020)',
-      year: '1934',
-      excerpt: 'Classic Marxist anti-colonial work documenting Dutch colonial slavery, indentured labor, and working-class resistance in Suriname.',
+      "id": 2,
+      "citationId": "2020-we-slaves-of-suriname"
     },
     {
-      id: 3,
-      label: 'Suriname: Economy and Society in the Post-Emancipation Era',
-      publisher: 'Rosemarijn Hoefte / UWI Press',
-      year: '1998',
-      excerpt: 'Detailed analysis of Indian and Javanese indentured labor on Dutch sugar and cocoa plantations.',
+      "id": 3,
+      "citationId": "press-suriname-economy-and-society-in-the-post-emancipation-era"
     },
     {
-      id: 4,
-      label: 'Suriname: Politics, Economics and Society',
-      publisher: 'Henk E. Chin and Hans Buddingh\' / Frances Pinter',
-      year: '1987',
-      excerpt: 'Political economy study of Suriname\'s 1975 independence, 1980 military revolution, and bauxite industry dynamics.',
-    },
+      "id": 4,
+      "citationId": "pinter-suriname-politics-economics-and-society"
+    }
   ],
 };

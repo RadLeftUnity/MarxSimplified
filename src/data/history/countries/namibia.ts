@@ -83,25 +83,16 @@ In 2024, Namibia condemned Germany's support for Israel at the International Cou
 
   sources: [
     {
-      id: 1,
-      label: 'David Olusoga and Casper W. Erichsen, The Kaiser\'s Holocaust: Germany\'s Forgotten Genocide',
-      publisher: 'Faber and Faber',
-      year: '2010',
-      excerpt: 'Documents the 1904 to 1908 Herero and Nama genocide and Shark Island concentration camp.',
+      "id": 1,
+      "citationId": "faber-david-olusoga-and-casper-w-erichsen-the-kaisers-holocaust"
     },
     {
-      id: 2,
-      label: 'Piero Gleijeses, Visions of Freedom (Cuba, Angola, and Namibian Independence at Cuito Cuanavale)',
-      publisher: 'University of North Carolina Press',
-      year: '2013',
-      excerpt: 'Details Cuban and Angolan military solidarity with SWAPO leading to Namibia\'s 1990 independence.',
+      "id": 2,
+      "citationId": "press-piero-gleijeses-visions-of-freedom-cuba-angola-and-namibia"
     },
     {
-      id: 3,
-      label: 'Henning Melber, Understanding Namibia: The Trials of Independence',
-      publisher: 'Oxford University Press',
-      year: '2014',
-      excerpt: 'Analyzes post-1990 land reform limits, mineral extraction, and SWAPO governance.',
-    },
+      "id": 3,
+      "citationId": "press-henning-melber-understanding-namibia-the-trials-of-indepen"
+    }
   ],
 };

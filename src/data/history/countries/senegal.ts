@@ -137,32 +137,20 @@ The new government committed to radical anti-imperialist reforms: auditing Weste
 
   sources: [
     {
-      id: 1,
-      label: 'Gorée: Island of the Slave Trade and French Colonial Expansion',
-      publisher: 'Jean-Luc Angrand / Éditions L\'Harmattan',
-      year: '2006',
-      excerpt: 'Historical study of Gorée Island slave deportation depot, Wolof kingdoms, and French West Africa (AOF).',
+      "id": 1,
+      "citationId": "lharmattan-gor-e-island-of-the-slave-trade-and-french-colonial-e"
     },
     {
-      id: 2,
-      label: 'God\'s Bits of Wood & The 1947 Dakar-Niger Railway Strike',
-      publisher: 'Ousmane Sembène / Heinemann African Writers Series',
-      year: '1960',
-      excerpt: 'Landmark historical novel documenting the 5-month 1947 Dakar-Niger railway general strike across West Africa.',
+      "id": 2,
+      "citationId": "series-gods-bits-of-wood-the-1947-dakar-niger-railway-strike"
     },
     {
-      id: 3,
-      label: 'Lamine Senghor, Négritude and Françafrique: From Colonial Monoculture to National Independence',
-      publisher: 'Mamadou Diouf / Codesria Books',
-      year: '2001',
-      excerpt: 'Political economy study of Lamine Senghor\'s anti-imperialist legacy, Léopold Senghor\'s Françafrique, and economic dependency.',
+      "id": 3,
+      "citationId": "books-lamine-senghor-n-gritude-and-fran-afrique-from-colonial-mo"
     },
     {
-      id: 4,
-      label: 'PASTEF, Youth Resistance and the March 2024 Anti-Imperialist Victory in Senegal',
-      publisher: 'Ndongo Samba Sylla / ROAPE (Review of African Political Economy)',
-      year: '2024',
-      excerpt: 'Critical analysis of Ousmane Sonko and Bassirou Diomaye Faye\'s landslide victory, CFA Franc monetary reform, and resource sovereignty.',
-    },
+      "id": 4,
+      "citationId": "economy-pastef-youth-resistance-and-the-march-2024-anti-imperial"
+    }
   ],
 };

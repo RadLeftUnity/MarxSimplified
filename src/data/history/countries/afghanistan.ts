@@ -140,33 +140,20 @@ Following their defeat, the US government illegally seized $7 billion of Afghani
 
   sources: [
     {
-      id: 1,
-      label: 'Revolutionary Afghanistan: A History of the People\'s Democratic Party of Afghanistan',
-      publisher: 'Beverley Male / Croom Helm',
-      year: '1982',
-      excerpt: 'Detailed academic analysis of the 1978 Saur Revolution, PDPA land reform decrees, and women\'s rights legislation in the DRA.',
+      "id": 1,
+      "citationId": "helm-revolutionary-afghanistan-a-history-of-the-peoples-democrat"
     },
     {
-      id: 2,
-      label: 'Afghanistan: Washington\'s Secret War',
-      publisher: 'Phillip Bonosky / International Publishers',
-      year: '1985',
-      excerpt: 'Firsthand journalistic account of the social transformation under the Democratic Republic of Afghanistan and early CIA covert intervention.',
+      "id": 2,
+      "citationId": "publishers-afghanistan-washingtons-secret-war"
     },
     {
-      id: 3,
-      label: 'Ghost Wars: The Secret History of the CIA, Afghanistan, and Bin Laden',
-      publisher: 'Steve Coll / Penguin Press',
-      year: '2004',
-      excerpt: 'Pulitzer Prize-winning investigation detailing CIA Operation Cyclone, Saudi funding, and the creation of the Mujahideen insurgency.',
+      "id": 3,
+      "citationId": "press-ghost-wars-the-secret-history-of-the-cia-afghanistan-and-b"
     },
     {
-      id: 4,
-      label: 'Costs of War Project: Afghanistan Human and Financial Toll',
-      publisher: 'Watson Institute for International and Public Affairs / Brown University',
-      year: '2021',
-      url: 'https://watson.brown.edu/costsofwar/figures/2021/human-and-budgetary-costs-date-us-war-afghanistan-2001-2021',
-      excerpt: 'Comprehensive accounting of the $2.3 trillion US financial cost and 240,000+ direct deaths during the 20-year US military occupation.',
-    },
+      "id": 4,
+      "citationId": "university-costs-of-war-project-afghanistan-human-and-financial"
+    }
   ],
 };

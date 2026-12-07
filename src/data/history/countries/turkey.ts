@@ -84,25 +84,16 @@ Coming to power in 2002 after a 2001 IMF banking crisis, **Recep Tayyip Erdoğan
 
   sources: [
     {
-      id: 1,
-      label: 'Gökhan Atılgan and E. Attila Aytekin, History of the Socialist Movement and Working Class in Turkey',
-      publisher: 'Yordam Kitap / Monthly Review',
-      year: '2016',
-      excerpt: 'Covers Mustafa Suphi, early Soviet-Turkish solidarity, and the 1921 assassination of TKP founders.',
+      "id": 1,
+      "citationId": "review-g-khan-at-lgan-and-e-attila-aytekin-history-of-the-social"
     },
     {
-      id: 2,
-      label: 'Ergun Aydınoğlu, The Left in Turkey and the 1980 Military Coup',
-      publisher: 'Verso / Metis',
-      year: '2007',
-      excerpt: 'Documents the rise of TİP, DİSK trade unions, and US-backed counterinsurgency in 1971 and 1980.',
+      "id": 2,
+      "citationId": "metis-ergun-ayd-no-lu-the-left-in-turkey-and-the-1980-military-c"
     },
     {
-      id: 3,
-      label: 'Cihan Tuğal, The Fall of the Turkish Model: How the Arab Uprisings Brought Down Islamic Liberalism',
-      publisher: 'Verso Books',
-      year: '2016',
-      excerpt: 'Analyzes AKP neoliberalism, construction capital, and the 2013 Gezi Park uprising.',
-    },
+      "id": 3,
+      "citationId": "books-cihan-tu-al-the-fall-of-the-turkish-model-how-the-arab-upr"
+    }
   ],
 };

@@ -82,26 +82,17 @@ Today, foreign tobacco leaf buyers keep smallholder prices low while severe clim
 
   sources: [
     {
-      id: 1,
-      label: 'George Shepperson and Thomas Price, Independent African: John Chilembwe and the Origins of the 1915 Nyasaland Native Rising',
-      publisher: 'Edinburgh University Press',
-      year: '1958',
-      excerpt: 'Classic historical study of John Chilembwe\'s 1915 anti-colonial rebellion against thangata.',
+      "id": 1,
+      "citationId": "press-george-shepperson-and-thomas-price-independent-african-joh"
     },
     {
-      id: 2,
-      label: 'Joey Power, Political Culture and Nationalism in Malawi (1964 Cabinet Crisis and Banda Dictatorship)',
-      publisher: 'University of Rochester Press',
-      year: '2010',
-      excerpt: 'Documents the 1964 Cabinet Crisis, LESOMA socialist exile opposition, and Banda\'s apartheid ties.',
+      "id": 2,
+      "citationId": "press-joey-power-political-culture-and-nationalism-in-malawi-196"
     },
     {
-      id: 3,
-      label: 'ROAPE: Malawi\'s Fertilizer Subsidies, IMF Conditionality, and Tobacco Dependency',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2024',
-      excerpt: 'Analyzes IMF structural adjustment, tobacco tenant exploitation, and climate shocks.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes IMF structural adjustment, tobacco tenant exploitation, and climate shocks."
+    }
   ],
 };

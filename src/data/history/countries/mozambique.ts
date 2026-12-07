@@ -130,32 +130,20 @@ Under FRELIMO leadership, Mozambican workers and peasants continue advocating fo
 
   sources: [
     {
-      id: 1,
-      label: 'Mozambique: The Revolution Under Fire & FRELIMO Liberation War',
-      publisher: 'Joseph Hanlon / Zed Books',
-      year: '1984',
-      excerpt: 'Definitive historical materialist study of Portuguese colonial forced labor, Eduardo Mondlane, and FRELIMO\'s armed struggle.',
+      "id": 1,
+      "citationId": "books-mozambique-the-revolution-under-fire-frelimo-liberation-wa"
     },
     {
-      id: 2,
-      label: 'Samora Machel: An African Revolutionary (Selected Speeches)',
-      publisher: 'Samora Machel / Zed Books',
-      year: '1985',
-      excerpt: 'First-hand speeches of Samora Machel detailing Marxist-Leninist state construction, land nationalization, and anti-apartheid solidarity.',
+      "id": 2,
+      "citationId": "books-samora-machel-an-african-revolutionary-selected-speeches"
     },
     {
-      id: 3,
-      label: 'Mozambique: Who Calls the Shots? RENAMO Terror, South African Destabilization and IMF Shock Therapy',
-      publisher: 'Joseph Hanlon / James Currey',
-      year: '1991',
-      excerpt: 'Investigative political economy detailing Rhodesian and South African creation of RENAMO, Samora Machel\'s death, and IMF austerity.',
+      "id": 3,
+      "citationId": "currey-mozambique-who-calls-the-shots-renamo-terror-south-africa"
     },
     {
-      id: 4,
-      label: 'Gas, Mega-Projects and Development in Mozambique: China BRI and Foreign Extraction',
-      publisher: 'Lars Buur & Sergio Chichava / Oxford University Press',
-      year: '2019',
-      excerpt: 'Analysis of Cabo Delgado natural gas fields, China BRI Maputo bridge infrastructure, and post-socialist political economy.',
-    },
+      "id": 4,
+      "citationId": "press-gas-mega-projects-and-development-in-mozambique-china-bri"
+    }
   ],
 };

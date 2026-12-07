@@ -137,33 +137,20 @@ Following the May 2024 inauguration of right-wing President José Raúl Mulino, 
 
   sources: [
     {
-      id: 1,
-      label: 'The Panama Canal: The Crisis in Historical Perspective',
-      publisher: 'Walter LaFeber / Oxford University Press',
-      year: '1989',
-      excerpt: 'Definitive historical materialist study of the 1903 US dismemberment of Colombia, the Canal Zone enclave, and the 1977 Torrijos-Carter treaties.',
+      "id": 1,
+      "citationId": "press-the-panama-canal-the-crisis-in-historical-perspective"
     },
     {
-      id: 2,
-      label: 'The Invasion of Panama: Why It Happened and What It Means',
-      publisher: 'Independent Commission of Inquiry on the US Invasion of Panama / International Action Center',
-      year: '1990',
-      excerpt: 'Comprehensive investigation documenting civilian casualty numbers, the destruction of El Chorrillo, and the geopolitical motives of Operation Just Cause.',
+      "id": 2,
+      "citationId": "center-the-invasion-of-panama-why-it-happened-and-what-it-means"
     },
     {
-      id: 3,
-      label: 'Panama: Sovereign Nation or Fortress?',
-      publisher: 'Sheldon B. Liss / Westview Press',
-      year: '1984',
-      excerpt: 'Detailed analysis of West Indian worker exploitation, the Gold and Silver Jim Crow system, and the January 9, 1964 Martyrs\' Day flag uprising.',
+      "id": 3,
+      "citationId": "press-panama-sovereign-nation-or-fortress"
     },
     {
-      id: 4,
-      label: 'SUNTRACS and the Popular Anti-Mining and Sovereignty Uprisings in Panama',
-      publisher: 'ALAI (Latin American Information Agency) and NACLA Report on the Americas',
-      year: '2025',
-      url: 'https://nacla.org/panama-anti-mining-protests-victory',
-      excerpt: 'Documentation of the 2023 SUNTRACS general strike that defeated Canadian copper mining concessions and the 2024 to 2025 general strikes defending pensions and Canal sovereignty.',
-    },
+      "id": 4,
+      "citationId": "americas-suntracs-and-the-popular-anti-mining-and-sovereignty-up"
+    }
   ],
 };

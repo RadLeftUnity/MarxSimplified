@@ -7,7 +7,8 @@ export const maliData: CountryData = {
   flagEmoji: '🇲🇱',
   flagUrl: '/images/flags/mali.svg',
   coverImage: '/images/history/mali.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   continent: 'Africa',
   era: '1960 to Present',
   capital: 'Bamako',
@@ -33,6 +34,13 @@ In 1968, French-aligned officer Moussa Traoré overthrew Keïta, reversing socia
     'Armed insurgencies in the Sahel, exacerbated by NATO\'s 2011 overthrow of Gaddafi in Libya, drain state budgets into defense.',
     'Recurring Sahel droughts and climate disruption threaten pastoralist and smallholder agricultural livelihoods.'
   ],
+
+  geopolitics: {
+    imperialismDetails: 'After French-aligned officers overthrew Modibo Keïta\'s socialist government in 1968 and returned Mali to the CFA franc zone, NATO\'s 2011 war on Libya destabilized northern Mali, leading to French Operation Barkhane until Mali expelled French troops and broke with ECOWAS.',
+    allies: ['Burkina Faso', 'Niger', 'Russia', 'Alliance of Sahel States (AES)'],
+    enemies: ['French Françafrique Neocolonialism', 'ECOWAS Sanctions Bloc', 'NATO Libya Destabilization'],
+    regionalBlocs: ['Alliance of Sahel States (AES)', 'African Union (AU)'],
+  },
 
   quickFacts: [
     { label: 'Modibo Keïta\'s Socialist Mali (1960 to 1968)', value: 'Left the CFA franc zone in 1962, built state enterprises, and backed African liberation [1]' },
@@ -82,27 +90,17 @@ Following popular protests and military takeovers in 2020 and 2021 led by **Assi
 
   sources: [
     {
-      id: 1,
-      label: 'Gregory Mann, Native Sons and Modibo Keïta\'s Socialist Mali (1960 to 1968)',
-      publisher: 'Duke University Press',
-      year: '2006',
-      excerpt: 'Documents Modibo Keïta\'s socialist policies, CFA franc exit, and the 1968 coup.',
+      "id": 1,
+      "citationId": "press-gregory-mann-native-sons-and-modibo-ke-tas-socialist-mali"
     },
     {
-      id: 2,
-      label: 'Vijay Prashad and Tricontinental: The Sahel Crisis, NATO\'s War on Libya, and Françafrique',
-      url: 'https://thetricontinental.org/',
-      publisher: 'Tricontinental: Institute for Social Research',
-      year: '2023',
-      excerpt: 'Analyzes the aftermath of 2011 Libya intervention, French Operation Barkhane, and Sahelian anti-imperialism.',
+      "id": 2,
+      "citationId": "research-vijay-prashad-and-tricontinental-the-sahel-crisis-natos"
     },
     {
-      id: 3,
-      label: 'ROAPE: Mali, Burkina Faso, and Niger\'s Alliance of Sahel States (AES)',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2024',
-      excerpt: 'Covers French troop expulsions, gold mining contract audits, and ECOWAS withdrawal.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Covers French troop expulsions, gold mining contract audits, and ECOWAS withdrawal."
+    }
   ],
 };

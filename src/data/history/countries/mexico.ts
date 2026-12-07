@@ -96,33 +96,21 @@ In 2024, scientist **Claudia Sheinbaum** won a historic mandate as Mexico's firs
 
   sources: [
     {
-      id: 1,
-      label: 'John Womack Jr., Zapata and the Mexican Revolution',
-      publisher: 'Vintage Books',
-      year: '1968',
-      excerpt: 'Classic history of Emiliano Zapata\'s agrarian revolution and the Plan de Ayala.',
+      "id": 1,
+      "citationId": "books-john-womack-jr-zapata-and-the-mexican-revolution"
     },
     {
-      id: 2,
-      label: 'Lorenzo Meyer, Mexico and the United States in the Oil Controversy, 1917 to 1942',
-      publisher: 'University of Texas Press',
-      year: '1977',
-      excerpt: 'Documents the 1938 oil expropriation under Lázaro Cárdenas and imperialist retaliation.',
+      "id": 2,
+      "citationId": "press-lorenzo-meyer-mexico-and-the-united-states-in-the-oil-cont"
     },
     {
-      id: 3,
-      label: 'Laura Carlsen, Under NAFTA, Mexico Suffered, and the United States Felt Its Pain',
-      publisher: 'Center for International Policy / NACLA',
-      year: '2013',
-      excerpt: 'Analyzes NAFTA\'s destruction of Mexican smallholder farming and the 1994 Zapatista uprising.',
+      "id": 3,
+      "citationId": "nacla-laura-carlsen-under-nafta-mexico-suffered-and-the-united-s"
     },
     {
-      id: 4,
-      label: 'CEPR: Wage Gains, Poverty Reduction, and Energy Sovereignty Under MORENA (2018 to 2024)',
-      url: 'https://cepr.net/',
-      publisher: 'Center for Economic and Policy Research',
-      year: '2024',
-      excerpt: 'Reviews minimum wage increases, social programs, and public enterprise policy in Mexico.',
-    },
+      "id": 4,
+      "citationId": "research-cepr-argentina-and-the-imf-debt-sustainability-and-soci",
+      "excerpt": "Reviews minimum wage increases, social programs, and public enterprise policy in Mexico."
+    }
   ],
 };

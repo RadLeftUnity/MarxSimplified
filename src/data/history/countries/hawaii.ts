@@ -137,32 +137,20 @@ Following the tragic August 2023 Lahaina wildfire, Kānaka Maoli organizers cont
 
   sources: [
     {
-      id: 1,
-      label: 'Hawaii\'s Story by Hawaii\'s Queen: The Overthrow of the Hawaiian Kingdom',
-      publisher: 'Queen Liliʻuokalani / Lee and Shepard',
-      year: '1898',
-      excerpt: 'First-hand autobiography of Queen Liliʻuokalani documenting the 1887 Bayonet Constitution and the Jan 17, 1893 US military coup.',
+      "id": 1,
+      "citationId": "shepard-hawaiis-story-by-hawaiis-queen-the-overthrow-of-the-hawa"
     },
     {
-      id: 2,
-      label: 'From a Native Daughter: Colonialism and Sovereignty in Hawaiʻi',
-      publisher: 'Haunani-Kay Trask / University of Hawaiʻi Press',
-      year: '1993',
-      excerpt: 'Landmark theoretical materialist work by Haunani-Kay Trask analyzing US imperialist annexation, sugar monopolies, and Kānaka Maoli liberation.',
+      "id": 2,
+      "citationId": "press-from-a-native-daughter-colonialism-and-sovereignty-in-hawa"
     },
     {
-      id: 3,
-      label: 'Nation Within: The History of the American Occupation of Hawaiʻi',
-      publisher: 'Tom Coffman / Duke University Press',
-      year: '2016',
-      excerpt: 'Comprehensive documentary investigation of the 1897 Kūʻē Petitions, 1898 annexation, 1959 forced statehood, and Pearl Harbor military enclosure.',
+      "id": 3,
+      "citationId": "press-nation-within-the-history-of-the-american-occupation-of-ha"
     },
     {
-      id: 4,
-      label: 'Protect Kahoʻolawe ʻOhana, Mauna Kea TMT Blockade and Native Hawaiian Sovereignty',
-      publisher: 'Noenoe K. Silva / Duke University Press (Aloha Betrayed)',
-      year: '2004',
-      excerpt: 'Historical account of Native Hawaiian resistance to US military bombing, Red Hill water crisis, and Mauna Kea land protection.',
-    },
+      "id": 4,
+      "citationId": "betrayed-protect-kaho-olawe-ohana-mauna-kea-tmt-blockade-and-nat"
+    }
   ],
 };

@@ -220,47 +220,24 @@ Domestically, Israeli society experienced unprecedented internal crisis over pro
 
   sources: [
     {
-      id: 1,
-      label: 'The Ethnic Cleansing of Palestine',
-      publisher: 'Ilan Pappe / Oneworld Publications',
-      year: '2006',
-      excerpt:
-        'Comprehensive historical materialist documentation of Plan Dalet and the systematic 1948 ethnic cleansing of Palestine.',
+      "id": 1,
+      "citationId": "publications-the-ethnic-cleansing-of-palestine"
     },
     {
-      id: 2,
-      label: 'The Iron Wall: Israel and the Arab World',
-      publisher: 'Avi Shlaim / W. W. Norton & Company',
-      year: '2000',
-      excerpt:
-        "In-depth analysis of Zionist military strategy, Jabotinsky's Iron Wall doctrine, and the 1967 and 1982 invasions.",
+      "id": 2,
+      "citationId": "company-the-iron-wall-israel-and-the-arab-world"
     },
     {
-      id: 3,
-      label: 'A Threshold Crossed: Israeli Authorities and the Crimes of Apartheid and Persecution',
-      publisher: 'Human Rights Watch',
-      year: '2021',
-      url: 'https://www.hrw.org/report/2021/04/27/threshold-crossed/israeli-authorities-and-crimes-apartheid-and-persecution',
-      excerpt:
-        'Legal determination concluding that Israeli state policies constitute systemic apartheid and persecution under international law.',
+      "id": 3,
+      "citationId": "watch-a-threshold-crossed-israeli-authorities-and-the-crimes-of"
     },
     {
-      id: 4,
-      label: "Israel's Apartheid Against Palestinians",
-      publisher: 'Amnesty International',
-      year: '2022',
-      url: 'https://www.amnesty.org/en/latest/news/2022/02/israels-apartheid-against-palestinians-a-cruel-system-of-domination-and-a-crime-against-humanity/',
-      excerpt:
-        'Amnesty International report confirming Israeli practices constitute apartheid under international law.',
+      "id": 4,
+      "citationId": "international-israels-apartheid-against-palestinians"
     },
     {
-      id: 5,
-      label: 'Application of the Convention on the Prevention and Punishment of the Crime of Genocide (South Africa v. Israel)',
-      publisher: 'International Court of Justice (ICJ)',
-      year: '2024',
-      url: 'https://www.icj-cij.org/case/192',
-      excerpt:
-        'Official proceedings and binding orders of the International Court of Justice regarding plausible acts of genocide in Gaza.',
-    },
+      "id": 5,
+      "citationId": "icj-application-of-the-convention-on-the-prevention-and-punishme"
+    }
   ],
 };

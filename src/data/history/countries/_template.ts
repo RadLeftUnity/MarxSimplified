@@ -101,17 +101,16 @@ export const countryTemplate: CountryData = {
     {
       id: 1,
       label: 'Primary Source or Academic Reference Name',
-      publisher: 'Publisher / Archive',
-      year: 'Year',
+      publisher: 'Publisher or Archive',
+      year: '1980',
       url: 'https://example.com/source',
-      excerpt: 'Key quote or empirical finding from the document.',
     },
     {
       id: 2,
       label: 'Secondary Analytical Reference',
-      publisher: 'Publisher Name',
-      year: 'Year',
+      publisher: 'Journal or Press Name',
+      year: '2015',
       url: 'https://example.com/source2',
-    },
+    }
   ],
 };

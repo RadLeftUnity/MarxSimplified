@@ -2019,6 +2019,145 @@ body {
   background: rgba(212, 175, 55, 0.12);
 }
 
+/* Book Reference Highlight & Hover Preview */
+.book-ref-highlight {
+  position: relative;
+  border-bottom: 1.5px solid rgba(220, 38, 38, 0.65);
+  cursor: pointer;
+  color: inherit;
+  font-weight: 600;
+  transition: color 0.2s ease, border-bottom-color 0.2s ease, background 0.2s ease;
+  padding: 0 1px;
+  border-radius: 2px;
+}
+
+.book-ref-highlight:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  background: rgba(220, 38, 38, 0.14);
+}
+
+.book-ref-tooltip {
+  width: 390px;
+  max-width: calc(100vw - 24px);
+}
+
+.book-ref-popup-body {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 6px;
+}
+
+.book-ref-mini-cover.book-cover {
+  width: 84px;
+  height: 120px;
+  flex-shrink: 0;
+  padding: 8px;
+  cursor: pointer;
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.5), inset 2px 0 3px rgba(255, 255, 255, 0.12);
+}
+
+.book-ref-mini-cover .book-cover-title {
+  font-size: 9px;
+  line-height: 1.2;
+  margin-top: 12px;
+}
+
+.book-ref-mini-cover .book-cover-author {
+  font-size: 7px;
+}
+
+.book-ref-mini-cover .book-cover-star {
+  font-size: 11px;
+  top: 6px;
+  right: 6px;
+}
+
+.book-ref-popup-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-ref-popup-title {
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.book-ref-popup-author {
+  margin: 0 0 6px 0;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.book-ref-popup-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+
+.book-ref-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10.5px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text-secondary);
+}
+
+.book-ref-badge-icon {
+  width: 11px;
+  height: 11px;
+  color: var(--accent);
+}
+
+.book-ref-popup-desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.book-ref-open-btn {
+  margin-top: 10px;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: rgba(212, 175, 55, 0.14);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.book-ref-open-btn:hover {
+  background: rgba(212, 175, 55, 0.24);
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.book-ref-arrow-icon {
+  width: 13px;
+  height: 13px;
+}
+
 /* Jargon Tooltip Custom Styles */
 .jargon-tooltip {
   width: 340px;
@@ -9757,6 +9896,15 @@ button,
   filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.55));
 }
 
+.map-cat-anti-imperialist {
+  fill: rgba(16, 185, 129, 0.72);
+}
+
+.map-cat-anti-imperialist:hover {
+  fill: rgba(52, 211, 153, 0.96);
+  filter: drop-shadow(0 0 6px rgba(52, 211, 153, 0.55));
+}
+
 .map-cat-global-south {
   fill: rgba(212, 175, 55, 0.7);
 }
@@ -9789,6 +9937,10 @@ button,
 
 .pin-cat-aes {
   fill: #ef4444;
+}
+
+.pin-cat-anti-imperialist {
+  fill: #10b981;
 }
 
 .pin-cat-global-south {
@@ -9865,6 +10017,10 @@ button,
 
 .swatch-aes {
   background: rgba(215, 55, 55, 0.85);
+}
+
+.swatch-anti-imperialist {
+  background: rgba(16, 185, 129, 0.85);
 }
 
 .swatch-global-south {
@@ -11143,4 +11299,1149 @@ button,
   .ct-misconceptions-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* World Map Imperialism Flow Arrows & Controls */
+.world-map-imperial-toggle {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px 8px;
+  border-radius: 10px;
+  background: rgba(15, 18, 25, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+}
+
+.imperial-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-right: 4px;
+}
+
+.imperial-toggle-btn {
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-toggle-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.imperial-toggle-btn.active {
+  background: rgba(220, 38, 38, 0.22);
+  border-color: rgba(248, 113, 113, 0.55);
+  color: #fca5a5;
+}
+
+.imperial-toggle-btn.solidarity-btn.active {
+  background: rgba(34, 197, 94, 0.2);
+  border-color: rgba(74, 222, 128, 0.55);
+  color: #86efac;
+}
+
+.imperial-toggle-btn.bloc-btn.active {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: rgba(56, 189, 248, 0.55);
+  color: #7dd3fc;
+}
+
+.legend-line.line-solidarity {
+  background: #4ade80;
+}
+
+.legend-line.line-bloc {
+  background: #38bdf8;
+}
+
+.allied-arrow-path.type-solidarity {
+  stroke: #4ade80;
+  opacity: 0.72;
+}
+
+.allied-arrow-path.type-bloc {
+  stroke: #38bdf8;
+  opacity: 0.72;
+}
+
+.imperial-arrow-group.focused .allied-arrow-path {
+  opacity: 1;
+}
+
+.imperial-status-pill.status-solidarity {
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
+  border: 1px solid rgba(74, 222, 128, 0.4);
+}
+
+.imperial-status-pill.status-bloc {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.legend-line {
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  vertical-align: middle;
+}
+
+.legend-line.line-current {
+  background: #f87171;
+}
+
+.legend-line.line-former {
+  border-top: 2px dashed #fbbf24;
+  background: transparent;
+}
+
+.imperial-arrow-group {
+  transition: opacity 0.2s ease;
+}
+
+.imperial-arrow-group.dimmed {
+  opacity: 0.12;
+}
+
+.imperial-arrow-group.focused {
+  opacity: 1;
+}
+
+.imperial-arrow-path.status-current {
+  stroke: #f87171;
+  opacity: 0.72;
+}
+
+.imperial-arrow-path.status-former {
+  stroke: #fbbf24;
+  opacity: 0.7;
+}
+
+.imperial-arrow-group.focused .imperial-arrow-path {
+  opacity: 1;
+}
+
+.imperial-arrow-hit {
+  cursor: pointer;
+}
+
+.world-map-imperial-tooltip {
+  max-width: 290px;
+}
+
+.imperial-tooltip-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.imperial-status-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.imperial-status-pill.status-current {
+  background: rgba(248, 113, 113, 0.18);
+  color: #fca5a5;
+  border: 1px solid rgba(248, 113, 113, 0.4);
+}
+
+.imperial-status-pill.status-former {
+  background: rgba(251, 191, 36, 0.16);
+  color: #fcd34d;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+}
+
+.imperial-era-text {
+  font-size: 10.5px;
+  color: var(--text-secondary);
+}
+
+.imperial-tooltip-sub {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+
+.imperial-tooltip-detail {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+
+/* Country Page Imperialised / Imperialising Tab */
+.main-pane-imperial-relations {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.imperial-tab-header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.imperial-tab-subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.imperial-filter-pills {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.imperial-filter-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-filter-pill:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.imperial-filter-pill.active {
+  background: rgba(212, 175, 55, 0.18);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.imperial-relations-section {
+  padding: 18px 20px;
+}
+
+.imperial-relations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.imperial-relation-card {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.imperial-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.imperial-partner-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-partner-link:hover {
+  background: rgba(212, 175, 55, 0.22);
+  border-color: var(--accent);
+}
+
+.imperial-card-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.imperial-era-badge {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.imperial-card-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.imperial-card-target {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.imperial-mechanisms-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.imperial-mechanism-pill {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text-primary);
+}
+
+.imperial-card-summary {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.imperial-empty-state {
+  padding: 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+/* Mockup-Style Imperialism Dossier */
+.imperial-partner-selector {
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.imperial-selector-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.imperial-selector-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  min-width: 118px;
+}
+
+.imperial-selector-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.imperial-selector-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-selector-pill:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.imperial-selector-pill.active {
+  background: rgba(212, 175, 55, 0.16);
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.selector-status-tag {
+  font-size: 9.5px;
+  opacity: 0.78;
+  text-transform: uppercase;
+}
+
+.imperial-dossier-card {
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.imperial-dossier-header {
+  padding: 18px 20px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.imperial-dossier-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.imperial-dossier-flag-btn {
+  width: 52px;
+  height: 36px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.imperial-dossier-flag-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imperial-dossier-flag-emoji {
+  font-size: 24px;
+}
+
+.imperial-dossier-name-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.imperial-dossier-name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.imperial-dossier-jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.imperial-dossier-jump-link:hover {
+  background: rgba(212, 175, 55, 0.2);
+}
+
+.imperial-dossier-subtitle {
+  margin: 2px 0 0 0;
+  font-size: 12.5px;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.imperial-influence-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--text-primary);
+}
+
+.imperial-influence-badge .influence-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fbbf24;
+}
+
+.imperial-influence-badge.status-current .influence-dot {
+  background: #f87171;
+}
+
+.imperial-dossier-banner {
+  width: 100%;
+  height: 155px;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.imperial-dossier-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.imperial-metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.imperial-metric-cell {
+  padding: 14px 16px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.imperial-metric-cell:last-child {
+  border-right: none;
+}
+
+.imperial-metric-value {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.metric-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.imperial-metric-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.imperial-metric-subtext {
+  font-size: 10.5px;
+  color: var(--text-secondary);
+  opacity: 0.78;
+}
+
+.imperial-subtabs-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.imperial-subtab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-subtab-btn:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.imperial-subtab-btn.active {
+  background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
+  border-color: #facc15;
+  color: #111827;
+}
+
+.imperial-subtab-count {
+  font-size: 10.5px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.imperial-subtab-body {
+  padding: 16px 20px 20px;
+}
+
+.imperial-list-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.imperial-list-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.imperial-sort-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.imperial-sort-select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(15, 18, 25, 0.9);
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.imperial-corp-rows {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.imperial-corp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.imperial-corp-row:last-child {
+  border-bottom: none;
+}
+
+.imperial-corp-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.imperial-corp-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.imperial-corp-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.imperial-corp-exploit {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #fca5a5;
+  margin-top: 5px;
+  padding-left: 8px;
+  border-left: 2px solid rgba(248, 113, 113, 0.5);
+}
+
+.imperial-corp-exploit strong {
+  color: #f87171;
+  font-weight: 700;
+}
+
+.imperial-corp-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.imperial-sector-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  color: #f8fafc;
+}
+
+.imperial-sector-pill.sector-energy { background: rgba(217, 119, 6, 0.45); border: 1px solid rgba(245, 158, 11, 0.5); }
+.imperial-sector-pill.sector-food,
+.imperial-sector-pill.sector-agribusiness { background: rgba(22, 163, 74, 0.4); border: 1px solid rgba(74, 222, 128, 0.45); }
+.imperial-sector-pill.sector-manufacturing,
+.imperial-sector-pill.sector-mining { background: rgba(37, 99, 235, 0.4); border: 1px solid rgba(96, 165, 250, 0.45); }
+.imperial-sector-pill.sector-tech { background: rgba(124, 58, 237, 0.42); border: 1px solid rgba(167, 139, 250, 0.5); }
+.imperial-sector-pill.sector-finance { background: rgba(13, 148, 136, 0.42); border: 1px solid rgba(45, 212, 191, 0.5); }
+.imperial-sector-pill.sector-defense,
+.imperial-sector-pill.sector-intel { background: rgba(220, 38, 38, 0.4); border: 1px solid rgba(248, 113, 113, 0.5); }
+.imperial-sector-pill.sector-state { background: rgba(202, 138, 4, 0.38); border: 1px solid rgba(250, 204, 21, 0.45); }
+
+.imperial-row-chevron {
+  color: var(--text-secondary);
+  opacity: 0.65;
+}
+
+.imperial-view-all-btn {
+  margin-top: 12px;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: rgba(212, 175, 55, 0.08);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-view-all-btn:hover {
+  background: rgba(212, 175, 55, 0.18);
+}
+
+.imperial-prose-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.imperial-prose-field {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.imperial-prose-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+  .imperial-metrics-strip,
+  .imperial-subtabs-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Vertical Left Menu Layout for Imperialism Relations Tab */
+.imperial-relations-layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.imperial-left-menu {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: sticky;
+  top: 84px;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+
+.imperial-left-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.imperial-direction-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.imperial-dir-tab {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 4px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: center;
+}
+
+.imperial-allied-sidebar-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.imperial-dir-tab:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.imperial-dir-tab.active {
+  background: rgba(220, 38, 38, 0.2);
+  border-color: rgba(248, 113, 113, 0.5);
+  color: #fca5a5;
+}
+
+.dir-tab-count {
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.imperial-filter-pills.vertical-box-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.imperial-filter-pills.vertical-box-filters .imperial-filter-pill {
+  padding: 5px 6px;
+  font-size: 11px;
+  text-align: center;
+  border-radius: 7px;
+}
+
+.imperial-vertical-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.imperial-vertical-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-secondary);
+}
+
+.imperial-vertical-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.imperial-vertical-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.imperial-vertical-btn:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.imperial-vertical-btn.active {
+  background: rgba(212, 175, 55, 0.16);
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.imperial-vertical-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.imperial-vertical-btn .selector-status-tag.status-current {
+  color: #fca5a5;
+}
+
+.imperial-vertical-btn .selector-status-tag.status-former {
+  color: #fcd34d;
+}
+
+.imperial-dossier-pane {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .imperial-relations-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .imperial-left-menu {
+    position: static;
+    max-height: none;
+  }
+}
+
+/* Master Citations Page */
+.citations-page-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+
+.citations-page-header {
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+.citations-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.citations-total-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--accent);
+}
+
+.citations-page-title {
+  margin: 0 0 6px 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.citations-page-subtitle {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  max-width: 820px;
+}
+
+.citations-controls-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.citations-category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.citations-results-meta {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.citations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.citation-archive-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.citation-archive-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.citation-category-pill {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--accent);
+}
+
+.citation-year-pill {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.citation-archive-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.citation-archive-author {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.citation-archive-summary {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.citation-used-in {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.citation-used-in-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.citation-used-in-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.citation-ref-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.citation-ref-pill:hover {
+  color: var(--text-primary);
+  border-color: var(--accent);
+  background: rgba(212, 175, 55, 0.12);
+}
+
+.citation-archive-footer {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.citations-load-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
 }

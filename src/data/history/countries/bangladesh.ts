@@ -130,32 +130,20 @@ On August 5, 2024, hundreds of thousands of citizens stormed the presidential pa
 
   sources: [
     {
-      id: 1,
-      label: 'The Feb 21, 1952 Bengali Language Movement and East Bengal Colonial Extraction',
-      publisher: 'Badruddin Umar / University Press Limited (Language Movement in East Bengal)',
-      year: '1970',
-      excerpt: 'Definitive historical materialist study of the 1952 Language Movement, East Bengal jute revenue extraction, and early Bengali anti-colonialism.',
+      "id": 1,
+      "citationId": "bengal-the-feb-21-1952-bengali-language-movement-and-east-bengal"
     },
     {
-      id: 2,
-      label: 'The 1971 Bangladesh Liberation War: Operation Searchlight, Mukti Bahini and Soviet Aid',
-      publisher: 'Srinath Raghavan / Harvard University Press (1971: A Global History of the Creation of Bangladesh)',
-      year: '2013',
-      excerpt: 'Documentary investigation of 1971 Pakistani military genocide, Mukti Bahini guerrilla war, Nixon-Kissinger support for Pakistan, and Soviet aid.',
+      "id": 2,
+      "citationId": "bangladesh-the-1971-bangladesh-liberation-war-operation-searchli"
     },
     {
-      id: 3,
-      label: 'Garment Sweatshop Exploitation, The 2013 Rana Plaza Collapse and Working-Class Resistance',
-      publisher: 'Dina M. Siddiqi / Journal of Agrarian Change',
-      year: '2014',
-      excerpt: 'Critical political economy of the 4-million-strong RMG garment industry, Rana Plaza 1,134 deaths, and trade union organizing.',
+      "id": 3,
+      "citationId": "change-garment-sweatshop-exploitation-the-2013-rana-plaza-collap"
     },
     {
-      id: 4,
-      label: 'The August 2024 Monsoon Revolution: Ouster of Sheikh Hasina and Bangladesh Democratic Refoundation',
-      publisher: 'Ali Riaz & Anu Muhammad / ROAPE',
-      year: '2024',
-      excerpt: 'Analysis of student quota protests, state violence, August 5 mass uprising storming Dhaka palace, and interim government prospects.',
-    },
+      "id": 4,
+      "citationId": "roape-the-august-2024-monsoon-revolution-ouster-of-sheikh-hasina"
+    }
   ],
 };

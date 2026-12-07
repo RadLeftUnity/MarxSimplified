@@ -99,32 +99,20 @@ While multinational corporations receive billions in state subsidies, chronic un
 
   sources: [
     {
-      id: 1,
-      label: 'The Truth About Hungary: Anti-Fascist Resistance and Socialist Planning',
-      publisher: 'Herbert Aptheker / Mainstream Publishers',
-      year: '1957',
-      excerpt: 'Historical investigation of the 1956 crisis, Radio Free Europe psychological warfare, and Hungarian socialist reconstruction.',
+      "id": 1,
+      "citationId": "publishers-the-truth-about-hungary-anti-fascist-resistance-and-s"
     },
     {
-      id: 2,
-      label: 'Goulash Communism and the New Economic Mechanism',
-      publisher: 'Ivan T. Berend / Indiana University Press',
-      year: '1990',
-      excerpt: 'Comprehensive study of Kádár\'s economic reforms, Ikarus bus manufacturing, and Western hard-currency debt borrowing.',
+      "id": 2,
+      "citationId": "press-goulash-communism-and-the-new-economic-mechanism"
     },
     {
-      id: 3,
-      label: 'Hungary and the IMF: Western Debt, Financial Accession, and Capitalist Restoration',
-      publisher: 'Routledge Economic Archive',
-      year: '1996',
-      excerpt: 'Statistical analysis of 1970s hard-currency borrowing, 1982 IMF accession, and 1989 privatization.',
+      "id": 3,
+      "citationId": "archive-hungary-and-the-imf-western-debt-financial-accession-and"
     },
     {
-      id: 4,
-      label: 'The Truth About Hungary',
-      publisher: 'Herbert Aptheker / Mainstream Publishers (New York)',
-      year: '1957',
-      excerpt: 'Pioneering Marxist investigative study refuting Western anti-communist framing of 1956 by documenting CIA Radio Free Europe psychological warfare, fascist Arrow Cross restorationists, and pogroms against Jewish communists.',
-    },
+      "id": 4,
+      "citationId": "york-the-truth-about-hungary"
+    }
   ],
 };

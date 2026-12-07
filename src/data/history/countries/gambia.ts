@@ -71,27 +71,18 @@ While democratic space and a Truth Commission (TRRC) exposed Jammeh's crimes, IM
 
   sources: [
     {
-      id: 1,
-      label: 'Arnold Hughes and David Perfect, A Political History of The Gambia, 1816 to 1994',
-      publisher: 'University of Rochester Press',
-      year: '2006',
-      excerpt: 'Documents Edward Francis Small\'s 1929 strike, 1965 independence, and the 1981 uprising.',
+      "id": 1,
+      "citationId": "press-arnold-hughes-and-david-perfect-a-political-history-of-the"
     },
     {
-      id: 2,
-      label: 'Truth, Reconciliation and Reparations Commission (TRRC) and Human Rights Watch Reports on The Gambia',
-      url: 'https://www.hrw.org/',
-      publisher: 'HRW / TRRC',
-      year: '2021',
-      excerpt: 'Investigates Yahya Jammeh\'s 1994 to 2017 regime and 1981 intervention.',
+      "id": 2,
+      "citationId": "eurasianet-human-rights-watch-and-eurasianet-azerbaijans-2023-ka",
+      "excerpt": "Investigates Yahya Jammeh's 1994 to 2017 regime and 1981 intervention."
     },
     {
-      id: 3,
-      label: 'IMF and ILO: The Gambia\'s Youth Employment, Tourism, and Remittance Economy',
-      url: 'https://www.imf.org/',
-      publisher: 'IMF',
-      year: '2024',
-      excerpt: 'Analyzes groundnut dependency, tourism, and post-2017 economic challenges.',
-    },
+      "id": 3,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria",
+      "excerpt": "Analyzes groundnut dependency, tourism, and post-2017 economic challenges."
+    }
   ],
 };

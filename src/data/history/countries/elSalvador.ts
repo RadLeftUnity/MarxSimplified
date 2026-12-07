@@ -83,26 +83,17 @@ Since 2019, **Nayib Bukele** has capitalized on frustration over gang violence a
 
   sources: [
     {
-      id: 1,
-      label: 'Jeffrey Gould and Aldo Lauria-Santiago, To Rise in Darkness: Revolution, Repression, and Memory in El Salvador, 1920 to 1932',
-      publisher: 'Duke University Press',
-      year: '2008',
-      excerpt: 'Documents Farabundo Martí, coffee-oligarchy land theft, and the 1932 La Matanza massacre.',
+      "id": 1,
+      "citationId": "press-jeffrey-gould-and-aldo-lauria-santiago-to-rise-in-darkness"
     },
     {
-      id: 2,
-      label: 'Mark Danner, The Massacre at El Mozote (and NACLA: US Intervention and the FMLN)',
-      publisher: 'Vintage Books',
-      year: '1994',
-      excerpt: 'Exposes US-trained Atlácatl Battalion atrocities and the 1980 to 1992 FMLN war.',
+      "id": 2,
+      "citationId": "books-mark-danner-the-massacre-at-el-mozote-and-nacla-us-interve"
     },
     {
-      id: 3,
-      label: 'NACLA and Amnesty International: Dollarization, FMLN Mining Ban, and Bukele\'s State of Exception',
-      url: 'https://nacla.org/',
-      publisher: 'NACLA',
-      year: '2024',
-      excerpt: 'Analyzes post-1992 neoliberalism, FMLN social policies, and Bukele\'s 2022 to 2024 authoritarian turn.',
-    },
+      "id": 3,
+      "citationId": "nacla-nacla-report-on-the-americas-chile-after-the-estallido-soc",
+      "excerpt": "Analyzes post-1992 neoliberalism, FMLN social policies, and Bukele's 2022 to 2024 authoritarian turn."
+    }
   ],
 };

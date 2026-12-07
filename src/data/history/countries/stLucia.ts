@@ -79,32 +79,20 @@ Compounding this underdevelopment, extreme weather events driven by Western carb
 
   sources: [
     {
-      id: 1,
-      label: 'The Brigands War in St. Lucia 1794–1798',
-      publisher: 'Harmsen and Ellis / Caribbean Historical Society',
-      year: '1999',
-      excerpt: 'Historical study of the anti-slavery revolutionary uprising led by freed enslaved insurgents against British colonial forces.',
+      "id": 1,
+      "citationId": "society-the-brigands-war-in-st-lucia-1794-1798"
     },
     {
-      id: 2,
-      label: 'Banana Wars: Power, Production, and History in the Americas',
-      publisher: 'Steve Striffler and Mark Moberg / Duke University Press',
-      year: '2003',
-      excerpt: 'Analysis of banana monoculture, British shipping monopolies, and smallholder farming in Saint Lucia.',
+      "id": 2,
+      "citationId": "press-banana-wars-power-production-and-history-in-the-americas"
     },
     {
-      id: 3,
-      label: 'St. Lucia: Years of Change',
-      publisher: 'Guy Ellis / Star Publishing',
-      year: '2012',
-      excerpt: 'Political history of Saint Lucia\'s 1979 independence and George Odlum\'s progressive labor movement.',
+      "id": 3,
+      "citationId": "publishing-st-lucia-years-of-change"
     },
     {
-      id: 4,
-      label: 'The Caribbean Banana Trade and the WTO',
-      publisher: 'Gordon Myers / Palgrave Macmillan',
-      year: '2004',
-      excerpt: 'Detailed examination of how US corporate litigation at the WTO dismantled Caribbean banana trade preferences.',
-    },
+      "id": 4,
+      "citationId": "macmillan-the-caribbean-banana-trade-and-the-wto"
+    }
   ],
 };

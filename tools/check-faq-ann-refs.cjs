@@ -1,6 +1,12 @@
 const fs = require('fs');
+const path = require('path');
 
-const content = fs.readFileSync('src/data/faq/faqData.ts', 'utf8');
+const faqDir = 'src/data/faq';
+const content = fs
+  .readdirSync(faqDir)
+  .filter(f => f.endsWith('.ts') && f !== 'types.ts' && f !== 'faqData.ts')
+  .map(f => fs.readFileSync(path.join(faqDir, f), 'utf8'))
+  .join('\n');
 const blocks = content.split(/\n\s*\{\s*\n\s*"id":/);
 
 console.log('Checking FAQ items for annotation reference validity...');

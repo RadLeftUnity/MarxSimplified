@@ -94,25 +94,16 @@ Meanwhile, renewed armed conflict in North and South Kivu has displaced over sev
 
   sources: [
     {
-      id: 1,
-      label: 'Adam Hochschild, King Leopold\'s Ghost: A Story of Greed, Terror, and Heroism in Colonial Africa',
-      publisher: 'Houghton Mifflin',
-      year: '1998',
-      excerpt: 'Documents the Belgian rubber genocide and colonial forced labor across the Congo basin.',
+      "id": 1,
+      "citationId": "mifflin-adam-hochschild-king-leopolds-ghost-a-story-of-greed-ter"
     },
     {
-      id: 2,
-      label: 'Ludo De Witte, The Assassination of Lumumba',
-      publisher: 'Verso Books',
-      year: '2001',
-      excerpt: 'Investigates Belgian and US CIA complicity in the 1961 murder of Patrice Lumumba.',
+      "id": 2,
+      "citationId": "books-ludo-de-witte-the-assassination-of-lumumba"
     },
     {
-      id: 3,
-      label: 'Siddharth Kara, Cobalt Red: How the Blood of the Congo Powers Our Lives',
-      publisher: 'St. Martin\'s Press',
-      year: '2023',
-      excerpt: 'Documents imperialist mineral extraction and artisanal cobalt labor in southern DRC.',
-    },
+      "id": 3,
+      "citationId": "press-siddharth-kara-cobalt-red-how-the-blood-of-the-congo-power"
+    }
   ],
 };

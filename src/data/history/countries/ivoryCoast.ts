@@ -81,27 +81,17 @@ Amid growing West African rejection of French military presence, Paris announced
 
   sources: [
     {
-      id: 1,
-      label: 'Oxfam and Cocoa Barometer: Bitter Sweets: Global Chocolate Monopolies and Ivorian Cocoa Farmers',
-      url: 'https://www.oxfam.org/',
-      publisher: 'Oxfam / VOICE Network',
-      year: '2023',
-      excerpt: 'Documents how transnational chocolate corporations capture cocoa value while Ivorian growers face poverty.',
+      "id": 1,
+      "citationId": "network-oxfam-and-cocoa-barometer-bitter-sweets-global-chocolate"
     },
     {
-      id: 2,
-      label: 'François-Xavier Verschave, La Françafrique (Houphouët-Boigny and French Neo-Colonialism)',
-      publisher: 'Stock',
-      year: '1998',
-      excerpt: 'Examines French intelligence, CFA franc monetary control, and corporate ties in Côte d\'Ivoire.',
+      "id": 2,
+      "citationId": "stock-fran-ois-xavier-verschave-la-fran-afrique-houphou-t-boigny"
     },
     {
-      id: 3,
-      label: 'ROAPE: Côte d\'Ivoire\'s 2011 French Intervention and Post-War Political Economy',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2023',
-      excerpt: 'Analyzes the 2011 French-UN military intervention and Ouattara\'s neoliberal infrastructure model.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes the 2011 French-UN military intervention and Ouattara's neoliberal infrastructure model."
+    }
   ],
 };

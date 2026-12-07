@@ -258,8 +258,8 @@ function run() {
   }
 
   // 5. Pre-render FAQ Pages
-  const faqDataPath = path.join(workspaceRoot, 'src', 'data', 'faq', 'faqData.ts');
-  if (fs.existsSync(faqDataPath)) {
+  const faqDirPath = path.join(workspaceRoot, 'src', 'data', 'faq');
+  if (fs.existsSync(faqDirPath)) {
     try {
       prerenderPage(
         'faq',
@@ -268,24 +268,26 @@ function run() {
         '/og/main.png'
       );
 
-      const content = fs.readFileSync(faqDataPath, 'utf8');
-      const prefix = 'export const FAQ_ITEMS: FAQItem[] = ';
-      const jsonStart = content.indexOf(prefix);
+      const faqFiles = fs
+        .readdirSync(faqDirPath)
+        .filter((f) => f.endsWith('.ts') && f !== 'types.ts' && f !== 'faqData.ts');
       let fCount = 0;
-      if (jsonStart !== -1) {
-        const arrayStart = content.indexOf('[', jsonStart + prefix.length);
+      for (const file of faqFiles) {
+        const content = fs.readFileSync(path.join(faqDirPath, file), 'utf8');
+        const eqIdx = content.indexOf('FAQItem[] = ');
+        if (eqIdx === -1) continue;
+        const arrayStart = content.indexOf('[', eqIdx + 'FAQItem[] = '.length);
         const arrayEnd = content.lastIndexOf(']');
-        if (arrayStart !== -1 && arrayEnd !== -1) {
-          const items = JSON.parse(content.slice(arrayStart, arrayEnd + 1));
-          for (const item of items) {
-            prerenderPage(
-              `faq/${item.id}`,
-              `${item.question} : Marxist FAQ`,
-              item.shortAnswer || 'Marxist theoretical answer and original library references on Marx Simplified.',
-              '/og/main.png'
-            );
-            fCount++;
-          }
+        if (arrayStart === -1 || arrayEnd === -1) continue;
+        const items = JSON.parse(content.slice(arrayStart, arrayEnd + 1));
+        for (const item of items) {
+          prerenderPage(
+            `faq/${item.id}`,
+            `${item.question} : Marxist FAQ`,
+            item.shortAnswer || 'Marxist theoretical answer and original library references on Marx Simplified.',
+            '/og/main.png'
+          );
+          fCount++;
         }
       }
       console.log(`✓ Pre-rendered static OG meta tags for ${fCount} FAQ entries.`);

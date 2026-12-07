@@ -28,6 +28,13 @@ On December 2, 1975, the national liberation revolution abolished the monarchist
     "Rapid infrastructure expansion (including the China-Laos Railway) creates foreign debt servicing pressures. Western financial entities attempt to leverage these financial bottlenecks to push for state asset privatization."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'During the US Secret War (1964 to 1973), US forces dropped over 270 million cluster bombs on Laos to crush the Pathet Lao; unexploded ordnance still contaminates roughly a third of the country while Western lenders use debt pressures to demand privatization.',
+    allies: ['Vietnam', 'China', 'Cuba', 'USSR (Historical)'],
+    enemies: ['United States (Historic Secret War)', 'CIA Air America Operations (Historic)'],
+    regionalBlocs: ['ASEAN', 'Belt and Road Initiative (BRI)', 'Indochina Socialist Solidarity'],
+  },
+
   quickFacts: [
     { label: 'Most Bombed Nation Per Capita', value: '270M US cluster bombs dropped on Laos (1964-1973, equal to 1 planeload every 8 mins for 9 yrs [1])' },
     { label: 'December 2, 1975 Revolution', value: 'Abolished puppet monarchy & established Lao People\'s Democratic Republic [2]' },
@@ -136,34 +143,20 @@ Under LPRP General Secretary Thongloun Sisoulith, Laos continues to develop stat
 
   sources: [
     {
-      id: 1,
-      label: 'Legacies of War: US Secret War Bombing Data Assessment',
-      publisher: 'Legacies of War / US Department of Defense Declassified Records',
-      year: '2020',
-      url: 'https://legaciesofwar.org/about-laos/secret-war-laos/',
-      excerpt: 'Documenting the 270 million US cluster submunitions dropped on Laos between 1964 and 1973, leaving over 80 million unexploded bomblets.',
+      "id": 1,
+      "citationId": "records-legacies-of-war-us-secret-war-bombing-data-assessment"
     },
     {
-      id: 2,
-      label: 'A History of Laos',
-      publisher: 'Martin Stuart-Fox / Cambridge University Press',
-      year: '1997',
-      excerpt: 'Comprehensive historical study of anti-French colonial resistance, Pathet Lao revolutionary struggle, and the founding of the Lao PDR.',
+      "id": 2,
+      "citationId": "press-a-history-of-laos"
     },
     {
-      id: 3,
-      label: 'Laos-China Railway and Economic Transformation',
-      publisher: 'World Bank Group / Transport & Digital Development Sector',
-      year: '2022',
-      url: 'https://www.worldbank.org/en/country/laos/overview',
-      excerpt: 'Analysis of the 1,035 km high-speed railway connecting Vientiane to Kunming, lowering transit costs by 40-50% and linking Laos to international trade.',
+      "id": 3,
+      "citationId": "sector-laos-china-railway-and-economic-transformation"
     },
     {
-      id: 4,
-      label: 'Revolutionary Laos: Practice in a Freedom Struggle',
-      publisher: 'Kaysone Phomvihane / Foreign Languages Press (Vientiane)',
-      year: '1981',
-      excerpt: 'LPRP General Secretary Kaysone Phomvihane\'s collection of theoretical writings on national liberation, party construction, and socialist development.',
-    },
+      "id": 4,
+      "citationId": "vientiane-revolutionary-laos-practice-in-a-freedom-struggle"
+    }
   ],
 };

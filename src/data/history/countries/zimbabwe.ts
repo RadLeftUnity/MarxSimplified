@@ -7,7 +7,8 @@ export const zimbabweData: CountryData = {
   flagEmoji: '🇿🇼',
   flagUrl: '/images/flags/zimbabwe.svg',
   coverImage: '/images/history/zimbabwe.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   era: '1980 – Present',
   capital: 'Harare',
   keyLeaders: ['Robert Mugabe', 'Josiah Tongogara', 'Joshua Nkomo', 'Herbert Chitepo', 'Emmerson Mnangagwa'],
@@ -28,6 +29,13 @@ Following the December 1979 Lancaster House Agreement and April 18, 1980 indepen
     "Zimbabwe banned unrefined raw lithium exports, requiring foreign mining corporations to construct domestic processing plants. Expanding commercial partnerships with China provides industrial capital to counter Western sanctions.",
     "Smallholder peasant farmers achieved record grain and tobacco harvests, proving the success of land reform, yet private agricultural cartels and foreign exchange manipulation continue to create consumer price challenges."
   ],
+
+  geopolitics: {
+    imperialismDetails: 'After Zimbabwe executed its 2000 Fast-Track Land Reform reclaiming 12 million hectares from white settler commercial farms, the United States and European Union enacted ZIDERA financial sanctions cutting off IMF, World Bank, and international credit.',
+    allies: ['China', 'Mozambique', 'South Africa', 'Namibia', 'Angola', 'Cuba'],
+    enemies: ['United States (ZIDERA Sanctions)', 'United Kingdom', 'European Union Sanctions', 'IMF and World Bank Credit Freeze'],
+    regionalBlocs: ['SADC', 'Look East Strategic Alignment', 'African Union (AU)'],
+  },
 
   quickFacts: [
     { label: 'Second Chimurenga Victory (1980)', value: 'ZANLA & ZIPRA guerrillas defeated white settler army with Chinese & Soviet aid [1]' },
@@ -137,32 +145,20 @@ Zimbabwe actively seeks BRICS membership, maintains close anti-imperialist solid
 
   sources: [
     {
-      id: 1,
-      label: 'Guerilla Struggle in Zimbabwe: The Second Chimurenga and ZANLA Strategy',
-      publisher: 'David Martin & Phyllis Johnson / Zimbabwe Publishing House',
-      year: '1981',
-      excerpt: 'Definitive historical account of ZANLA guerrilla warfare, Josiah Tongogara, and the defeat of the Rhodesian military.',
+      "id": 1,
+      "citationId": "house-guerilla-struggle-in-zimbabwe-the-second-chimurenga-and-za"
     },
     {
-      id: 2,
-      label: 'China\'s Role in the Zimbabwean Liberation Struggle (1966-1980)',
-      publisher: 'Gerald Chikozho Mazarire / Journal of Southern African Studies',
-      year: '2011',
-      excerpt: 'Archival research detailing Chinese military training for ZANLA guerrillas at Nachingwea camp and arms shipments.',
+      "id": 2,
+      "citationId": "studies-chinas-role-in-the-zimbabwean-liberation-struggle-1966-1"
     },
     {
-      id: 3,
-      label: 'Zimbabwe\'s Land Reform: Myths and Realities of the Fast-Track Program',
-      publisher: 'Ian Scoones et al. / James Currey',
-      year: '2010',
-      excerpt: 'Empirical political economy study documenting the redistribution of 12M hectares to 150,000 peasant families.',
+      "id": 3,
+      "citationId": "currey-zimbabwes-land-reform-myths-and-realities-of-the-fast-tra"
     },
     {
-      id: 4,
-      label: 'China-Zimbabwe Relations, "Look East" Policy and Resistance to Western Sanctions',
-      publisher: 'Gideon Chitanga & Justin van der Merwe / Palgrave Macmillan',
-      year: '2020',
-      excerpt: 'Analysis of ZIDERA sanctions impact, China lithium mining investments, and South-South economic partnerships.',
-    },
+      "id": 4,
+      "citationId": "macmillan-china-zimbabwe-relations-look-east-policy-and-resistan"
+    }
   ],
 };

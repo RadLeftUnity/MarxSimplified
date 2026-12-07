@@ -139,32 +139,20 @@ To divide working-class unity and suppress union organizing on sugar cane planta
 
   sources: [
     {
-      id: 1,
-      label: 'The Dominican War of Restoration and Gregorio Luperón',
-      publisher: 'Frank Moya Pons / Forum Press',
-      year: '1995',
-      excerpt: 'Comprehensive historical account of Juan Pablo Duarte, the 1865 War of Restoration, and Luperón\'s guerrilla victory over Spain.',
+      "id": 1,
+      "citationId": "press-the-dominican-war-of-restoration-and-gregorio-luper-n"
     },
     {
-      id: 2,
-      label: 'The US Marine Occupation of the Dominican Republic (1916-1924)',
-      publisher: 'Bruce J. Calder / University of Texas Press (The Impact of Intervention)',
-      year: '1984',
-      excerpt: 'Documentary investigation of Wall Street bank debt enforcement, sugar monopoly land theft, and Gavillero peasant resistance.',
+      "id": 2,
+      "citationId": "intervention-the-us-marine-occupation-of-the-dominican-republic"
     },
     {
-      id: 3,
-      label: 'The Trujillo Dictatorship, Mirabal Sisters and 1965 US Invasion',
-      publisher: 'Piero Gleijeses / Johns Hopkins University Press (The Dominican Crisis)',
-      year: '1978',
-      excerpt: 'Definitive political economy account of Trujillo\'s 31-year terror, Juan Bosch\'s 1962 election, and Operation Power Pack.',
+      "id": 3,
+      "citationId": "crisis-the-trujillo-dictatorship-mirabal-sisters-and-1965-us-inv"
     },
     {
-      id: 4,
-      label: 'Dominican Constitutionalist Revolution and 1965 US Imperialist Intervention',
-      publisher: 'Roberto Cassá / Editora Alfa y Omega',
-      year: '2005',
-      excerpt: 'Historical materialist study of Colonel Francisco Caamaño, popular commando armed struggles, and 42,000 US Marines invading Santo Domingo.',
-    },
+      "id": 4,
+      "citationId": "omega-dominican-constitutionalist-revolution-and-1965-us-imperia"
+    }
   ],
 };

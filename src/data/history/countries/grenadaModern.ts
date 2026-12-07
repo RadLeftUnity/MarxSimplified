@@ -72,27 +72,17 @@ In 2024, Hurricane Beryl devastated Carriacou and Petite Martinique, underscorin
 
   sources: [
     {
-      id: 1,
-      label: 'Gavin O\'Toole, Politics Latin America and the Caribbean (Post-1983 Grenada)',
-      publisher: 'Routledge',
-      year: '2014',
-      excerpt: 'Documents post-invasion USAID structural adjustment, privatization, and tourism-led growth in Grenada.',
+      "id": 1,
+      "citationId": "routledge-gavin-otoole-politics-latin-america-and-the-caribbean"
     },
     {
-      id: 2,
-      label: 'Government of Grenada: Renaming of Maurice Bishop International Airport (2009)',
-      url: 'https://www.gov.gd/',
-      publisher: 'Government of Grenada',
-      year: '2009',
-      excerpt: 'Official record of the 2009 dedication of Point Salines Airport to Maurice Bishop.',
+      "id": 2,
+      "citationId": "grenada-government-of-grenada-renaming-of-maurice-bishop-interna"
     },
     {
-      id: 3,
-      label: 'Caribbean Development Bank and IMF: Grenada Climate Vulnerability and Debt Sustainability',
-      url: 'https://www.imf.org/',
-      publisher: 'IMF / CDB',
-      year: '2024',
-      excerpt: 'Analyzes hurricane reconstruction costs, tourism dependency, and external debt.',
-    },
+      "id": 3,
+      "citationId": "imf-al-jazeera-and-imf-mayotte-border-militarization-and-comoria",
+      "excerpt": "Analyzes hurricane reconstruction costs, tourism dependency, and external debt."
+    }
   ],
 };

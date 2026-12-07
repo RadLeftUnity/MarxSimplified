@@ -29,6 +29,13 @@ During the Resistance War Against America (1955–1975), the US military dropped
     "Vietnam balances foreign direct investment from Western tech corporations with state control over strategic economic sectors. The CPV maintains Bamboo Diplomacy to resist US military bloc pressure while preserving sovereign socialist-oriented market development."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'After defeating French colonialism at Dien Bien Phu (1954) and US imperialism (1975) despite 7.5 million tons of bombs and 20 million gallons of Agent Orange, Vietnam rebuilt under a US trade embargo until 1994 and now practices sovereign Bamboo Diplomacy.',
+    allies: ['Laos', 'China', 'Cuba', 'USSR (Historical)', 'Russia'],
+    enemies: ['United States (Historic Invasion and Embargo)', 'French Colonial Empire (Historic)'],
+    regionalBlocs: ['ASEAN', 'RCEP', 'Belt and Road Cooperation', 'BRICS Partner Country'],
+  },
+
   quickFacts: [
     { label: 'Defeat of US Imperialism', value: 'April 30, 1975 Liberation of Saigon reunified the nation [1]' },
     { label: 'Battle of Dien Bien Phu', value: 'May 7, 1954 victory ended French colonial rule in Indochina [2]' },
@@ -137,33 +144,20 @@ The party launched the "Blazing Furnace" (*Đốt Lò*) anti-corruption campaign
 
   sources: [
     {
-      id: 1,
-      label: 'The Vietnam War: A History of the Resistance War Against America',
-      publisher: 'Tran Van Giau / Foreign Languages Publishing House (Hanoi)',
-      year: '1978',
-      excerpt: 'Comprehensive Vietnamese historical materialist history of the August Revolution, anti-French war, and 1975 Saigon liberation.',
+      "id": 1,
+      "citationId": "hanoi-the-vietnam-war-a-history-of-the-resistance-war-against-am"
     },
     {
-      id: 2,
-      label: 'Dien Bien Phu: The Epic Battle that Ended French Empire',
-      publisher: 'Vo Nguyen Giap / Minerva Publishers',
-      year: '1964',
-      excerpt: 'General Vo Nguyen Giap\'s firsthand military analysis of people\'s war strategy and the 1954 victory at Dien Bien Phu.',
+      "id": 2,
+      "citationId": "publishers-dien-bien-phu-the-epic-battle-that-ended-french-empir"
     },
     {
-      id: 3,
-      label: 'Vietnam\'s Socialist-Oriented Market Economy: Theory and Practice',
-      publisher: 'World Bank & Central Institute for Economic Management (CIEM)',
-      year: '2020',
-      url: 'https://www.worldbank.org/en/country/vietnam/overview',
-      excerpt: 'Economic study documenting Vietnam\'s poverty reduction from 58% in 1993 to under 2% today under Đổi Mới planning.',
+      "id": 3,
+      "citationId": "ciem-vietnams-socialist-oriented-market-economy-theory-and-pract"
     },
     {
-      id: 4,
-      label: 'Agent Orange: History, Science, and the Heavy Legacy of US Chemical Warfare in Vietnam',
-      publisher: 'Jeanne Mager Stellman / Nature Journal',
-      year: '2003',
-      excerpt: 'Scientific documentation of the 20 million gallons of toxic herbicides sprayed by US military forces over Vietnam.',
-    },
+      "id": 4,
+      "citationId": "journal-agent-orange-history-science-and-the-heavy-legacy-of-us"
+    }
   ],
 };

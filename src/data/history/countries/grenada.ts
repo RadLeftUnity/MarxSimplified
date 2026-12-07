@@ -118,25 +118,16 @@ Today, Grenada relies heavily on foreign luxury resort enclaves and offshore med
 
   sources: [
     {
-      id: 1,
-      label: 'Grenada: The Peaceful Revolution and the New JEWEL Movement',
-      publisher: 'Monthly Review Press',
-      year: '1981',
-      excerpt: 'Comprehensive historical account of the 1979 revolution, PRG social programs, and popular democracy.',
+      "id": 1,
+      "citationId": "press-grenada-the-peaceful-revolution-and-the-new-jewel-movement"
     },
     {
-      id: 2,
-      label: 'Maurice Bishop Speaks: The Grenada Revolution 1979–1983',
-      publisher: 'Pathfinder Press',
-      year: '1984',
-      excerpt: 'Collected speeches and writings of Maurice Bishop covering economic planning, Cuban aid, and anti-imperialism.',
+      "id": 2,
+      "citationId": "press-maurice-bishop-speaks-the-grenada-revolution-1979-1983"
     },
     {
-      id: 3,
-      label: 'Operation Urgent Fury: The US Invasion of Grenada and the Aftermath',
-      publisher: 'Westview Press',
-      year: '1989',
-      excerpt: 'Detailed military and political analysis of US economic destabilization, the Oct 1983 tragedy, and the US invasion.',
-    },
+      "id": 3,
+      "citationId": "press-operation-urgent-fury-the-us-invasion-of-grenada-and-the-a"
+    }
   ],
 };

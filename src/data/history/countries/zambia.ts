@@ -82,26 +82,17 @@ In 2020, Zambia became Africa's first pandemic-era sovereign debt default, leadi
 
   sources: [
     {
-      id: 1,
-      label: 'Miles Larmer, Mineworkers in Zambia: Labour and Political Change in Post-Colonial Africa',
-      publisher: 'I.B. Tauris',
-      year: '2007',
-      excerpt: 'Social history of Copperbelt mineworkers from colonial strikes through IMF privatization.',
+      "id": 1,
+      "citationId": "tauris-miles-larmer-mineworkers-in-zambia-labour-and-political-c"
     },
     {
-      id: 2,
-      label: 'Jamie Monson, Africa\'s Freedom Railway: How a Chinese Development Project Changed Lives in Tanzania and Zambia',
-      publisher: 'Indiana University Press',
-      year: '2009',
-      excerpt: 'Documents the construction of the TAZARA Railway and Frontline anti-apartheid solidarity.',
+      "id": 2,
+      "citationId": "press-jamie-monson-africas-freedom-railway-how-a-chinese-develop"
     },
     {
-      id: 3,
-      label: 'ROAPE: Zambia\'s Copper Privatization, Tax Avoidance, and Sovereign Debt Crisis',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2023',
-      excerpt: 'Analyzes post-1991 ZCCM privatization, foreign mining tax evasion, and IMF debt restructuring.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes post-1991 ZCCM privatization, foreign mining tax evasion, and IMF debt restructuring."
+    }
   ],
 };

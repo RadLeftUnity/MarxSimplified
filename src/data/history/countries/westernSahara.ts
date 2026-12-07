@@ -82,26 +82,17 @@ In 2020, the Trump administration recognized Moroccan annexation in exchange for
 
   sources: [
     {
-      id: 1,
-      label: 'Tony Hodges, Western Sahara: The Roots of a Desert War',
-      publisher: 'Lawrence Hill',
-      year: '1983',
-      excerpt: 'Foundational history of Spanish colonialism, Bou Craa phosphates, and the Polisario Front.',
+      "id": 1,
+      "citationId": "hill-tony-hodges-western-sahara-the-roots-of-a-desert-war"
     },
     {
-      id: 2,
-      label: 'Pablo San Martín, Western Sahara: The Refugee Nation (Tindouf Camps, SADR, and Cuban Solidarity)',
-      publisher: 'University of Wales Press',
-      year: '2010',
-      excerpt: 'Documents SADR democratic camp governance, women\'s leadership, and Cuban medical/educational solidarity.',
+      "id": 2,
+      "citationId": "press-pablo-san-mart-n-western-sahara-the-refugee-nation-tindouf"
     },
     {
-      id: 3,
-      label: 'MERIP and European Court of Justice: Western Sahara Resource Plunder and the 2020 Ceasefire Collapse',
-      url: 'https://merip.org/',
-      publisher: 'MERIP',
-      year: '2024',
-      excerpt: 'Analyzes post-2020 fighting, US/French diplomatic backing for Morocco, and ECJ rulings.',
-    },
+      "id": 3,
+      "citationId": "project-merip-jordans-2018-anti-imf-strike-teachers-syndicate-an",
+      "excerpt": "Analyzes post-2020 fighting, US/French diplomatic backing for Morocco, and ECJ rulings."
+    }
   ],
 };

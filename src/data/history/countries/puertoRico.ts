@@ -139,32 +139,20 @@ Simultaneously, colonial tax laws (Act 22 and Act 60) offer 100% tax exemptions 
 
   sources: [
     {
-      id: 1,
-      label: 'The Grito de Lares and Ramón Emeterio Betances: Puerto Rican Anti-Colonial Struggle',
-      publisher: 'Lidio Cruz Monclova / Editorial Universitaria',
-      year: '1968',
-      excerpt: 'Historical study of the 1868 Grito de Lares uprising, Mariana Bracetti, and Betances\' anti-colonial principles.',
+      "id": 1,
+      "citationId": "universitaria-the-grito-de-lares-and-ram-n-emeterio-betances-pue"
     },
     {
-      id: 2,
-      label: 'War Against All Puerto Ricans: Revolution and Terror in America\'s Colony',
-      publisher: 'Nelson A. Denis / Bold Type Books',
-      year: '2015',
-      excerpt: 'Definitive investigation of Pedro Albizu Campos, the 1937 Ponce Massacre, 1950 Jayuya uprising, and US colonial repression.',
+      "id": 2,
+      "citationId": "books-war-against-all-puerto-ricans-revolution-and-terror-in-ame"
     },
     {
-      id: 3,
-      label: 'Puerto Rico: The Disarmed Colony and the Macheteros Underground Armed Struggle',
-      publisher: 'Manuel Maldonado-Denis / Monthly Review Press',
-      year: '1972',
-      excerpt: 'Marxist analysis of US sugar cartels, Operation Bootstrap, forced sterilizations, and anti-imperialist armed resistance.',
+      "id": 3,
+      "citationId": "press-puerto-rico-the-disarmed-colony-and-the-macheteros-undergr"
     },
     {
-      id: 4,
-      label: 'PROMESA, Disaster Capitalism and the Summer 2019 Puerto Rican Uprising',
-      publisher: 'Yarimar Bonilla & Marisol LeBrón / Duke University Press (Aftershocks of Disaster)',
-      year: '2019',
-      excerpt: 'Critical political economy of the Wall Street Control Board, Hurricane Maria, Act 60 tax gentrification, and Verano del 19 uprising.',
-    },
+      "id": 4,
+      "citationId": "disaster-promesa-disaster-capitalism-and-the-summer-2019-puerto"
+    }
   ],
 };

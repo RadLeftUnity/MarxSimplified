@@ -84,32 +84,20 @@ After Georgian Dream won the October 2024 parliamentary elections with 54 percen
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Modern Georgia',
-      publisher: 'David Marshall Lang / George Allen and Unwin',
-      year: '1962',
-      excerpt: 'Historical study of Georgia\'s integration into the USSR and industrial development.',
+      "id": 1,
+      "citationId": "unwin-a-history-of-modern-georgia"
     },
     {
-      id: 2,
-      label: 'Color Revolutions: Stage-Managed Democracy in the Post-Soviet Space',
-      publisher: 'Lincoln A. Mitchell / Routledge',
-      year: '2012',
-      excerpt: 'Detailed analysis of US State Dept, Soros Foundation, and Kmara! organization in the 2003 Rose Revolution.',
+      "id": 2,
+      "citationId": "routledge-color-revolutions-stage-managed-democracy-in-the-post"
     },
     {
-      id: 3,
-      label: 'The 2008 Russo-Georgian War: Causes and Implications',
-      publisher: 'Center for Strategic and International Studies (CSIS)',
-      year: '2009',
-      excerpt: 'Documenting Saakashvili\'s military offensive in Tskhinvali and the subsequent 5-day war.',
+      "id": 3,
+      "citationId": "csis-the-2008-russo-georgian-war-causes-and-implications"
     },
     {
-      id: 4,
-      label: 'Georgia Foreign Influence Law, October 2024 Elections and Western NGO Funding Report',
-      publisher: 'Civil.ge and Caucasian Knot Reports',
-      year: '2025',
-      excerpt: 'Analysis of 2024 to 2025 Georgian transparency legislation targeting Western state-funded regime-change organizations and the Rustaveli Avenue protests.',
-    },
+      "id": 4,
+      "citationId": "reports-georgia-foreign-influence-law-october-2024-elections-and"
+    }
   ],
 };

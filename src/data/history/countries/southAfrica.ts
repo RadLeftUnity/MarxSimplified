@@ -139,32 +139,20 @@ Despite this coordinated hybrid media warfare, South Africa successfully hosted 
 
   sources: [
     {
-      id: 1,
-      label: 'Long Walk to Freedom: The Autobiography of Nelson Mandela',
-      publisher: 'Nelson Mandela / Little, Brown and Company',
-      year: '1994',
-      excerpt: 'First-hand account of 1913 Land Act dispossession, 1955 Freedom Charter, Umkhonto we Sizwe founding, and 27 years imprisonment.',
+      "id": 1,
+      "citationId": "company-long-walk-to-freedom-the-autobiography-of-nelson-mandela"
     },
     {
-      id: 2,
-      label: 'The South African Communist Party (SACP) and the Armed Liberation Struggle',
-      publisher: 'Joe Slovo / Inkululeko Publications (Has the Revolution Failed?)',
-      year: '1990',
-      excerpt: 'Theoretical and archival analysis of SACP-ANC Tripartite Alliance, Soviet and Chinese military aid, and Chris Hani\'s MK leadership.',
+      "id": 2,
+      "citationId": "failed-the-south-african-communist-party-sacp-and-the-armed-libe"
     },
     {
-      id: 3,
-      label: 'Unfinished Business: South Africa, Cuito Cuanavale and the Transition to Democracy',
-      publisher: 'Piero Gleijeses / University of North Carolina Press (Visions of Freedom)',
-      year: '2013',
-      excerpt: 'Documentary research detailing Cuban military victory at Cuito Cuanavale, SADF defeat, and the collapse of apartheid in 1994.',
+      "id": 3,
+      "citationId": "freedom-unfinished-business-south-africa-cuito-cuanavale-and-the"
     },
     {
-      id: 4,
-      label: 'South Africa in BRICS, The 2024 ICJ Genocide Case and Resistance to Western Media Hybrid Warfare',
-      publisher: 'Patrick Bond & Nivedita Ray / ROAPE & Palgrave Macmillan',
-      year: '2024',
-      excerpt: 'Critical analysis of South Africa\'s 2024 ICJ lawsuit against Gaza genocide, Western media retaliation, Elon Musk disinformation campaigns, and BRICS expansion.',
-    },
+      "id": 4,
+      "citationId": "macmillan-south-africa-in-brics-the-2024-icj-genocide-case-and-r"
+    }
   ],
 };

@@ -82,26 +82,16 @@ During Israel's 2023 to 2024 genocide in Gaza, massive daily protests in Amman d
 
   sources: [
     {
-      id: 1,
-      label: 'Joseph Massad, Colonial Effects: The Making of National Identity in Jordan (1957 Coup and Black September)',
-      publisher: 'Columbia University Press',
-      year: '2001',
-      excerpt: 'Analyzes British colonial creation of Jordan, the 1957 US-backed coup, and 1970 Black September.',
+      "id": 1,
+      "citationId": "press-joseph-massad-colonial-effects-the-making-of-national-iden"
     },
     {
-      id: 2,
-      label: 'Tariq Tell, The Social and Economic Origins of Monarchy in Jordan (IMF Riots and Privatization)',
-      publisher: 'Palgrave Macmillan',
-      year: '2013',
-      excerpt: 'Documents the 1989 Ma\'an uprising, IMF structural adjustment, and class politics.',
+      "id": 2,
+      "citationId": "macmillan-tariq-tell-the-social-and-economic-origins-of-monarchy"
     },
     {
-      id: 3,
-      label: 'MERIP: Jordan\'s 2018 Anti-IMF Strike, Teachers\' Syndicate, and Gaza Solidarity Protests',
-      url: 'https://merip.org/',
-      publisher: 'Middle East Research and Information Project',
-      year: '2024',
-      excerpt: 'Covers IMF tax protests, US base presence, and anti-normalization demonstrations.',
-    },
+      "id": 3,
+      "citationId": "project-merip-jordans-2018-anti-imf-strike-teachers-syndicate-an"
+    }
   ],
 };

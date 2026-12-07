@@ -94,34 +94,29 @@ The sanctions failed to collapse the Russian economy: Russia restructured trade 
     },
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Since the 1990s, NATO has expanded eastward through five enlargement rounds (1999, 2004, 2009, 2017 to 2020, and 2023 to 2024) despite assurances given to Soviet leaders in 1990. After 2014, and especially after 2022, the United States and European Union imposed more than 20,000 sanctions on Russia, froze roughly $300 billion in Russian central bank reserves, and cut major Russian banks off from SWIFT.',
+    allies: ['China', 'Belarus', 'DPRK', 'Iran', 'Cuba', 'Venezuela', 'Nicaragua', 'Mali', 'Burkina Faso', 'Niger'],
+    enemies: ['United States', 'NATO', 'European Union', 'United Kingdom'],
+    regionalBlocs: ['BRICS+', 'Shanghai Cooperation Organization (SCO)', 'Eurasian Economic Union (EAEU)', 'Collective Security Treaty Organization (CSTO)', 'Union State of Russia and Belarus'],
+  },
+
   sources: [
     {
-      id: 1,
-      label: 'Stranglehold of the Oligarchs: Russia\'s Transition to Capitalism',
-      publisher: 'David M. Kotz & Fred Weir / Routledge',
-      year: '2007',
-      excerpt: 'Definitive political economy analysis of 1990s IMF shock therapy, economic collapse, and oligarchic property acquisition.',
+      "id": 1,
+      "citationId": "routledge-stranglehold-of-the-oligarchs-russias-transition-to-ca"
     },
     {
-      id: 2,
-      label: 'The 1993 Russian Constitutional Crisis & Tank Attack Report',
-      publisher: 'Amnesty International & Russian Parliamentary Records',
-      year: '1993',
-      excerpt: 'Documentation of Boris Yeltsin\'s illegal Decree 1400 and tank shelling of the Russian White House.',
+      "id": 2,
+      "citationId": "records-the-1993-russian-constitutional-crisis-tank-attack-repor"
     },
     {
-      id: 3,
-      label: 'Putin\'s Russia: Economy, State Capitalism and Geopolitics',
-      publisher: 'Richard Sakwa / Cambridge University Press',
-      year: '2020',
-      excerpt: 'Analysis of state-monopoly capitalism in energy, defense industrial growth, and multipolar foreign policy.',
+      "id": 3,
+      "citationId": "press-putins-russia-economy-state-capitalism-and-geopolitics"
     },
     {
-      id: 4,
-      label: 'BRICS+ Economic Resilience & Sanctions Defeat Report',
-      publisher: 'New Development Bank & Vienna Institute for International Economic Studies',
-      year: '2024',
-      excerpt: 'Statistical data on Russia-China bilateral trade exceeding $240B, ruble-yuan trade settlement, and Western sanctions failure.',
-    },
+      "id": 4,
+      "citationId": "studies-brics-economic-resilience-sanctions-defeat-report"
+    }
   ],
 };

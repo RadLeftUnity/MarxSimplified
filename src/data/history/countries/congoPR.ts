@@ -35,6 +35,13 @@ Under the PCT, the state expanded public education, instituted free universal he
     "The collapse of the USSR deprived the PCT of counter-balancing trade partners, enabling Western financial institutions to force neoliberal privatization in 1992."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Surrounded by Françafrique pressure, the People\'s Republic of the Congo faced financial leverage from French oil monopoly Elf Aquitaine, destabilization threats, and post-1991 IMF structural adjustment programs that dismantled state planning.',
+    allies: ['Cuba', 'USSR', 'MPLA Angola', 'ANC South Africa'],
+    enemies: ['French Françafrique Neocolonialism', 'Elf Aquitaine Oil Monopoly', 'IMF Structural Adjustment'],
+    regionalBlocs: ['Frontline Liberation Rear-Base Solidarity'],
+  },
+
   quickFacts: [
     { label: 'Africa\'s 1st Marxist-Leninist Republic', value: 'Proclaimed by Marien Ngouabi & PCT on Dec 31, 1969 [1]' },
     { label: 'August 1963 Trois Glorieuses', value: 'Mass worker strikes overthrew French puppet regime of Fulbert Youlou [2]' },
@@ -77,11 +84,8 @@ Under the PCT, the state expanded public education, instituted free universal he
 
   sources: [
     {
-      id: 1,
-      label: 'African Socialism in Practice: The Congolese Experience (Marien Ngouabi)',
-      publisher: 'Editions du PCT, Brazzaville',
-      year: '1975',
-      excerpt: 'Scientific socialism provides the sole path to true anti-imperialist emancipation for the African working class.'
+      "id": 1,
+      "citationId": "brazzaville-african-socialism-in-practice-the-congolese-experien"
     }
   ]
 };

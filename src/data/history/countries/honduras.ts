@@ -137,32 +137,20 @@ In March 2023, President Castro cut diplomatic ties with Taiwan, establishing of
 
   sources: [
     {
-      id: 1,
-      label: 'Bananas: How the United Fruit Company Shaped the World and Created the Banana Republic',
-      publisher: 'Peter Chapman / Canongate Books',
-      year: '2007',
-      excerpt: 'Definitive historical political economy of Samuel Zemurray, Cuyamel Fruit, 1911 mercenary invasion, and United Fruit monopolies.',
+      "id": 1,
+      "citationId": "books-bananas-how-the-united-fruit-company-shaped-the-world-and"
     },
     {
-      id: 2,
-      label: 'Honduras: State for Sale & The 1954 Great Banana Strike',
-      publisher: 'Alison Acker / South End Press',
-      year: '1988',
-      excerpt: 'Documentary investigation of 1954 banana strike, United Fruit labor exploitation, and 1969 Football War.',
+      "id": 2,
+      "citationId": "press-honduras-state-for-sale-the-1954-great-banana-strike"
     },
     {
-      id: 3,
-      label: 'The US Invasion of Honduras: Palmerola Base, Battalion 316 Death Squads and 2009 Coup',
-      publisher: 'James A. Morris / Westview Press (Honduras: Caudillo Politics and Military Rulers)',
-      year: '1984',
-      excerpt: 'Historical study of "USS Honduras", John Negroponte, Battalion 316, and the June 2009 US-backed coup against Manuel Zelaya.',
+      "id": 3,
+      "citationId": "rulers-the-us-invasion-of-honduras-palmerola-base-battalion-316"
     },
     {
-      id: 4,
-      label: 'Berta Cáceres, COPINH Peasant Struggle and Xiomara Castro\'s LIBRE Victory',
-      publisher: 'Nina Lakhani / Verso Books (Who Killed Berta Cáceres?)',
-      year: '2020',
-      excerpt: 'Investigative biography of Berta Cáceres\' martyrdom, JOH narco-state, and Xiomara Castro\'s 2021 anti-imperialist election.',
-    },
+      "id": 4,
+      "citationId": "c-ceres-berta-c-ceres-copinh-peasant-struggle-and-xiomara-castro"
+    }
   ],
 };

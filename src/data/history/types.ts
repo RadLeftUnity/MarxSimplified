@@ -2,13 +2,15 @@ import type { Continent } from './continents';
 export type { Continent };
 
 export type CountryCategory =
-  | 'aes'           // Actually Existing Socialism / Historical Socialist States (Cuba, Vietnam, China, Laos, DPRK, USSR, Yugoslavia, etc.)
-  | 'global-south'  // Global South / Periphery nations (Latin America, Africa, Asia, Middle East)
-  | 'global-north'; // Global North / Imperial Core nations (US, Western Europe, Japan, Settler-Colonies)
+  | 'aes'              // Actually Existing Socialism / Historical Socialist States (Cuba, Vietnam, China, Laos, DPRK, USSR, Yugoslavia, etc.)
+  | 'anti-imperialist' // Sovereign states actively resisting Western imperialism without being Marxist-Leninist socialist states (Iran, Sahel AES, Nicaragua, Venezuela, etc.)
+  | 'global-south'     // Global South / Periphery nations (Latin America, Africa, Asia, Middle East)
+  | 'global-north';    // Global North / Imperial Core nations (US, Western Europe, Japan, Settler-Colonies)
 
 export interface Citation {
   id: number;
-  label: string;       // e.g. "CIA Directorate of Intelligence - American and Soviet Nutrient Intake Report (1983)"
+  citationId?: string;
+  label?: string;      // e.g. "CIA Directorate of Intelligence - American and Soviet Nutrient Intake Report (1983)"
   url?: string;        // External or declassified source URL
   publisher?: string;  // e.g. "U.S. Central Intelligence Agency"
   year?: string;       // e.g. "1983"
@@ -20,6 +22,69 @@ export interface ImperialismLink {
   url: string;
   publisher?: string;
   description?: string;
+}
+
+export type ImperialismStatus = 'current' | 'former';
+
+export type ImperialismMechanismSector =
+  | 'Energy'
+  | 'Finance'
+  | 'Defense'
+  | 'Agribusiness'
+  | 'Technology'
+  | 'Mining'
+  | 'Manufacturing'
+  | 'Food and Beverage'
+  | 'State Scheme'
+  | 'Intelligence';
+
+export interface ImperialismMechanismItem {
+  name: string;
+  description: string;
+  whyExploitative?: string;
+  sector: ImperialismMechanismSector;
+}
+
+export interface ImperialismMetric {
+  value: string;
+  label: string;
+  subtext?: string;
+}
+
+export interface ImperialismRelation {
+  id: string;
+  imperialiserId: string;
+  imperialisedId: string;
+  status: ImperialismStatus;
+  era: string;
+  title: string;
+  influenceLevel?: string;
+  imperialisedFor: string;
+  mechanisms: string[];
+  metrics?: ImperialismMetric[];
+  corporations?: ImperialismMechanismItem[];
+  economicInfluence?: string;
+  militaryPresence?: string;
+  politicalTies?: string;
+  summary: string;
+}
+
+export interface AlliedRelation {
+  id: string;
+  countryAId: string;
+  countryBId: string;
+  status: ImperialismStatus;
+  era: string;
+  title: string;
+  alignmentType: 'Anti-Imperialist Solidarity' | 'Imperialist Bloc' | 'Historical Solidarity';
+  sharedPurpose: string;
+  mechanisms: string[];
+  metrics?: ImperialismMetric[];
+  corporations?: ImperialismMechanismItem[];
+  economicInfluence?: string;
+  militaryPresence?: string;
+  politicalTies?: string;
+  summary: string;
 }
 
 export interface GeopoliticsInfo {

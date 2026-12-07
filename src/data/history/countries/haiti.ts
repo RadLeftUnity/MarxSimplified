@@ -139,32 +139,20 @@ Western institutions have turned Haiti into an "NGO Republic", where over ten th
 
   sources: [
     {
-      id: 1,
-      label: 'The Black Jacobins: Toussaint L\'Ouverture and the San Domingo Revolution',
-      publisher: 'C.L.R. James / Vintage Books',
-      year: '1938',
-      excerpt: 'World-historic Marxist analysis of the Haitian Revolution, slave emancipation, and the defeat of European imperial armies.',
+      "id": 1,
+      "citationId": "books-the-black-jacobins-toussaint-louverture-and-the-san-doming"
     },
     {
-      id: 2,
-      label: 'Haiti\'s Paper War and the 1825 French Ransom',
-      publisher: 'Marlene Daut / University of Virginia Press',
-      year: '2017',
-      excerpt: 'Documentary investigation of the 1825 French gunboat extortion demand that saddled Haiti with 150M gold francs in predatory debt.',
+      "id": 2,
+      "citationId": "press-haitis-paper-war-and-the-1825-french-ransom"
     },
     {
-      id: 3,
-      label: 'The Seizure of Haiti by the United States: 1915-1934 US Occupation',
-      publisher: 'Hans Schmidt / Rutgers University Press',
-      year: '1971',
-      excerpt: 'Detailed study of 19-year US Marine occupation, Wall Street bank gold seizures, and Charlemagne Péralte\'s Cacos resistance.',
+      "id": 3,
+      "citationId": "press-the-seizure-of-haiti-by-the-united-states-1915-1934-us-occ"
     },
     {
-      id: 4,
-      label: 'Damming the Flood: Haiti and the Politics of Escalation (The 2004 Imperial Coup)',
-      publisher: 'Peter Hallward / Verso Books',
-      year: '2007',
-      excerpt: 'Political economy analysis of Fanmi Lavalas, Jean-Bertrand Aristide, and the 2004 US-French-Canadian regime-change coup.',
-    },
+      "id": 4,
+      "citationId": "books-damming-the-flood-haiti-and-the-politics-of-escalation-the"
+    }
   ],
 };

@@ -75,27 +75,17 @@ Yet inflation, utility tariff hikes, and a 2022 proposal to strip autonomous sta
 
   sources: [
     {
-      id: 1,
-      label: 'Adeeb Khalid, Making Uzbekistan: Nation, Empire, and Revolution in the Early USSR',
-      publisher: 'Cornell University Press',
-      year: '2015',
-      excerpt: 'Historical background on the Uzbek SSR, Hujum women\'s emancipation, and Soviet modernization.',
+      "id": 1,
+      "citationId": "press-adeeb-khalid-making-uzbekistan-nation-empire-and-revolutio"
     },
     {
-      id: 2,
-      label: 'Human Rights Watch: "Bullets Were Falling Like Rain" (The 2005 Andijan Massacre)',
-      url: 'https://www.hrw.org/',
-      publisher: 'HRW',
-      year: '2005',
-      excerpt: 'Documents the May 2005 Andijan protests, forced cotton labor, and Karimov\'s police state.',
+      "id": 2,
+      "citationId": "eurasianet-human-rights-watch-and-eurasianet-azerbaijans-2023-ka",
+      "excerpt": "Documents the May 2005 Andijan protests, forced cotton labor, and Karimov's police state."
     },
     {
-      id: 3,
-      label: 'ILO and Eurasianet: Ending Forced Cotton Labor and 2022 Karakalpakstan Protests in Uzbekistan',
-      url: 'https://www.ilo.org/',
-      publisher: 'ILO / Eurasianet',
-      year: '2023',
-      excerpt: 'Covers the 2022 end of systemic forced cotton picking, market privatization, and Nukus protests.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-ilo-and-eurasianet-ending-forced-cotton-labor-and-202"
+    }
   ],
 };

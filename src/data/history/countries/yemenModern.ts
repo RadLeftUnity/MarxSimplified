@@ -82,25 +82,16 @@ Since 2015, Yemen has been the target of a catastrophic US-backed, Saudi-led imp
 
   sources: [
     {
-      id: 1,
-      label: 'Yemeni Unification and the 1994 Civil War: The Annexation of South Yemen',
-      publisher: 'Cambridge University Press',
-      year: '1997',
-      excerpt: 'Statistical study of 1990 unification terms, 1994 war devastation, and Northern capitalist privatization.'
+      "id": 1,
+      "citationId": "press-yemeni-unification-and-the-1994-civil-war-the-annexation-o"
     },
     {
-      id: 2,
-      label: 'Destroying Yemen: What US-Saudi Airstrikes and Blockades Reveal About Empire',
-      publisher: 'University of California Press',
-      year: '2021',
-      excerpt: 'Comprehensive investigation of US refueling support, Saudi airstrikes, Hodeidah blockade, and civilian famine.'
+      "id": 2,
+      "citationId": "press-destroying-yemen-what-us-saudi-airstrikes-and-blockades-re"
     },
     {
-      id: 3,
-      label: 'Ansar Allah and the Red Sea Deterrent: Maritime Geopolitics in the Bab al-Mandab',
-      publisher: 'Middle East Policy Journal',
-      year: '2024',
-      excerpt: 'Analysis of Yemeni naval drone capabilities, Red Sea trade chokepoints, and anti-imperialist strategy.'
+      "id": 3,
+      "citationId": "journal-ansar-allah-and-the-red-sea-deterrent-maritime-geopoliti"
     }
   ]
 };

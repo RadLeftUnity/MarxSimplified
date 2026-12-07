@@ -7,7 +7,8 @@ export const iranData: CountryData = {
   flagEmoji: '🇮🇷',
   flagUrl: '/images/flags/iran.svg',
   coverImage: '/images/history/iran.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   era: '1979 – Present',
   capital: 'Tehran',
   keyLeaders: ['Mohammad Mosaddegh', 'Ayatollah Ruhollah Khomeini', 'Ayatollah Ali Khamenei', 'Ebrahim Raisi', 'Masoud Pezeshkian'],
@@ -29,6 +30,13 @@ The 1979 Islamic Revolution overthrew the US puppet regime, nationalized resourc
     "Western intelligence apparatuses (US CIA, Israeli Mossad) and NED-funded media networks attempt to co-opt legitimate social protests and women's rights demonstrations into color revolution regime-change operations, seeking to install pro-Western comprador exiles.",
     "Signing 25-year strategic cooperation agreements with China, joining BRICS+ and SCO, and expanding military-industrial self-reliance provide crucial economic stability against Western blockades."
   ],
+
+  geopolitics: {
+    imperialismDetails: 'From the 1953 CIA-MI6 Operation Ajax coup against Mosaddegh to sweeping maximum-pressure sanctions, financial exclusion from SWIFT, and joint US-Israeli military attacks, Iran has endured continuous Western coercive targeting since the 1979 revolution.',
+    allies: ['Russia', 'China', 'Venezuela', 'Palestine', 'Syria (1980 to 2024)', 'Axis of Resistance'],
+    enemies: ['United States', 'Israel', 'CIA and Mossad Covert Operations', 'NATO Combat Basing'],
+    regionalBlocs: ['BRICS+', 'Shanghai Cooperation Organization (SCO)', 'OPEC', 'Axis of Resistance'],
+  },
 
   quickFacts: [
     { label: '1953 CIA Coup (Operation Ajax)', value: 'US CIA and MI6 overthrew democratically elected Mosaddegh after oil nationalization [1]' },
@@ -157,48 +165,29 @@ Conversely, Spain Prime Minister Pedro Sánchez took a courageous anti-war stanc
 
   sources: [
     {
-      id: 1,
-      label: 'All the Shah\'s Men: An American Coup and the Roots of Middle East Terror',
-      publisher: 'Stephen Kinzer / John Wiley and Sons',
-      year: '2003',
-      excerpt: 'Comprehensive historical account of the 1953 CIA Operation Ajax coup that overthrew Prime Minister Mohammad Mosaddegh.',
+      "id": 1,
+      "citationId": "sons-all-the-shahs-men-an-american-coup-and-the-roots-of-middle"
     },
     {
-      id: 2,
-      label: 'Iran Between Two Revolutions',
-      publisher: 'Ervand Abrahamian / Princeton University Press',
-      year: '1982',
-      excerpt: 'In-depth historical materialist study of social classes, the Tudeh party, oil worker strikes, and the 1979 Islamic Revolution.',
+      "id": 2,
+      "citationId": "press-iran-between-two-revolutions"
     },
     {
-      id: 3,
-      label: 'The Axis of Resistance: Towards an Independent Middle East',
-      publisher: 'Tim Anderson / Clarity Press',
-      year: '2019',
-      excerpt: 'Analysis of regional anti-imperialist alliances between Iran, Syria, Hezbollah, and Palestinian resistance forces against US hegemony.',
+      "id": 3,
+      "citationId": "press-the-axis-of-resistance-towards-an-independent-middle-east"
     },
     {
-      id: 4,
-      label: 'BRICS+ Accession and Multipolar Trade Networks',
-      publisher: 'New Development Bank and SCO Economic Research Bulletin',
-      year: '2024',
-      url: 'https://www.ndb.int/',
-      excerpt: 'Official documentation of Iran\'s full accession to BRICS+ and the Shanghai Cooperation Organization for non-dollar bilateral trade.',
+      "id": 4,
+      "citationId": "bank-new-development-bank-brics-brazil-founding-membership-and-m",
+      "excerpt": "Official documentation of Iran's full accession to BRICS+ and the Shanghai Cooperation Organization for non-dollar bilateral trade."
     },
     {
-      id: 5,
-      label: 'Strait of Hormuz Maritime Security and Asymmetric Deterrence Analysis',
-      publisher: 'US Energy Information Administration (EIA) and Stockholm International Peace Research Institute (SIPRI)',
-      year: '2024',
-      excerpt: 'Documentation of the 21-mile Strait of Hormuz chokepoint transiting 20%+ of global petroleum, IRGC Navy asymmetric defense capabilities, and tanker war economic deterrence.',
+      "id": 5,
+      "citationId": "sipri-strait-of-hormuz-maritime-security-and-asymmetric-deterren"
     },
     {
-      id: 6,
-      label: 'Have European Countries Been Involved in the US-Israeli War on Iran?',
-      publisher: 'Middle East Eye - Daniel Tester',
-      year: '2026',
-      url: 'https://www.middleeasteye.net/explainers/explainer-have-european-countries-been-involved-us-israeli-war-iran',
-      excerpt: 'Explainer detailing European military base complicity in the 2026 US-Israeli war on Iran, NATO permitting 4,000-5,000 US combat sorties, Diego Garcia bomber strikes, and Iranian retaliatory strikes on Western bases.',
-    },
+      "id": 6,
+      "citationId": "tester-have-european-countries-been-involved-in-the-us-israeli-w"
+    }
   ],
 };

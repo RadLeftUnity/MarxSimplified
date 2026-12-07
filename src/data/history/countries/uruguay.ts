@@ -95,34 +95,21 @@ When a right-wing coalition took power in 2020 and pushed neoliberal austerity a
 
   sources: [
     {
-      id: 1,
-      label: 'John Street, Artigas and the Emancipation of Uruguay',
-      publisher: 'Cambridge University Press',
-      year: '1959',
-      excerpt: 'Covers José Gervasio Artigas\'s 1815 Agrarian Regulation and anti-colonial federalism.',
+      "id": 1,
+      "citationId": "press-john-street-artigas-and-the-emancipation-of-uruguay"
     },
     {
-      id: 2,
-      label: 'Martin Weinstein, Uruguay: Democracy at the Crossroads',
-      publisher: 'Westview Press',
-      year: '1988',
-      excerpt: 'Documents the CNT 1973 general strike, Tupamaros, and Operation Condor military dictatorship.',
+      "id": 2,
+      "citationId": "press-martin-weinstein-uruguay-democracy-at-the-crossroads"
     },
     {
-      id: 3,
-      label: 'CEPR: Uruguay\'s Economic and Social Progress Under the Frente Amplio',
-      url: 'https://cepr.net/',
-      publisher: 'Center for Economic and Policy Research',
-      year: '2019',
-      excerpt: 'Analyzes wage councils, poverty reduction, and public enterprise performance from 2005 to 2019.',
+      "id": 3,
+      "citationId": "research-cepr-argentina-and-the-imf-debt-sustainability-and-soci",
+      "excerpt": "Analyzes wage councils, poverty reduction, and public enterprise performance from 2005 to 2019."
     },
     {
-      id: 4,
-      label: 'Progressive International: Uruguay\'s PIT-CNT and Broad Front Revival',
-      url: 'https://progressive.international/',
-      publisher: 'Progressive International',
-      year: '2024',
-      excerpt: 'Covers trade union pension referendums and the 2024 Broad Front electoral victory.',
-    },
+      "id": 4,
+      "citationId": "international-progressive-international-uruguays-pit-cnt-and-bro"
+    }
   ],
 };

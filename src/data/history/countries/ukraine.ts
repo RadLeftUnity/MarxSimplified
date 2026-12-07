@@ -22,6 +22,13 @@ Statehood and industrial development were forged during the 1917 Russian Revolut
 
 Following the 1991 illegal dissolution of the USSR, Western-backed capitalist "shock therapy" concentrated national wealth in the hands of billionaire oligarchs (Akhmetov, Kolomoisky, Poroshenko). In February 2014, the US State Department (Victoria Nuland) and far-right street paramilitaries executed the **Euromaidan regime-change coup**, overthrowing the elected government. The coup regime integrated neo-Nazi forces (**Azov Battalion**), perpetrated the **May 2, 2014 Odessa Trade Union House massacre**, unleashed civil war on the Donbas, and banned 11 opposition and communist parties, while handing Ukrainian farmland and infrastructure to US private equity giants like **BlackRock** and Vanguard.`,
 
+  geopolitics: {
+    imperialismDetails: 'Subjected historically to pre-1917 French-Belgian and British mining syndicates in the Donbas, the 1918 German occupation, and Nazi Germany\'s 1941 to 1944 war of annihilation, post-1991 Ukraine endured IMF shock therapy, the 2004 Orange Revolution, the 2014 US-backed Euromaidan coup, BlackRock reconstruction advisory contracts, and NATO proxy warfare while outlawing communist and opposition parties.',
+    allies: ['Ukrainian Soviet Socialist Republic Allies (1922 to 1991 USSR)'],
+    enemies: ['United States (Euromaidan Coup, IMF Austerity, BlackRock Privatization)', 'United Kingdom (Defense and City of London Finance)', 'Nazi Germany (1941 to 1944 Occupation)', 'French Pre-1917 Trusts and 1918 Intervention'],
+    regionalBlocs: ['Council of Europe', 'EU Association Agreement'],
+  },
+
   quickFacts: [
     { label: 'Founding of UkSSR (1917)', value: 'Lenin\'s self-determination policy established Soviet Ukraine as a founding republic [1]' },
     { label: 'Anti-Fascist Sacrifice', value: '5 Million+ Ukrainians died defeating Nazism in WWII Red Army ranks [2]' },
@@ -130,33 +137,20 @@ Domestically, Volodymyr Zelensky's regime utilized martial law to ban 11 opposit
 
   sources: [
     {
-      id: 1,
-      label: 'The Formation of the Soviet Union: Communism and Nationalism 1917-1923',
-      publisher: 'Richard Pipes / Harvard University Press',
-      year: '1997',
-      excerpt: 'Historical study documenting V.I. Lenin\'s insistence on Ukrainian statehood and the founding of the Ukrainian SSR.',
+      "id": 1,
+      "citationId": "press-the-formation-of-the-soviet-union-communism-and-nationalis"
     },
     {
-      id: 2,
-      label: 'Soviet Ukraine: Economic Development and Social Change (1922-1980)',
-      publisher: 'Academy of Sciences of the Ukrainian SSR / Progress Publishers',
-      year: '1982',
-      excerpt: 'Comprehensive economic survey of DnieproGES industrialization, post-war reconstruction, and social welfare in the UkSSR.',
+      "id": 2,
+      "citationId": "publishers-soviet-ukraine-economic-development-and-social-change"
     },
     {
-      id: 3,
-      label: 'Stepan Bandera: The Life and Afterlife of a Ukrainian Nationalist (Fascism & WWII Collaboration)',
-      publisher: 'Grzegorz Rossoliński-Liebe / ibidem-Verlag',
-      year: '2014',
-      excerpt: 'Definitive academic study documenting OUN-B Banderite collaboration with Nazi Germany and participation in Holocaust atrocities.',
+      "id": 3,
+      "citationId": "ibidem-verlag-stepan-bandera-the-life-and-afterlife-of-a-ukraini"
     },
     {
-      id: 4,
-      label: 'The 2014 Maidan Coup, NATO Expansion & The Privatization of Ukraine',
-      publisher: 'Declassified UK, Ivan Katchanovski & Pluto Press',
-      year: '2024',
-      url: 'https://www.declassifieduk.org/',
-      excerpt: 'Investigative reporting detailing US State Dept (Nuland) Maidan coup orchestration, Azov integration, 2014 Odessa massacre, and BlackRock farmland acquisition.',
-    },
+      "id": 4,
+      "citationId": "press-the-2014-maidan-coup-nato-expansion-the-privatization-of-u"
+    }
   ],
 };

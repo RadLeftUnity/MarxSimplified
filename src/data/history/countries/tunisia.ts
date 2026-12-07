@@ -83,26 +83,17 @@ Despite winning a democratic constitution, post-2011 governments implemented IMF
 
   sources: [
     {
-      id: 1,
-      label: 'Kenneth Perkins, A History of Modern Tunisia (Farhat Hached and UGTT)',
-      publisher: 'Cambridge University Press',
-      year: '2014',
-      excerpt: 'Covers Tunisian labor militancy, Farhat Hached\'s 1952 assassination, and independence.',
+      "id": 1,
+      "citationId": "press-kenneth-perkins-a-history-of-modern-tunisia-farhat-hached"
     },
     {
-      id: 2,
-      label: 'Christopher Alexander, Tunisia: From Stability to Revolution in the Maghreb',
-      publisher: 'Routledge',
-      year: '2016',
-      excerpt: 'Analyzes Ahmed Ben Salah\'s 1960s cooperatives, 1978 Black Thursday, and Ben Ali\'s crony neoliberalism.',
+      "id": 2,
+      "citationId": "routledge-christopher-alexander-tunisia-from-stability-to-revolu"
     },
     {
-      id: 3,
-      label: 'MERIP and ROAPE: Tunisia\'s Revolution, Chokri Belaïd, and the IMF Crisis',
-      url: 'https://merip.org/',
-      publisher: 'MERIP / ROAPE',
-      year: '2024',
-      excerpt: 'Examines the 2011 revolution, 2013 left assassinations, and ongoing UGTT resistance to austerity.',
-    },
+      "id": 3,
+      "citationId": "project-merip-jordans-2018-anti-imf-strike-teachers-syndicate-an",
+      "excerpt": "Examines the 2011 revolution, 2013 left assassinations, and ongoing UGTT resistance to austerity."
+    }
   ],
 };

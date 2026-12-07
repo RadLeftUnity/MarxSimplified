@@ -78,25 +78,16 @@ Inspired by wartime exposure to anti-colonial ideas, **Maasina Rule** united ten
 
   sources: [
     {
-      id: 1,
-      label: 'Judith Bennett, Wealth of the Solomons: A History of a Pacific Archipelago (Maasina Rule)',
-      publisher: 'University of Hawaii Press',
-      year: '1987',
-      excerpt: 'Covers blackbirding, Lever Brothers plantations, and the 1944 to 1952 Maasina Rule movement.',
+      "id": 1,
+      "citationId": "press-judith-bennett-wealth-of-the-solomons-a-history-of-a-pacif"
     },
     {
-      id: 2,
-      label: 'Tarcisius Tara Kabutaulaka, Beyond Ethnicity: Solomon Islands Tensions and RAMSI',
-      publisher: 'ANU / USP',
-      year: '2001',
-      excerpt: 'Analyzes land, uneven development, foreign logging, and the Australian RAMSI intervention.',
+      "id": 2,
+      "citationId": "usp-tarcisius-tara-kabutaulaka-beyond-ethnicity-solomon-islands"
     },
     {
-      id: 3,
-      label: 'The Diplomat and Lowy Institute: Solomon Islands, China, and US-Australian Pacific Rivalry',
-      publisher: 'Lowy / The Diplomat',
-      year: '2024',
-      excerpt: 'Documents Honiara\'s 2019 diplomatic shift, infrastructure deals, and 2024 elections.',
-    },
+      "id": 3,
+      "citationId": "diplomat-the-diplomat-and-lowy-institute-solomon-islands-china-a"
+    }
   ],
 };

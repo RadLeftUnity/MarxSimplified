@@ -83,26 +83,16 @@ In January 2023, prominent human rights lawyer and Multi-Stakeholder Forum chair
 
   sources: [
     {
-      id: 1,
-      label: 'Hugh Macmillan, Swaziland: Decolonisation and the Triumph of "Tradition"',
-      publisher: 'Journal of Modern African Studies',
-      year: '1985',
-      excerpt: 'Analyzes colonial land concessions, NNLC labor politics, and the 1973 royal decree.',
+      "id": 1,
+      "citationId": "studies-hugh-macmillan-swaziland-decolonisation-and-the-triumph"
     },
     {
-      id: 2,
-      label: 'John Daniel and Marisha Maré, Swaziland: Tibiyo TakaNgwane and Labor Resistance',
-      publisher: 'South African Labour Bulletin / ROAPE',
-      year: '2007',
-      excerpt: 'Documents royal corporate holdings, PUDEMO, and TUCOSWA union struggles.',
+      "id": 2,
+      "citationId": "roape-john-daniel-and-marisha-mar-swaziland-tibiyo-takangwane-an"
     },
     {
-      id: 3,
-      label: 'Amnesty International and Human Rights Watch: Eswatini\'s 2021 Crackdown and Thulani Maseko',
-      url: 'https://www.amnesty.org/',
-      publisher: 'Amnesty International',
-      year: '2024',
-      excerpt: 'Covers the June 2021 lethal army crackdown and the 2023 assassination of Thulani Maseko.',
-    },
+      "id": 3,
+      "citationId": "international-amnesty-international-and-human-rights-watch-eswat"
+    }
   ],
 };

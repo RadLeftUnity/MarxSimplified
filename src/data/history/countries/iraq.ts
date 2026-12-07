@@ -94,25 +94,16 @@ Today, Iraq seeks balanced infrastructure reconstruction and regional diplomacy 
 
   sources: [
     {
-      id: 1,
-      label: 'Hanna Batatu, The Old Social Classes and the Revolutionary Movements of Iraq',
-      publisher: 'Princeton University Press',
-      year: '1978',
-      excerpt: 'Monumental social history of the Iraqi Communist Party, Fahd, and the 1958 July 14 Revolution.',
+      "id": 1,
+      "citationId": "press-hanna-batatu-the-old-social-classes-and-the-revolutionary"
     },
     {
-      id: 2,
-      label: 'Joy Gordon, Invisible War: The United States and the Iraq Sanctions',
-      publisher: 'Harvard University Press',
-      year: '2010',
-      excerpt: 'Documents the devastating human toll of the 1990 to 2003 sanctions blockade on Iraqi civilians.',
+      "id": 2,
+      "citationId": "press-joy-gordon-invisible-war-the-united-states-and-the-iraq-sa"
     },
     {
-      id: 3,
-      label: 'Naomi Klein, The Shock Doctrine (Baghdad Year Zero: 2003 Invasion and Bremer\'s Privatization Orders)',
-      publisher: 'Metropolitan Books',
-      year: '2007',
-      excerpt: 'Analyzes the 2003 invasion, Order 39 corporate privatization, and destruction of Iraq\'s public sector.',
-    },
+      "id": 3,
+      "citationId": "books-naomi-klein-the-shock-doctrine-baghdad-year-zero-2003-inva"
+    }
   ],
 };

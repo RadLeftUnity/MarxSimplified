@@ -83,25 +83,16 @@ Despite chronic political turbulence in Bissau, rural communities and teachers' 
 
   sources: [
     {
-      id: 1,
-      label: 'Amílcar Cabral, Unity and Struggle: Speeches and Writings (and "The Weapon of Theory", 1966)',
-      publisher: 'Monthly Review Press',
-      year: '1979',
-      excerpt: 'Primary Marxist theoretical writings of Amílcar Cabral on national liberation and class suicide.',
+      "id": 1,
+      "citationId": "press-am-lcar-cabral-unity-and-struggle-speeches-and-writings-an"
     },
     {
-      id: 2,
-      label: 'Patrick Chabal, Amílcar Cabral: Revolutionary Leadership and People\'s War',
-      publisher: 'Cambridge University Press',
-      year: '1983',
-      excerpt: 'Detailed account of PAIGC\'s guerrilla war, liberated-zone institutions, and 1973 independence.',
+      "id": 2,
+      "citationId": "press-patrick-chabal-am-lcar-cabral-revolutionary-leadership-and"
     },
     {
-      id: 3,
-      label: 'Joshua B. Forrest, Lineages of State Fragility: Rural Civil Society in Guinea-Bissau',
-      publisher: 'Ohio University Press',
-      year: '2003',
-      excerpt: 'Analyzes IMF liberalization, cashew monoculture, and post-1980 state crisis in Guinea-Bissau.',
-    },
+      "id": 3,
+      "citationId": "press-joshua-b-forrest-lineages-of-state-fragility-rural-civil-s"
+    }
   ],
 };

@@ -137,32 +137,20 @@ Foreign mining multinationals (Newmont, Barrick Gold) extract Ghana's mineral we
 
   sources: [
     {
-      id: 1,
-      label: 'Ghana: The Autobiography of Kwame Nkrumah',
-      publisher: 'Kwame Nkrumah / Thomas Nelson & Sons',
-      year: '1957',
-      excerpt: 'First-hand account of Yaa Asantewaa\'s legacy, the founding of the CPP, and the 1950 Positive Action general strike.',
+      "id": 1,
+      "citationId": "sons-ghana-the-autobiography-of-kwame-nkrumah"
     },
     {
-      id: 2,
-      label: 'Neo-Colonialism: The Last Stage of Imperialism',
-      publisher: 'Kwame Nkrumah / Thomas Nelson & Sons',
-      year: '1965',
-      excerpt: 'Landmark Marxist theoretical text analyzing foreign capital control, Western mining cartels, and Pan-African socialist unification.',
+      "id": 2,
+      "citationId": "sons-neo-colonialism-the-last-stage-of-imperialism"
     },
     {
-      id: 3,
-      label: 'Dark Days in Ghana: The CIA Coup Against Kwame Nkrumah',
-      publisher: 'Kwame Nkrumah / International Publishers',
-      year: '1968',
-      excerpt: 'Detailed expose of the Feb 24, 1966 CIA-backed military coup, Western corporate privatization, and neo-colonial sabotage.',
+      "id": 3,
+      "citationId": "publishers-dark-days-in-ghana-the-cia-coup-against-kwame-nkrumah"
     },
     {
-      id: 4,
-      label: 'The Political Economy of Reform in Ghana: From Nkrumah to Rawlings and the IMF',
-      publisher: 'E. Gyimah-Boadi / Lynne Rienner Publishers',
-      year: '1993',
-      excerpt: 'Analysis of post-1966 military regimes, Jerry Rawlings\' PNDC, IMF structural adjustment programs, and resource extraction.',
-    },
+      "id": 4,
+      "citationId": "publishers-the-political-economy-of-reform-in-ghana-from-nkrumah"
+    }
   ],
 };

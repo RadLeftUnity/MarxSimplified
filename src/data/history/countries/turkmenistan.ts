@@ -72,26 +72,17 @@ Under **Gurbanguly Berdimuhamedow** (2006 to 2022) and his son **Serdar Berdimuh
 
   sources: [
     {
-      id: 1,
-      label: 'Adrienne Lynn Edgar, Tribal Nation: The Making of Soviet Turkmenistan',
-      publisher: 'Princeton University Press',
-      year: '2004',
-      excerpt: 'Historical context on the Turkmen SSR, land/water transformation, and 1991 transition.',
+      "id": 1,
+      "citationId": "press-adrienne-lynn-edgar-tribal-nation-the-making-of-soviet-tur"
     },
     {
-      id: 2,
-      label: 'Luca Anceschi, Turkmenistan\'s Foreign Policy: Positive Neutrality and the Gas Rentier State',
-      publisher: 'Routledge',
-      year: '2008',
-      excerpt: 'Analyzes natural gas rents, authoritarian state control, and Niyazov-era social cuts.',
+      "id": 2,
+      "citationId": "routledge-luca-anceschi-turkmenistans-foreign-policy-positive-ne"
     },
     {
-      id: 3,
-      label: 'Human Rights Watch and Eurasianet: Turkmenistan\'s 2019 Subsidy Repeal and 2022 Succession',
-      url: 'https://www.hrw.org/',
-      publisher: 'HRW',
-      year: '2024',
-      excerpt: 'Documents the end of free utility subsidies, forced cotton labor, and the 2022 dynastic transfer.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-human-rights-watch-and-eurasianet-azerbaijans-2023-ka",
+      "excerpt": "Documents the end of free utility subsidies, forced cotton labor, and the 2022 dynastic transfer."
+    }
   ],
 };

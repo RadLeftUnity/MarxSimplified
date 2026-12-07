@@ -70,27 +70,17 @@ In 2023, clashes in Las Anod led eastern unionist communities to break away from
 
   sources: [
     {
-      id: 1,
-      label: 'Mark Bradbury, Becoming Somaliland (British Protectorate, SNM, and 1991 Declaration)',
-      publisher: 'Indiana University Press',
-      year: '2008',
-      excerpt: 'Detailed political history of British Somaliland, the 1988 Hargeisa bombing, and the Borama peace process.',
+      "id": 1,
+      "citationId": "press-mark-bradbury-becoming-somaliland-british-protectorate-snm"
     },
     {
-      id: 2,
-      label: 'ROAPE: Somaliland, DP World Berbera Port, and Horn of Africa Geopolitics',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2024',
-      excerpt: 'Analyzes port-corridor capitalism, Gulf capital, and the 2024 Ethiopia-Somaliland MoU.',
+      "id": 2,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes port-corridor capitalism, Gulf capital, and the 2024 Ethiopia-Somaliland MoU."
     },
     {
-      id: 3,
-      label: 'International Crisis Group: Somaliland\'s 2024 Elections and Las Anod Conflict',
-      url: 'https://www.crisisgroup.org/',
-      publisher: 'ICG',
-      year: '2024',
-      excerpt: 'Covers the November 2024 presidential election and regional diplomatic tensions.',
-    },
+      "id": 3,
+      "citationId": "icg-international-crisis-group-somalilands-2024-elections-and-la"
+    }
   ],
 };

@@ -35,6 +35,13 @@ Karl Marx analyzed the Paris Commune in 'The Civil War in France,' demonstrating
     "The heroic martyrdom of 20,000 communards during Bloody Week proved Marx's materialist thesis that the working class must dismantle the bourgeois state apparatus to defend workers power."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'During the 72 days of the 1871 Paris Commune, Adolphe Thiers\' bourgeois Versailles government colluded directly with Bismarck\'s Prussian occupying army, releasing 100,000 French prisoners of war to crush the workers\' state during Bloody Week.',
+    allies: ['First International (IWA)', 'Polish Revolutionary Exiles (Dąbrowski and Wróblewski)', 'Russian Revolutionary Exiles (Élisabeth Dmitrieff)'],
+    enemies: ['Versailles Bourgeois Government (Adolphe Thiers)', 'Prussian Empire (Otto von Bismarck)'],
+    regionalBlocs: ['International Workingmen\'s Association'],
+  },
+
   quickFacts: [
     { label: 'March 18, 1871 Insurrection', value: 'Working-class National Guard seized Paris and proclaimed the Commune [1]' },
     { label: 'Worker Cooperative Ownership', value: 'Handed abandoned capitalist workshops over to democratic worker associations [2]' },
@@ -77,18 +84,12 @@ Karl Marx analyzed the Paris Commune in 'The Civil War in France,' demonstrating
 
   sources: [
     {
-      id: 1,
-      label: 'The Civil War in France (Karl Marx)',
-      publisher: 'General Council of the International Workingmen\'s Association',
-      year: '1871',
-      excerpt: 'The working class cannot simply lay hold of the ready-made state machinery, and wield it for its own purposes.'
+      "id": 1,
+      "citationId": "association-the-civil-war-in-france-karl-marx"
     },
     {
-      id: 2,
-      label: 'History of the Paris Commune of 1871 (Prosper-Olivier Lissagaray)',
-      publisher: 'Reeves and Turner',
-      year: '1886',
-      excerpt: 'The Commune was the first great battle of the proletariat against capital.'
+      "id": 2,
+      "citationId": "turner-history-of-the-paris-commune-of-1871-prosper-olivier-liss"
     }
   ]
 };

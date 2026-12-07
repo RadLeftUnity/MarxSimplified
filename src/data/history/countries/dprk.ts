@@ -29,6 +29,13 @@ Guided by the Juche philosophy (self-reliance and sovereign independence), the D
     "Achieving strategic nuclear parity deterred US invasion plans, enabling the WPK to reallocate state resources toward civilian agriculture and housing construction despite ongoing Western encirclement."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'Following the US bombing devastation of 1950 to 1953, the DPRK has faced over seven decades of sweeping US and UN Security Council economic sanctions, banking isolation, and continuous US-South Korean joint nuclear-capable war games along the 38th parallel.',
+    allies: ['China', 'Russia', 'Cuba', 'USSR (Historical)'],
+    enemies: ['United States', 'South Korea Military Alliance', 'Japan', 'US-Led UN Sanctions Regime'],
+    regionalBlocs: ['1961 China-DPRK Mutual Defense Treaty', '2024 Russia-DPRK Strategic Partnership Treaty'],
+  },
+
   quickFacts: [
     { label: 'Literacy Rate', value: '100% (Universal 11-year compulsory education [1])' },
     { label: 'Public Housing', value: '100% State-provided free housing (Songhwa & Hwasong projects)' },
@@ -135,32 +142,20 @@ The state launched an ambitious plan to construct 50,000 modern, high-rise apart
 
   sources: [
     {
-      id: 1,
-      label: 'UNESCO Institute for Statistics: DPRK Educational & Literacy Metrics Report',
-      publisher: 'UNESCO Institute for Statistics',
-      year: '2021',
-      excerpt: 'The DPRK maintains 100% youth and adult literacy with universal 11-year free compulsory state education.',
+      "id": 1,
+      "citationId": "statistics-unesco-institute-for-statistics-dprk-educational-lite"
     },
     {
-      id: 2,
-      label: 'World Health Organization (WHO) Country Cooperation Strategy: Democratic People\'s Republic of Korea',
-      publisher: 'World Health Organization Regional Office for South-East Asia',
-      year: '2020',
-      excerpt: 'Documenting the DPRK\'s universal public healthcare system, household doctor-section network, and 100% free medical coverage.',
+      "id": 2,
+      "citationId": "asia-world-health-organization-who-country-cooperation-strategy"
     },
     {
-      id: 3,
-      label: 'Kim Il Sung: Works (Volume 1) - Anti-Japanese Guerrilla Warfare',
-      publisher: 'Foreign Languages Publishing House (Pyongyang)',
-      year: '1980',
-      excerpt: 'Primary source collection documenting the organizing strategies of the Korean People\'s Revolutionary Army during the 1930s anti-Japanese resistance.',
+      "id": 3,
+      "citationId": "pyongyang-kim-il-sung-works-volume-1-anti-japanese-guerrilla-war"
     },
     {
-      id: 4,
-      label: 'The Hidden History of the Korean War',
-      publisher: 'I.F. Stone / Monthly Review Press',
-      year: '1952',
-      excerpt: 'Investigative journalistic study documenting US military strategy, carpet bombing devastation, and war origins during the Korean War.',
-    },
+      "id": 4,
+      "citationId": "press-the-hidden-history-of-the-korean-war"
+    }
   ],
 };

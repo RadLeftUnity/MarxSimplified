@@ -135,32 +135,20 @@ Despite ongoing imperialist destabilization, popular movements across Libya cont
 
   sources: [
     {
-      id: 1,
-      label: 'United Nations Human Development Index Report (Libya Pre-2011 Assessment)',
-      publisher: 'United Nations Development Programme (UNDP)',
-      year: '2010',
-      excerpt: 'Documenting Libya\'s #1 Human Development Index ranking in Africa, boasting highest life expectancy, literacy, and per-capita GDP on the continent.',
+      "id": 1,
+      "citationId": "undp-united-nations-human-development-index-report-libya-pre-201"
     },
     {
-      id: 2,
-      label: 'The Great Man-Made River: Engineering Triumph in the Sahara',
-      publisher: 'Water Power & Dam Construction Journal / UNESCO Technical Report',
-      year: '2008',
-      excerpt: 'Technical evaluation of Libya\'s 4,000 km underground pipeline network piping fresh water from Nubian Sandstone Aquifers to coastal cities.',
+      "id": 2,
+      "citationId": "report-the-great-man-made-river-engineering-triumph-in-the-sahar"
     },
     {
-      id: 3,
-      label: 'A History of Modern Libya',
-      publisher: 'Dirk Vandewalle / Cambridge University Press',
-      year: '2012',
-      excerpt: 'Comprehensive historical analysis of the 1969 Revolution, Italian colonial period, oil nationalization, and the 2011 NATO war.',
+      "id": 3,
+      "citationId": "press-a-history-of-modern-libya"
     },
     {
-      id: 4,
-      label: 'Illegal War: The Truth About NATO\'s Intervention in Libya',
-      publisher: 'Max Blumenthal / Real News Press',
-      year: '2016',
-      excerpt: 'Investigative record of NATO\'s 2011 air strikes, regime change motives, African Union gold dinar destruction, and post-war chaos.',
-    },
+      "id": 4,
+      "citationId": "press-illegal-war-the-truth-about-natos-intervention-in-libya"
+    }
   ],
 };

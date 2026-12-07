@@ -80,32 +80,20 @@ Furthermore, Saint Vincent suffers from extreme climate vulnerability and natura
 
   sources: [
     {
-      id: 1,
-      label: 'The Garifuna History and Heritage',
-      publisher: 'Christopher Taylor / Signal Books',
-      year: '2012',
-      excerpt: 'Historical study of Chief Joseph Chatoyer, Garifuna resistance, and the Second Carib War against British colonial forces.',
+      "id": 1,
+      "citationId": "books-the-garifuna-history-and-heritage"
     },
     {
-      id: 2,
-      label: 'The Black Caribs of St. Vincent: Genocide and Exile',
-      publisher: 'Nancie L. Gonzalez / University of Illinois Press',
-      year: '1988',
-      excerpt: 'Detailed documentation of the 1797 British forced exile of the Garifuna population to Baliceaux and Roatan.',
+      "id": 2,
+      "citationId": "press-the-black-caribs-of-st-vincent-genocide-and-exile"
     },
     {
-      id: 3,
-      label: 'A History of St. Vincent and the Grenadines',
-      publisher: 'Rupert John / Collins Caribbean',
-      year: '1979',
-      excerpt: 'Historical analysis of sugar, arrowroot, and banana monocrop agriculture and the 1979 independence movement.',
+      "id": 3,
+      "citationId": "caribbean-a-history-of-st-vincent-and-the-grenadines"
     },
     {
-      id: 4,
-      label: 'The Making of "The Comrade": Political Journey of Ralph Gonsalves',
-      publisher: 'Ralph E. Gonsalves / Sankar Publishing',
-      year: '2010',
-      excerpt: 'Autobiographical and political account of democratic socialism, ALBA integration, and anti-imperialism in Saint Vincent.',
-    },
+      "id": 4,
+      "citationId": "publishing-the-making-of-the-comrade-political-journey-of-ralph"
+    }
   ],
 };

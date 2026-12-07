@@ -7,7 +7,8 @@ export const nicaraguaData: CountryData = {
   flagEmoji: '🇳🇮',
   flagUrl: '/images/flags/nicaragua.svg',
   coverImage: '/images/history/nicaragua.jpg',
-  category: 'global-south',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   era: '1979 – Present',
   capital: 'Managua',
   keyLeaders: ['Augusto C. Sandino', 'Anastasio Somoza García', 'Carlos Fonseca', 'Daniel Ortega', 'Rosario Murillo'],
@@ -28,6 +29,13 @@ On July 19, 1979, Sandinista guerrillas entered Managua, overthrowing Anastasio 
     "Protecting national sovereignty against US interference unifies popular Sandinista cadre, yet private corporate sectors continue to operate in banking and commerce. Firm state enforcement against foreign-funded NGOs leads Western governments to launch anti-government diplomatic campaigns.",
     "Establishing diplomatic relations with China and joining Belt and Road infrastructure projects strengthens Nicaraguan energy and housing development, reducing economic vulnerability to Western trade pressure."
   ],
+
+  geopolitics: {
+    imperialismDetails: 'After US-backed CIA Contra terrorism in the 1980s (condemned by the ICJ in 1986), Washington enacted the 2018 NICA Act and RENACER Act sanctions alongside NED-funded regime-change protests aimed at destabilizing the Sandinista government.',
+    allies: ['Cuba', 'Venezuela', 'Russia', 'China', 'ALBA-TCP', 'Iran'],
+    enemies: ['United States (CIA, NED, USAID)', 'NICA Act Sanctions', 'OAS Interventionism'],
+    regionalBlocs: ['ALBA-TCP', 'Petrocaribe', 'Belt and Road Initiative (BRI)', 'CELAC'],
+  },
 
   quickFacts: [
     { label: 'Augusto C. Sandino Guerrilla War (1927)', value: 'Sandino led peasant guerrillas defeating US Marine military occupation [1]' },
@@ -140,32 +148,20 @@ In December 2021, Nicaragua cut diplomatic relations with Taiwan, establishing o
 
   sources: [
     {
-      id: 1,
-      label: 'Sandino: The Life of a Nicaraguan Anti-Imperialist Hero',
-      publisher: 'Gregorio Selser / Monthly Review Press',
-      year: '1981',
-      excerpt: 'Definitive historical biography of Augusto C. Sandino, the 1927-1933 guerrilla war defeating US Marines, and Somoza\'s 1934 assassination.',
+      "id": 1,
+      "citationId": "press-sandino-the-life-of-a-nicaraguan-anti-imperialist-hero"
     },
     {
-      id: 2,
-      label: 'The Triumph of the Sandinistas: July 19, 1979 Revolution, Literacy Crusade and Land Reform',
-      publisher: 'George Black / Zed Books (Triumph of the People)',
-      year: '1981',
-      excerpt: 'First-hand account of FSLN guerrilla victory, 1980 National Literacy Crusade, and peasant agrarian land reform.',
+      "id": 2,
+      "citationId": "people-the-triumph-of-the-sandinistas-july-19-1979-revolution-li"
     },
     {
-      id: 3,
-      label: 'Nicaragua v. United States: The ICJ World Court Ruling and the CIA Contra War',
-      publisher: 'Paul S. Reichler / American Journal of International Law',
-      year: '1987',
-      excerpt: 'Legal and political economy analysis of the 1986 ICJ ruling condemning US aggression, Contra terrorism, and harbor mining.',
+      "id": 3,
+      "citationId": "law-nicaragua-v-united-states-the-icj-world-court-ruling-and-the"
     },
     {
-      id: 4,
-      label: 'The Sandinistas Return: China BRI Partnership, Infrastructure and Anti-Imperialist Sovereignty',
-      publisher: 'John Perry & Dan Kovalik / Monthly Review',
-      year: '2022',
-      excerpt: 'Analysis of post-2006 FSLN social programs, 2021 China strategic partnership, and resistance to US sanctions.',
-    },
+      "id": 4,
+      "citationId": "review-the-sandinistas-return-china-bri-partnership-infrastructu"
+    }
   ],
 };

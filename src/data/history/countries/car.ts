@@ -82,26 +82,17 @@ Elected in 2016, **Faustin-Archange Touadéra** broke with Paris's security mono
 
   sources: [
     {
-      id: 1,
-      label: 'Pierre Kalck, Central African Republic: A Failure in De-Colonisation (Kongo-Wara and Boganda)',
-      publisher: 'Pall Mall Press',
-      year: '1971',
-      excerpt: 'Covers French concessionary atrocities, the 1928 Kongo-Wara revolt, and Barthélemy Boganda.',
+      "id": 1,
+      "citationId": "press-pierre-kalck-central-african-republic-a-failure-in-de-colo"
     },
     {
-      id: 2,
-      label: 'François-Xavier Verschave, La Françafrique (Bokassa and Operation Barracuda)',
-      publisher: 'Stock',
-      year: '1998',
-      excerpt: 'Documents French diamond politics, Bokassa\'s rise, and the 1979 Operation Barracuda intervention.',
+      "id": 2,
+      "citationId": "stock-fran-ois-xavier-verschave-la-fran-afrique-bokassa-and-oper"
     },
     {
-      id: 3,
-      label: 'International Crisis Group and ROAPE: CAR\'s Post-2013 Conflict and French Withdrawal',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE / ICG',
-      year: '2024',
-      excerpt: 'Analyzes diamond/gold militias, French departure, and Bangui\'s new security partnerships.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes diamond/gold militias, French departure, and Bangui's new security partnerships."
+    }
   ],
 };

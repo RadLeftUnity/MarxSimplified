@@ -130,32 +130,20 @@ China remains Ethiopia's primary infrastructure partner, operating the $4.5 bill
 
   sources: [
     {
-      id: 1,
-      label: 'The Battle of Adwa: African Victory in the Age of Empire',
-      publisher: 'Raymond Jonas / Harvard University Press',
-      year: '2011',
-      excerpt: 'Definitive historical account of Emperor Menelik II, Empress Taytu Betul, and the 1896 defeat of the Italian army at Adwa.',
+      "id": 1,
+      "citationId": "press-the-battle-of-adwa-african-victory-in-the-age-of-empire"
     },
     {
-      id: 2,
-      label: 'Ethiopia: Power and Protest (Peasant Revolts, The Derg and Land Reform)',
-      publisher: 'Gebru Tareke / Red Sea Press',
-      year: '1996',
-      excerpt: 'Historical materialist study of Haile Selassie\'s feudal Gult system, the 1974 revolution, and Mengistu\'s land reform.',
+      "id": 2,
+      "citationId": "press-ethiopia-power-and-protest-peasant-revolts-the-derg-and-la"
     },
     {
-      id: 3,
-      label: 'Cuban Internationalism and Soviet Assistance in the 1977 Ogaden War',
-      publisher: 'Piero Gleijeses / University of North Carolina Press (Visions of Freedom)',
-      year: '2013',
-      excerpt: 'Archival research detailing 15,000 Cuban troops, Soviet military supply, and defense of Ethiopian territorial integrity.',
+      "id": 3,
+      "citationId": "freedom-cuban-internationalism-and-soviet-assistance-in-the-1977"
     },
     {
-      id: 4,
-      label: 'The Ethiopian Developmental State, GERD Dam and China BRI Partnerships',
-      publisher: 'Fantahun Defar & Christopher Clapham / Cambridge University Press',
-      year: '2018',
-      excerpt: 'Political economy analysis of state-led industrialization, China BRI infrastructure (Addis-Djibouti railway), and BRICS entry.',
-    },
+      "id": 4,
+      "citationId": "press-the-ethiopian-developmental-state-gerd-dam-and-china-bri-p"
+    }
   ],
 };

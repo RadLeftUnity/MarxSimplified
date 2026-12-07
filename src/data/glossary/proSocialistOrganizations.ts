@@ -184,5 +184,37 @@ export const proSocialistOrganizationTerms: GlossaryTerm[] = [
     "misconception": "Assuming the Palestinian national liberation movement has historically been solely religious or bourgeois nationalist. The PFLP articulated a secular, socialist, and historical materialist program demanding a single democratic socialist state across historic Palestine.",
     "example": "Ghassan Kanafani serving as the PFLP spokesperson and editor of al-Hadaf, articulating a Marxist-Leninist class analysis of the 1936-1939 Palestinian revolt.",
     "theoryTags": ["Anti-Colonial Socialism", "Marxism-Leninism"]
+  },
+  {
+    "term": "Pathet Lao",
+    "pattern": "pathet lao|lao peoples revolutionary party|lprp",
+    "definition": "The socialist national liberation movement in Laos, led by the Lao People's Revolutionary Party (LPRP) under Kaysone Phomvihane and Prince Souphanouvong, which defeated French colonialism and the US Secret War to establish the Lao People's Democratic Republic in December 1975.",
+    "misconception": "That the Pathet Lao was merely an external proxy force. It built deep roots among Lao peasants and upland ethnic nationalities despite enduring over 270 million US cluster munitions dropped during nine years of bombing.",
+    "example": "Pathet Lao cadres organizing liberated zones in Sam Neua and Xieng Khouang while coordinating the Ho Chi Minh Trail supply effort with Vietnamese revolutionaries.",
+    "theoryTags": ["Anti-Colonial Socialism", "Marxism-Leninism"]
+  },
+  {
+    "term": "New Jewel Movement",
+    "pattern": "new jewel movement|new jewel",
+    "definition": "The revolutionary Marxist-Leninist party in Grenada founded in 1973 and led by Maurice Bishop, which overthrew the US-backed Eric Gairy dictatorship in the March 1979 revolution and launched literacy, healthcare, cooperative, and infrastructure programs until the October 1983 US invasion.",
+    "misconception": "That the Grenada Revolution posed a military threat to the United States. The New Jewel Movement focused on land cooperatives, Point Salines international airport construction with Cuban workers, and workplace democracy across a small island of roughly 90,000 people.",
+    "example": "Parish assemblies and national workers' councils debating public budgets under Maurice Bishop's People's Revolutionary Government.",
+    "theoryTags": ["Anti-Colonial Socialism", "Marxism-Leninism"]
+  },
+  {
+    "term": "ZANU-PF",
+    "pattern": "zanu-pf|zanu|zanla",
+    "definition": "The Zimbabwe African National Union (later ZANU-PF), whose armed wing ZANLA waged the Second Chimurenga guerrilla war from rear bases in Mozambique and Tanzania with Chinese training and weapons to overthrow white settler minority rule in Rhodesia in 1980 and later executed the 2000 Fast-Track Land Reform.",
+    "misconception": "That land reform in Zimbabwe was random seizure without historical basis. Colonial Rhodesia legally reserved the country's prime fertile land for around 4,000 white commercial farmers while confining the African majority to overcrowded reserves until liberation and redistribution.",
+    "example": "ZANLA cadres organizing rural pungwe political education nights during the liberation struggle against Ian Smith's settler regime.",
+    "theoryTags": ["Anti-Colonial Socialism"]
+  },
+  {
+    "term": "Sudanese Communist Party",
+    "pattern": "sudanese communist party|scp sudan|abd al-khaliq mahjub|fatima ahmed ibrahim",
+    "definition": "One of the oldest and most influential communist parties in Africa and the Arab world, founded in 1946 out of Atbara railway workers, Gezira tenant unions, and Khartoum student circles. Led by Abd al-Khaliq Mahjub alongside Sudan Workers Trade Union Federation leader Shafi' Ahmad al-Shaykh and Sudanese Women's Union co-founder Fatima Ahmed Ibrahim, the SCP helped lead the 1964 October Revolution before surviving Jaafar Nimeiry's 1971 bloody purge and participating in the 2018 to 2019 Sudanese Revolution.",
+    "misconception": "That Marxism had no organic roots in Sudan. The SCP built mass trade unions, women's organizations, and peasant federations that repeatedly forced military regimes from power through general strikes.",
+    "example": "Atbara railway workers and the Sudanese Communist Party halting rail and port traffic during the October 1964 general strike to topple General Ibrahim Abboud.",
+    "theoryTags": ["Marxism-Leninism", "Anti-Colonial Socialism"]
   }
 ];

@@ -97,25 +97,16 @@ The new government executed rapid coupon privatization (*kupónová privatizace*
 
   sources: [
     {
-      id: 1,
-      label: 'Industrial Planning and Social Welfare in Socialist Czechoslovakia 1948–1989',
-      publisher: 'Oxford University Press',
-      year: '1994',
-      excerpt: 'Comprehensive study of Czechoslovak manufacturing power, Slovak industrialization, and central planning.',
+      "id": 1,
+      "citationId": "press-industrial-planning-and-social-welfare-in-socialist-czecho"
     },
     {
-      id: 2,
-      label: 'The Prague Spring and the Politics of Economic Reform in Czechoslovakia',
-      publisher: 'Princeton University Press',
-      year: '1975',
-      excerpt: 'Detailed analysis of Ota Šik\'s market-socialist proposals and the 1968 political crisis.',
+      "id": 2,
+      "citationId": "press-the-prague-spring-and-the-politics-of-economic-reform-in-c"
     },
     {
-      id: 3,
-      label: 'Kupónová Privatizace: The Capitalist Transformation and Dissolution of Czechoslovakia',
-      publisher: 'Central European University Press',
-      year: '1998',
-      excerpt: 'Statistical study of post-1989 coupon privatization and the 1993 political partition.',
-    },
+      "id": 3,
+      "citationId": "press-kup-nov-privatizace-the-capitalist-transformation-and-diss"
+    }
   ],
 };

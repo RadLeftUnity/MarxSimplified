@@ -82,34 +82,21 @@ Recurring political crises (including the 2009 military-backed ouster of Marc Ra
 
   sources: [
     {
-      id: 1,
-      label: 'Jennifer Cole, Forget Colonialism? Sacrifice and the Art of Memory in Madagascar (1947 Uprising)',
-      publisher: 'University of California Press',
-      year: '2001',
-      excerpt: 'Documents the 1947 anti-colonial insurrection and French colonial massacres.',
+      "id": 1,
+      "citationId": "press-jennifer-cole-forget-colonialism-sacrifice-and-the-art-of"
     },
     {
-      id: 2,
-      label: 'Maureen Covell, Madagascar: Politics, Economics and Society (Marxist Regimes Series)',
-      publisher: 'Frances Pinter',
-      year: '1987',
-      excerpt: 'Detailed study of the 1972 Rotaka, Didier Ratsiraka\'s Boky Mena, and socialist nationalizations.',
+      "id": 2,
+      "citationId": "pinter-maureen-covell-madagascar-politics-economics-and-society"
     },
     {
-      id: 3,
-      label: 'UNESCO: Women in African History: Gisèle Rabesahala',
-      url: 'https://en.unesco.org/',
-      publisher: 'UNESCO',
-      year: '2014',
-      excerpt: 'Biography of pioneering Malagasy Marxist-Leninist organizer and Culture Minister Gisèle Rabesahala.',
+      "id": 3,
+      "citationId": "unesco-unesco-women-in-african-history-gis-le-rabesahala"
     },
     {
-      id: 4,
-      label: 'World Bank and Amnesty International: Madagascar Poverty, Mining, and Southern Climate Famine',
-      url: 'https://www.amnesty.org/',
-      publisher: 'Amnesty International',
-      year: '2022',
-      excerpt: 'Documents climate-driven hunger in southern Madagascar and foreign extractive pressures.',
-    },
+      "id": 4,
+      "citationId": "international-amnesty-international-and-human-rights-watch-eswat",
+      "excerpt": "Documents climate-driven hunger in southern Madagascar and foreign extractive pressures."
+    }
   ],
 };

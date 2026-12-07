@@ -82,26 +82,17 @@ While Museveni kept power through constitutional term-limit removals and heavy p
 
   sources: [
     {
-      id: 1,
-      label: 'Mahmood Mamdani, Politics and Class Formation in Uganda (and Imperialism and Fascism in Uganda)',
-      publisher: 'Monthly Review Press',
-      year: '1976',
-      excerpt: 'Classic Marxist analysis of colonial class formation, Obote\'s Move to the Left, and Idi Amin\'s 1971 coup.',
+      "id": 1,
+      "citationId": "press-mahmood-mamdani-politics-and-class-formation-in-uganda-and"
     },
     {
-      id: 2,
-      label: 'Jörg Wiegratz, Neoliberal Moral Economy: Capitalism, Socio-Cultural Change and Fraud in Uganda',
-      publisher: 'Rowman and Littlefield',
-      year: '2016',
-      excerpt: 'Examines the post-1987 IMF structural adjustment transformation of Uganda.',
+      "id": 2,
+      "citationId": "littlefield-j-rg-wiegratz-neoliberal-moral-economy-capitalism-so"
     },
     {
-      id: 3,
-      label: 'ROAPE: Uganda\'s Oil Extraction, EACOP, and Authoritarian Neoliberalism',
-      url: 'https://roape.net/',
-      publisher: 'Review of African Political Economy',
-      year: '2024',
-      excerpt: 'Covers Lake Albert oil politics, youth unemployment, and state repression.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Covers Lake Albert oil politics, youth unemployment, and state repression."
+    }
   ],
 };

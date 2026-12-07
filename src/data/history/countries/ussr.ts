@@ -35,6 +35,13 @@ At the same time, a dialectical Marxist analysis requires examining both the mon
     "Comprador Restructuring and Capitalist Penetration: Late-1980s Perestroika marketization (such as the 1987 Law on State Enterprises and 1988 Law on Cooperatives analyzed in 'Socialism Betrayed') allowed shadow capitalists (tsekhoviki) and corrupt managers to siphon state raw materials into private black markets, creating artificial consumer shortages. Western financial entities (the IMF, World Bank, and the Harvard Institute for International Development led by Jeffrey Sachs) partnered with comprador apparatchiks, black-market oligarchs, and foreign corporate monopolies (such as Pizza Hut, McDonald's, and PepsiCo) to execute capitalist shock therapy privatization, dismantling the Soviet state against the express referendum vote of 77% of citizens. [6]"
   ],
 
+  geopolitics: {
+    imperialismDetails: 'From the 1918 to 1922 Allied intervention by fourteen capitalist powers and the 1941 Nazi German war of annihilation to Cold War NATO containment, CoCom technology embargoes, and Operation Cyclone, the USSR faced uninterrupted imperialist encirclement until its 1991 dissolution.',
+    allies: ['Cuba', 'Vietnam', 'DPRK', 'GDR', 'Czechoslovakia', 'Angola', 'India', 'South Yemen', 'China (1950s)'],
+    enemies: ['United States', 'NATO', 'Nazi Germany (1941 to 1945)', 'United Kingdom', 'West Germany'],
+    regionalBlocs: ['Warsaw Pact (1955 to 1991)', 'Comecon (CMEA, 1949 to 1991)'],
+  },
+
   quickFacts: [
     { label: 'Peak Population', value: '288 Million (15 Republics)' },
     { label: 'Literacy Rate', value: '99.7% (Up from ~24% in 1917)' },
@@ -205,71 +212,42 @@ This capitalist restoration caused human catastrophe, plunging forty percent of 
 
   sources: [
     {
-      id: 1,
-      label: 'CIA Directorate of Intelligence: American and Soviet Nutrient Intake Report',
-      publisher: 'U.S. Central Intelligence Agency (Declassified Document No. CIA-RDP84T00271R000300150001-9)',
-      year: '1983',
-      url: 'https://www.cia.gov/readingroom/docs/CIA-RDP84T00271R000300150001-9.pdf',
-      excerpt: 'American and Soviet citizens eat about the same amount of food each day but the Soviet diet may be more nutritious... The average daily calorie intake in the USSR is 3,280 compared to 3,522 in the US.',
+      "id": 1,
+      "citationId": "cia-rdp84t00271r000300150001-9-cia-directorate-of-intelligence-a"
     },
     {
-      id: 2,
-      label: 'Ten Days That Shook the World',
-      publisher: 'John Reed / Boni and Liveright',
-      year: '1919',
-      excerpt: 'Firsthand journalistic account of the October Revolution, documenting the mass democratic mobilization of worker and soldier Soviets.',
+      "id": 2,
+      "citationId": "liveright-ten-days-that-shook-the-world"
     },
     {
-      id: 3,
-      label: '1991 Soviet Union Referendum Official Results',
-      publisher: 'Central Election Commission of the USSR',
-      year: 'March 17, 1991',
-      excerpt: '77.85% of voters (over 113 million Soviet citizens) voted "YES" to retaining the Union of Soviet Socialist Republics as a socialist state.',
+      "id": 3,
+      "citationId": "ussr-1991-soviet-union-referendum-official-results"
     },
     {
-      id: 4,
-      label: 'UN Human Development Report: Human Costs of Post-Communist Transition',
-      publisher: 'United Nations Development Programme (UNDP)',
-      year: '1999',
-      excerpt: 'Documenting the catastrophic rise in mortality, poverty, and unemployment in Russia following 1990s capitalist shock therapy privatization.',
+      "id": 4,
+      "citationId": "undp-un-human-development-report-human-costs-of-post-communist-t"
     },
     {
-      id: 5,
-      label: 'Fraud, Famine and Fascism: The Ukrainian Genocide Myth from Hitler to Harvard',
-      publisher: 'Douglas Tottle / Progress Books (Toronto)',
-      year: '1987',
-      url: 'https://ia801502.us.archive.org/30/items/DouglasTottleFraudFamineAndFascism/Douglas%20Tottle%20-%20Fraud,%20Famine%20and%20Fascism_text.pdf',
-      excerpt: 'Meticulous investigative study documenting how the 1932–1933 Soviet famine was weaponized by Nazi propagandist Joseph Goebbels, William Randolph Hearst\'s pro-fascist US press empire, and fraudulent reporter Thomas Walker, transforming a complex natural drought and kulak agricultural sabotage into an anti-communist "genocide" myth.',
+      "id": 5,
+      "citationId": "toronto-fraud-famine-and-fascism-the-ukrainian-genocide-myth-fro"
     },
     {
-      id: 6,
-      label: 'Socialism Betrayed: Behind the Collapse of the Soviet Union',
-      publisher: 'Roger Keeran and Thomas Kenny / International Publishers (New York)',
-      year: '2004',
-      url: 'https://welshundergroundnetwork.com/wp-content/uploads/2020/05/socialism-betrayed.pdf',
-      excerpt: 'Comprehensive Marxist study analyzing how internal revisionism, the expansion of the shadow second economy (tsekhoviki), Nomenklatura opportunism, and Gorbachev\'s market reforms (1987 Law on State Enterprises and Cooperatives) dismantled socialist planning and caused the collapse of the USSR.',
+      "id": 6,
+      "citationId": "kenny-socialism-betrayed-behind-the-collapse-of-the-soviet-union",
+      "excerpt": "Comprehensive Marxist study analyzing how internal revisionism, the expansion of the shadow second economy (tsekhoviki), Nomenklatura opportunism, and Gorbachev's market reforms (1987 Law on State Enterprises and Cooperatives) dismantled socialist planning and caused the collapse of the USSR."
     },
     {
-      id: 7,
-      label: 'Is the Red Flag Flying? The Political Economy of the Soviet Union Today',
-      publisher: 'Albert Szymanski / Zed Press (London)',
-      year: '1979',
-      excerpt: 'Comprehensive Marxist political economy study analyzing Soviet agricultural development, Khrushchev\'s voluntarist Virgin Lands campaign, soil erosion in the Kazakh steppes, and the structural impact of disbanding Machine-Tractor Stations.',
+      "id": 7,
+      "citationId": "london-is-the-red-flag-flying-the-political-economy-of-the-sovie"
     },
     {
-      id: 8,
-      label: 'Blackshirts and Reds: Rational Fascism and the Overthrow of Communism',
-      publisher: 'Michael Parenti / City Lights Books',
-      year: '1997',
-      excerpt: 'In-depth analysis of anti-communist propaganda myths, refuting Solzhenitsyn\'s inflated Gulag figures using declassified post-1991 Soviet archival statistics.',
+      "id": 8,
+      "citationId": "books-blackshirts-and-reds-rational-fascism-and-the-overthrow-of-2"
     },
     {
-      id: 9,
-      label: 'Victims of the Soviet Penal System in the Pre-War Years: A Semi-Empirical Inquiry',
-      publisher: 'J. Arch Getty, Gábor T. Rittersporn, and Viktor N. Zemskov / American Historical Review',
-      year: '1993',
-      excerpt: 'Pioneering archival study examining declassified Soviet police and GULAG records, proving that penal populations were orders of magnitude lower than Cold War estimates.',
-    },
+      "id": 9,
+      "citationId": "review-victims-of-the-soviet-penal-system-in-the-pre-war-years-a"
+    }
   ],
 };
 

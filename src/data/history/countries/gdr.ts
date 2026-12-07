@@ -106,32 +106,20 @@ Rather than reforming East German socialism, West German Chancellor Helmut Kohl 
 
   sources: [
     {
-      id: 1,
-      label: 'The Economic History of the German Democratic Republic: Industrial Planning and Social Policy',
-      publisher: 'Routledge Academic Press',
-      year: '2014',
-      excerpt: 'Comprehensive analysis of East German industrial performance, Kombinate structure, social welfare achievements, and Comecon integration.',
+      "id": 1,
+      "citationId": "press-the-economic-history-of-the-german-democratic-republic-ind"
     },
     {
-      id: 2,
-      label: 'High-Tech Socialism: Kombinat Robotron and Microelectronics in East Germany',
-      publisher: 'MIT Press Technology Archive',
-      year: '2018',
-      excerpt: 'Detailed record of GDR computer hardware, 1-Megabit chip production, and high-tech planning facing Western COCOM embargos.',
+      "id": 2,
+      "citationId": "archive-high-tech-socialism-kombinat-robotron-and-microelectroni"
     },
     {
-      id: 3,
-      label: 'Privatization and De-Industrialization: The Impact of the Treuhandanstalt on Eastern Germany',
-      publisher: 'Oxford University Press',
-      year: '2005',
-      excerpt: 'Statistical study of post-1990 capitalist annexation, enterprise liquidations, and severe unemployment across the former GDR.',
+      "id": 3,
+      "citationId": "press-privatization-and-de-industrialization-the-impact-of-the-t"
     },
     {
-      id: 4,
-      label: 'Stasi State or Socialist Paradise? The German Democratic Republic and What Became of It',
-      publisher: 'Bruni de la Motte and John Green / Artery Publications (London)',
-      year: '2015',
-      excerpt: 'In-depth historical study refuting Western anti-communist myths, documenting GDR social equality, healthcare, housing, child care, denazification, and the devastating impact of 1990 Treuhand capitalist annexation.',
-    },
+      "id": 4,
+      "citationId": "london-stasi-state-or-socialist-paradise-the-german-democratic-r"
+    }
   ],
 };

@@ -141,33 +141,20 @@ This strategic corridor enables multipolar trade to bypass the US Navy-controlle
 
   sources: [
     {
-      id: 1,
-      label: 'A History of Myanmar since Ancient Times',
-      publisher: 'Maitrii Aung-Thwin & Michael Aung-Thwin / Reaktion Books',
-      year: '2013',
-      excerpt: 'Comprehensive historical analysis of Burmese kingdoms, British colonial administrative division, post-colonial civil wars, and state formation.',
+      "id": 1,
+      "citationId": "books-a-history-of-myanmar-since-ancient-times"
     },
     {
-      id: 2,
-      label: 'The Communist Party of Burma: Theory and Armed Struggle',
-      publisher: 'Bertil Lintner / Institute of Southeast Asian Studies (ISEAS)',
-      year: '1990',
-      excerpt: 'Detailed historical documentation of the founding of the CPB, its anti-Japanese united front, and its decades of rural armed resistance.',
+      "id": 2,
+      "citationId": "iseas-the-communist-party-of-burma-theory-and-armed-struggle"
     },
     {
-      id: 3,
-      label: 'China-Myanmar Energy Pipelines and Indian Ocean Access',
-      publisher: 'World Bank & Asian Infrastructure Investment Bank (AIIB) Trade Logistics Report',
-      year: '2023',
-      url: 'https://www.aiib.org/',
-      excerpt: 'Technical and economic analysis of the 1,400 km dual oil and gas pipeline connecting Kyaukphyu to Yunnan province.',
+      "id": 3,
+      "citationId": "report-china-myanmar-energy-pipelines-and-indian-ocean-access"
     },
     {
-      id: 4,
-      label: 'The CIA\'s Secret War in Burma: Operation Paper',
-      publisher: 'Richard Gibson / Stanford University Press',
-      year: '2011',
-      excerpt: 'Declassified historical documentation of US CIA covert operations supplying arms and opium networks to Kuomintang forces in Shan state during the 1950s.',
-    },
+      "id": 4,
+      "citationId": "press-the-cias-secret-war-in-burma-operation-paper"
+    }
   ],
 };

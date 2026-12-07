@@ -95,34 +95,20 @@ Subsequent center-left Kirchner governments renationalized YPF and pensions and 
 
   sources: [
     {
-      id: 1,
-      label: 'Ronaldo Munck, Argentina: From Anarchism to Peronism: Workers, Unions and Politics, 1855 to 1985',
-      publisher: 'Zed Books',
-      year: '1987',
-      excerpt: 'Marxist history of the Argentine labor movement, Tragic Week, and early Communist organizing.',
+      "id": 1,
+      "citationId": "books-ronaldo-munck-argentina-from-anarchism-to-peronism-workers"
     },
     {
-      id: 2,
-      label: 'National Security Archive: Declassified US Records on Argentina\'s 1976 Coup and Operation Condor',
-      url: 'https://nsarchive.gwu.edu/',
-      publisher: 'George Washington University',
-      year: '2016',
-      excerpt: 'Declassified diplomatic cables documenting US awareness and support for the 1976 military junta.',
+      "id": 2,
+      "citationId": "university-national-security-archive-declassified-us-records-on"
     },
     {
-      id: 3,
-      label: 'Marina Sitrin, Everyday Revolutions: Horizontalism and Autonomy in Argentina',
-      publisher: 'Zed Books',
-      year: '2012',
-      excerpt: 'Documents the 2001 Argentinazo uprising, neighborhood assemblies, and worker-recovered factories.',
+      "id": 3,
+      "citationId": "books-marina-sitrin-everyday-revolutions-horizontalism-and-auton"
     },
     {
-      id: 4,
-      label: 'CEPR: Argentina and the IMF: Debt Sustainability and Social Impact',
-      url: 'https://cepr.net/',
-      publisher: 'Center for Economic and Policy Research',
-      year: '2024',
-      excerpt: 'Analyzes IMF loan conditionality, inflation, and austerity impacts on Argentine working households.',
-    },
+      "id": 4,
+      "citationId": "research-cepr-argentina-and-the-imf-debt-sustainability-and-soci"
+    }
   ],
 };

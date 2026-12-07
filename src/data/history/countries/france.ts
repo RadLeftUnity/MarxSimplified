@@ -173,32 +173,20 @@ In June 2024, Macron dissolved the National Assembly and called snap legislative
 
   sources: [
     {
-      id: 1,
-      label: 'The Civil War in France',
-      publisher: 'Karl Marx / Progress Publishers',
-      year: '1871',
-      excerpt: 'Marx\'s masterwork analyzing the 1871 Paris Commune as the concrete historical form of the dictatorship of the proletariat.',
+      "id": 1,
+      "citationId": "publishers-the-civil-war-in-france"
     },
     {
-      id: 2,
-      label: 'France 1968: The Month of Revolution',
-      publisher: 'Clare Doyle / Socialist Books',
-      year: '1988',
-      excerpt: 'Detailed history of the May 1968 worker-student uprising and the 10-million-strong general strike.',
+      "id": 2,
+      "citationId": "books-france-1968-the-month-of-revolution"
     },
     {
-      id: 3,
-      label: 'The Wretched of the Earth',
-      publisher: 'Frantz Fanon / Grove Press',
-      year: '1961',
-      excerpt: 'Landmark anti-colonial theoretical work written during the Algerian War of Independence against French imperialism.',
+      "id": 3,
+      "citationId": "press-the-wretched-of-the-earth"
     },
     {
-      id: 4,
-      label: 'A History of the French Communist Party',
-      publisher: 'Edward Mortimer / Faber and Faber',
-      year: '1984',
-      excerpt: 'Comprehensive study of the PCF from its 1920 founding through the Popular Front, anti-fascist Resistance, and post-war struggles.',
-    },
+      "id": 4,
+      "citationId": "faber-a-history-of-the-french-communist-party"
+    }
   ],
 };

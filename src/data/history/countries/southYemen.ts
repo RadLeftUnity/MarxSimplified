@@ -105,32 +105,20 @@ However, the Northern conservative regime systematically marginalized Southern p
 
   sources: [
     {
-      id: 1,
-      label: 'South Yemen: A Marxist State in the Arab World',
-      publisher: 'St. Martin\'s Press',
-      year: '1985',
-      excerpt: 'Comprehensive historical investigation of NLF anti-British armed struggle, Aden port nationalization, and 1974 Family Law.',
+      "id": 1,
+      "citationId": "press-south-yemen-a-marxist-state-in-the-arab-world"
     },
     {
-      id: 2,
-      label: 'The People\'s Democratic Republic of Yemen: Politics, Economics, and Social Transformation',
-      publisher: 'Westview Press',
-      year: '1989',
-      excerpt: 'Detailed analysis of PDRY agrarian reform, women\'s literacy drives, and Saudi/Omani border encirclement.',
+      "id": 2,
+      "citationId": "press-the-peoples-democratic-republic-of-yemen-politics-economic"
     },
     {
-      id: 3,
-      label: 'Yemeni Unification and the 1994 Civil War: The Annexation of South Yemen',
-      publisher: 'Cambridge University Press',
-      year: '1997',
-      excerpt: 'Statistical study of 1990 unification terms, 1994 war devastation, and Northern capitalist privatization.',
+      "id": 3,
+      "citationId": "press-yemeni-unification-and-the-1994-civil-war-the-annexation-o"
     },
     {
-      id: 4,
-      label: 'Revolution and Foreign Policy: The Case of South Yemen 1967–1987',
-      publisher: 'Fred Halliday / Cambridge University Press',
-      year: '1990',
-      excerpt: 'Pioneering Marxist political analysis of the South Yemeni revolution, worker-peasant social transformation, anti-imperialist solidarity, and the external pressures imposed by British-US-Saudi imperialist encirclement.',
-    },
+      "id": 4,
+      "citationId": "press-revolution-and-foreign-policy-the-case-of-south-yemen-1967"
+    }
   ],
 };

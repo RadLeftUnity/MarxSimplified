@@ -96,32 +96,20 @@ On November 1, 2024, the newly renovated concrete canopy at the Novi Sad main ra
 
   sources: [
     {
-      id: 1,
-      label: 'The Bulldozer Revolution: US Intervention in Serbian Elections',
-      publisher: 'National Endowment for Democracy (NED) and Pluto Press',
-      year: '2002',
-      excerpt: 'Documenting USAID, IRI, and NED million-dollar funding of Otpor! activist networks.',
+      "id": 1,
+      "citationId": "press-the-bulldozer-revolution-us-intervention-in-serbian-electi"
     },
     {
-      id: 2,
-      label: 'Post-Socialist Transformation in Serbia: Privatization and Class Restructuring',
-      publisher: 'Mladen Lazić / Central European University Press',
-      year: '2011',
-      excerpt: 'In-depth study of the destruction of Yugoslav social property and the creation of peripheral comprador capital.',
+      "id": 2,
+      "citationId": "press-post-socialist-transformation-in-serbia-privatization-and"
     },
     {
-      id: 3,
-      label: 'China\'s Belt and Road Initiative in the Western Balkans: The Case of Serbia',
-      publisher: 'European Council on Foreign Relations (ECFR)',
-      year: '2023',
-      excerpt: 'Analysis of HBIS Smederevo Steel, Zijin Copper, and high-speed rail integration.',
+      "id": 3,
+      "citationId": "ecfr-chinas-belt-and-road-initiative-in-the-western-balkans-the"
     },
     {
-      id: 4,
-      label: 'Environmental Class Struggle and the Novi Sad Movement in Serbia (2021 to 2026)',
-      publisher: 'Balkan Insight and Institute of Political Ecology',
-      year: '2025',
-      excerpt: 'Documentation of mass working-class blockades against Rio Tinto lithium extraction and the 2024 to 2026 Novi Sad student and general strikes.',
-    },
+      "id": 4,
+      "citationId": "ecology-environmental-class-struggle-and-the-novi-sad-movement-i"
+    }
   ],
 };

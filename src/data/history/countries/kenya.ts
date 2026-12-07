@@ -96,26 +96,17 @@ In June 2024, Kenyan youth, doctors, and workers mobilized nationwide in histori
 
   sources: [
     {
-      id: 1,
-      label: 'Caroline Elkins, Imperial Reckoning: The Untold Story of Britain\'s Gulag in Kenya',
-      publisher: 'Henry Holt',
-      year: '2005',
-      excerpt: 'Documents British detention camps, torture, and counterinsurgency during the Mau Mau uprising.',
+      "id": 1,
+      "citationId": "holt-caroline-elkins-imperial-reckoning-the-untold-story-of-brit"
     },
     {
-      id: 2,
-      label: 'Oginga Odinga, Not Yet Uhuru (and Ngũgĩ wa Thiong\'o, Detained)',
-      publisher: 'Heinemann',
-      year: '1967',
-      excerpt: 'Classic critiques of neo-colonialism, land betrayal, and state repression in post-1963 Kenya.',
+      "id": 2,
+      "citationId": "heinemann-oginga-odinga-not-yet-uhuru-and-ng-g-wa-thiongo-detain"
     },
     {
-      id: 3,
-      label: 'ROAPE (Review of African Political Economy): Kenya\'s 2024 Anti-IMF Youth Uprising',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE',
-      year: '2024',
-      excerpt: 'Analyzes IMF debt conditionality, the Finance Bill 2024 protests, and class struggle in Kenya.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes IMF debt conditionality, the Finance Bill 2024 protests, and class struggle in Kenya."
+    }
   ],
 };

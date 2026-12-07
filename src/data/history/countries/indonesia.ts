@@ -95,32 +95,20 @@ Economically, Indonesia has pursued resource nationalism in raw nickel processin
 
   sources: [
     {
-      id: 1,
-      label: 'Ruth McVey, The Rise of Indonesian Communism',
-      publisher: 'Cornell University Press',
-      year: '1965',
-      excerpt: 'Standard historical account of the 1920 founding of the PKI and anti-Dutch labor struggles.',
+      "id": 1,
+      "citationId": "press-ruth-mcvey-the-rise-of-indonesian-communism"
     },
     {
-      id: 2,
-      label: 'Rex Mortimer, Indonesian Communism Under Sukarno: Ideology and Politics, 1959 to 1965',
-      publisher: 'Cornell University Press',
-      year: '1974',
-      excerpt: 'Examines the PKI\'s mass peasant and union base alongside the 1955 Bandung anti-imperialist movement.',
+      "id": 2,
+      "citationId": "press-rex-mortimer-indonesian-communism-under-sukarno-ideology-a"
     },
     {
-      id: 3,
-      label: 'Vincent Bevins, The Jakarta Method: Washington\'s Anticommunist Crusade and the Mass Murder Program',
-      publisher: 'PublicAffairs',
-      year: '2020',
-      excerpt: 'Uses declassified US cables to document Washington\'s role in the 1965 to 1966 Indonesian massacres.',
+      "id": 3,
+      "citationId": "publicaffairs-vincent-bevins-the-jakarta-method-washingtons-anti"
     },
     {
-      id: 4,
-      label: 'Vedi Hadiz, Localising Power in Post-Authoritarian Indonesia',
-      publisher: 'Stanford University Press',
-      year: '2010',
-      excerpt: 'Analyzes post-1998 oligarchic continuity and labor struggles in Indonesia.',
-    },
+      "id": 4,
+      "citationId": "press-vedi-hadiz-localising-power-in-post-authoritarian-indonesi"
+    }
   ],
 };

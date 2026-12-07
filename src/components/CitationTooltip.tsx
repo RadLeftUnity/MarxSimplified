@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
 import type { Citation } from '../data/history/types';
+import { resolveHistoryCitation } from '../data/citations/citationsData';
 import { ExternalLink, BookOpen, X, Info } from 'lucide-react';
 
 interface CitationTooltipProps {
   citation: Citation;
 }
 
-export const CitationTooltip: React.FC<CitationTooltipProps> = ({ citation }) => {
+export const CitationTooltip: React.FC<CitationTooltipProps> = ({ citation: rawCitation }) => {
+  const citation = resolveHistoryCitation(rawCitation);
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -40,7 +42,21 @@ export const CitationTooltip: React.FC<CitationTooltipProps> = ({ citation }) =>
           </div>
 
           <div className="citation-popup-body">
-            <h5 className="citation-label">{citation.label}</h5>
+            <h5 className="citation-label">
+              {citation.url ? (
+                <a
+                  href={citation.url}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="citation-title-link"
+                >
+                  <span>{citation.label}</span>
+                  <ExternalLink className="icon-tiny text-gold" />
+                </a>
+              ) : (
+                citation.label
+              )}
+            </h5>
             {citation.publisher && (
               <p className="citation-meta">
                 <span>{citation.publisher}</span>

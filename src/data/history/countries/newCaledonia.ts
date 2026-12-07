@@ -80,26 +80,17 @@ The 1988 Matignon and 1998 Nouméa Accords restricted voting rolls to long-term 
 
   sources: [
     {
-      id: 1,
-      label: 'Louise Michel, The Red Virgin: Memoirs of Louise Michel (Exile in New Caledonia and the 1878 Revolt)',
-      publisher: 'University of Alabama Press',
-      year: '1981',
-      excerpt: 'Primary eyewitness account of Paris Communard solidarity with Chief Ataï\'s 1878 Kanak uprising.',
+      "id": 1,
+      "citationId": "press-louise-michel-the-red-virgin-memoirs-of-louise-michel-exil"
     },
     {
-      id: 2,
-      label: 'David Chappell, The Kanak Awakening: The Rise of Nationalism in New Caledonia (FLNKS)',
-      publisher: 'University of Hawaii Press',
-      year: '2013',
-      excerpt: 'Covers the rise of the FLNKS, Éloi Machoro, Jean-Marie Tjibaou, and the Nouméa Accord.',
+      "id": 2,
+      "citationId": "press-david-chappell-the-kanak-awakening-the-rise-of-nationalism"
     },
     {
-      id: 3,
-      label: 'Jacobin and Pacific Islands Report: France\'s 2024 Electoral Coup Attempt and the Kanaky Uprising',
-      url: 'https://jacobin.com/',
-      publisher: 'Jacobin',
-      year: '2024',
-      excerpt: 'Analyzes Macron\'s voter-roll bill, nickel mining crisis, and the May 2024 Kanak uprising.',
-    },
+      "id": 3,
+      "citationId": "jacobin-eurasianet-and-jacobin-kazakhstans-january-2022-uprising",
+      "excerpt": "Analyzes Macron's voter-roll bill, nickel mining crisis, and the May 2024 Kanak uprising."
+    }
   ],
 };

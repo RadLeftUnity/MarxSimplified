@@ -137,32 +137,20 @@ Despite US sanctions, fuel shortages, and the August 2020 Beirut Port explosion,
 
   sources: [
     {
-      id: 1,
-      label: 'Voice of Hezbollah: The Statements of Sayyed Hassan Nasrallah',
-      publisher: 'Nicholas Noe (Ed.) / Verso Books',
-      year: '2007',
-      excerpt: 'Collected speeches documenting the strategic theory of the Islamic Resistance, the May 2000 liberation, and anti-imperialist defense.',
+      "id": 1,
+      "citationId": "books-voice-of-hezbollah-the-statements-of-sayyed-hassan-nasrall"
     },
     {
-      id: 2,
-      label: '34 Days: Israel, Hezbollah, and the War in Lebanon',
-      publisher: 'Amos Harel & Avi Issacharoff / Palgrave Macmillan',
-      year: '2008',
-      excerpt: 'Detailed military documentation of the 2006 July War, analyzing the strategic defeat of Israeli ground armor and missile defense.',
+      "id": 2,
+      "citationId": "macmillan-34-days-israel-hezbollah-and-the-war-in-lebanon"
     },
     {
-      id: 3,
-      label: 'A History of Modern Lebanon',
-      publisher: 'Fawwaz Traboulsi / Pluto Press',
-      year: '2007',
-      excerpt: 'Comprehensive historical materialist study of Lebanese class structure, French mandate confessionalism, the LCP, and civil war.',
+      "id": 3,
+      "citationId": "press-a-history-of-modern-lebanon"
     },
     {
-      id: 4,
-      label: 'The Beirut Massacre: Testimony and Documents',
-      publisher: 'International Commission of Enquiry / Zed Books',
-      year: '1983',
-      excerpt: 'Eyewitness documentation and legal evidence of the 1982 Sabra and Shatila refugee camp massacre executed under Israeli military supervision.',
-    },
+      "id": 4,
+      "citationId": "books-the-beirut-massacre-testimony-and-documents"
+    }
   ],
 };

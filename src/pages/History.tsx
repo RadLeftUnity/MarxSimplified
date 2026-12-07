@@ -2,15 +2,21 @@ import React, { useState, useEffect } from 'react';
 import {
   allCountries,
   getCountryById,
+  getImperialismForCountry,
+  getAlliedForCountry,
+  isSettlerState,
   CATEGORY_LABELS,
   CONTINENT_LIST,
   getCountryContinent,
   type CountryCategory,
   type Continent,
+  type ImperialismStatus,
 } from '../data/history';
 import { TimelineView } from '../components/TimelineView';
-import { WorldHistoryMap } from '../components/WorldHistoryMap';
+import { WorldHistoryMap, type ArrowSelectPayload } from '../components/WorldHistoryMap';
+import { ImperialismDossier } from '../components/ImperialismDossier';
 import { FormattedText } from '../components/FormattedText';
+import { resolveHistoryCitation } from '../data/citations/citationsData';
 import {
   Search as SearchIcon,
   X,
@@ -22,11 +28,7 @@ import {
   ExternalLink,
   ChevronRight,
   Shield,
-  ShieldAlert,
   Compass,
-  Users,
-  CheckCircle2,
-  AlertCircle,
   RefreshCw,
   ArrowRight,
   Clock,
@@ -34,6 +36,7 @@ import {
   Info,
   LayoutGrid,
   Map as MapIcon,
+  Crosshair,
 } from 'lucide-react';
 import { CopyImageButton } from '../components/CopyImageButton';
 import { generateHistoryCardCanvas } from '../utils/shareCardCanvas';
@@ -101,14 +104,17 @@ function getFallbackContradictions(country: { category: CountryCategory; isHisto
 
 export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
   const [selectedCountryId, setSelectedCountryId] = useState<string | null>(null);
-  const [selectedCategory, setSelectedCategory] = useState<CountryCategory | 'all'>('all');
+  const [selectedCategory, setSelectedCategory] = useState<CountryCategory | 'all' | 'settler'>('all');
   const [selectedContinent, setSelectedContinent] = useState<Continent | 'all'>('all');
   const [selectedIdeology, setSelectedIdeology] = useState<string>('all');
   const [stateStatusFilter, setStateStatusFilter] = useState<'all' | 'active' | 'historic'>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [sortBy, setSortBy] = useState<'name-asc' | 'name-desc' | 'ideology' | 'era'>('name-asc');
   const [catalogView, setCatalogView] = useState<'grid' | 'map'>('map');
-  const [mainTab, setMainTab] = useState<'timeline' | 'overview' | 'geopolitics' | 'contradictions' | 'sources'>('timeline');
+  const [mainTab, setMainTab] = useState<'timeline' | 'overview' | 'imperial-relations' | 'contradictions' | 'sources'>('timeline');
+  const [imperialDirection, setImperialDirection] = useState<'imperialising' | 'imperialised-by' | 'allied'>('imperialising');
+  const [imperialFilter, setImperialFilter] = useState<'all' | ImperialismStatus>('all');
+  const [selectedRelationId, setSelectedRelationId] = useState<string | null>(null);
 
   // Handle URL navigation (e.g. /history/albania-modern, ?country=albania-modern, or #country-albania-modern)
   useEffect(() => {
@@ -116,18 +122,37 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
       const pathname = window.location.pathname;
       const search = window.location.search;
       const hash = window.location.hash.replace('#', '');
+      const params = new URLSearchParams(search);
 
       let countryId = '';
       if (pathname.startsWith('/history/') && pathname !== '/history') {
         countryId = pathname.split('/history/')[1].split('/')[0];
       } else if (search.includes('country=')) {
-        countryId = new URLSearchParams(search).get('country') || '';
+        countryId = params.get('country') || '';
       } else if (hash.startsWith('country-')) {
         countryId = hash.replace('country-', '');
       }
 
       if (countryId) {
         setSelectedCountryId(countryId);
+        const tabParam = params.get('tab');
+        const relationParam = params.get('relation');
+        if (tabParam === 'imperialism' || relationParam) {
+          setMainTab('imperial-relations');
+          setImperialFilter('all');
+          if (relationParam) {
+            const { imperialising, imperialisedBy } = getImperialismForCountry(countryId);
+            const alliedList = getAlliedForCountry(countryId);
+            if (imperialising.some((r) => r.id === relationParam)) {
+              setImperialDirection('imperialising');
+            } else if (imperialisedBy.some((r) => r.id === relationParam)) {
+              setImperialDirection('imperialised-by');
+            } else if (alliedList.some((a) => a.relation.id === relationParam)) {
+              setImperialDirection('allied');
+            }
+            setSelectedRelationId(relationParam);
+          }
+        }
       }
     };
 
@@ -142,7 +167,29 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
 
   const handleSelectCountry = (id: string) => {
     setSelectedCountryId(id);
+    setMainTab('timeline');
+    setImperialDirection('imperialising');
+    setImperialFilter('all');
+    setSelectedRelationId(null);
     window.history.pushState(null, '', `/history/${id}`);
+  };
+
+  const handleSelectArrowRelation = ({
+    countryId,
+    direction,
+    relationId,
+  }: ArrowSelectPayload) => {
+    setSelectedCountryId(countryId);
+    setMainTab('imperial-relations');
+    setImperialDirection(direction);
+    setImperialFilter('all');
+    setSelectedRelationId(relationId);
+    window.history.pushState(
+      null,
+      '',
+      `/history/${countryId}?tab=imperialism&relation=${encodeURIComponent(relationId)}`
+    );
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleClearCountry = () => {
@@ -168,7 +215,9 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
   const filteredCountries = allCountries
     .filter((country) => {
       // Category Filter
-      if (selectedCategory !== 'all') {
+      if (selectedCategory === 'settler') {
+        if (!isSettlerState(country)) return false;
+      } else if (selectedCategory !== 'all') {
         const categories = country.categories || [country.category];
         if (!categories.includes(selectedCategory)) return false;
       }
@@ -222,7 +271,8 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
   };
 
   const renderHistoryCitation = (citationNum: string) => {
-    const matchedSource = activeCountry?.sources.find((s) => String(s.id) === citationNum);
+    const rawMatch = activeCountry?.sources.find((s) => String(s.id) === citationNum);
+    const matchedSource = rawMatch ? resolveHistoryCitation(rawMatch) : undefined;
     return (
       <a
         href={`#history-citation-${citationNum}`}
@@ -431,11 +481,17 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
               </button>
 
               <button
-                className={`main-pane-tab-btn ${mainTab === 'geopolitics' ? 'active' : ''}`}
-                onClick={() => setMainTab('geopolitics')}
+                className={`main-pane-tab-btn ${mainTab === 'imperial-relations' ? 'active' : ''}`}
+                onClick={() => setMainTab('imperial-relations')}
               >
-                <Shield className="btn-small-icon" />
-                <span>Imperialism / Allies</span>
+                <Crosshair className="btn-small-icon" />
+                <span>Imperialism</span>
+                <span className="tab-count-badge">
+                  {(() => {
+                    const rels = getImperialismForCountry(activeCountry.id);
+                    return rels.imperialising.length + rels.imperialisedBy.length;
+                  })()}
+                </span>
               </button>
 
               <button
@@ -464,7 +520,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
               {mainTab === 'timeline' && (
                 <TimelineView
                   timeline={activeCountry.timeline}
-                  sources={activeCountry.sources}
+                  sources={activeCountry.sources.map(resolveHistoryCitation)}
                   countryName={activeCountry.name}
                   flagUrl={activeCountry.flagUrl}
                   coverImage={activeCountry.coverImage}
@@ -496,108 +552,155 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                 </div>
               )}
 
-              {mainTab === 'geopolitics' && (
-                <div className="tab-pane-fade main-pane-geopolitics-container">
-                  <div className="country-imperialism-box glass-panel">
-                    <span className="box-section-label">
-                      <ShieldAlert className="section-icon text-gold" /> Imperialist Interference and Targeting
-                    </span>
-                    <FormattedText
-                      text={
-                        activeCountry.geopolitics?.imperialismDetails ||
-                        (activeCountry.category === 'global-north'
-                          ? `${activeCountry.shortName} acts as a primary imperialist power in the Global North, deploying unilateral economic sanctions, military base networks, and financial institutions to extract resources and labor from sovereign nations.`
-                          : `${activeCountry.shortName} faces ongoing or historical imperialist pressure, foreign sanctions regimes, asset seizures, and interventionist attempts aimed at subverting its sovereign economic and political self-determination.`)
-                      }
-                      paragraphClassName="country-overview-paragraph"
-                      renderCitation={renderHistoryCitation}
-                    />
-                  </div>
+              {mainTab === 'imperial-relations' && (() => {
+                const { imperialising, imperialisedBy } = getImperialismForCountry(activeCountry.id);
+                const alliedList = getAlliedForCountry(activeCountry.id);
+                const filterFn = (status: ImperialismStatus) =>
+                  imperialFilter === 'all' || imperialFilter === status;
 
-                  {((activeCountry.geopolitics?.imperialismLinks && activeCountry.geopolitics.imperialismLinks.length > 0) ||
-                    activeCountry.sources.some((s) => s.url)) && (
-                    <div className="country-imperialism-links-box glass-panel">
-                      <span className="box-section-label">
-                        <ExternalLink className="section-icon text-gold" /> Imperialism Reports and Documentation Links
-                      </span>
-                      <div className="imperialism-links-list">
-                        {(activeCountry.geopolitics?.imperialismLinks ||
-                          activeCountry.sources
-                            .filter((s) => s.url)
-                            .slice(0, 4)
-                            .map((s) => ({
-                              label: s.label,
-                              url: s.url!,
-                              publisher: s.publisher,
-                              description: s.excerpt,
-                            }))
-                        ).map((link, idx) => (
-                          <div key={idx} className="imperialism-link-card glass-panel">
-                            <div className="link-card-header">
-                              <span className="link-card-title">{link.label}</span>
-                              {link.publisher && <span className="link-card-pub">{link.publisher}</span>}
-                            </div>
-                            {link.description && <p className="link-card-desc">{link.description}</p>}
-                            <a
-                              href={link.url}
-                              target="_blank"
-                              rel="noopener noreferrer nofollow"
-                              className="source-url-link"
-                            >
-                              <span>Open Imperialism Document</span>
-                              <ExternalLink className="btn-small-icon" />
-                            </a>
-                          </div>
-                        ))}
+                const effectiveDirection: 'imperialising' | 'imperialised-by' | 'allied' =
+                  imperialDirection === 'allied'
+                    ? 'allied'
+                    : imperialDirection === 'imperialising' && imperialising.length === 0 && imperialisedBy.length > 0
+                      ? 'imperialised-by'
+                      : imperialDirection === 'imperialised-by' && imperialisedBy.length === 0 && imperialising.length > 0
+                        ? 'imperialising'
+                        : imperialDirection;
+
+                const dirItems =
+                  effectiveDirection === 'imperialising'
+                    ? imperialising.map((rel) => ({
+                        rel,
+                        partnerId: rel.imperialisedId,
+                      }))
+                    : effectiveDirection === 'imperialised-by'
+                      ? imperialisedBy.map((rel) => ({
+                          rel,
+                          partnerId: rel.imperialiserId,
+                        }))
+                      : alliedList.map((a) => ({
+                          rel: a.relation,
+                          partnerId: a.partnerId,
+                        }));
+
+                const filteredDirItems = dirItems.filter((item) => filterFn(item.rel.status));
+                const activeEntry =
+                  filteredDirItems.find((item) => item.rel.id === selectedRelationId) ||
+                  filteredDirItems[0] ||
+                  null;
+
+                return (
+                  <div className="tab-pane-fade imperial-relations-layout">
+                    {/* Left Vertical Menu Box: Direction Tabs + Status Filter + Country Selectors */}
+                    <aside className="imperial-left-menu glass-panel">
+                      <div className="imperial-direction-tabs" role="tablist" aria-label="Imperialism direction">
+                        <button
+                          type="button"
+                          className={`imperial-dir-tab ${effectiveDirection === 'imperialising' ? 'active' : ''}`}
+                          onClick={() => {
+                            setImperialDirection('imperialising');
+                            setSelectedRelationId(null);
+                          }}
+                        >
+                          <span>Imperialising</span>
+                          <span className="dir-tab-count">{imperialising.length}</span>
+                        </button>
+                        <button
+                          type="button"
+                          className={`imperial-dir-tab ${effectiveDirection === 'imperialised-by' ? 'active' : ''}`}
+                          onClick={() => {
+                            setImperialDirection('imperialised-by');
+                            setSelectedRelationId(null);
+                          }}
+                        >
+                          <span>Imperialised By</span>
+                          <span className="dir-tab-count">{imperialisedBy.length}</span>
+                        </button>
+                        <button
+                          type="button"
+                          className={`imperial-dir-tab ${effectiveDirection === 'allied' ? 'active' : ''}`}
+                          onClick={() => {
+                            setImperialDirection('allied');
+                            setSelectedRelationId(null);
+                          }}
+                        >
+                          <span>Allied</span>
+                          <span className="dir-tab-count">{alliedList.length}</span>
+                        </button>
                       </div>
-                    </div>
-                  )}
 
-                  <div className="country-allies-enemies-box glass-panel">
-                    <span className="box-section-label">
-                      <Users className="section-icon text-gold" /> Geopolitical Allies, Opponents and Blocs
-                    </span>
-
-                    <div className="relation-group">
-                      <span className="relation-group-title text-success">
-                        <CheckCircle2 className="group-title-icon text-success" /> Primary Allies and Solidarity Partners:
-                      </span>
-                      <div className="relation-tags-cloud">
+                      <div className="imperial-filter-pills vertical-box-filters" role="group" aria-label="Filter current or former relations">
                         {(
-                          activeCountry.geopolitics?.allies ||
-                          (activeCountry.category === 'aes'
-                            ? ['Cuba', 'China', 'Russia', 'Vietnam', 'DPRK', 'BRICS+', 'Non-Aligned Movement']
-                            : activeCountry.category === 'global-south'
-                            ? ['BRICS+', 'Non-Aligned Movement', 'ALBA-TCP', 'Global South Coalition']
-                            : ['NATO Alliance', 'G7 Imperial Core', 'AUKUS Bloc'])
-                        ).map((ally, idx) => (
-                          <span key={idx} className="relation-tag ally-tag">
-                            {ally}
-                          </span>
+                          [
+                            { id: 'all', label: `All (${dirItems.length})` },
+                            { id: 'current', label: 'Current' },
+                            { id: 'former', label: 'Former' },
+                          ] as const
+                        ).map((opt) => (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            className={`imperial-filter-pill ${imperialFilter === opt.id ? 'active' : ''}`}
+                            onClick={() => setImperialFilter(opt.id)}
+                          >
+                            {opt.label}
+                          </button>
                         ))}
                       </div>
-                    </div>
 
-                    <div className="relation-group" style={{ marginTop: '16px' }}>
-                      <span className="relation-group-title text-danger">
-                        <AlertCircle className="group-title-icon text-danger" /> Imperialist Opponents and Hostile Forces:
-                      </span>
-                      <div className="relation-tags-cloud">
-                        {(
-                          activeCountry.geopolitics?.enemies ||
-                          (activeCountry.category === 'global-north'
-                            ? ['Sovereign Global South', 'Anti-Imperialist Liberation Blocs', 'Socialist States']
-                            : ['US Department of State', 'US AFRICOM / Southern Command', 'EU Sanctions Regime', 'IMF / World Bank'])
-                        ).map((enemy, idx) => (
-                          <span key={idx} className="relation-tag enemy-tag">
-                            {enemy}
-                          </span>
-                        ))}
-                      </div>
+                      {filteredDirItems.length > 0 && (
+                        <div className="imperial-vertical-list">
+                          {filteredDirItems.map(({ rel, partnerId }) => {
+                            const partner = getCountryById(partnerId);
+                            const isActive = activeEntry?.rel.id === rel.id;
+                            return (
+                              <button
+                                key={rel.id}
+                                type="button"
+                                className={`imperial-vertical-btn ${isActive ? 'active' : ''} status-${rel.status}`}
+                                onClick={() => setSelectedRelationId(rel.id)}
+                              >
+                                <span className="imperial-vertical-name">
+                                  {partner?.flagEmoji || ''} {partner?.shortName || partnerId}
+                                </span>
+                                <span className={`selector-status-tag status-${rel.status}`}>
+                                  {rel.status === 'current' ? 'Current' : 'Former'}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </aside>
+
+                    {/* Right Dossier Pane */}
+                    <div className="imperial-dossier-pane">
+                      {!activeEntry ? (
+                        <div className="glass-panel imperial-empty-state">
+                          <p>
+                            No {imperialFilter === 'all' ? 'curated' : imperialFilter}{' '}
+                            {effectiveDirection === 'imperialising'
+                              ? 'imperialising'
+                              : effectiveDirection === 'imperialised-by'
+                                ? 'imperialised'
+                                : 'allied'}{' '}
+                            records are listed for {activeCountry.shortName} yet.
+                          </p>
+                        </div>
+                      ) : (
+                        <ImperialismDossier
+                          key={activeEntry.rel.id}
+                          relation={activeEntry.rel}
+                          partnerCountry={getCountryById(activeEntry.partnerId)}
+                          partnerIdOverride={activeEntry.partnerId}
+                          direction={effectiveDirection}
+                          onSelectCountry={handleSelectCountry}
+                        />
+                      )}
                     </div>
                   </div>
-                </div>
-              )}
+                );
+              })()}
 
               {mainTab === 'contradictions' && (
                 <div className="tab-pane-fade main-pane-contradictions-container">
@@ -636,30 +739,34 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                       <FileText className="section-icon text-gold" /> Master Citations and Source Archive
                     </span>
                     <div className="sources-list">
-                      {activeCountry.sources.map((source) => (
+                      {activeCountry.sources.map((rawSource) => {
+                        const source = resolveHistoryCitation(rawSource);
+                        return (
                         <div key={source.id} id={`history-citation-${source.id}`} className="source-item">
                           <span className="source-num">[{source.id}]</span>
                           <div className="source-details">
-                            <span className="source-label-text">{source.label}</span>
+                            {source.url ? (
+                              <a
+                                href={source.url}
+                                target="_blank"
+                                rel="noopener noreferrer nofollow"
+                                className="citation-title-link"
+                              >
+                                <span>{source.label}</span>
+                                <ExternalLink className="icon-tiny text-gold" />
+                              </a>
+                            ) : (
+                              <span className="source-label-text">{source.label}</span>
+                            )}
                             {source.publisher && (
                               <span className="source-sub-text">
                                 {source.publisher} {source.year ? `(${source.year})` : ''}
                               </span>
                             )}
-                            {source.url && (
-                              <a
-                                href={source.url}
-                                target="_blank"
-                                rel="noopener noreferrer nofollow"
-                                className="source-url-link"
-                              >
-                                <span>Open Document</span>
-                                <ExternalLink className="btn-small-icon" />
-                              </a>
-                            )}
                           </div>
                         </div>
-                      ))}
+                        );
+                      })}
                     </div>
                   </div>
                 </div>
@@ -706,8 +813,10 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                 >
                   <option value="all">All Categories</option>
                   <option value="aes">AES / Socialist</option>
+                  <option value="anti-imperialist">Anti-Imperialist (Non-AES)</option>
                   <option value="global-south">Global South</option>
                   <option value="global-north">Global North</option>
+                  <option value="settler">Settler States ({allCountries.filter(isSettlerState).length})</option>
                 </select>
               </div>
 
@@ -834,6 +943,7 @@ export const History: React.FC<HistoryProps> = ({ onBackToLibrary }) => {
                 allCountries={allCountries}
                 filteredCountries={filteredCountries}
                 onSelectCountry={handleSelectCountry}
+                onSelectArrowRelation={handleSelectArrowRelation}
               />
             ) : (
             /* Country Cards Grid */

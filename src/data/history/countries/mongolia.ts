@@ -97,32 +97,20 @@ IMF and World Bank shock therapy privatized 25 million livestock from state co-o
 
   sources: [
     {
-      id: 1,
-      label: 'History of the Mongolian People\'s Republic: Non-Capitalist Road to Development',
-      publisher: 'Mongolian Academy of Sciences / Progress Publishers',
-      year: '1973',
-      excerpt: 'First-hand historical record of the 1921 People\'s Revolution, abolition of feudal serfdom, and early socialist state planning.',
+      "id": 1,
+      "citationId": "publishers-history-of-the-mongolian-peoples-republic-non-capital"
     },
     {
-      id: 2,
-      label: 'Nomads and Commissars: The Erdenet Mining Powerhouse and Socialist Mongolia',
-      publisher: 'Owen Lattimore / Oxford University Press',
-      year: '1962',
-      excerpt: 'Comprehensive study of Mongolia\'s leap from feudalism to socialism, Comecon trade, and Erdenet industrialization.',
+      "id": 2,
+      "citationId": "press-nomads-and-commissars-the-erdenet-mining-powerhouse-and-so"
     },
     {
-      id: 3,
-      label: 'From Socialism to Capitalism: The 1990 Democratic Transition and IMF Shock Therapy in Mongolia',
-      publisher: 'Routledge Asian Studies Archive',
-      year: '1996',
-      excerpt: 'Statistical study of the 1990 political transition, livestock privatization, and post-1992 economic reforms.',
+      "id": 3,
+      "citationId": "archive-from-socialism-to-capitalism-the-1990-democratic-transit"
     },
     {
-      id: 4,
-      label: 'Nomads and Commissars: Mongolia Revisited',
-      publisher: 'Owen Lattimore / Oxford University Press',
-      year: '1962',
-      excerpt: 'Classic historical and sociological analysis documenting Mongolia\'s revolutionary leap from feudal monastic serfdom directly to socialist industrialization and universal education.',
-    },
+      "id": 4,
+      "citationId": "press-nomads-and-commissars-mongolia-revisited"
+    }
   ],
 };

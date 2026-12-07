@@ -51,6 +51,13 @@ Western imperialist media and NED front groups construct narratives of "forced l
     "US militarization across the Taiwan Strait and Indo-Pacific (AUKUS, Quad), alongside tech export blockades on semiconductors, attempts to choke Chinese industrial modernization. The CPC counters by expanding Belt and Road Initiative (BRI) infrastructure and Global South trade partnerships."
   ],
 
+  geopolitics: {
+    imperialismDetails: 'China faces US semiconductor and advanced-technology export controls, tariffs, AUKUS and Quad military encirclement in the Indo-Pacific, and Western intelligence interference targeting Xinjiang, Hong Kong, and the Taiwan Strait.',
+    allies: ['Russia', 'DPRK', 'Cuba', 'Vietnam', 'Laos', 'Venezuela', 'Iran', 'Nicaragua', 'Zimbabwe', 'Ethiopia', 'Tanzania', 'South Africa', 'Brazil'],
+    enemies: ['United States', 'AUKUS', 'Quad', 'NATO Indo-Pacific Expansion'],
+    regionalBlocs: ['BRICS+', 'Shanghai Cooperation Organization (SCO)', 'Belt and Road Initiative (BRI)', 'RCEP'],
+  },
+
   quickFacts: [
     { label: 'Primary Stage of Socialism', value: 'Developing advanced productive forces under CPC vanguard rule toward 2049 socialist goal [1]' },
     { label: 'DeepSeek & AI Race', value: 'DeepSeek open-weights AI model shatters US tech monopoly dominance & stock bubbles [4]' },
@@ -233,34 +240,22 @@ From an ML perspective, secondary non-antagonistic contradictions exist in bilat
 
   sources: [
     {
-      id: 1,
-      label: 'World Bank Assessment of China\'s Poverty Alleviation Achievement',
-      publisher: 'World Bank Group / International Bank for Reconstruction and Development',
-      year: '2022',
-      url: 'https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience',
-      excerpt: 'China accounts for close to 75 percent of the global reduction in the number of people living in extreme poverty over the past four decades.',
+      "id": 1,
+      "citationId": "council-four-decades-of-poverty-reduction-in-china-drivers-insig",
+      "excerpt": "China accounts for close to 75 percent of the global reduction in the number of people living in extreme poverty over the past four decades."
     },
     {
-      id: 2,
-      label: 'WHO Global Health Observatory: China Life Expectancy Report',
-      publisher: 'World Health Organization',
-      year: '2022',
-      excerpt: 'China\'s average life expectancy reached 78.2 years in 2021, surpassing the United States life expectancy (76.1 years) for the first time.',
+      "id": 2,
+      "citationId": "organization-who-global-health-observatory-china-life-expectancy"
     },
     {
-      id: 3,
-      label: 'Fanshen: A Documentary of Revolution in a Chinese Village',
-      publisher: 'William Hinton / Monthly Review Press',
-      year: '1966',
-      excerpt: 'Classic firsthand account of the 1940s Chinese agrarian land reform revolution that liberated rural peasants from feudal landlord exploitation.',
+      "id": 3,
+      "citationId": "press-fanshen-a-documentary-of-revolution-in-a-chinese-village"
     },
     {
-      id: 4,
-      label: 'Organization of Islamic Cooperation (OIC) Official Report on Xinjiang & Ecological Progress',
-      publisher: 'OIC Council of Foreign Ministers / World Bank Infrastructure Research',
-      year: '2022',
-      url: 'https://www.oic-oci.org/',
-      excerpt: 'OIC official resolution commending China\'s efforts in providing care to its Muslim citizens and developing Xinjiang, alongside global solar manufacturing dominance.',
-    },
+      "id": 4,
+      "citationId": "2019-organization-of-islamic-cooperation-oic-official-resolution",
+      "excerpt": "OIC official resolution commending China's efforts in providing care to its Muslim citizens and developing Xinjiang, alongside global solar manufacturing dominance."
+    }
   ],
 };

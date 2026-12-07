@@ -79,32 +79,20 @@ Since 2015, massive offshore oil discoveries in the Stabroek Block have transfor
 
   sources: [
     {
-      id: 1,
-      label: 'The Berbice Revolution 1763',
-      publisher: 'Anna Benjamin / History Gazette Guyana',
-      year: '1992',
-      excerpt: 'Historical study of the 1763 Berbice Slave Revolt led by Cuffy and the establishment of an anti-colonial revolutionary state.',
+      "id": 1,
+      "citationId": "guyana-the-berbice-revolution-1763"
     },
     {
-      id: 2,
-      label: 'A History of the Guyanese Working People 1881–1905',
-      publisher: 'Walter Rodney / Johns Hopkins University Press',
-      year: '1981',
-      excerpt: 'Landmark Marxist historical analysis of sugar monoculture, indentured labor, and working-class resistance in British Guiana.',
+      "id": 2,
+      "citationId": "press-a-history-of-the-guyanese-working-people-1881-1905"
     },
     {
-      id: 3,
-      label: 'The West On Trial: My Fight for Guyana\'s Freedom',
-      publisher: 'Cheddi Jagan / Seven Seas Books',
-      year: '1966',
-      excerpt: 'Autobiographical account by Cheddi Jagan documenting the 1953 British military invasion and US intervention in British Guiana.',
+      "id": 3,
+      "citationId": "books-the-west-on-trial-my-fight-for-guyanas-freedom"
     },
     {
-      id: 4,
-      label: 'How Europe Underdeveloped Africa',
-      publisher: 'Walter Rodney / Bogle-L\'Ouverture Publications',
-      year: '1972',
-      excerpt: 'Classic anti-colonial Marxist analysis demonstrating how European imperialist plunder under-developed the Global South.',
-    },
+      "id": 4,
+      "citationId": "publications-how-europe-underdeveloped-africa"
+    }
   ],
 };

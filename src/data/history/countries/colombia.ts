@@ -137,32 +137,20 @@ The Petro administration has enacted progressive tax reforms, re-opened diplomat
 
   sources: [
     {
-      id: 1,
-      label: 'The 1928 Banana Massacre in Colombia: United Fruit Company and Gabriel García Márquez',
-      publisher: 'Judith White / University of London Press',
-      year: '1978',
-      excerpt: 'Documentary investigation of 1928 United Fruit strike, Ciénaga massacre, 1,000+ worker deaths, and Jorge Eliécer Gaitán\'s parliamentary exposure.',
+      "id": 1,
+      "citationId": "press-the-1928-banana-massacre-in-colombia-united-fruit-company"
     },
     {
-      id: 2,
-      label: 'Colombia: Inside the Labyrinth & La Violencia (1948-1958)',
-      publisher: 'Jenny Pearce / Latin America Bureau',
-      year: '1990',
-      excerpt: 'Historical materialist political economy of Gaitán\'s assassination, the Bogotazo, 300,000 civil war casualties, and peasant land concentration.',
+      "id": 2,
+      "citationId": "bureau-colombia-inside-the-labyrinth-la-violencia-1948-1958"
     },
     {
-      id: 3,
-      label: 'FARC-EP: 50 Years of Peasant Resistance, Plan Colombia and the 2016 Havana Accords',
-      publisher: 'Garry Leech / Zed Books',
-      year: '2011',
-      excerpt: 'Definitive historical study of Marquetalia assault, Manuel Marulanda, Patriotic Union state genocide, and 2016 peace accords.',
+      "id": 3,
+      "citationId": "books-farc-ep-50-years-of-peasant-resistance-plan-colombia-and-t"
     },
     {
-      id: 4,
-      label: 'Plan Colombia, The 6,402 False Positives Scandal and the 2022 Election of Gustavo Petro & Francia Márquez',
-      publisher: 'Nazih Richani / SUNY Press (Systems of Violence)',
-      year: '2013',
-      excerpt: 'Critical political economy of US $10B Plan Colombia, Álvaro Uribe military death squads, 2021 Paro Nacional strike, and Petro-Márquez historic victory.',
-    },
+      "id": 4,
+      "citationId": "violence-plan-colombia-the-6-402-false-positives-scandal-and-the"
+    }
   ],
 };

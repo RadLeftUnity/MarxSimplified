@@ -73,26 +73,17 @@ Dushanbe is channeling scarce budgets and foreign loans into completing the mass
 
   sources: [
     {
-      id: 1,
-      label: 'Kirill Nourzhanov and Christian Bleuer, Tajikistan: A Political and Social History',
-      publisher: 'ANU Press',
-      year: '2013',
-      excerpt: 'Covers the Tajik SSR, 1991 Soviet collapse, and the 1992 to 1997 civil war.',
+      "id": 1,
+      "citationId": "press-kirill-nourzhanov-and-christian-bleuer-tajikistan-a-politi"
     },
     {
-      id: 2,
-      label: 'John Heathershaw, Post-Conflict Tajikistan: The Politics of Peacebuilding and the Emergence of Legitimate Order',
-      publisher: 'Routledge',
-      year: '2009',
-      excerpt: 'Analyzes elite consolidation, TALCO, and post-war state patronage.',
+      "id": 2,
+      "citationId": "routledge-john-heathershaw-post-conflict-tajikistan-the-politics"
     },
     {
-      id: 3,
-      label: 'World Bank and Eurasianet: Tajikistan Remittances, Rogun Dam, and Labor Migration',
-      url: 'https://eurasianet.org/',
-      publisher: 'Eurasianet',
-      year: '2024',
-      excerpt: 'Documents migrant worker reliance in Russia, GBAO repression, and Chinese mining investments.',
-    },
+      "id": 3,
+      "citationId": "eurasianet-eurasianet-and-opendemocracy-electric-yerevan-the-201",
+      "excerpt": "Documents migrant worker reliance in Russia, GBAO repression, and Chinese mining investments."
+    }
   ],
 };

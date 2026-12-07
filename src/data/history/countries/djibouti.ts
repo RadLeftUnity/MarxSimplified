@@ -81,26 +81,17 @@ Though GDP grew via transit fees, high external debt, youth unemployment, and 20
 
   sources: [
     {
-      id: 1,
-      label: 'Virginia Thompson and Richard Adloff, Djibouti and the Horn of Africa (Mahmoud Harbi and French Rule)',
-      publisher: 'Stanford University Press',
-      year: '1968',
-      excerpt: 'Documents French colonial port labor, Mahmoud Harbi\'s 1958 campaign, and delayed decolonization.',
+      "id": 1,
+      "citationId": "press-virginia-thompson-and-richard-adloff-djibouti-and-the-horn"
     },
     {
-      id: 2,
-      label: 'David Styan, Djibouti: Changing Influence in the Horn\'s Strategic Hub',
-      publisher: 'Chatham House',
-      year: '2013',
-      excerpt: 'Examines US Camp Lemonnier, French military basing, and Djibouti\'s rentier port economy.',
+      "id": 2,
+      "citationId": "house-david-styan-djibouti-changing-influence-in-the-horns-strat"
     },
     {
-      id: 3,
-      label: 'ROAPE and Belt and Road Studies: Doraleh Port, Addis-Djibouti Railway, and Red Sea Geopolitics',
-      url: 'https://roape.net/',
-      publisher: 'ROAPE',
-      year: '2024',
-      excerpt: 'Analyzes Chinese port/rail infrastructure, external debt, and Bab el-Mandeb shipping tensions.',
-    },
+      "id": 3,
+      "citationId": "economy-roape-botswanas-2024-watershed-election-and-post-diamond",
+      "excerpt": "Analyzes Chinese port/rail infrastructure, external debt, and Bab el-Mandeb shipping tensions."
+    }
   ],
 };

@@ -7,7 +7,8 @@ export const venezuelaBolivarianData: CountryData = {
   flagEmoji: '🇻🇪',
   flagUrl: '/images/flags/venezuela.svg',
   coverImage: '/images/history/venezuela.jpg',
-  category: 'aes',
+  category: 'anti-imperialist',
+  categories: ['anti-imperialist', 'global-south'],
   era: '1999 to 2026',
   capital: 'Caracas',
   keyLeaders: ['Hugo Chávez', 'Nicolás Maduro', 'Diosdado Cabello', 'Delcy Rodríguez'],
@@ -161,66 +162,42 @@ International legal bodies and human rights organizations, including Amnesty Int
 
   sources: [
     {
-      id: 1,
-      label: 'Great Mission Housing Venezuela (GMVV) Official Milestones Report',
-      publisher: 'Ministry of Popular Power for Housing and Habitat (Venezuela)',
-      year: '2023',
-      excerpt: 'Over 4.9 million state-constructed housing units completed and delivered to working-class families free of speculative mortgage debt.',
+      "id": 1,
+      "citationId": "venezuela-great-mission-housing-venezuela-gmvv-official-mileston",
+      "excerpt": "Over 4.9 million state-constructed housing units completed and delivered to working-class families free of speculative mortgage debt."
     },
     {
-      id: 2,
-      label: 'Economic Sanctions as Collective Punishment: The Case of Venezuela',
-      publisher: 'Center for Economic and Policy Research (CEPR) - Mark Weisbrot and Jeffrey Sachs',
-      year: '2019',
-      url: 'https://cepr.net/images/stories/reports/venezuela-sanctions-2019-04.pdf',
-      excerpt: 'US sanctions reduced caloric intake, increased disease and mortality, caused over 40,000 deaths in 2017 to 2018 alone, and fit the definition of collective punishment under international law.',
+      "id": 2,
+      "citationId": "sachs-economic-sanctions-as-collective-punishment-the-case-of-ve-2",
+      "excerpt": "US sanctions reduced caloric intake, increased disease and mortality, caused over 40,000 deaths in 2017 to 2018 alone, and fit the definition of collective punishment under international law."
     },
     {
-      id: 3,
-      label: 'Building the Commune: Radical Democracy in Venezuela',
-      publisher: 'George Ciccariello-Maher / Verso Books',
-      year: '2016',
-      excerpt: 'In-depth historical materialist study of Venezuelan Communal Councils, popular assemblies, and working-class socialist democracy from the barrios to the Communes.',
+      "id": 3,
+      "citationId": "books-building-the-commune-radical-democracy-in-venezuela",
+      "excerpt": "In-depth historical materialist study of Venezuelan Communal Councils, popular assemblies, and working-class socialist democracy from the barrios to the Communes."
     },
     {
-      id: 4,
-      label: 'Donald Trump Public Address Confession on Venezuelan Oil',
-      publisher: 'North Carolina Speech Broadcast / Reuters and Associated Press Records',
-      year: '2023',
-      url: 'https://www.reuters.com/',
-      excerpt: 'Former US President Donald Trump publicly admitting the imperialist motive: "When I left, Venezuela was ready to collapse. We would have taken it over; we would have gotten all that oil."',
+      "id": 4,
+      "citationId": "records-donald-trump-public-address-confession-on-venezuelan-oil"
     },
     {
-      id: 5,
-      label: 'Analysis of the 2026 US Military Intervention and Sovereign Venezuelan Defense',
-      publisher: 'Tricontinental: Institute for Social Research / Monthly Review',
-      year: '2026',
-      excerpt: 'Comprehensive political economy analysis of the 2026 US military intervention, imperialist oil interests, lawfare rendition operations, and popular communal resistance.',
+      "id": 5,
+      "citationId": "review-analysis-of-the-2026-us-military-intervention-and-soverei"
     },
     {
-      id: 6,
-      label: 'USA Aggression Against Venezuela Further Weakens Rules-Based Order',
-      publisher: 'Amnesty International News and Human Rights Documentation',
-      year: '2026',
-      url: 'https://www.amnesty.org/en/latest/news/2026/02/usa-aggression-against-venezuela-further-weakens-rules-based-order/',
-      excerpt: 'Legal and human rights analysis denouncing US unilateral military aggression against Venezuela in February 2026 as a violation of sovereign equality and international law.',
+      "id": 6,
+      "citationId": "documentation-usa-aggression-against-venezuela-further-weakens-r",
+      "excerpt": "Legal and human rights analysis denouncing US unilateral military aggression against Venezuela in February 2026 as a violation of sovereign equality and international law."
     },
     {
-      id: 7,
-      label: 'One Hundred Years of British Interference in Venezuela',
-      publisher: 'Declassified UK - Ana Maria Monjardino and John McEvoy',
-      year: '2026',
-      url: 'https://www.declassifieduk.org/one-hundred-years-of-british-interference-in-venezuela/',
-      excerpt: 'Archival investigation detailing a century of British state and corporate intervention to control Venezuelan oil, including 2001 Blair-Chávez oil pressure.',
+      "id": 7,
+      "citationId": "mcevoy-one-hundred-years-of-british-interference-in-venezuela",
+      "excerpt": "Archival investigation detailing a century of British state and corporate intervention to control Venezuelan oil, including 2001 Blair-Chávez oil pressure."
     },
     {
-      id: 8,
-      label: 'How Britain Helped Trump Destabilise Venezuela',
-      publisher: 'Declassified UK - John McEvoy',
-      year: '2026',
-      url: 'https://www.declassifieduk.org/how-britain-helped-trump-destabilise-venezuela/',
-      excerpt: 'Investigative report uncovering British government complicity in Venezuelan regime change, including the secret Foreign Office "Venezuela Reconstruction Unit" (VRU) and Bank of England gold freeze.',
-    },
+      "id": 8,
+      "citationId": "mcevoy-how-britain-helped-trump-destabilise-venezuela"
+    }
   ],
 };
 

@@ -80,32 +80,20 @@ Following 2017's devastating Hurricane Irma (which damaged 95% of structures on 
 
   sources: [
     {
-      id: 1,
-      label: 'Betty\'s Hope: The History of an Antiguan Sugar Plantation',
-      publisher: 'Brian Dyde / Karia Press',
-      year: '1999',
-      excerpt: 'Historical study of total sugar monocrop plantation enclosure and slave labor at Betty\'s Hope estate in Antigua.',
+      "id": 1,
+      "citationId": "press-bettys-hope-the-history-of-an-antiguan-sugar-plantation"
     },
     {
-      id: 2,
-      label: 'The 1736 Prince Klaas Slave Conspiracy in Antigua',
-      publisher: 'David Barry Gaspar / Johns Hopkins University Press',
-      year: '1985',
-      excerpt: 'Detailed historical analysis of the island-wide armed slave conspiracy led by Prince Klaas against British plantocrats.',
+      "id": 2,
+      "citationId": "press-the-1736-prince-klaas-slave-conspiracy-in-antigua"
     },
     {
-      id: 3,
-      label: 'Fan the Flame: Religion, Storytelling and Liberation in Antigua',
-      publisher: 'Paget Henry / University of Virginia Press',
-      year: '2000',
-      excerpt: 'Marxist philosophical study by Paget Henry analyzing V.C. Bird\'s trade union movement and Tim Hector\'s ACLM.',
+      "id": 3,
+      "citationId": "press-fan-the-flame-religion-storytelling-and-liberation-in-anti"
     },
     {
-      id: 4,
-      label: 'Barbuda: Communal Land Tenure and Neo-Liberal Enclosure',
-      publisher: 'Barbuda Land Rights Movement / UWI Press',
-      year: '2018',
-      excerpt: 'Report on Barbuda\'s post-emancipation communal land system and contemporary struggles against private developer enclosure.',
-    },
+      "id": 4,
+      "citationId": "press-barbuda-communal-land-tenure-and-neo-liberal-enclosure"
+    }
   ],
 };

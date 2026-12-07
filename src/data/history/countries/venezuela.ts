@@ -137,74 +137,40 @@ In a striking confirmation of imperialist political economy, energy market data 
 
   sources: [
     {
-      id: 1,
-      label: 'Great Mission Housing Venezuela (GMVV) Official Milestones Report',
-      publisher: 'Ministry of Popular Power for Housing and Habitat (Venezuela)',
-      year: '2023',
-      excerpt: 'Over 4.9 million state-constructed housing units completed and delivered to working-class families free of mortgage debt during the Bolivarian era.',
+      "id": 1,
+      "citationId": "venezuela-great-mission-housing-venezuela-gmvv-official-mileston"
     },
     {
-      id: 2,
-      label: 'Economic Sanctions as Collective Punishment: The Case of Venezuela',
-      publisher: 'Center for Economic and Policy Research (CEPR) - Mark Weisbrot and Jeffrey Sachs',
-      year: '2019',
-      url: 'https://cepr.net/images/stories/reports/venezuela-sanctions-2019-04.pdf',
-      excerpt: 'U.S. sanctions reduced caloric intake, increased disease and mortality, and fit the definition of collective punishment under international law.',
+      "id": 2,
+      "citationId": "sachs-economic-sanctions-as-collective-punishment-the-case-of-ve-2"
     },
     {
-      id: 3,
-      label: 'Building the Commune: Radical Democracy in Venezuela',
-      publisher: 'George Ciccariello-Maher / Verso Books',
-      year: '2016',
-      excerpt: 'Historical materialist study of the 1989 Caracazo uprising, the collapse of the Puntofijo oligarchy, and the rise of Venezuelan Communal Councils and Communes.',
+      "id": 3,
+      "citationId": "books-building-the-commune-radical-democracy-in-venezuela"
     },
     {
-      id: 4,
-      label: 'Donald Trump Public Address Confession on Venezuelan Oil',
-      publisher: 'North Carolina Speech Broadcast / Reuters and Associated Press Records',
-      year: '2023',
-      url: 'https://www.reuters.com/',
-      excerpt: 'Former US President Donald Trump publicly admitting the imperialist motive: "When I left, Venezuela was ready to collapse. We would have taken it over; we would have gotten all that oil."',
+      "id": 4,
+      "citationId": "records-donald-trump-public-address-confession-on-venezuelan-oil"
     },
     {
-      id: 5,
-      label: 'USA Aggression Against Venezuela Further Weakens Rules-Based Order',
-      publisher: 'Amnesty International News and Human Rights Documentation',
-      year: '2026',
-      url: 'https://www.amnesty.org/en/latest/news/2026/02/usa-aggression-against-venezuela-further-weakens-rules-based-order/',
-      excerpt: 'Legal and human rights analysis denouncing the February 2026 US unilateral military aggression against Venezuela as a violation of sovereign equality and international law.',
+      "id": 5,
+      "citationId": "documentation-usa-aggression-against-venezuela-further-weakens-r"
     },
     {
-      id: 6,
-      label: 'Venezuela Oil Exports Surge with US Refineries Taking in Half of Output',
-      publisher: 'Al Jazeera English / Energy Market Reports',
-      year: '2026',
-      url: 'https://www.aljazeera.com/news/2026/8/19/venezuela-oil-exports-surge-with-us-refineries-taking-in-half-of-output',
-      excerpt: 'Report detailing Venezuela\'s August 2026 crude oil export surge and US Gulf Coast refineries absorbing over 50% of Venezuelan oil exports.',
+      "id": 6,
+      "citationId": "reports-venezuela-oil-exports-surge-with-us-refineries-taking-in"
     },
     {
-      id: 7,
-      label: 'Tankers Wait a Month as Venezuela Hits an Oil Export Ceiling',
-      publisher: 'OilPrice.com / Global Energy News',
-      year: '2026',
-      url: 'https://oilprice.com/Latest-Energy-News/World-News/Tankers-Wait-a-Month-as-Venezuela-Hits-an-Oil-Export-Ceiling.html',
-      excerpt: 'Energy sector analysis of domestic oil export infrastructure bottlenecks and heavy crude tanker queues at Venezuelan ports in 2026.',
+      "id": 7,
+      "citationId": "news-tankers-wait-a-month-as-venezuela-hits-an-oil-export-ceilin"
     },
     {
-      id: 8,
-      label: 'One Hundred Years of British Interference in Venezuela',
-      publisher: 'Declassified UK - Ana Maria Monjardino and John McEvoy',
-      year: '2026',
-      url: 'https://www.declassifieduk.org/one-hundred-years-of-british-interference-in-venezuela/',
-      excerpt: 'Archival investigation detailing a century of British state and corporate intervention to control Venezuelan oil, including 1914 Shell concessions, the 1936 oil strike, and 1960s IRD propaganda campaigns.',
+      "id": 8,
+      "citationId": "mcevoy-one-hundred-years-of-british-interference-in-venezuela"
     },
     {
-      id: 9,
-      label: 'How Britain Helped Trump Destabilise Venezuela',
-      publisher: 'Declassified UK - John McEvoy',
-      year: '2026',
-      url: 'https://www.declassifieduk.org/how-britain-helped-trump-destabilise-venezuela/',
-      excerpt: 'Investigative report uncovering British government complicity in Venezuelan regime change, including the secret Foreign Office "Venezuela Reconstruction Unit" (VRU) and Bank of England gold freeze.',
-    },
+      "id": 9,
+      "citationId": "mcevoy-how-britain-helped-trump-destabilise-venezuela"
+    }
   ],
 };

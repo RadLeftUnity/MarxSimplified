@@ -1223,7 +1223,7 @@ export const antiColonialTerms: GlossaryTerm[] = [
   },
   {
     "term": "Zionist Settler-Colonialism",
-    "pattern": "zionist settler-colonialism|zionist settler colonialism|zionism|zionist regime|settler colonialism",
+    "pattern": "zionist settler-colonialism|zionist settler colonialism|zionism|zionist regime",
     "definition": "A nationalist political movement founded in late 19th-century Europe by Theodor Herzl, functioning as an imperialist-backed settler-colonial project aimed at establishing an ethno-exclusive Jewish state in historic Palestine through the displacement, land theft, and systemic elimination of the indigenous Arab Palestinian population.",
     "misconception": "A indigenous national liberation movement. As early Zionist leaders like Vladimir Jabotinsky explicitly acknowledged, Zionism is a settler-colonial enterprise relying on foreign imperialist military power (first the British Empire, then the US empire) to displace the indigenous population.",
     "example": "An imperialist-backed state erecting military checkpoints, demolishing indigenous Palestinian homes, constructing illegal settlements, and enforcing apartheid military law.",
@@ -1810,6 +1810,196 @@ export const antiColonialTerms: GlossaryTerm[] = [
     "definition": "A neocolonial monetary framework created by France in 1945 that forces 14 West and Central African nations to deposit 50% of their foreign currency reserves directly into the French Treasury. Pegged to the Euro, the CFA franc grants Paris veto power over regional monetary policy, restricts domestic credit, and facilitates capital flight to European banks.",
     "misconception": "That the CFA franc provides economic stability for African nations. Marxist political economy demonstrates that the currency functions as an instrument of monetary imperialism, stripping African sovereign states of central bank independence and subsidizing French industrial extraction.",
     "example": "A West African nation being legally required to deposit national gold and trade revenues into French Treasury accounts while facing foreign exchange shortages.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Marxism-Leninism"
+    ]
+  },
+  {
+    "term": "Settler Colonialism",
+    "pattern": "settler colonialism|settler-colonialism|settler colonial|settler-colonial|settler state|settler states",
+    "definition": "A distinct mode of colonial and capitalist expansion in which an imperial power permanently transfers its own population onto expropriated Indigenous lands, displacing, enclosing, or eliminating the native population rather than relying solely on extracting taxes or labor from them. Unlike franchise colonialism, settler colonialism establishes an ongoing settler state whose accumulation rests on permanent land theft and territorial replacement.",
+    "misconception": "That settler colonialism is merely a finished historical event from the distant past or a benign migration of pioneers. Marxist anti-colonial theory demonstrates that settler colonialism is an ongoing material structure of land dispossession, racial hierarchy, and imperialist strategic basing (as seen in the United States, Canada, Australia, New Zealand, apartheid South Africa, and Israel).",
+    "example": "European powers seizing Indigenous territories in North America and Australia to establish permanent agrarian and industrial capitalist states while confining surviving Indigenous nations to reservations.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Classical Marxism",
+      "Marxism-Leninism"
+    ]
+  },
+  {
+    "term": "Shanghai Cooperation Organization",
+    "pattern": "shanghai cooperation organization|shanghai cooperation organisation|sco",
+    "definition": "A Eurasian political, economic, and security organization founded in 2001 by China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan, later joined by India, Pakistan, Iran, and Belarus. Also known as the SCO, it coordinates counterterrorism, border security, and trade on the principles of non-interference and respect for sovereignty.",
+    "misconception": "That the SCO is an Eastern version of NATO. The SCO has no mutual defense clause, no integrated command, and no network of foreign military bases; it functions as a forum for regional coordination and keeping US forces out of Central Asia.",
+    "example": "Member states holding joint counterterrorism exercises and settling regional trade in local currencies.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Collective Security Treaty Organization",
+    "pattern": "collective security treaty organization|collective security treaty organisation|csto",
+    "definition": "A mutual defense alliance of former Soviet republics, currently including Russia, Belarus, Kazakhstan, Kyrgyzstan, and Tajikistan, built on the 1992 Collective Security Treaty and formalized as the CSTO in 2002. Members pledge to treat aggression against one as aggression against all.",
+    "misconception": "That the CSTO is a permanent occupying force. Its largest deployment, a short peacekeeping mission to Kazakhstan in January 2022, withdrew within about two weeks at the request of the Kazakh government.",
+    "example": "CSTO forces briefly securing infrastructure in Kazakhstan during the January 2022 unrest before withdrawing.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Eurasian Economic Union",
+    "pattern": "eurasian economic union|eaeu|eurasian customs union",
+    "definition": "A single market and customs union launched in 2015 by Russia, Belarus, Kazakhstan, Armenia, and Kyrgyzstan, allowing free movement of goods, capital, and labor. Also known as the EAEU, it grew out of the earlier Eurasian Customs Union and partially restores the economic links broken by the dissolution of the USSR.",
+    "misconception": "That the EAEU is a revival of Soviet socialism. It is a capitalist free trade arrangement between market economies, even though it reconnects supply chains first built under Soviet planning.",
+    "example": "A Kyrgyz worker legally taking a job in Russia without a work permit under EAEU labor mobility rules.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Capitalist Theory"
+    ]
+  },
+  {
+    "term": "Union State of Russia and Belarus",
+    "pattern": "union state of russia and belarus|union state",
+    "definition": "A supranational union created by the treaty Russia and Belarus signed on December 8, 1999, coordinating foreign policy, defense, energy, customs, and economic integration while each country remains formally sovereign.",
+    "misconception": "That Belarus has been annexed by Russia. Belarus keeps its own government, currency, army, and seat at the UN, while the Union State coordinates policy through joint programs adopted in 2021.",
+    "example": "Belarus receiving Russian natural gas at prices far below European market rates under Union State arrangements.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Africa Corps",
+    "pattern": "africa corps|russian africa corps|wagner group|pmc wagner|wagner pmc",
+    "definition": "A Russian Defense Ministry formation that took over the African operations of the private military company known as the Wagner Group after 2023, providing training and combat support to governments in Mali, Burkina Faso, Niger, and elsewhere that expelled French forces.",
+    "misconception": "That Russian military involvement in Africa is purely altruistic. A Marxist analysis notes its mixed character: it helped Sahel states end French military dominance, but the earlier Wagner operations were tied to private profit through mining concessions and faced documented reports of abuses.",
+    "example": "Russian advisors training Malian soldiers after the withdrawal of French Operation Barkhane in 2022.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Marxism-Leninism"
+    ]
+  },
+  {
+    "term": "International North-South Transport Corridor",
+    "pattern": "international north-south transport corridor|north-south transport corridor|instc",
+    "definition": "A multimodal network of rail, road, and sea routes linking Russia through the Caspian region and Iran to the Persian Gulf and India. Also known as the INSTC, it was founded by a 2000 agreement between Russia, Iran, and India.",
+    "misconception": "That the INSTC is only a minor regional railway. It offers a route between Europe, Russia, and South Asia that bypasses the Suez Canal and Western-controlled maritime chokepoints, reducing exposure to naval blockade and sanctions.",
+    "example": "Russian grain moving by rail through Azerbaijan and Iran to Persian Gulf ports for export to India.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Petrocaribe",
+    "pattern": "petrocaribe",
+    "definition": "An oil alliance launched in 2005 by Venezuela under Hugo Chávez enabling Caribbean and Central American states to purchase Venezuelan petroleum on concessional terms, deferring up to half of the invoice over twenty-five years at low interest or settling via goods and medical services.",
+    "misconception": "That Petrocaribe was reckless charity. It built regional energy solidarity outside IMF debt traps, allowing member states like Nicaragua, Jamaica, Haiti, and Dominica to direct public funds into electricity grids, housing, and social programs.",
+    "example": "Caribbean governments using deferred Petrocaribe oil payments to finance public clinics and agricultural cooperatives while US pressure pushed to dismantle the pact.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Operation Carlota",
+    "pattern": "operation carlota",
+    "definition": "The Cuban internationalist military mission launched in November 1975 in response to an urgent request from Agostinho Neto's MPLA government in Angola after apartheid South African armored columns and CIA-backed forces invaded to prevent Angolan independence.",
+    "misconception": "That Cuba acted as a Soviet proxy. Historical records confirm Cuba initiated Operation Carlota independently out of anti-colonial solidarity with African liberation, culminating in the 1988 victory at Cuito Cuanavale that forced South Africa out of Namibia and weakened the apartheid state.",
+    "example": "Cuban volunteers, soldiers, doctors, and teachers crossing the Atlantic to defend Angolan sovereignty against apartheid South African invasion.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Marxism-Leninism"
+    ]
+  },
+  {
+    "term": "Palestine Liberation Organization",
+    "pattern": "palestine liberation organization|palestine liberation organisation",
+    "definition": "A political and liberation umbrella organization founded in 1964 to unite Palestinian resistance factions against Israeli settler-colonial dispossession and achieve Palestinian national self-determination, recognized by the United Nations in 1974 as the sole legitimate representative of the Palestinian people.",
+    "misconception": "That the PLO has always shared a single strategy. It historically encompassed rival Marxist-Leninist factions like the PFLP alongside nationalist currents like Fatah before the 1993 Oslo Accords fractured the liberation strategy.",
+    "example": "Revolutionary Iran closing the Israeli mission in Tehran in February 1979 and handing it over to the Palestine Liberation Organization.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Sawaba Party",
+    "pattern": "sawaba party|sawaba",
+    "definition": "A left-wing anti-colonial party in Niger founded in 1954 by Djibo Bakary uniting labor unions, rural peasants, and pan-Africanists to campaign for a 'No' vote in Charles de Gaulle's 1958 French Community referendum and immediate sovereign independence.",
+    "misconception": "That Niger gained independence peacefully on popular terms. France rigged the 1958 referendum against Sawaba, outlawed the party in 1959, exiled its leaders, and installed a compliant neocolonial administration to protect French uranium interests.",
+    "example": "Sawaba militants organizing dockworkers and rural communities in 1958 to reject French neo-colonial autonomy.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Gezira Scheme",
+    "pattern": "gezira scheme|sudan plantations syndicate",
+    "definition": "A massive irrigated cotton-growing project established by British colonial authorities between the Blue and White Niles in Sudan in 1925 to supply long-staple raw cotton to Lancashire textile factories while subordinating peasant tenants to colonial quotas.",
+    "misconception": "That colonial infrastructure like the Gezira Scheme modernized Sudan for local benefit. It locked Sudan into raw cotton export dependency and enriched British cotton syndicates until tenant unions organized alongside Sudanese communists and nationalist forces.",
+    "example": "Tenant farmers in the Gezira Scheme striking against British colonial managers over cotton revenue shares while Atbara railway workers refused to move cargo.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Classical Marxism"
+    ]
+  },
+  {
+    "term": "SPLM/A",
+    "pattern": "sudan people's liberation movement|sudan peoples liberation movement|splm/a|splm|spla",
+    "definition": "The Sudan People's Liberation Movement and Army (SPLM/A), founded in 1983 by John Garang with backing from revolutionary Ethiopia to overthrow Khartoum's marginalization of the south and peripheral regions in favor of a secular, united 'New Sudan'. Following Garang's 2005 death and South Sudan's 2011 independence, the ruling SPLM fractured into rival military-patronage factions fighting over oil rents.",
+    "misconception": "That John Garang originally fought purely for southern secession. Until his death in 2005, Garang's declared program was a transformed, secular New Sudan redistributing wealth across all marginalized regions before oil-rent factionalism consumed the movement.",
+    "example": "SPLM/A units uniting southern rural recruits during the 1980s behind John Garang's New Sudan manifesto before elite splits triggered the 2013 civil war.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Royal Greenland Trading Department",
+    "pattern": "royal greenland trading department|kgh monopoly",
+    "definition": "The Danish Crown monopoly established in 1776 (Den Kongelige Grønlandske Handel, or KGH) that controlled all external trade, shipping, and retail prices in Greenland until 1950, buying Inuit seal skins, whale blubber, and fish at depressed colonial rates while marking up European supplies.",
+    "misconception": "That Danish governance of Greenland was uniquely benevolent philanthropy. Through the KGH trade monopoly and later 1953 county annexation, Copenhagen captured Inuit maritime surpluses and sheltered Greenland from UN decolonization oversight.",
+    "example": "Inuit hunters in Kalaallit Nunaat forbidden from trading with foreign vessels and required to sell catches at fixed KGH colonial stations.",
+    "theoryTags": [
+      "Anti-Colonial Socialism",
+      "Classical Marxism"
+    ]
+  },
+  {
+    "term": "Cod Wars",
+    "pattern": "cod wars|cod war",
+    "definition": "Three confrontations between Iceland and the United Kingdom (1958 to 1961, 1972 to 1973, and 1975 to 1976) in which unarmed Icelandic Coast Guard patrol boats used wire net-cutters against British commercial trawlers and Royal Navy frigates to win a 200-mile exclusive fishing zone.",
+    "misconception": "That the Cod Wars were a comical minor dispute. For Iceland's working fishers and republic, cutting British trawl lines and threatening to close the NATO base at Keflavik was a decisive defense of coastal resource sovereignty against British naval gunboat coercion.",
+    "example": "Icelandic patrol vessel Aegir using net-cutters to sever British trawler lines protected by Royal Navy frigates in 1975.",
+    "theoryTags": [
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Operation Barbarossa",
+    "pattern": "operation barbarossa|reichskommissariat ukraine|ostarbeiter",
+    "definition": "The June 22, 1941 Nazi German invasion of the Soviet Union, waging a racial war of annihilation aimed at exterminating Jewish populations, destroying Bolshevism, starving cities under the Hunger Plan, and enslaving Slavic populations as Ostarbeiter forced laborers across occupied territories such as Reichskommissariat Ukraine.",
+    "misconception": "That the Eastern Front was an ordinary geopolitical war between two states. Nazi imperialism aimed at settler-colonial depopulation and mass starvation across Eastern Europe until halted and defeated by the Soviet Red Army and anti-fascist partisans.",
+    "example": "Over five million residents of Soviet Ukraine murdered and over two million youths deported to German factories as Ostarbeiter forced laborers before the Red Army liberated Kyiv.",
+    "theoryTags": [
+      "Fascism Analysis",
+      "Marxism-Leninism"
+    ]
+  },
+  {
+    "term": "Communist Party of Ukraine",
+    "pattern": "communist party of ukraine",
+    "definition": "A Ukrainian Marxist-Leninist party reorganized in 1993 as a successor to the Soviet-era party that opposed post-1991 shock therapy privatization, oligarchic plunder, and NATO alignment until post-2014 decommunization bans and 2022 martial-law court rulings outlawed it alongside other left-wing parties.",
+    "misconception": "That post-2014 bans targeted only foreign espionage. The state prohibited communist symbols and outlawed eleven opposition and socialist parties while simultaneously permitting fascist paramilitary units such as the Azov Battalion to hold official state posts.",
+    "example": "Ukrainian courts permanently banning the Communist Party of Ukraine and confiscating party assets under 2022 wartime decrees.",
+    "theoryTags": [
+      "Marxism-Leninism",
+      "Anti-Colonial Socialism"
+    ]
+  },
+  {
+    "term": "Taiwan Relations Act",
+    "pattern": "taiwan relations act|seventh fleet",
+    "definition": "A 1979 US domestic statute passed after Washington switched formal diplomatic recognition from Taipei to the People's Republic of China under the One China Policy, preserving unofficial military arms sales and strategic ambiguity in order to keep Taiwan tied to the US First Island Chain following the 1950 US Seventh Fleet intervention in the Taiwan Strait.",
+    "misconception": "That US policy toward Taiwan is purely defensive humanitarian support. Since the Seventh Fleet blockade in June 1950 and the 1954 Mutual Defense Treaty, Washington has treated Taiwan as a strategic forward hub for regional military containment and semiconductor supply-chain control.",
+    "example": "Successive US administrations approving tens of billions of dollars in Lockheed Martin and Raytheon arms sales under the Taiwan Relations Act.",
     "theoryTags": [
       "Anti-Colonial Socialism",
       "Marxism-Leninism"

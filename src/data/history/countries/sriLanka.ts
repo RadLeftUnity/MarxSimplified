@@ -80,26 +80,17 @@ In September and November 2024, voters rejected traditional elite parties, elect
 
   sources: [
     {
-      id: 1,
-      label: 'Kumari Jayawardena, The Rise of the Labor Movement in Ceylon (1953 Hartal and Plantation Unions)',
-      publisher: 'Duke University Press',
-      year: '1972',
-      excerpt: 'Classic Marxist history of Sri Lankan trade unions, LSSP, and anti-colonial labor struggles.',
+      "id": 1,
+      "citationId": "press-kumari-jayawardena-the-rise-of-the-labor-movement-in-ceylo"
     },
     {
-      id: 2,
-      label: 'Nira Wickramasinghe, Sri Lanka in the Modern Age (Bandaranaike Nationalizations and Civil War)',
-      publisher: 'Oxford University Press',
-      year: '2014',
-      excerpt: 'Covers 1970s nationalizations, 1977 neoliberalism, JVP uprisings, and the ethnic conflict.',
+      "id": 2,
+      "citationId": "press-nira-wickramasinghe-sri-lanka-in-the-modern-age-bandaranai"
     },
     {
-      id: 3,
-      label: 'Devaka Gunawardena and Jacobin: Sri Lanka\'s 2022 Aragalaya, IMF Debt, and 2024 NPP Victory',
-      url: 'https://jacobin.com/',
-      publisher: 'Jacobin',
-      year: '2024',
-      excerpt: 'Analyzes the 2022 uprising, Eurobond debt trap, and Anura Kumara Dissanayake\'s 2024 election.',
-    },
+      "id": 3,
+      "citationId": "jacobin-eurasianet-and-jacobin-kazakhstans-january-2022-uprising",
+      "excerpt": "Analyzes the 2022 uprising, Eurobond debt trap, and Anura Kumara Dissanayake's 2024 election."
+    }
   ],
 };

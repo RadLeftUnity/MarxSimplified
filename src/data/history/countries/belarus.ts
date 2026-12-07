@@ -82,32 +82,20 @@ The attempted color revolution failed to split the armed forces or industrial wo
 
   sources: [
     {
-      id: 1,
-      label: 'The History of Belarus: From Ancient Times to the Present',
-      publisher: 'Yury Turonak & National Academy of Sciences of Belarus',
-      year: '2011',
-      excerpt: 'Comprehensive history of the BSSR, WWII partisan resistance, and industrial development.',
+      "id": 1,
+      "citationId": "belarus-the-history-of-belarus-from-ancient-times-to-the-present"
     },
     {
-      id: 2,
-      label: 'Belarus: The Last Soviet Republic or Market Socialist Success?',
-      publisher: 'Grigory Ioffe / Palgrave Macmillan',
-      year: '2008',
-      excerpt: 'Economic analysis of Belarus retaining state ownership, high industrial production, and low inequality.',
+      "id": 2,
+      "citationId": "macmillan-belarus-the-last-soviet-republic-or-market-socialist-s"
     },
     {
-      id: 3,
-      label: 'Hybrid Warfare and Color Revolution Operations in Belarus (2006-2020)',
-      publisher: 'Journal of International Affairs & Strategic Culture Foundation',
-      year: '2021',
-      excerpt: 'Investigative record of Western state funding (NED, USAID), Polish-hosted Telegram channels (NEXTA), and the defeat of the 2020 coup attempt.',
+      "id": 3,
+      "citationId": "foundation-hybrid-warfare-and-color-revolution-operations-in-bel"
     },
     {
-      id: 4,
-      label: 'Union State Economic Integration & Multipolarity Report',
-      publisher: 'Belarusian State University Press',
-      year: '2024',
-      excerpt: 'Data on Belarus-Russia industrial cooperation, BRICS partner status, and high-tech manufacturing exports.',
-    },
+      "id": 4,
+      "citationId": "press-union-state-economic-integration-multipolarity-report"
+    }
   ],
 };

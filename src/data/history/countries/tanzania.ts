@@ -137,32 +137,20 @@ Tanzania maintains deep South-South diplomatic and trade cooperation with China,
 
   sources: [
     {
-      id: 1,
-      label: 'Maji Maji: The Anti-Colonial Uprising in German East Africa (1905-1907)',
-      publisher: 'G.C.K. Gwassa & John Iliffe / Tanzania Publishing House',
-      year: '1971',
-      excerpt: 'Historical materialist study of the Maji Maji rebellion, Kinjikitile Ngwale, and German colonial famine warfare.',
+      "id": 1,
+      "citationId": "house-maji-maji-the-anti-colonial-uprising-in-german-east-africa"
     },
     {
-      id: 2,
-      label: 'The Arusha Declaration and Ujamaa: Essays on Socialism',
-      publisher: 'Julius K. Nyerere / Oxford University Press',
-      year: '1968',
-      excerpt: 'First-hand compilation of Nyerere\'s speeches detailing Arusha Declaration land nationalization and Ujamaa philosophy.',
+      "id": 2,
+      "citationId": "press-the-arusha-declaration-and-ujamaa-essays-on-socialism"
     },
     {
-      id: 3,
-      label: 'The TAZARA Railway: China\'s Great Aid Project in Africa and the Southern African Liberation Struggles',
-      publisher: 'Jamie Monson / Indiana University Press (Africa\'s Freedom Railway)',
-      year: '2009',
-      excerpt: 'Landmark archival study of the 1,860km Chinese-built TAZARA railway, Chairman Mao\'s aid, and rear-base liberation training camps.',
+      "id": 3,
+      "citationId": "railway-the-tazara-railway-chinas-great-aid-project-in-africa-an"
     },
     {
-      id: 4,
-      label: 'Resource Nationalism and Economic Transformation in Tanzania',
-      publisher: 'Dan Paget / African Affairs',
-      year: '2021',
-      excerpt: 'Analysis of John Magufuli\'s mining tax reforms, Samia Suluhu Hassan\'s SGR railway, and China BRI partnerships.',
-    },
+      "id": 4,
+      "citationId": "affairs-resource-nationalism-and-economic-transformation-in-tanz"
+    }
   ],
 };
