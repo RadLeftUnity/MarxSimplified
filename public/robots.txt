@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marxsimplified.onrender.com/sitemap.xml

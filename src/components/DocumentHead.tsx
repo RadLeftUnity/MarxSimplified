@@ -34,6 +34,18 @@ export const DocumentHead: React.FC<DocumentHeadProps> = ({
       ? image
       : `${window.location.origin}${image.startsWith('/') ? '' : '/'}${image}`;
 
+    const canonicalUrl = url
+      ? url.split('#')[0].split('?')[0]
+      : `${window.location.origin}${window.location.pathname}`;
+
+    let canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonicalLink) {
+      canonicalLink = document.createElement('link');
+      canonicalLink.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalLink);
+    }
+    canonicalLink.setAttribute('href', canonicalUrl);
+
     // Standard Description
     setMetaTag('meta[name="description"]', 'name', 'description', description);
 
@@ -41,7 +53,7 @@ export const DocumentHead: React.FC<DocumentHeadProps> = ({
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
     setMetaTag('meta[property="og:description"]', 'property', 'og:description', description);
     setMetaTag('meta[property="og:image"]', 'property', 'og:image', fullImageUrl);
-    setMetaTag('meta[property="og:url"]', 'property', 'og:url', url);
+    setMetaTag('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
     setMetaTag('meta[property="og:type"]', 'property', 'og:type', type);
     setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', 'Marx Simplified');
 
