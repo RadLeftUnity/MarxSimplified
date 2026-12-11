@@ -171,5 +171,199 @@ export const venezuelaFaqs: FAQItem[] = [
       "color-revolution",
       "anti-imperialism"
     ]
+  },
+  {
+    "id": "venezuela-2002-coup-and-pdvsa-sabotage",
+    "question": "How did Hugo Chávez survive the 2002 US-backed coup and the oil-industry lockout?",
+    "category": "Venezuela",
+    "shortAnswer": "When business elites, corporate media, and right-wing generals kidnapped Hugo Chávez in April 2002 and dissolved the constitution, hundreds of thousands of working-class Venezuelans poured from the barrios alongside loyal soldiers to restore him within 48 hours, and oil workers later defeated an executive lockout by restarting PDVSA themselves.",
+    "detailedAnswer": "In April 2002, after Hugo Chávez passed land and hydrocarbons reforms redirecting oil royalties toward public education and healthcare, Venezuela's business federation (Fedecámaras), private TV networks, and US-linked opposition generals launched a coup.\n\nCoup plotters kidnapped Chávez, installed business leader Pedro Carmona as dictator, and immediately dissolved the National Assembly, Supreme Court, and 1999 Constitution while Washington rushed to recognize the junta. Private television stations blacked out news and aired cartoons as mass protests erupted. Within 48 hours, hundreds of thousands of working-class residents from Caracas's barrios surrounded the Miraflores Palace while rank-and-file soldiers and paratroopers refused orders to fire, forcing the coup plotters to flee and rescuing Chávez.\n\nEight months later, elite managers at state oil company PDVSA launched a devastating two-month lockout, shutting down tankers and sabotaging refineries to topple the government. Ordinary oil workers, engineers, and troops stepped in to restart production and break the sabotage, permanently breaking the old corporate elite's grip over Venezuela's oil wealth.",
+    "takeaways": [
+      "The April 2002 coup briefly installed business leader Pedro Carmona, who dissolved Congress and the Constitution with immediate US backing.",
+      "Mass working-class mobilization from the barrios and loyal rank-and-file soldiers reversed the coup in 48 hours.",
+      "During the 2002–2003 PDVSA executive lockout, oil workers stepped in to restart rigs and defeat economic sabotage.",
+      "Defeating the coup and lockout enabled Venezuela to redirect oil revenues into social missions."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "the-state-and-revolution",
+        "chapterId": "class-society-and-the-state",
+        "annotationId": "staterev-ch2-1",
+        "bookTitle": "The State and Revolution",
+        "chapterTitle": "Chapter 1: Class Society and the State",
+        "author": "V.I. Lenin",
+        "quote": "The state is a product and a manifestation of the irreconcilability of class antagonisms. The state arises where, when and insofar as class antagonism objectively cannot be reconciled.",
+        "summary": "Lenin restates the fundamental Marxist definition of the state as an organ of class rule arising solely because class conflicts cannot be peacefully harmonized within an exploitative society.",
+        "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "venezuela",
+        "countryName": "Venezuela",
+        "flagEmoji": "🇻🇪",
+        "summary": "Explore the April 2002 coup defeat, PDVSA workers' defense, and the Bolivarian Revolution.",
+        "timelinePhaseId": "venezuela-1999-2025-bolivarian-socialist-period"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2006-empires-workshop-latin-america-the-united-states-and-the-ma"
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism",
+      "Class Struggle"
+    ],
+    "glossaryTerms": [
+      "anti-imperialism",
+      "class-struggle",
+      "revolution"
+    ]
+  },
+  {
+    "id": "venezuela-bolivarian-missions-and-communes",
+    "question": "What did Venezuela's Bolivarian Missions and Communes actually achieve for working people?",
+    "category": "Venezuela",
+    "shortAnswer": "By redirecting oil revenues to the poor, Venezuela's Bolivarian Missions achieved UNESCO-certified illiteracy eradication, built free barrio clinics with Cuban doctors, constructed millions of public homes, cut extreme poverty sharply before US sanctions hit, and organized grassroots Communes.",
+    "detailedAnswer": "Before 1998, despite sitting atop the world's largest oil reserves, roughly half of Venezuelans lived in poverty while slums lacked clean water, clinics, and schools. Once the Bolivarian government asserted public control over PDVSA, it launched sweeping social programs known as the Missions.\n\nMission Robinson mobilized Cuban literacy advisors and Venezuelan volunteers to teach over 1.5 million adults to read and write, earning UNESCO recognition in 2005 for eliminating illiteracy. Mission Barrio Adentro built thousands of free neighbourhood clinics inside working-class hillsides, staffed initially by Cuban doctors, cutting infant mortality and expanding primary healthcare to millions who had never seen a physician. Later, the Great Housing Mission (Gran Misión Vivienda Venezuela) built millions of modern apartments for low-income families, while Mission Mercal subsidized basic groceries.\n\nAt the grassroots level, Hugo Chávez championed Comunas (Communes), federations of neighbourhood councils managing local water systems, bakeries, agricultural cooperatives, and participatory budgets so working-class communities could build direct democratic power from below.",
+    "takeaways": [
+      "Mission Robinson eliminated adult illiteracy in 2005 with UNESCO recognition.",
+      "Barrio Adentro brought free primary healthcare clinics directly into previously excluded working-class neighbourhoods.",
+      "The Great Housing Mission constructed millions of public homes for low-income families.",
+      "Grassroots Communes organize local participatory budgeting, food production, and community self-governance."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "anti-duhring",
+        "chapterId": "subject-matter-and-method",
+        "annotationId": "ad-18-5",
+        "bookTitle": "Anti-Dühring",
+        "chapterTitle": "Subject Matter and Method",
+        "author": "Friedrich Engels",
+        "quote": "In other words, the reason is that both the productive forces created by the modern capitalist mode of production and the system of distribution of goods established by it have come into crying contradiction with that mode of production itself, and in fact to such a degree that, if the whole of modern society is not to perish, a revolution in the mode of production and distribution must take place, a revolution which will put an end to all class distinctions.",
+        "summary": "Capitalist booms, crashes, and private appropriation clash with socialized production, making a socialist revolution an objective material necessity.",
+        "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "venezuela",
+        "countryName": "Venezuela",
+        "flagEmoji": "🇻🇪",
+        "summary": "Explore Venezuela's social missions, literacy gains, and grassroots Communes.",
+        "timelinePhaseId": "venezuela-1999-2025-bolivarian-socialist-period"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2006-empires-workshop-latin-america-the-united-states-and-the-ma"
+      }
+    ],
+    "relatedTopics": [
+      "Socialist Construction",
+      "Class Struggle"
+    ],
+    "glossaryTerms": [
+      "socialism",
+      "planned-economy"
+    ]
+  },
+  {
+    "id": "venezuela-oil-dependency-and-capitalist-sector",
+    "question": "Is Venezuela fully socialist, or why does it still have private capitalists and oil dependency?",
+    "category": "Venezuela",
+    "shortAnswer": "Venezuela is not a fully socialist planned economy; it is an anti-imperialist transition state where the government nationalized oil and utilities while private capitalists still control most banking, food distribution, and retail, enabling hoarding and currency speculation alongside US sanctions.",
+    "detailedAnswer": "Media pundits routinely point to empty private supermarket shelves or billionaire elites in Caracas as proof that \"socialism failed.\" A basic Marxist class analysis shows why that framing misses the real structure of Venezuela's economy.\n\nWhile the Bolivarian government nationalized oil, electricity, telecommunications, and major steel and cement plants, the majority of Venezuela's non-oil economy remained in private capitalist hands. Private agribusiness, import monopolies, commercial banks, and retail chains continued to dominate food processing and distribution.\n\nBecause Venezuela's economy was historically distorted by a century of US oil extraction into importing most manufactured goods and food, domestic comprador capitalists routinely exploited subsidized state dollars to import goods cheaply, hoard basic staples, or smuggle subsidized fuel and food across the Colombian border for huge black-market profits. Over-reliance on oil exports also left the state budget vulnerable when oil prices crashed in 2014 and US sanctions severed access to spare parts and credit. Venezuela's experience shows why socialist transitions must diversify domestic industry and break private monopoly control over food and finance.",
+    "takeaways": [
+      "Private capitalists still control most retail, banking, and food distribution inside Venezuela.",
+      "Comprador elites exploited currency subsidies to hoard goods, smuggle fuel, and speculate against the bolívar.",
+      "A century of oil mono-export left Venezuela vulnerable to the 2014 oil crash and US sanctions.",
+      "Consolidating socialism requires diversifying domestic production and curbing private market sabotage."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "imperialism",
+        "chapterId": "iv-export-of-capital",
+        "annotationId": "imperialism-chapter7-1",
+        "bookTitle": "Imperialism, the Highest Stage of Capitalism",
+        "chapterTitle": "IV. Export of Capital",
+        "author": "V.I. Lenin",
+        "quote": "Typical of the old capitalism, when free competition held undivided sway, was the export of goods. Typical of the latest stage of capitalism, when monopolies rule, is the export of capital.",
+        "summary": "Under old competitive capitalism, nations exported physical manufactured goods. Under monopoly capitalism, wealthy nations export financial capital (loans and foreign investments) to extract perpetual dividends.",
+        "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "venezuela",
+        "countryName": "Venezuela",
+        "flagEmoji": "🇻🇪",
+        "summary": "Examine Venezuela's mixed economy, comprador sabotage, and transition challenges.",
+        "timelinePhaseId": "venezuela-1999-2025-bolivarian-socialist-period"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "sachs-economic-sanctions-as-collective-punishment-the-case-of-ve"
+      }
+    ],
+    "relatedTopics": [
+      "Socialist Transition",
+      "Imperialism and Colonialism"
+    ],
+    "glossaryTerms": [
+      "comprador-bourgeoisie",
+      "imperialism",
+      "socialism"
+    ]
+  },
+  {
+    "id": "venezuela-us-sanctions-and-gold-theft",
+    "question": "How did US sanctions, frozen assets, and UK gold seizures worsen Venezuela's crisis?",
+    "category": "Venezuela",
+    "shortAnswer": "Sweeping US financial and oil sanctions cut Venezuela off from global banking and its main export revenue, froze its US-based refiner Citgo, and enabled the Bank of England to seize over $1 billion in Venezuelan gold, causing an estimated 40,000+ excess civilian deaths in 2017–2018 alone [1].",
+    "detailedAnswer": "While domestic policy mistakes and the 2014 oil price drop created real economic strain, sweeping US financial sanctions turned a recession into a catastrophic humanitarian siege.\n\nBeginning in 2017, Washington banned Venezuela from refinancing debt in US financial markets, blocked state oil firm PDVSA from selling oil to US refineries, froze Citgo (worth billions in Venezuelan public assets), and threatened secondary sanctions against any foreign shipping company or bank doing business with Caracas. Simultaneously, the Bank of England refused to release roughly $1 to $2 billion of Venezuela's own national gold reserves stored in London vaults, handing legal recognition to unelected coup figure Juan Guaidó.\n\nAccording to a 2019 Center for Economic and Policy Research (CEPR) study by economists Jeffrey Sachs and Mark Weisbrot, these sanctions cut off foreign exchange needed for insulin, cancer drugs, food imports, and electrical grid repairs, directly contributing to over 40,000 excess deaths between 2017 and 2018 alone [1]. Economic warfare against civilians is designed to force regime change while blaming socialism for the wreckage.",
+    "takeaways": [
+      "US sanctions blocked PDVSA oil sales, barred debt refinancing, and froze Venezuela's Citgo assets.",
+      "The Bank of England withheld over $1 billion in Venezuelan national gold reserves from the elected government.",
+      "Economists Jeffrey Sachs and Mark Weisbrot estimated US sanctions caused over 40,000 excess deaths in 2017–2018.",
+      "Blocking food, medicine, and grid-repair imports is collective punishment disguised as \"democracy promotion.\""
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "imperialism",
+        "chapterId": "vii-imperialism-as-a-special-stage-of-capitalism",
+        "annotationId": "imperialism-chapter10-1",
+        "bookTitle": "Imperialism, the Highest Stage of Capitalism",
+        "chapterTitle": "VII. Imperialism as a Special Stage of Capitalism",
+        "author": "V.I. Lenin",
+        "quote": "If it were necessary to give the briefest possible definition of imperialism we should have to say that imperialism is the monopoly stage of capitalism.",
+        "summary": "Lenin provides the scientific definition of imperialism as monopoly finance capital executing economic and political coercion on a global scale.",
+        "coverGradient": "linear-gradient(135deg, #8B0000 0%, #2A0000 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "venezuela",
+        "countryName": "Venezuela",
+        "flagEmoji": "🇻🇪",
+        "summary": "Explore the impact of US sanctions and hybrid economic warfare on Venezuela.",
+        "timelinePhaseId": "venezuela-1999-2025-bolivarian-socialist-period"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "sachs-economic-sanctions-as-collective-punishment-the-case-of-ve",
+        "note": "Documents over 40,000 excess civilian deaths caused by US financial and oil sanctions on Venezuela."
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism"
+    ],
+    "glossaryTerms": [
+      "imperialism",
+      "anti-imperialism"
+    ]
   }
 ];

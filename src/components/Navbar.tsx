@@ -14,6 +14,7 @@ import {
   Menu,
   X,
 } from 'lucide-react';
+import { LanguageSelector } from './LanguageSelector';
 
 export type Theme = 'dark' | 'sepia' | 'high-contrast' | 'gray' | 'light';
 
@@ -158,6 +159,9 @@ export const Navbar: React.FC<NavbarProps> = ({
           <span>Text &amp; Display</span>
         </button>
 
+        {/* Language Translator Selector */}
+        <LanguageSelector />
+
         {/* Quick Theme Picker */}
         <div className="theme-toggle-group hide-mobile">
           <button
@@ -194,6 +198,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       {/* Mobile Compact Action Bar */}
       <div className="navbar-mobile-actions">
+        <LanguageSelector compact />
         <button
           type="button"
           onClick={() => handleMobileNav(onGoToSearch)}

@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-12-1",
-    "targetText": "Herr Dühring himself proclaims it to be a necessity that consciousness, and\ntherefore also thought and knowledge, can become manifest only in a series of\nindividual beings. We can only ascribe sovereignty to the thought of each of\nthese individuals in so far as we are not aware of any power which would be\nable to impose any idea forcibly on him, when he is of sound mind and wide\nawake. But as for the sovereign validity of the knowledge obtained by each\nindividual thought, we all know that there can be no talk of such a thing, and\nthat all previous experience shows that without exception such knowledge always\ncontains much more that is capable of being improved upon than that which\ncannot be improved upon, or is correct.",
-    "summary": "Engels resolves the paradox of human knowledge: individual human thought is limited and relative, yet humanity's collective scientific knowledge advances endlessly toward absolute truth through historical practice.",
-    "context": "This dialectical unity of relative and absolute truth later became a cornerstone of Lenin's Materialism and Empirio-Criticism.",
+    "targetText": "Herr Dühring himself proclaims it to be a necessity that consciousness, and\ntherefore also thought and knowledge, can become manifest only in a series of\nindividual beings.",
+    "summary": "Engels points out that human thought and knowledge only ever exist through a long succession of real, individual human beings across history.",
+    "context": "Knowledge is not a mystical absolute floating above society; it is produced by finite people living in specific eras.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
@@ -11,13 +11,103 @@
   },
   {
     "id": "ad-12-2",
+    "targetText": "But as for the sovereign validity of the knowledge obtained by each\nindividual thought, we all know that there can be no talk of such a thing, and\nthat all previous experience shows that without exception such knowledge always\ncontains much more that is capable of being improved upon than that which\ncannot be improved upon, or is correct.",
+    "summary": "Individual human knowledge is always limited and contains far more provisional ideas that need correction than final, unchangeable truths.",
+    "context": "Engels resolves this by showing that while individual knowledge is relative, humanity's collective science advances endlessly toward deeper truth.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-3",
     "targetText": "We might have made mention above also of the sciences which investigate the\nlaws of human thought, i.e., logic and dialectics. In these, however, eternal\ntruths do not fare any better. Herr Dühring declares that dialectics proper is\npure nonsense; and the many books which have been and are still being written\non logic provide abundant proof that here, too, final and ultimate truths are\nmuch more sparsely sown than some people believe.",
-    "summary": "In historical and social sciences, \"eternal truths\" are fewest of all: morality, law, and political economy are historically conditioned by class society and mode of production.",
-    "context": "Claiming eternal moral truths above class history is a classic bourgeois ideological illusion.",
+    "summary": "Even in logic and dialectics, the sciences of human thought itself, supposedly final and ultimate truths are rare and constantly debated.",
+    "context": "Dühring dismisses dialectics as nonsense while failing to see that formal logic alone cannot produce immutable cosmic truths.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-4",
+    "targetText": "The world of morals, \"just as much as the world of\ngeneral knowledge\", has \"its permanent principles and simple\nelements\". The moral principles stand \"above history and also above\nthe present differences in national characteristics... The special truths out\nof which, in the course of evolution, a more complete moral consciousness and,\nso to speak, conscience are built up, may, in so far as their ultimate basis is\nunderstood, claim a validity and range similar to the insights and applications\nof mathematics, Genuine truths are absolutely immutable",
+    "summary": "Dühring claims that moral principles stand above history and national differences, possessing the same eternal, unchangeable validity as mathematical truths.",
+    "context": "Engels sets up this idealist claim to dismantle it across mathematics, natural science, and human history.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-5",
+    "targetText": "Here once again we find the same contradiction as we found above, between\nthe character of human thought, necessarily conceived as absolute, and its\nreality in individual human beings all of whom think only limitedly. This is a\ncontradiction which can be resolved only in the course of infinite progress, in\nwhat is : at least practically for us : an endless succession of\ngenerations of mankind. In this sense human thought is just as much sovereign\nas not sovereign, and its capacity for knowledge just as much unlimited as\nlimited. It is sovereign and unlimited in its disposition, its vocation, its\npossibilities and its historical ultimate goal; it is not sovereign and it is\nlimited in its individual realisation and in reality at any particular\nmoment.",
+    "summary": "Engels resolves the paradox of human knowledge by showing it is unlimited in humanity's collective historical potential, yet limited in every individual and era.",
+    "context": "This dialectical view avoids both dogmatic absolutism (claiming final truth today) and relativistic skepticism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-6",
+    "targetText": "With the introduction of variable\nmagnitudes and the extension of their variability to the infinitely small and\ninfinitely large, mathematics, usually so strictly ethical, fell from grace; it\nate of the tree of knowledge, which opened up to it a career of most colossal\nachievements, but at the same time a path of error. The virgin state of\nabsolute validity and irrefutable proof of everything mathematical was gone for\never",
+    "summary": "Even mathematics lost its aura of absolute, controversy-free certainty once calculus introduced variable magnitudes and the infinitely small and large.",
+    "context": "Engels shows that in physics, chemistry, and geology, provisional hypotheses rapidly outnumber any supposed \"eternal truths\".",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-7",
+    "targetText": "And often\nenough discoveries, such as that of the cell, are made which compel us to\nrevise completely all formerly established final and ultimate truths in the\nrealm of biology, and to put whole piles of them on the scrap-heap once and for\nall.",
+    "summary": "In biology, major breakthroughs like cell theory repeatedly force scientists to discard old \"final truths\" and revise their understanding of living organisms.",
+    "context": "Because living nature involves complex, interconnected processes, biological knowledge advances piecemeal through historical research.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-8",
+    "targetText": "But eternal truths are in an even worse plight in the third, the historical,\ngroup of sciences, which study in their historical sequence and in their\npresent resultant state the conditions of human life, social relationships,\nforms of law and government, with their ideal superstructure in the shape of\nphilosophy, religion, art, etc.",
+    "summary": "In the historical and social sciences, eternal truths are rarest of all because social institutions, laws, and ideas are transitory products of specific epochs.",
+    "context": "Anyone hunting for immutable truths in human history comes away with only trivial platitudes, such as that humans must work to live.",
     "topics": [
       "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-9",
+    "targetText": "As soon as we apply the\nantithesis between truth and error outside of that narrow field which has been\nreferred to above it becomes relative and therefore unserviceable for exact\nscientific modes of expression, and if we attempt to apply it as absolutely\nvalid outside that field we really find ourselves altogether beaten: both poles\nof the antithesis become transformed into their opposites, truth becomes error\nand error truth. Let us take as an example the well-known Boyle's law.",
+    "summary": "Using Boyle's law for gases, Engels demonstrates that truth and error are relative opposites, since a scientific law holds true only within definite physical limits.",
+    "context": "Outside those limits, a valid law breaks down and turns into error, which is why real scientists speak in terms of conditions and approximations rather than eternal dogmas.",
+    "topics": [
       "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-12-10",
+    "targetText": "Alongside these we find the modern-bourgeois morality and beside it also the\nproletarian morality of the future, so that in the most advanced European\ncountries alone the past, present and future provide three great groups of\nmoral theories which are in force simultaneously and alongside each other.\nWhich, then, is the true one? Not one of them, in the sense of absolute\nfinality; but certainly that morality contains the maximum elements promising\npermanence which, in the present, represents the overthrow of the present,\nrepresents the future, and that is proletarian morality.",
+    "summary": "Engels points out that Christian-feudal, bourgeois, and proletarian moralities coexist in modern Europe, with proletarian morality pointing toward the future overthrow of class society.",
+    "context": "Rather than being timeless rules, ethical systems reflect the practical class position and economic relations of the people who hold them.",
+    "topics": [
+      "Historical Materialism",
       "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-12-11",
+    "targetText": "We maintain on the contrary that all moral\ntheories have been hitherto the product, in the last analysis, of the economic\nconditions of society obtaining at the time. And as society has hitherto moved\nin class antagonisms, morality has always been class morality; it has either\njustified the domination and the interests of the ruling class, or ever since\nthe oppressed class became powerful enough, it has represented its indignation\nagainst this domination and the future interests of the oppressed.",
+    "summary": "Every moral theory in history has grown out of the economic conditions of its era and served as class morality, either defending ruling-class power or expressing the resistance of the oppressed.",
+    "context": "A genuinely universal human morality standing above class antagonisms becomes possible only in a classless society.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Socialist Construction"
     ]
   }
 ]

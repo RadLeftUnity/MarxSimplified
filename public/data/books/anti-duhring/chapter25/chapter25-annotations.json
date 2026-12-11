@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-25-1",
-    "targetText": "\"In Herr Marx's view, wages represent only the\npayment of that labour-time during which the labourer is actually working to\nmake his own existence possible. But only a small number of hours is required\nfor this purpose; all the rest of the working-day, often so prolonged, yields a\nsurplus in which is contained what our author calls\n'surplus-value', or, expressed in everyday language, the earnings\nof capital. If we leave out of account the labour-time which at each stage of\nproduction is already contained in the instruments of labour and in the\npertinent raw material, this surplus part of the working-day is the share which\nfalls to the capitalist entrepreneur. The prolongation of the working-day is\nconsequently earnings of pure exploitation for the benefit of the\ncapitalist\" {D. K. G. 500-01}.",
-    "summary": "Engels corrects Dühring's distortion of Marx: workers are paid for the value of their labor-power (necessary labor-time), while the capitalist appropriates the unpaid surplus labor-time.",
-    "context": "Clarifying necessary versus surplus labor-time exposes the real mechanics of wage exploitation.",
+    "targetText": "\"In Herr Marx's view, wages represent only the\npayment of that labour-time during which the labourer is actually working to\nmake his own existence possible. But only a small number of hours is required\nfor this purpose; all the rest of the working-day, often so prolonged, yields a\nsurplus in which is contained what our author calls\n'surplus-value', or, expressed in everyday language, the earnings\nof capital.",
+    "summary": "Engels quotes and corrects Dühring's distorted summary of Marx, explaining that workers are paid for the value of their labour-power (necessary labour-time) while capitalists appropriate unpaid surplus labour-time.",
+    "context": "Distinguishing necessary labour from surplus labour exposes how exploitation works inside a \"fair\" wage contract.",
     "topics": [
       "Political Economy",
       "Wage Labor",
@@ -12,12 +12,83 @@
   },
   {
     "id": "ad-25-2",
-    "targetText": "Rent of possession, however, as we learn on page 188, is a\nphrase which covers both land rent and earnings of capital. Further, we find on\npage 174:",
+    "targetText": "The luxury character of production based on hired labour is not\nseriously dealt with at all, and the social constitution with its exploitatory\nfeatures is in no way recognised as the ultimate basis of white slavery.",
+    "summary": "Regarding period terminology, \"white slavery\" here is Dühring's nineteenth-century polemical phrase for European industrial wage-labour, reflecting how writers of that era contrasted wage exploitation with chattel slavery.",
+    "context": "Engels quotes Dühring's own words before refuting his economic misunderstandings of Marx.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-25-3",
+    "targetText": "Rent of possession, however, as we learn on page 188, is a\nphrase which covers both land rent and earnings of capital.",
     "summary": "Dühring lumps land rent and capitalist profit together as \"rent of possession,\" obscuring the distinct class relations between industrial capitalists, landlords, and wage-workers.",
     "context": "Scientific political economy must distinguish different forms of surplus-value rather than blurring them.",
     "topics": [
       "Political Economy",
       "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-25-4",
+    "targetText": "On page 542, Marx points out as one of\nRicardo's main shortcomings that he \"has not {...} investigated\nsurplus-value as such, i.e., independently of its particular forms, such as\nprofit, rent, etc.\", and that he therefore lumps together the laws of the\nrate of surplus-value and the laws of the rate of profit; against this Marx\nannounces: \"I shall show in Book III that, with a given rate of\nsurplus-value, we may have any number of rates of profit, and that various\nrates of surplus-value may, under given conditions, express themselves in a\nsingle rate of profit.\"",
+    "summary": "Unlike Ricardo and Dühring, Marx separates general surplus-value from its specific forms like profit and rent, noting that the rate of profit depends on total constant and variable capital rather than wages alone.",
+    "context": "Because different industries have different ratios of machinery and raw materials (constant capital) to living labor (variable capital), equal rates of surplus-value yield different rates of profit.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-25-5",
+    "targetText": "The capitalist who\nproduces surplus-value: i.e., who extracts unpaid labour directly from the\nlabourers, and fixes it in commodities, is, indeed, the first appropriator, but\nby no means the ultimate owner, of this surplus-value. He has to share it with\ncapitalists, with landowners, etc., who fulfil other functions in the complex\nof social production. Surplus-value, therefore, splits up into various parts.\nIts fragments fall to various categories of persons, and take various forms,\nindependent the one of the other, such as profit, interest, merchants'\nprofit, rent, etc.",
+    "summary": "Industrial capitalists do not keep all the surplus-value they extract; competition and property relations divide it into industrial profit, interest, commercial profit, and land rent.",
+    "context": "This passage refutes Dühring's false claim that Marx equates surplus-value with industrial profit alone.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-25-6",
+    "targetText": "according to Marx the immanent laws of\ncapitalist production assert themselves in the external movements of individual\nmasses of capital as coercive laws of competition, and in this form are brought\nhome to the mind and consciousness of the individual capitalist as the\ndirecting motives of his operations that therefore a scientific analysis of\ncompetition is not possible before we have a conception of the inner nature of\ncapital, just as the apparent motions of the heavenly bodies are not\nintelligible to any but him who is acquainted with their real motions, which\nare not directly perceptible by the senses",
+    "summary": "Marx treats competition as the outward mechanism through which the inner laws of capital operate, meaning one must understand value and surplus-value before analyzing market competition.",
+    "context": "Engels compares this to astronomy, where apparent planetary motions can only be understood once the underlying laws of motion are grasped.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-25-7",
+    "targetText": "Force distributes: what? Surely there must be something to\ndistribute, or even the most omnipotent force, with the best will in the world,\ncan distribute nothing. The earnings pocketed by the competing capitalists are\nsomething very tangible and solid. Force can seize them, but cannot\nproduce them.",
+    "summary": "Engels points out the fatal flaw in Dühring's theory that profit comes from political force; force can only redistribute wealth that has already been produced by labor.",
+    "context": "Without an economic explanation of how surplus-product is created in production, \"force\" explains nothing about the origin of profit.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-25-8",
+    "targetText": "We have seen,\nfirst, that this invocation of force is a lame subterfuge, a relegation of the\nproblem from the sphere of economics to that of politics, which is unable to\nexplain a single economic fact; and secondly, that it leaves unexplained the\norigin of force itself: and very prudently so, for otherwise it would have\nto come to the conclusion that all social power and all political force have\ntheir source in economic preconditions, in the mode of production and exchange\nhistorically given for each society at each period.",
+    "summary": "Appealing to \"force\" dodges economic analysis and hides the materialist truth that political power itself grows out of the historical mode of production and exchange.",
+    "context": "This summarizes the core disagreement between historical materialism and Dühring's idealist force theory.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ad-25-9",
+    "targetText": "For the rest,\nHerr Dühring has taken the name \"rent of possession\" [\"Besitzrente\"] from Rodbertus, who\nincluded both the rent of land and the rent of capital, or earnings of capital,\nunder the one term rent, so that Herr Dühring had only to add\n\"possession\" to it. *6 And so that no doubt may be\nleft of his plagiarism, Herr Dühring sums up, in his own way, the laws of the\nchanges of magnitude in the price of labour-power and in surplus-value which\nare developed by Marx in Chapter XV (page 539, et seqq., of\nCapital), and does it in such a manner that what falls to the rent of\npossession must be lost to wages, and vice versa, thereby reducing certain\nMarxian laws, so rich in content, to a tautology without content",
+    "summary": "Engels exposes Dühring's unacknowledged borrowing of the term \"rent\" from Rodbertus and his watered-down copying of Marx's laws of wages and surplus-value from Capital.",
+    "context": "Dühring's loud attacks on Capital serve to disguise how much of his own Cursus is quietly lifted from Marx and flattened into empty tautologies.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
     ]
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "ad-24-1",
     "targetText": "In thus showing how surplus-value arises, and how alone surplus-value can\narise under the domination of the laws regulating the exchange of commodities,\nMarx exposed the mechanism of the existing capitalist mode of production and of\nthe mode of appropriation based on it; he revealed the core around which the\nwhole existing social order has crystallised.",
-    "summary": "Marx solved the central riddle of political economy: surplus-value arises not from cheating in circulation, but from buying labor-power at its value and extracting unpaid surplus labor in production.",
+    "summary": "Marx solved the central riddle of political economy by showing that surplus-value arises not from cheating in circulation, but from buying labor-power at its value and extracting unpaid surplus labor in production.",
     "context": "Capital is not a mere physical tool; it is a definite historical social relation of exploitation.",
     "topics": [
       "Political Economy",
@@ -12,9 +12,82 @@
   },
   {
     "id": "ad-24-2",
-    "targetText": "It therefore arose historically, and on page 262 Herr Dühring\nonly tells us again what we have heard ten times before, when he explains its\norigin by means of the old familiar adventures of the two men, one of whom at\nthe dawn of history converted his means of production into capital by the use\nof force against the other. But not content with ascribing a historical\nbeginning to the social function through which alone a sum of values becomes\ncapital Herr Dühring prophesies that it will also have a historical end. It is\n\"precisely this which must disappear\" {262}. In ordinary parlance\nit is customary to call a phenomenon which arose historically and disappears\nagain historically, \"a historical phase\". Capital, therefore, is a\nhistorical phase not only according to Marx but also according to Herr Dühring,\nand we are consequently forced to the conclusion that we are among Jesuits\nhere. When two persons do the same thing, then it is not the same. [A paraphrase of a dictum from the comedy Adelphoe by\nthe Roman playwright Terentius (Act V, Scene 3).: Ed.]\nWhen Marx says that capital is a historical phase, that is a barren conception,\na bastard of historical and logical fantasy, in which the faculty of\ndiscernment perishes, together with all honesty in the use of concepts When\nHerr Dühring likewise presents capital as a historical phase that is proof of\nthe keenness of his economic analysis and of his definitive and most strictly\nscientific treatment in the sense of the exact disciplines.",
-    "summary": "Engels mocks Dühring's bourgeois fairy tale of capital arising from a thrifty individual saving up, contrasting it with Marx's historical account of primitive accumulation through violent dispossession.",
-    "context": "Capitalist property was forged through enclosures, colonial plunder, and state violence.",
+    "targetText": "It therefore arose historically, and on page 262 Herr Dühring\nonly tells us again what we have heard ten times before, when he explains its\norigin by means of the old familiar adventures of the two men, one of whom at\nthe dawn of history converted his means of production into capital by the use\nof force against the other.",
+    "summary": "Dühring tries to explain the origin of capital through a simplistic fable of two individuals, one dominating the other by force at the dawn of history.",
+    "context": "Marxism replaces such myths with the actual history of primitive accumulation, enclosures, and colonial plunder.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-24-3",
+    "targetText": "But not content with ascribing a historical\nbeginning to the social function through which alone a sum of values becomes\ncapital Herr Dühring prophesies that it will also have a historical end. It is\n\"precisely this which must disappear\" {262}. In ordinary parlance\nit is customary to call a phenomenon which arose historically and disappears\nagain historically, \"a historical phase\".",
+    "summary": "By admitting that capital had a historical beginning and must eventually disappear, Dühring accidentally concedes Marx's point that capital is a temporary historical phase.",
+    "context": "Capitalism is not an eternal law of nature, but a specific social system with a beginning and an end.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-24-4",
+    "targetText": "When Marx says that capital is a historical phase, that is a barren conception,\na bastard of historical and logical fantasy, in which the faculty of\ndiscernment perishes, together with all honesty in the use of concepts When\nHerr Dühring likewise presents capital as a historical phase that is proof of\nthe keenness of his economic analysis",
+    "summary": "Engels highlights Dühring's double standard, noting that he ridicules Marx for calling capital a historical phase, yet praises his own identical conclusion as brilliant science.",
+    "context": "This exposes the inconsistency of Dühring's polemic against Capital.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-24-5",
+    "targetText": "Marx then investigates the processes by which money is transformed into\ncapital, and finds, first, that the form in which money circulates as capital\nis the inversion of the form in which it circulates as the general equivalent\nof commodities. The simple owner of commodities sells in order to buy; he sells\nwhat he does not need, and with the money thus procured he buys what he does\nneed. The incipient capitalist starts by buying what he does not need\nhimself; he buys in order to sell, and to sell at a higher price, in order to\nget back the value of the money originally thrown into the transaction,\naugmented by an increment in money; and Marx calls this increment\nsurplus-value.",
+    "summary": "Capitalist circulation inverts simple commodity exchange; instead of selling to buy what one needs, the capitalist buys to sell for a greater sum of money, generating surplus-value.",
+    "context": "In Capital Volume I, Marx contrasts the circuit C-M-C (aimed at consumption) with M-C-M' (aimed at endless value expansion).",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-24-6",
+    "targetText": "Whence comes this surplus-value? It cannot come either from the buyer buying\nthe commodities under their value, or from the seller selling them above their\nvalue. For in both cases the gains and the losses of each individual cancel\neach other, as each individual is in turn buyer and seller. Nor can it come\nfrom cheating, for though cheating can enrich one person at the expense of\nanother, it cannot increase the total sum possessed by both, and therefore\ncannot augment the sum of the values in circulation.",
+    "summary": "Surplus-value cannot originate from buying cheap, selling dear, or cheating, because one person's gain in exchange is another's loss and adds no new total value.",
+    "context": "This is why Marx insists on explaining surplus-value under the assumption that all commodities exchange at their true values.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-24-7",
+    "targetText": "The value of the\nlabour-power, and the value which that labour-power creates in the\nlabour-process, are two different magnitudes. The owner of the money has paid\nthe value of a day's labour-power; his, therefore, is the use of it for a\nday : a whole day's labour. The circumstance that the value which\nthe use of it during one day creates is double its own value for a day\nis a piece of especially good luck for the buyer, but according to the laws of\nexchange of commodities by no means an injustice to the seller.",
+    "summary": "The secret of surplus-value lies in the gap between the cost of reproducing a worker's labor-power (say, 6 hours of labor) and the new value that worker creates across a full workday (say, 12 hours).",
+    "context": "Because the capitalist pays the full market value of labor-power, exploitation takes place cleanly within the rules of equal commodity exchange.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-24-8",
+    "targetText": "However, this creation of capital requires that one essential prerequisite\nbe fulfilled: \"For the conversion of his money into capital the owner of\nmoney must meet in the market with the free labourer, free in the\ndouble sense, that as a free man he can dispose of his labour-power as his own\ncommodity, and that on the other hand he has no other commodity for sale, is\nshort of everything necessary for the realisation of his labour-power.\"",
+    "summary": "Capitalism requires a historical class of \"doubly free\" workers who are legally free to sell their labor-power and simultaneously stripped of any means of production of their own.",
+    "context": "This condition emerged on a mass scale around the sixteenth century through the breakup of feudalism and the forcible expropriation of peasants.",
+    "topics": [
+      "Historical Materialism",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-24-9",
+    "targetText": "\"Capital,\" says Marx, \"has not invented surplus-labour.\nWherever a part of society possesses the monopoly of the means of production,\nthe labourer, free or not free, must add to the working-time necessary for his\nown maintenance an extra working-time in order to produce the means of\nsubsistence for the owners of the means of production.\" Surplus-labour,\nlabour beyond the time required for the labourer's own maintenance, and\nappropriation by others of the product of this surplus-labour, the exploitation\nof labour, is therefore common to all forms of society that have existed\nhitherto, in so far as these have moved in class antagonisms. But it is only\nwhen the product of this surplus-labour assumes the form of surplus-value, when\nthe owner of the means of production finds the free labourer: free from\nsocial fetters and free from possessions of his own: as an object of\nexploitation, and exploits him for the purpose of the production of\ncommodities: it is only then, according to Marx, that the means\nof production assume the specific character of capital.",
+    "summary": "While all class societies extract unpaid surplus labor, means of production only become capital when surplus labor is extracted as surplus-value from propertyless wage-workers producing commodities.",
+    "context": "Dühring blurs all historical distinctions by calling ancient slave estates and feudal manors \"capital.\"",
     "topics": [
       "Historical Materialism",
       "Political Economy",

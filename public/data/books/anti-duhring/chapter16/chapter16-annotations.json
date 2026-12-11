@@ -12,12 +12,104 @@
   },
   {
     "id": "ad-16-2",
-    "targetText": "Once again, therefore, it is no one but Herr Dühring who is mystifying us\nwhen he asserts that the negation of the negation is a stupid analogy invented\nby Hegel, borrowed from the sphere of religion and based on the story of the\nfall of man and his redemption {D. K. G. 504}. Men thought dialectically long\nbefore they knew what dialectics was, just as they spoke prose long before the\nterm prose existed. [An allusion to Molière's comedy Le Bourgeois\ngentilhomme, Act II, Scene 6 : Ed.] The law of negation of\nthe negation, which is unconsciously operative in nature and history and, until\nit has been recognised, also in our heads, was only first clearly formulated by\nHegel. And if Herr Dühring wants to operate with it himself on the quiet and it\nis only that he cannot stand the name, then let him find a better name. But if\nhis aim is to banish the process itself from thought, we must ask him to be so\ngood as first to banish it from nature and history and to invent a mathematical\nsystem in which -a x -a is not +a2 and in which\ndifferentiation and integration are prohibited under severe penalties.",
-    "summary": "The negation of the negation is a real, universal law of development in nature, history, and thought: each stage negates the previous one while preserving its positive achievements on a higher plane.",
-    "context": "From the sprouting barley seed to the transition from communal land to private property and back to socialized property, development spirals upward.",
+    "targetText": "Once again, therefore, it is no one but Herr Dühring who is mystifying us\nwhen he asserts that the negation of the negation is a stupid analogy invented\nby Hegel, borrowed from the sphere of religion and based on the story of the\nfall of man and his redemption {D. K. G. 504}.",
+    "summary": "Engels rejects Dühring's claim that the negation of the negation is a religious myth borrowed from Hegel, showing instead that it describes real historical and natural processes.",
+    "context": "Far from being a mystical formula, the negation of the negation summarizes how systems evolve through stages of conflict and renewal.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-16-3",
+    "targetText": "Men thought dialectically long\nbefore they knew what dialectics was, just as they spoke prose long before the\nterm prose existed.",
+    "summary": "People used dialectical reasoning long before philosophers named it, just as people spoke in prose before anyone invented the word prose.",
+    "context": "Dialectics is discovered by observing how nature, history, and human thought actually work.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-16-4",
+    "targetText": "The law of negation of\nthe negation, which is unconsciously operative in nature and history and, until\nit has been recognised, also in our heads, was only first clearly formulated by\nHegel.",
+    "summary": "The negation of the negation operates objectively in nature and society even when people are unaware of it; Hegel was simply the first to state it clearly.",
+    "context": "Recognizing this pattern helps us understand how socialized property can supersede private property at a higher technological level.",
     "topics": [
       "Dialectics and Philosophy",
       "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-16-5",
+    "targetText": "But if\nhis aim is to banish the process itself from thought, we must ask him to be so\ngood as first to banish it from nature and history and to invent a mathematical\nsystem in which -a x -a is not +a2 and in which\ndifferentiation and integration are prohibited under severe penalties.",
+    "summary": "Engels challenges Dühring to try banning the negation of the negation from mathematics, where multiplying two negatives produces a positive and calculus reverses differentiation through integration.",
+    "context": "Even basic algebra and calculus reflect the real-world pattern of a negation being negated into a new positive result.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-16-6",
+    "targetText": "The state of things brought about by the\nexpropriation of the expropriators is therefore characterised as the\nre-establishment of individual property, but on the basis of the\nsocial ownership of the land and of the means of production produced by labour\nitself. To anyone who understands plain talk this means that social ownership\nextends to the land and the other means of production, and individual ownership\nto the products, that is, the articles of consumption.",
+    "summary": "Engels clarifies what Marx meant by restoring individual property under socialism; land and factories are socially owned, while consumer goods belong to individuals.",
+    "context": "This refutes Dühring's caricature of a mystical property that is simultaneously private and collective.",
+    "topics": [
+      "Socialist Construction",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-16-7",
+    "targetText": "Along\nwith the constantly diminishing number of the magnates of capital, who usurp\nand monopolise all advantages of this process of transformation, grows the mass\nof misery, oppression, slavery, degradation, exploitation; but with this too\ngrows the revolt of the working class, a class always increasing in numbers,\nand disciplined, united, organised by the very mechanism of the process of\ncapitalist production itself. Capital becomes a fetter upon the mode of\nproduction, which has sprung up and flourished along with, and under it.\nConcentration of the means of production and socialisation of labour at last\nreach a point where they become incompatible with their capitalist integument.\nThis integument is burst asunder. The knell of capitalist private property\nsounds. The expropriators are expropriated.",
+    "summary": "Engels quotes Marx's famous conclusion in Capital showing how capitalist concentration socializes production and organizes the working class until private ownership becomes a barrier to be overthrown.",
+    "context": "This historical process is driven by economic concentration and class struggle, not by philosophical wordplay.",
+    "topics": [
+      "Revolution",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-16-8",
+    "targetText": "Let us take a grain of barley. Billions of such grains of barley are milled,\nboiled and brewed and then consumed. But if such a grain of barley meets with\nconditions which are normal for it, if it falls on suitable soil, then under\nthe influence of heat and moisture it undergoes a specific change, it\ngerminates; the grain as such ceases to exist, it is negated, and in its place\nappears the plant which has arisen from it, the negation of the grain. But what\nis the normal life-process of this plant? It grows, flowers, is fertilised and\nfinally once more produces grains of barley, and as soon as these have ripened\nthe stalk dies, is in its turn negated. As a result of this negation of the\nnegation we have once again the original grain of barley, but not as a single\nunit, but ten-, twenty- or thirtyfold.",
+    "summary": "A barley seed germinates into a plant (first negation), which then produces many new seeds and dies (second negation), multiplying the original seed.",
+    "context": "Engels uses this everyday biological cycle to strip the negation of the negation of any mystical aura.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-16-9",
+    "targetText": "In place\nofx and y, therefore, I have their negation, dx and\ndy, in the formulas or equations before me. I continue then to operate\nwith these formulas, treating dx and dy as quantities which\nare real, though subject to certain exceptional laws, and at a certain point I\nnegate the negation, i.e., I integrate the differential formula, and\nin place of dx and dy again get the real quantities\nx and y, and am then not where I was at the beginning, but by\nusing this method I have solved the problem on which ordinary geometry and\nalgebra might perhaps have broken their jaws in vain.",
+    "summary": "In calculus, differentiating variables into infinitesimals negates their ordinary values, and integrating them negates that negation to solve problems impossible for basic algebra.",
+    "context": "Mathematics itself achieves breakthroughs by temporarily negating quantities and then recovering them at a higher level of insight.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-16-10",
+    "targetText": "It is the same in history, as well. All civilised peoples begin with the\ncommon ownership of the land. With all peoples who have passed a certain\nprimitive stage, this common ownership becomes in the course of the development\nof agriculture a fetter on production. It is abolished, negated, and after a\nlonger or shorter series of intermediate stages is transformed into private\nproperty. But at a higher stage of agricultural development, brought about by\nprivate property in land itself, private property conversely becomes a fetter\non production, as is the case today both with small and large landownership.\nThe demand that it, too, should be negated, that it should once again be\ntransformed into common property, necessarily arises. But this demand does not\nmean the restoration of the aboriginal common ownership, but the institution of\na far higher and more developed form of possession in common which, far from\nbeing a hindrance to production, on the contrary for the first time will free\nproduction from all fetters and enable it to make full use of modern chemical\ndiscoveries and mechanical inventions.",
+    "summary": "Human land tenure moved from early communal ownership to private property and now toward socialist common ownership on a vastly higher technological foundation.",
+    "context": "Socialism does not return humanity to primitive scarcity; it combines collective ownership with modern science and machinery.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-16-11",
+    "targetText": "Negation in\ndialectics does not mean simply saying no, or declaring that something does not\nexist, or destroying it in any way one likes. Long ago Spinoza said: Omnis\ndeterminatio est negatio : every limitation or determination is at\nthe same time a negation. [64] And further: the kind of negation is here\ndetermined, firstly, by the general and, secondly, by the particular nature of\nthe process. I must not only negate, but also sublate the negation. I must\ntherefore so arrange the first negation that the second remains or becomes\npossible. How? This depends on the particular nature of each individual case.\nIf I grind a grain of barley, or crush an insect, I have carried out the first\npart of the action, but have made the second part impossible.",
+    "summary": "Dialectical negation is not blind destruction; it is a specific transformation that preserves the conditions for further development.",
+    "context": "Grinding a barley grain or crushing an insect destroys it completely, whereas planting the seed allows the negation of the negation to unfold.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
     ]
   }
 ]

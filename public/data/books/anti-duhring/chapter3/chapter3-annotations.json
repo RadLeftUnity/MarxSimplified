@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-3-1",
-    "targetText": "It was not my fault that I had to follow Herr Dühring into\nrealms where at best I can only claim to be a dilettante. In such cases\nI have for the most part limited myself to putting forward the correct,\nundisputed facts in opposition to my adversary's false or distorted assertions.\nThis applies to jurisprudence and in some instances also to natural science.\nIn other cases it has been a question of general views connected with the\ntheory of natural science : that is, a field where even the professional\nnatural scientist is compelled to pass beyond his own speciality and encroach\non neighbouring territory : territory on which he is therefore, as Herr\nVirchow has admitted, just as much a \"semi-initiate\" a as any one of us.\nI hope that in respect of minor inexactitudes and clumsiness of expression,\nI shall be granted the same indulgence as is shown to one another in this\ndomain.",
-    "summary": "Engels notes that refuting Dühring's sweeping claims required addressing physics, chemistry, biology, and mathematics using established scientific facts against speculative blunders.",
-    "context": "Engels emphasizes intellectual honesty about the limits of his specialist knowledge while defending dialectical materialism.",
+    "targetText": "It was not my fault that I had to follow Herr Dühring into\nrealms where at best I can only claim to be a dilettante. In such cases\nI have for the most part limited myself to putting forward the correct,\nundisputed facts in opposition to my adversary's false or distorted assertions.",
+    "summary": "Because Dühring claimed expertise in every field, Engels had to follow him into specialized topics, relying on established facts to correct Dühring's errors.",
+    "context": "Engels emphasizes intellectual modesty while still holding pseudo-scientific claims accountable to evidence.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
@@ -11,12 +11,92 @@
   },
   {
     "id": "ad-3-2",
-    "targetText": "Yet the advance of theoretical natural science may possibly make\nmy work to a great extent or even altogether superfluous. For the revolution\nwhich is being forced on theoretical natural science by the mere need to\nset in order the purely empirical discoveries great masses of which have\nbeen piled up, is of such a kind that it must bring the dialectical character\nof natural processes more and more to the consciousness even of those empiricists\nwho are most opposed to it. The old rigid antagonisms, the sharp, impassable\ndividing lines are more and more disappearing. Since even the last \"true\"\ngases have been liquefied, and since it has been proved that a body can\nbe brought into a condition in which the liquid and the gaseous forms are\nindistinguishable, the aggregate states have lost the last relics of their\nformer absolute character. [19]\nWith the thesis of the kinetic theory of gases, that in perfect gases at\nequal temperatures the squares of the speeds with which the individual\ngas molecules move are in inverse ratio to their molecular weights heat\nalso takes its place directly among the forms of motion which can be immediately\nmeasured as such. Whereas only ten years ago the great basic law of motion,\nthen recently discovered, was as yet conceived merely as a law of the conservation\nof energy, as the mere expression of the indestructibility and uncreatability\nof motion, that is, merely in its quantitative aspect, this narrow negative\nconception is being more and more supplanted by the positive idea of the\ntransformation of energy, in which for the first time the qualitative\ncontent of the process comes into its own, and the last vestige of an extramundane\ncreator is obliterated. That the quantity of motion (so-called energy)\nremains unaltered when it is transformed from kinetic energy (so-called\nmechanical force) into electricity, heat, potential energy, etc., and vice\nversa, no longer needs to be preached as something new; it serves as the\nalready secured basis for the now much more pregnant investigation into\nthe very process of transformation, the great basic process, knowledge\nof which comprises all knowledge of nature. And since biology has been\npursued in the light of the theory of evolution, one rigid boundary line\nof classification after another has been swept away in the domain of organic\nnature. The almost unclassifiable intermediate links are growing daily\nmore numerous, closer investigation throws organisms out of one class into\nanother, and distinguishing characteristics which almost became articles\nof faith are losing their absolute validity; we now have mammals that lay\neggs, and, if the report is confirmed, also birds that walk on all fours.\nYears ago Virchow was compelled, following on the discovery of the cell,\nto dissolve the unity of the individual animal being into a federation\nof cell-states : thus acting more progressively rather than scientifically\nand dialectically [20]\n: and now the conception of animal (therefore also human) individuality\nis becoming far more complex owing to the discovery of the white blood\ncorpuscles which creep about amoeba-like within the bodies of the higher\nanimals. It is however precisely the polar antagonisms put forward as irreconcilable\nand insoluble, the forcibly fixed lines of demarcation and class distinctions,\nwhich have given modern theoretical natural science its restricted, metaphysical\ncharacter. The recognition that these antagonisms and distinctions, though\nto be found in nature, are only of relative validity, and that on the other\nhand their imagined rigidity and absolute validity have been introduced\ninto nature only by our reflective minds : this recognition is the kernel\nof the dialectical conception of nature. It is possible to arrive at this\nrecognition because the accumulating facts of natural science compel us\nto do so; but one arrives at it more easily if one approaches the dialectical\ncharacter of these facts equipped with an understanding of the laws of\ndialectical thought. In any case natural science has now advanced so far\nthat it can no longer escape dialectical generalisation. However it will\nmake this process easier for itself if it does not lose sight of the fact\nthat the results in which its experiences are summarised are concepts,\nthat the art of working with concepts is not inborn and also is not given\nwith ordinary everyday consciousness, but requires real thought, and that\nthis thought similarly has a long empirical history, not more and not less\nthan empirical natural science. Only by learning to assimilate the results\nof the development of philosophy during the past two and a half thousand\nyears will it rid itself on the one hand of any natural philosophy standing\napart from it, outside it and above it, and on the other hand also of its\nown limited method of thought, which is its inheritance from English empiricism.",
-    "summary": "Engels predicts that the sheer accumulation of empirical discoveries in physics, chemistry, and biology will compel natural scientists to abandon static metaphysics for dialectics.",
-    "context": "Developments in relativity, quantum mechanics, and evolutionary biology subsequently confirmed this dialectical trajectory.",
+    "targetText": "In other cases it has been a question of general views connected with the\ntheory of natural science : that is, a field where even the professional\nnatural scientist is compelled to pass beyond his own speciality and encroach\non neighbouring territory : territory on which he is therefore, as Herr\nVirchow has admitted, just as much a \"semi-initiate\" a as any one of us.",
+    "summary": "When discussing broad scientific theory, even professional specialists must step outside their narrow fields and become generalists.",
+    "context": "This justifies why philosophers and social theorists can legitimately examine the broader implications of natural science.",
+    "topics": [
+      "Theory and Philosophy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-3-3",
+    "targetText": "For the revolution\nwhich is being forced on theoretical natural science by the mere need to\nset in order the purely empirical discoveries great masses of which have\nbeen piled up, is of such a kind that it must bring the dialectical character\nof natural processes more and more to the consciousness even of those empiricists\nwho are most opposed to it.",
+    "summary": "Engels argues that the sheer flood of new scientific discoveries is forcing even anti-philosophical scientists to recognize that nature works dialectically.",
+    "context": "Rather than imposing dialectics from outside, Engels sees it emerging from science's own empirical findings.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-3-4",
+    "targetText": "That the quantity of motion (so-called energy)\nremains unaltered when it is transformed from kinetic energy (so-called\nmechanical force) into electricity, heat, potential energy, etc., and vice\nversa, no longer needs to be preached as something new; it serves as the\nalready secured basis for the now much more pregnant investigation into\nthe very process of transformation",
+    "summary": "Physics has moved beyond simply saying energy is conserved to studying how different forms of energy, like heat, electricity, and mechanical motion, actively transform into one another.",
+    "context": "For Engels, studying these qualitative transformations leaves no room for an outside creator setting the universe in motion.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-3-5",
+    "targetText": "And since biology has been\npursued in the light of the theory of evolution, one rigid boundary line\nof classification after another has been swept away in the domain of organic\nnature. The almost unclassifiable intermediate links are growing daily\nmore numerous, closer investigation throws organisms out of one class into\nanother, and distinguishing characteristics which almost became articles\nof faith are losing their absolute validity",
+    "summary": "Evolutionary biology has broken down rigid, permanent categories in nature, revealing countless transitional species that blur old dividing lines.",
+    "context": "Darwin's theory of evolution provided key scientific backing for the dialectical view that species change and develop over time.",
     "topics": [
       "Dialectics and Philosophy",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-3-6",
+    "targetText": "The recognition that these antagonisms and distinctions, though\nto be found in nature, are only of relative validity, and that on the other\nhand their imagined rigidity and absolute validity have been introduced\ninto nature only by our reflective minds : this recognition is the kernel\nof the dialectical conception of nature.",
+    "summary": "Engels defines the core of dialectical thinking about nature, noting that sharp oppositions exist in reality, while their rigid, absolute separation is imposed by human minds rather than nature itself.",
+    "context": "Dialectics sees boundaries in nature as relative and fluid rather than fixed forever.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-3-7",
+    "targetText": "In any case natural science has now advanced so far\nthat it can no longer escape dialectical generalisation. However it will\nmake this process easier for itself if it does not lose sight of the fact\nthat the results in which its experiences are summarised are concepts,\nthat the art of working with concepts is not inborn and also is not given\nwith ordinary everyday consciousness, but requires real thought",
+    "summary": "Natural science can no longer avoid big-picture philosophical thinking, and working effectively with scientific concepts requires trained theoretical thought rather than common sense alone.",
+    "context": "Engels urges scientists to learn from the history of philosophy so they do not fall into narrow empiricism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-3-8",
+    "targetText": "Besides, I must observe the\nrules of decency in literary warfare all the more strictly in his regard\nbecause of the despicable injustice that has since been done to him by\nthe University of Berlin. It is true that the University has not gone unpunished.\nA university which so abases itself as to deprive Herr Dühring, in\ncircumstances which are well known, of his academic freedom [12]\nmust not be surprised to find Herr Schweninger forced on it in circumstances\nwhich are equally well known.",
+    "summary": "Engels refuses to alter his 1878 text in later editions out of fairness to Dühring, who had been stripped of his teaching post at the University of Berlin.",
+    "context": "In 1877, Berlin University revoked Dühring's teaching license for criticizing fellow professors; Engels notes the irony that the state later forced Bismarck's personal doctor, Ernst Schweninger, onto the faculty.",
+    "topics": [
+      "Theory and Philosophy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ad-3-9",
+    "targetText": "It goes without saying that my recapitulation of mathematics and\nthe natural sciences was undertaken in order to convince myself also in\ndetail : of what in general I was not in doubt : that in nature, amid\nthe welter of innumerable changes, the same dialectical laws of motion\nforce their way through as those which in history govern the apparent fortuitousness\nof events; the same laws which similarly form the thread running through\nthe history of the development of human thought and gradually rise to consciousness\nin thinking man; the laws which Hegel first developed in all-embracing\nbut mystic form, and which we made it one of our aims to strip of this\nmystic form and to bring clearly before the mind in their complete simplicity\nand universality.",
+    "summary": "Engels explains that his eight-year study of math and science confirmed that the same dialectical laws of motion operate in nature, human history, and thought, once freed from Hegel's mystical idealism.",
+    "context": "Hegel discovered the general laws of dialectics (such as quantity turning into quality) but presented them as movements of an abstract World Spirit rather than material reality.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-3-10",
+    "targetText": "Only by learning to assimilate the results\nof the development of philosophy during the past two and a half thousand\nyears will it rid itself on the one hand of any natural philosophy standing\napart from it, outside it and above it, and on the other hand also of its\nown limited method of thought, which is its inheritance from English empiricism.",
+    "summary": "Engels concludes that scientists must study the 2,500-year history of philosophy to escape both detached speculative systems and the narrow limits of English empiricism.",
+    "context": "English empiricism (associated with Francis Bacon and John Locke) excelled at cataloging isolated facts but struggled to grasp dynamic interconnections.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
     ]
   }
 ]

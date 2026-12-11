@@ -11,9 +11,89 @@
   },
   {
     "id": "ad-11-2",
-    "targetText": "That organic exchange of matter is the most general and most characteristic\nphenomenon of life has been said times out of number during the last thirty\nyears by physiological chemists and chemical physiologists, and it is here\nmerely translated by Herr Dühring into his own elegant and clear language. But\nto define life as organic metabolism is to define life as : life; for\norganic exchange of matter or metabolism with plastically creating\nschematisation is in fact a phrase which itself needs explanation through life,\nexplanation through the distinction between the organic and the inorganic, that\nis, that which lives and that which does not live. This explanation therefore\ndoes not get us any further.",
-    "summary": "Engels defines life materially through metabolism (the continuous self-renewal and exchange of matter in albuminous bodies), stripping away both vitalism and crude mechanism.",
-    "context": "This materialist definition of life focuses on active process rather than static substance.",
+    "targetText": "That organic exchange of matter is the most general and most characteristic\nphenomenon of life has been said times out of number during the last thirty\nyears by physiological chemists and chemical physiologists, and it is here\nmerely translated by Herr Dühring into his own elegant and clear language.",
+    "summary": "Engels notes that scientists had already long recognized metabolism (the organic exchange of matter) as the defining feature of life, so Dühring is not saying anything original.",
+    "context": "Engels strips away Dühring's pretentious phrasing to credit the actual biologists and chemists who studied metabolism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-3",
+    "targetText": "But\nto define life as organic metabolism is to define life as : life; for\norganic exchange of matter or metabolism with plastically creating\nschematisation is in fact a phrase which itself needs explanation through life,\nexplanation through the distinction between the organic and the inorganic",
+    "summary": "Defining life merely as \"organic metabolism\" is circular reasoning, because the word \"organic\" already assumes we know what living matter is.",
+    "context": "Engels goes on to explain life materially as a continuous process of self-renewal in protein-based bodies.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-4",
+    "targetText": "Moreover, a person who can talk of \"gravitating\natoms\" {81}, as Herr Dühring does (p. 131) {D. Ph.}, only proves\nthat he is completely \"in the dark\" as\nto the difference between atoms and molecules. As is well known, it is only\nchemical action, and not gravitation or other mechanical or physical forms of\nmotion, that is explained by atoms.",
+    "summary": "Engels points out Dühring's basic scientific blunder in confusing atoms with molecules when discussing gravity and chemical reactions.",
+    "context": "In nineteenth-century physics and chemistry, molecules were the units of physical motion while atoms explained chemical combination.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-5",
+    "targetText": "All organic bodies, except the very lowest, consist of cells, small granules\nof albumen which are only visible when considerably magnified, with a nucleus\ninside.",
+    "summary": "Engels introduces cell theory, explaining that nearly all living organisms are built from microscopic protein-based cells containing a nucleus.",
+    "context": "The discovery of the cell by Schleiden and Schwann was one of the three great nineteenth-century scientific breakthroughs praised by Engels.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-6",
+    "targetText": "Through such repeated\ncell fission the whole animal is gradually developed in full out of the\nembryonal vesicle of the animal egg, after it has been fertilised, and the\nreplacement of used-up tissues is effected in the same way in the adult animal.\nTo call such a process composition, and to say that to describe it as\ndevelopment is \"pure imagination\" {D.\nPh. 126}, certainly indicates a person who : however difficult this may\nbe to believe at the present day : knows absolutely nothing of this\nprocess; here it is precisely and exclusively development that is\ngoing on",
+    "summary": "Engels shows that organisms grow from a fertilized egg through repeated cell division, proving that biological growth is genuine development rather than mechanical \"composition\".",
+    "context": "Dühring's proposal to replace the word \"development\" with \"composition\" reveals complete ignorance of modern embryology and cell biology.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-7",
+    "targetText": "The most simple type found in the whole of\norganic nature is the cell, and it certainly is the basis of the higher\norganisms. On the other hand, among the lowest organisms there are many which\nare far below the cell : the protamoeba, a simple albuminous particle\nwithout any differentiation whatever, and a whole series of other monera and\nall bladder seaweeds (Siphoneae).",
+    "summary": "Refuting Dühring's claim of a single uniform biological type, Engels notes that the simplest organisms like monera are undifferentiated protein particles even simpler than a cell.",
+    "context": "Biological life exhibits a rich continuum of forms rather than a rigid, single blueprint.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-8",
+    "targetText": "That these intermediate forms exist; that there are organisms\nof which we cannot say flatly whether they are plants or animals; that\ntherefore we are wholly unable to draw a sharp dividing line between plant and\nanimal : precisely this fact makes it a logical necessity for Herr\nDühring to establish a criterion of differentiation which in the same breath he\nadmits will not hold water! But we have absolutely no need to go back to the\ndoubtful territory between plants and animals; are the sensitive plants which\nat the slightest touch fold their leaves or close their flowers, are the\ninsect-eating plants devoid of the slightest trace of sensation",
+    "summary": "Intermediate organisms and sensitive or carnivorous plants disprove Dühring's rigid wall between plants and animals, showing that sensation is not restricted to creatures with nerves.",
+    "context": "Engels uses concrete botanical examples to dismantle Dühring's metaphysical divisions in nature.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-9",
+    "targetText": "Life is the mode of existence of albuminous bodies, and this mode\nof existence essentially consists in the constant self-renewal of the chemical\nconstituents of these bodies.",
+    "summary": "Engels offers his classic materialist definition of life as the mode of existence of protein (albuminous) bodies characterized by continuous chemical self-renewal.",
+    "context": "Rather than invoking mysterious vital forces, Engels grounds life in the specific chemistry of complex carbon and nitrogen compounds.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-11-10",
+    "targetText": "But what with non-living bodies is the cause of destruction, with albumen is\nthe fundamental condition of existence. From the moment when this\nuninterrupted metamorphosis of its constituents, this constant alternation of\nnutrition and excretion, no longer takes place in an albuminous body, the\nalbuminous body itself comes to an end, it decomposes, that is, dies.",
+    "summary": "Engels highlights the dialectical paradox of life, where constant chemical change destroys inanimate things like rusting metal, yet sustains living protein through nutrition and excretion.",
+    "context": "When this continuous self-renewal stops, the living organism dies and decays into ordinary inorganic matter.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"

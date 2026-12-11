@@ -2,7 +2,7 @@
   {
     "id": "ad-4-1",
     "targetText": "Modern socialism is, in its essence, the direct product of the recognition, on the one hand, of the class antagonisms existing in the society of today between proprietors and non-proprietors, between capitalists and wage-workers; on the other hand, of the anarchy existing in production.",
-    "summary": "Scientific socialism does not invent moral utopias out of thin air; it arises directly from observing two real contradictions of capitalism: class exploitation between owners and workers, and unplanned economic anarchy.",
+    "summary": "Scientific socialism does not invent moral utopias out of thin air; it arises directly from observing two real contradictions of capitalism, namely class exploitation between owners and workers, and unplanned economic anarchy.",
     "context": "Engels opens his General Introduction by contrasting scientific socialism with eighteenth-century rationalist philosophy and utopian socialism.",
     "topics": [
       "Political Economy",
@@ -12,9 +12,9 @@
   },
   {
     "id": "ad-4-2",
-    "targetText": "When we consider and reflect upon nature at large or the history of mankind or our own intellectual activity, at first we see the picture of an endless entanglement of relations and reactions in which nothing remains what, where and as it was, but everything moves, changes, comes into being and passes away. This primitive, naive but intrinsically correct conception of the world is that of ancient Greek philosophy, and was first clearly formulated by Heraclitus: everything is and is not, for everything is fluid, is constantly changing, constantly coming into being and passing away.",
-    "summary": "Engels outlines the dialectical worldview: nature, history, and thought form an interconnected web of motion, change, and mutual interaction rather than static, isolated things.",
-    "context": "This contrasts dialectics with the rigid \"either-or\" metaphysical mode of thought.",
+    "targetText": "When we consider and reflect upon nature at large or the history of mankind or our own intellectual activity, at first we see the picture of an endless entanglement of relations and reactions in which nothing remains what, where and as it was, but everything moves, changes, comes into being and passes away.",
+    "summary": "Looking closely at nature, history, or human thought reveals a vast web of interactions where nothing stays static and everything is constantly changing.",
+    "context": "This dynamic view of reality is the starting point of dialectical thinking.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
@@ -22,12 +22,105 @@
   },
   {
     "id": "ad-4-3",
-    "targetText": "An exact representation of the universe, of its evolution, of the development of mankind, and of the reflection of this evolution in the minds of men, can therefore only be obtained by the methods of dialectics with its constant regard to the innumerable actions and reactions of life and death, of progressive or retrogressive changes. And in this spirit the new German philosophy has worked. Kant began his career by resolving the stable solar system of Newton and its eternal duration, after the famous initial impulse had once been given, into the result of a historic process, the formation of the sun and all the planets out of a rotating nebulous mass. From this he at the same time drew the conclusion that, given this origin of the solar system, its future death followed of necessity. His theory half a century later was established mathematically by Laplace, and half a century after that the spectroscope proved the existence in space of such incandescent masses of gas in various stages of condensation. [26]",
-    "summary": "Only dialectical materialism, tracing constant interaction, emergence, and disappearance, can accurately represent cosmic, historical, and intellectual evolution.",
-    "context": "Engels bridges German classical philosophy and modern science into scientific socialism.",
+    "targetText": "This primitive, naive but intrinsically correct conception of the world is that of ancient Greek philosophy, and was first clearly formulated by Heraclitus: everything is and is not, for everything is fluid, is constantly changing, constantly coming into being and passing away.",
+    "summary": "Engels credits the ancient Greek philosopher Heraclitus with the early dialectical insight that everything is fluid and in constant transition.",
+    "context": "While ancient Greeks grasped change intuitively, modern dialectics grounds this insight in detailed scientific knowledge.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-4-4",
+    "targetText": "An exact representation of the universe, of its evolution, of the development of mankind, and of the reflection of this evolution in the minds of men, can therefore only be obtained by the methods of dialectics with its constant regard to the innumerable actions and reactions of life and death, of progressive or retrogressive changes.",
+    "summary": "Only dialectics, which tracks constant mutual interaction, growth, and decay, can accurately capture how the universe, human history, and human ideas evolve.",
+    "context": "This contrasts with rigid \"either-or\" thinking that treats things as isolated and unchanging.",
     "topics": [
       "Dialectics and Philosophy",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-4-5",
+    "targetText": "Kant began his career by resolving the stable solar system of Newton and its eternal duration, after the famous initial impulse had once been given, into the result of a historic process, the formation of the sun and all the planets out of a rotating nebulous mass.",
+    "summary": "Immanuel Kant broke with Newton's static view of the solar system by arguing that the sun and planets evolved over time from a rotating cloud of gas.",
+    "context": "Kant's nebular hypothesis introduced historical development into astronomy, paving the way for dialectical thinking in science.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-4-6",
+    "targetText": "From this he at the same time drew the conclusion that, given this origin of the solar system, its future death followed of necessity. His theory half a century later was established mathematically by Laplace, and half a century after that the spectroscope proved the existence in space of such incandescent masses of gas in various stages of condensation.",
+    "summary": "Because the solar system had a historical beginning, Kant reasoned it must also have an eventual end, a view later confirmed by mathematics and astronomical observation.",
+    "context": "Everything that comes into being eventually passes away, a core principle of dialectical materialism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-4-7",
+    "targetText": "We know today that this kingdom of reason was nothing more than the idealised kingdom of the bourgeoisie; that this eternal Right found its realisation in bourgeois justice; that this equality reduced itself to bourgeois equality before the law; that bourgeois property was proclaimed as one of the essential rights of man; and that the government of reason, the Contrat Social of Rousseau, [21] came into being, and only could come into being, as a democratic bourgeois republic. The great thinkers of the eighteenth century could, no more than their predecessors, go beyond the limits imposed upon them by their epoch.",
+    "summary": "Engels shows that the French Enlightenment's \"kingdom of reason\" and Jean-Jacques Rousseau's Social Contract were not timeless human truths, but idealized expressions of rising capitalist property and legal equality.",
+    "context": "Eighteenth-century philosophers attacked feudal privilege in the name of universal reason, yet their historical horizon was bounded by emerging bourgeois society.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-4-8",
+    "targetText": "For example, at the time of the German Reformation and the Peasant War, Thomas Münzer; in the great English Revolution, the Levellers [22]; in the great French Revolution, Babeuf. There were theoretical enunciations corresponding with these revolutionary uprisings of a class not yet developed; in the sixteenth and seventeenth centuries utopian pictures of ideal social conditions [23]; in the eighteenth, actual communistic theories (Morelly and Mably). The demand for equality was no longer limited to political rights; it was extended also to the social conditions of individuals. It was not simply class privileges that were to be abolished, but class distinctions themselves. A communism, ascetic, Spartan, was the first form of the new teaching. Then came the three great utopians: Saint-Simon, to whom the middle-class movement, side by side with the proletarian, still had a certain significance; Fourier, and Owen, who in the country where capitalist production was most developed, and under the influence of the antagonisms begotten of this, worked out his proposals for the removal of class distinctions systematically and in direct relation to French materialism.",
+    "summary": "Engels traces early precursors of working-class revolt from Thomas Münzer, the Levellers, and Gracchus Babeuf to the three great utopian socialists Henri de Saint-Simon, Charles Fourier, and Robert Owen.",
+    "context": "Because industrial capitalism and a mature working class did not yet exist, these early thinkers could only dream up ideal blueprints rather than identify the material forces capable of transforming society.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-4-9",
+    "targetText": "To the metaphysician, things and their mental reflexes, ideas, are isolated, are to be considered one after the other and apart from each other, are objects of investigation fixed, rigid, given once for all. He thinks in absolutely irreconcilable antitheses. \"His communication is 'yea, yea; nay, nay'; for whatsoever is more than these cometh of evil.\" [Matthew 5:37. : Ed.] For him a thing either exists or does not exist; a thing cannot at the same time be itself and something else. Positive and negative absolutely exclude one another, cause and effect stand in a rigid antithesis one to the other.",
+    "summary": "Engels defines the metaphysical mode of thought as viewing objects and ideas in isolation as rigid, unchanging things locked in absolute \"either-or\" oppositions.",
+    "context": "In Marxist philosophy, \"metaphysics\" specifically refers to this static, anti-dialectical habit of mind inherited from seventeenth- and eighteenth-century empiricism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-4-10",
+    "targetText": "Hegel was an idealist. To him the thoughts within his brain were not the more or less abstract pictures of actual things and processes, but, conversely, things and their evolution were only the realised pictures of the \"Idea\", existing somewhere from eternity before the world was. This way of thinking turned everything upside down, and completely reversed the actual connection of things in the world. Correctly and ingeniously as many individual groups of facts were grasped by Hegel, yet, for the reasons just given, there is much that is botched, artificial, laboured, in a word, wrong in point of detail. The Hegelian system, in itself, was a colossal miscarriage : but it was also the last of its kind. It was suffering, in fact, from an internal and incurable contradiction. Upon the one hand, its essential proposition was the conception that human history is a process of evolution, which, by its very nature, cannot find its intellectual final term in the discovery of any so-called absolute truth. But, on the other hand, it laid claim to being the very essence of this absolute truth.",
+    "summary": "Engels diagnoses Hegel's fatal contradiction; Hegel's dialectical method proved that history is endless change, yet his idealist system claimed to have reached final, absolute truth.",
+    "context": "By treating material reality as a mere reflection of an eternal \"Idea,\" Hegel stood the real world on its head, which Marx and Engels set back on its feet.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-4-11",
+    "targetText": "Then it was seen that all past history was the history of class struggles [27]; that these warring classes of society are always the products of the modes of production and of exchange : in a word, of the economic conditions of their time; that the economic structure of society always furnishes the real basis, starting from which we can alone work out the ultimate explanation of the whole superstructure of juridical and political institutions as well as of the religious, philosophical, and other ideas of a given historical period. But now idealism was driven from its last refuge, the philosophy of history; now a materialistic treatment of history was propounded, and a method found of explaining man's \"knowing\" by his \"being\", instead of, as heretofore, his \"being\" by his \"knowing\".",
+    "summary": "Engels summarizes historical materialism, explaining that class struggles stem from economic conditions, and that society's economic base shapes its legal, political, and ideological superstructure.",
+    "context": "Triggered by working-class uprisings like the 1831 Lyons revolt and British Chartism, this materialist turn explained human consciousness through material social existence rather than the reverse.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-4-12",
+    "targetText": "This was done by the discovery of surplus-value. It was shown that the appropriation of unpaid labour is the basis of the capitalist mode of production and of the exploitation of the worker that occurs under it, that even if the capitalist buys the labour-power of his labourer at its full value as a commodity on the market, he yet extracts more value from it than he paid for; and that in the ultimate analysis this surplus-value forms those sums of value from which are heaped up the constantly increasing masses of capital in the hands of the possessing classes. The genesis of capitalist production and the production of capital were both explained.",
+    "summary": "Marx's discovery of surplus-value revealed how capitalism exploits workers even when wages are paid at full market value, because workers produce more value than their labor-power costs.",
+    "context": "Together with historical materialism, the theory of surplus-value transformed socialism from moral condemnation into a scientific explanation of capitalism's rise and inevitable crisis.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Wage Labor"
     ]
   }
 ]

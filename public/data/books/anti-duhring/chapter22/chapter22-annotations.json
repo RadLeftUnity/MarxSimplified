@@ -18,5 +18,77 @@
       "Political Economy",
       "Capitalist Exploitation"
     ]
+  },
+  {
+    "id": "ad-22-3",
+    "targetText": "But what is it that makes Herr Dühring concoct this false definition of\nwealth, and why has he to sever the actual connection which existed in all\nformer class societies? In order to drag wealth from the domain of economics\nover into that of morals. Domination over things is quite all right, but\ndomination over men is an evil thing; and as Herr Dühring has forbidden himself\nto explain domination over men by domination over things, he can once again do\nan audacious trick and explain domination over men offhand by his beloved\nforce.",
+    "summary": "Dühring artificially splits wealth into \"production\" (control over things, which he approves) and \"distribution\" (control over people through force, which he condemns).",
+    "context": "This moralizing split echoes Proudhon's slogan that \"property is theft\" and assumes capitalism's production relations can be kept while changing distribution.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-22-4",
+    "targetText": "value, and the prices expressing it in money\" \n\n: thus himself stating that the same value has very\ndifferent prices and consequently also just as many different values. If Hegel\nhad not died long ago, he would hang himself, with all his theologies he could\nnot have thought up this value which has as many different values as it has\nprices.",
+    "summary": "Engels mocks Dühring for equating value directly with money price, which absurdly implies that a single commodity has as many values as it has fluctuating prices.",
+    "context": "In Marxist political economy, value is determined by socially necessary labor-time, whereas market prices oscillate around value under supply and demand.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-22-5",
+    "targetText": "It is\nsimply wrong to say that the dimensions in which anyone invests his energies in\nanything (to keep to the bombastic style) is the immediate determining cause of\nvalue and of the magnitude of value. In the first place, it depends on what\nthing the energy is put into, and secondly, how the energy is put into it. If\nsomeone makes a thing which has no use-value for other people, his whole energy\ndoes not produce an atom of value; and if he is stiff-necked enough to produce\nby hand an object which a machine produces twenty times cheaper,\nnineteen-twentieths of the energy he put into it produces neither value in\ngeneral nor any particular magnitude of value.",
+    "summary": "Value is not created by raw individual effort alone; the product must have social use-value, and only the average labor-time required by prevailing social productivity counts.",
+    "context": "This is Marx's concept of socially necessary labor-time, which penalizes inefficient individual labor rather than rewarding wasted effort.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-22-6",
+    "targetText": "The value which a thing has in practice, according to Herr\nDühring, therefore consists of two parts: first, the labour contained in it,\nand, secondly, the tax surcharge imposed \"sword in hand\". In other\nwords, value in practice today is a monopoly price. Now if, in accordance with\nthis theory of value, all commodities have such a monopoly price, only two\nalternatives are possible. Either each individual loses again as a buyer what\nhe gained as a seller; the prices have changed nominally but in\nreality: in their mutual relationship: have remained the same;\neverything remains as before, and the far-famed distribution value is a mere\nillusion. : Or, on the other hand, the alleged tax surcharges represent a\nreal sum of values, namely, that produced by the labouring, value-producing\nclass but appropriated by the monopolist class, and then this sum of values\nconsists merely of unpaid labour; in this event, in spite of the man with the\nsword in his hand, in spite of the alleged tax surcharges and the asserted\ndistribution value, we arrive once again at the Marxian theory of\nsurplus-value.",
+    "summary": "Engels dismantles Dühring's \"distribution value\" by showing that universal price markups either cancel out for everyone or represent unpaid surplus labor appropriated from workers.",
+    "context": "If real surplus-value exists as a sum of commodities, it must originate in production rather than from arbitrary markups at the point of sale.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-22-7",
+    "targetText": "After all, it is clear that what a labourer produces and what he costs are\njust as much different things as what a machine produces and what it costs. The\nvalue created by a labourer in a twelve-hour working-day has nothing in common\nwith the value of the means of subsistence which he consumes in this\nworking-day and the period of rest that goes with it.",
+    "summary": "Engels refutes the vulgar theory that wages determine value by pointing out that the value a worker creates in a day is entirely distinct from the cost of keeping the worker alive.",
+    "context": "If wages determined commodity value, a worker could never produce more value than they consume, making capitalist profit mathematically impossible.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-22-8",
+    "targetText": "A surplus of the product of labour over and above the\ncosts of maintenance of the labour, and the formation and enlargement, out of\nthis surplus, of a social production and reserve fund, was and is the basis of\nall social, political and intellectual progress. In history, up to the present,\nthis fund has been the possession of a privileged class, on which also devolved\nalong with this possession, political domination and intellectual leadership.\nThe impending social revolution will for the first time make this social\nproduction and reserve fund: that is, the total mass of raw materials,\ninstruments of production and means of subsistence : a really social\nfund, by depriving that privileged class of the disposal of it and transferring\nit to the whole of society as its common property.",
+    "summary": "Human civilization depends on a surplus product above bare subsistence to build a social production and reserve fund, which socialism transfers from private class monopoly to common social ownership.",
+    "context": "Socialism does not abolish surplus labor; it ends the appropriation of that surplus by a privileged exploiting class.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ad-22-9",
+    "targetText": "Incidentally, in Dühring's whole Cursus of political economy there\nis no mention of that great and epoch-making discovery with which Ricardo opens\nhis most important work: \n\n\"The value of a commodity ... depends on the quantity of\nlabour which is necessary for its production, and not on the greater or lesser\ncompensation which is paid for that labour.\"",
+    "summary": "Engels notes that Dühring completely ignores David Ricardo's foundational breakthrough proving that commodity value depends on labor quantity rather than wage levels.",
+    "context": "By sliding back into Adam Smith's confusion of value with wages, Dühring retreats behind classical political economy into vulgar apologetics.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
   }
 ]

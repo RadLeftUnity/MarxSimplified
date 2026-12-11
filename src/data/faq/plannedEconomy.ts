@@ -172,7 +172,7 @@ export const plannedEconomyFaqs: FAQItem[] = [
     "question": "Won't AI and automation just eliminate jobs and cause mass poverty, or can technology fix capitalism?",
     "category": "Planned Economy",
     "shortAnswer": "Under capitalism, artificial intelligence and automation inevitably produce technological unemployment and wage depression because machines are deployed to cut labor costs and maximize private profits. Under socialism, the same technology liberates humanity by dramatically shortening the work week, eliminating drudgery, and expanding leisure time.",
-    "detailedAnswer": "Debates over artificial intelligence (AI) and automation usually swing between two capitalist extremes: apocalyptic panic that robots will make human workers permanently redundant, or techno-utopian hype claiming that digital innovation will automatically resolve ecological destruction and poverty without changing social relations. Marxism resolves this contradiction through the analysis developed in Karl Marx's Grundrisse (the famous 'Fragment on Machines') [1] and Das Kapital, beginning with the capitalist use of machinery. In Das Kapital (Volume 1, Chapter 15), Karl Marx demonstrated that under capitalism, machinery is never introduced to lighten human toil or free workers from mundane labor. Rather, its economic function is to increase the extraction of relative surplus value: cheapening the commodities workers consume, reducing the value of labor-power, and enabling capitalists to employ fewer workers while producing higher output [2]. Because workers do not own the algorithms or robotics they build, technological progress appears as a hostile power that threatens them with joblessness, eviction, and wage cuts.\n\nThis dynamic exposes the inherent contradiction of automated capitalism, which accelerates capitalism's deepest internal crises: the tendency of the rate of profit to fall and the crisis of overproduction. Capitalists automate to undercut competitors by laying off wage-laborers, yet living human labor-power is the sole source of surplus value and capitalist profit. As machines replace living workers, total surplus value relative to invested capital contracts over time, while laid-off workers simultaneously lack the wages required to purchase the flood of automated commodities, producing severe market gluts, financial instability, and economic crises.\n\nBy contrast, technology under socialist planning transforms automation into a force for human emancipation. Technology is neither inherently evil nor a magic cure; its social impact depends entirely on which class holds state power and owns the means of production. In a socialist planned economy, where production is organized for human need rather than private profit, the adoption of AI and robotics does not create unemployment or poverty. If automated logistics and intelligent manufacturing double industrial productivity, the working day can immediately be cut from eight hours to four hours with zero loss in pay, giving every worker expanded free time for education, arts, scientific research, and leisure.",
+    "detailedAnswer": "Debates over artificial intelligence (AI) and automation usually swing between two capitalist extremes, either apocalyptic panic that robots will make human workers permanently redundant, or techno-utopian hype claiming that digital innovation will automatically resolve ecological destruction and poverty without changing social relations. Marxism resolves this contradiction through the analysis developed in Karl Marx's Grundrisse (the famous 'Fragment on Machines') [1] and Das Kapital, beginning with the capitalist use of machinery. In Das Kapital (Volume 1, Chapter 15), Karl Marx demonstrated that under capitalism, machinery is never introduced to lighten human toil or free workers from mundane labor. Rather, its economic function is to increase the extraction of relative surplus value by cheapening the commodities workers consume, reducing the value of labor-power, and enabling capitalists to employ fewer workers while producing higher output [2]. Because workers do not own the algorithms or robotics they build, technological progress appears as a hostile power that threatens them with joblessness, eviction, and wage cuts.\n\nThis dynamic exposes the inherent contradiction of automated capitalism, which accelerates capitalism's deepest internal crises, namely the tendency of the rate of profit to fall and the crisis of overproduction. Capitalists automate to undercut competitors by laying off wage-laborers, yet living human labor-power is the sole source of surplus value and capitalist profit. As machines replace living workers, total surplus value relative to invested capital contracts over time, while laid-off workers simultaneously lack the wages required to purchase the flood of automated commodities, producing severe market gluts, financial instability, and economic crises.\n\nBy contrast, technology under socialist planning transforms automation into a force for human emancipation. Technology is neither inherently evil nor a magic cure; its social impact depends entirely on which class holds state power and owns the means of production. In a socialist planned economy, where production is organized for human need rather than private profit, the adoption of AI and robotics does not create unemployment or poverty. If automated logistics and intelligent manufacturing double industrial productivity, the working day can immediately be cut from eight hours to four hours with zero loss in pay, giving every worker expanded free time for education, arts, scientific research, and leisure.",
     "takeaways": [
       "Under capitalism, AI and automation serve to depress wages, deskill work, and maximize corporate surplus value.",
       "Mass technological unemployment is not caused by machines, but by the private ownership of productive assets.",
@@ -235,6 +235,49 @@ export const plannedEconomyFaqs: FAQItem[] = [
       "surplus-value",
       "productive-forces",
       "capitalism"
+    ]
+  },
+  {
+    "id": "communism-industrialization-environment-and-degrowth",
+    "question": "Since communism relies on industrialization, doesn't it harm the environment, and shouldn't we pursue degrowth instead?",
+    "category": "Planned Economy",
+    "shortAnswer": "Capitalism destroys the planet because blind profit demands endless extraction, planned obsolescence, and fossil-fuel lobbying, not because of industry itself. Blanket \"degrowth\" would trap billions in the Global South in poverty; instead, a planned socialist economy can shrink destructive industries while expanding clean energy, public transit, and ecological restoration.",
+    "detailedAnswer": "Marx and Engels were among the earliest critics of capitalist ecological destruction. In Capital, Karl Marx analyzed the \"metabolic rift,\" warning that capitalist agriculture and industry rob both the worker and the soil for short-term profit, while Friedrich Engels cautioned in Dialectics of Nature that nature takes revenge whenever production ignores long-term ecological consequences.\n\nWhy, then, do Marxists reject blanket \"degrowth\"? Because billions of people across Africa, Asia, and Latin America still lack reliable electricity, clean water, modern hospitals, railways, and clean cooking fuel. Telling impoverished nations to \"degrow\" locks in neocolonial underdevelopment. Even in wealthy nations, simply shrinking the economy under capitalism causes mass unemployment and austerity while billionaires keep burning jet fuel.\n\nThe real culprit is unplanned, profit-driven capitalism, which profits from planned obsolescence, private SUVs over high-speed rail, military waste, and fossil-fuel extraction. A socialist planned economy separates useful production from destructive waste: it can deliberately phase down fossil fuels, weapons manufacturing, and disposable junk while rapidly scaling up solar, wind, nuclear, electrified mass transit, reforestation, and durable repairable goods. Today, socialist China's massive buildout of high-speed rail, solar manufacturing, and reforestation, alongside Cuba's sustainable agroecology, demonstrates how public planning can align human development with ecological survival.",
+    "takeaways": [
+      "Marx's \"metabolic rift\" warned that capitalism exhausts both labour and nature in pursuit of short-term profit.",
+      "Blanket degrowth would deny billions in the Global South basic electricity, healthcare, clean water, and transit.",
+      "Capitalism drives ecological collapse through planned obsolescence, car-centric sprawl, military waste, and fossil-fuel lobbies.",
+      "Socialist planning can shrink polluting sectors while scaling up clean energy, public rail, and durable goods."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "anti-duhring",
+        "chapterId": "subject-matter-and-method",
+        "annotationId": "ad-18-5",
+        "bookTitle": "Anti-Dühring",
+        "chapterTitle": "Subject Matter and Method",
+        "author": "Friedrich Engels",
+        "quote": "In other words, the reason is that both the productive forces created by the modern capitalist mode of production and the system of distribution of goods established by it have come into crying contradiction with that mode of production itself, and in fact to such a degree that, if the whole of modern society is not to perish, a revolution in the mode of production and distribution must take place, a revolution which will put an end to all class distinctions.",
+        "summary": "Capitalist booms, crashes, and private appropriation clash with socialized production, making a socialist revolution an objective material necessity.",
+        "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "1867-capital-volume-1",
+        "note": "Analyzes how capitalist production disrupts the natural metabolism between human society and the earth."
+      }
+    ],
+    "relatedTopics": [
+      "Planned Economy",
+      "Socialist Construction",
+      "Productive Forces"
+    ],
+    "glossaryTerms": [
+      "planned-economy",
+      "productive-forces",
+      "capitalism",
+      "socialism"
     ]
   }
 ];

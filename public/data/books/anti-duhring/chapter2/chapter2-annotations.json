@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-2-1",
-    "targetText": "I must note in passing that inasmuch as the mode of outlook expounded\nin this book was founded and developed in far greater measure by Marx,\nand only to an insignificant degree by myself, it was self-understood between\nus that this exposition of mine should not be issued without his knowledge.\nI read the whole manuscript to him before it was printed, and the tenth\nchapter of the part on economics (\"From Kritische Geschichte\") was\nwritten by Marx [10]\nbut unfortunately had to be shortened somewhat by me for purely external\nreasons. As a matter of fact, we had always been accustomed to help each\nother out in special subjects.",
-    "summary": "Engels clarifies that the dialectical materialist worldview expounded in Anti-Dühring was founded primarily by Karl Marx, who read and endorsed the entire manuscript before publication.",
-    "context": "This refutes later academic myths that Engels invented a separate \"dialectics of nature\" alien to Marx.",
+    "targetText": "I must note in passing that inasmuch as the mode of outlook expounded\nin this book was founded and developed in far greater measure by Marx,\nand only to an insignificant degree by myself, it was self-understood between\nus that this exposition of mine should not be issued without his knowledge.",
+    "summary": "Engels clarifies that the worldview presented in Anti-Dühring was primarily developed by Karl Marx, not by Engels alone.",
+    "context": "This directly refutes later claims that Engels invented a separate philosophy distinct from Marx's own ideas.",
     "topics": [
       "Dialectics and Philosophy",
       "Historical Materialism"
@@ -11,12 +11,93 @@
   },
   {
     "id": "ad-2-2",
-    "targetText": "Marx and I were pretty well the only people to rescue conscious\ndialectics from German idealist philosophy and apply it in the materialist\nconception of nature and history. But a knowledge of mathematics and natural\nscience is essential to a conception of nature which is dialectical and\nat the same time materialist. Marx was well versed in mathematics, but\nwe could keep up with natural science only piecemeal, intermittently and\nsporadically. For this reason, when I retired from business and transferred\nmy home to London, [15]\nthus enabling myself to give the necessary time to it, I went through as\ncomplete as possible a \"moulting\", as Liebig calls it, [16]\nin mathematics and the natural sciences, and spent the best part of eight\nyears on it. I was right in the middle of this \"moulting\" process when\nit happened that I had to occupy myself with Herr Dühring's so-called\nnatural philosophy. It was therefore only too natural that in dealing with\nthis subject I was sometimes unable to find the correct technical expression,\nand in general moved with considerable clumsiness in the field of theoretical\nnatural science. On the other hand, my lack of assurance in this field,\nwhich I had not yet overcome, made me cautious, and I cannot be charged\nwith real blunders in relation to the facts known at that time or with\nincorrect presentation of recognised theories. In this connection there\nwas only one unrecognised genius of a mathematician a who complained in\na letter to Marx [17]\nthat I had made a wanton attack upon the honour of \n.",
-    "summary": "Marx and Engels rescued conscious dialectics from Hegelian idealism and grounded it in material reality, while insisting that dialectical philosophy must engage seriously with mathematics and natural science.",
-    "context": "Dialectical materialism unites philosophical method with empirical scientific discovery.",
+    "targetText": "I read the whole manuscript to him before it was printed, and the tenth\nchapter of the part on economics (\"From Kritische Geschichte\") was\nwritten by Marx [10]\nbut unfortunately had to be shortened somewhat by me for purely external\nreasons.",
+    "summary": "Marx reviewed the entire manuscript aloud before publication and personally wrote the chapter analyzing the history of economic thought.",
+    "context": "Anti-Dühring was a joint intellectual effort between Marx and Engels to defend and clarify their shared theory.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-2-3",
+    "targetText": "Marx and I were pretty well the only people to rescue conscious\ndialectics from German idealist philosophy and apply it in the materialist\nconception of nature and history. But a knowledge of mathematics and natural\nscience is essential to a conception of nature which is dialectical and\nat the same time materialist.",
+    "summary": "Marx and Engels took the dialectical method out of idealist philosophy and grounded it in real material nature and human history.",
+    "context": "Unlike Hegel, who treated ideas as the driving force of the world, Marx and Engels argued that material reality comes first.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-2-4",
+    "targetText": "For this reason, when I retired from business and transferred\nmy home to London, [15]\nthus enabling myself to give the necessary time to it, I went through as\ncomplete as possible a \"moulting\", as Liebig calls it, [16]\nin mathematics and the natural sciences, and spent the best part of eight\nyears on it.",
+    "summary": "After retiring from business and moving to London, Engels spent nearly eight years intensively studying mathematics and natural science.",
+    "context": "Engels believed that materialist philosophy cannot ignore real scientific discoveries and must update itself alongside them.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-2-5",
+    "targetText": "On the other hand, my lack of assurance in this field,\nwhich I had not yet overcome, made me cautious, and I cannot be charged\nwith real blunders in relation to the facts known at that time or with\nincorrect presentation of recognised theories.",
+    "summary": "Engels admits he was not a specialist in natural science, which made him extra careful to stick accurately to established scientific facts.",
+    "context": "His intellectual honesty contrasts with Dühring's habit of inventing sweeping claims without verifying the underlying science.",
+    "topics": [
+      "Theory and Philosophy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-2-6",
+    "targetText": "I think that I owe this in the first place to the fact that this\nbook, as in general almost all my works that were still current at the\ntime, was prohibited within the German Empire immediately after the Anti-Socialist\nLaw [8] was\npromulgated. To anyone whose brain has not been ossified by the hereditary\nbureaucratic prejudices of the countries of the Holy Alliance, [9]\nthe effect of this measure must have been self-evident: a doubled and trebled\nsale of the prohibited books, and the exposure of the impotence of the\ngentlemen in Berlin who issue prohibitions and are unable to enforce them.",
+    "summary": "Engels notes ironically that Bismarck's Anti-Socialist Law banning socialist literature in Germany only doubled and tripled sales of Anti-Dühring.",
+    "context": "Passed in 1878 under Chancellor Otto von Bismarck, the Anti-Socialist Law outlawed socialist organizations and press until 1890, inadvertently boosting underground demand.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ad-2-7",
+    "targetText": "As a result, my negative criticism became positive, the polemic\nwas transformed into a more or less connected exposition of the dialectical\nmethod and of the communist world outlook championed by Marx and myself\n: an exposition covering a fairly comprehensive range of subjects. After\nits first presentation to the world in Marx's Misére de la philosophie\nand in the Communist Manifesto, this mode of outlook of ours, having\npassed through an incubation period of fully twenty years before the publication\nof Capital, has been more and more rapidly extending its influence",
+    "summary": "Engels explains how answering Dühring's wide-ranging claims turned the book into a positive summary of Marxism, building on The Poverty of Philosophy, the Communist Manifesto, and Capital.",
+    "context": "For decades after 1878, Anti-Dühring served as the primary introductory textbook to Marxist philosophy, economics, and socialism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-2-8",
+    "targetText": "I had revised\nthree chapters of the book (the first chapter of the Introduction and the\nfirst and second of Part III) for my friend Lafargue with a view to their\ntranslation into French [13]\nand publication as a separate pamphlet and after the French edition had\nserved as the basis for Italian and Polish editions, a German edition was\nissued by me under the title: Die Entwicklung des Sozialismus von der\nUtopie zur Wissenschaft.",
+    "summary": "Engels describes how three revised chapters translated by Paul Lafargue became the internationally famous pamphlet Socialism, Utopian and Scientific.",
+    "context": "Lafargue, a French socialist and Marx's son-in-law, helped turn these core chapters into one of the most widely read Marxist works in history.",
+    "topics": [
+      "Theory and Philosophy",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "ad-2-9",
+    "targetText": "Whatever else I should have liked to alter relates in the main\nto two points. First, to the history of primitive society, the key to which\nwas provided by Morgan only in 1877. But as I have since then had the opportunity,\nin my work: Der Ursprung der Familie, des Privateigenthums und\ndes Stoats (Zurich, 1884) to work up the material which in the meantime\nhad become available to me, a reference to this later work meets the case.",
+    "summary": "Engels points out that Lewis Henry Morgan's 1877 research on early human societies revolutionized historical materialism, which Engels then developed in The Origin of the Family, Private Property and the State.",
+    "context": "Morgan's anthropological studies of kinship and clan society confirmed that private property and the state were historical products, not eternal human institutions.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ad-2-10",
+    "targetText": "As is more fully brought out in this book, natural\nphilosophy, particularly in the Hegelian form, erred because it did not\nconcede to nature any development in time, any \"succession\", but only \"co-existence\".\nThis was on the one hand grounded in the Hegelian system itself, which\nascribed historical evolution only to the \"spirit\", but on the other hand\nwas also due to the whole state of the natural sciences in that period.\nIn this Hegel fell far behind Kant, whose nebular theory had already indicated\nthe origin of the solar system,' and whose discovery of the retardation\nof the earth's rotation by the tides also had proclaimed the doom of that\nsystem. And finally, to me there could be no question of building the laws\nof dialectics into nature, but of discovering them in it and evolving them\nfrom it.",
+    "summary": "Engels critiques Hegel for denying that nature evolves over time, noting that Kant's astronomy had already proved the solar system has a history, and insists dialectics must be discovered in nature rather than imposed on it.",
+    "context": "Hegel treated history as belonging only to human spirit, whereas Kant's nebular hypothesis and tidal friction theory showed that even stars and planets are born and eventually perish.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
     ]
   }
 ]

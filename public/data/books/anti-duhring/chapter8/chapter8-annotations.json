@@ -11,9 +11,9 @@
   },
   {
     "id": "ad-8-2",
-    "targetText": "\"Thesis: The world has a beginning in time, and with regard\nto space is also limited. : Proof: For if it is assumed that the world\nhas no beginning in time, then an eternity must have elapsed up to every given\npoint of time, and consequently an infinite series of successive states of\nthings must have passed away in the world. The infinity of a series, however,\nconsists precisely in this, that it can never be completed by means of a\nsuccessive synthesis. Hence an infinite elapsed series of worlds is impossible,\nand consequently a beginning of the world is a necessary condition of its\nexistence. And this was the first thing to be proved. : With regard to\nthe second, if the opposite is again assumed, then the world must be an\ninfinite given total of co-existent things. Now we cannot conceive the\ndimensions of a quantum, which is not given within certain limits of an\nintuition, in any other way than by means of the synthesis of its parts, and\ncan conceive the total of such a quantum only by means of a completed\nsynthesis, or by the repeated addition of a unit to itself. Accordingly, to\nconceive the world, which fills all spaces, as a whole, the successive\nsynthesis of the parts of an infinite world would have to be looked upon as\ncompleted; that is, an infinite time would have to be regarded as elapsed in\nthe enumeration of all co-existing things. This is impossible. For this reason\nan infinite aggregate of actual things cannot be regarded as a given whole nor,\ntherefore, as given at the same time. Hence it follows that the world\nis not infinite, as regards extension in space, but enclosed in limits. And\nthis was the second thing\" (to be proved).",
-    "summary": "Dühring plagiarized Kant's antinomies on the finitude or infinity of the universe while missing the dialectical truth that infinity is an ongoing, contradictory process rather than a completed static number.",
-    "context": "Engels defends materialist infinity: matter in motion has no beginning or end in time.",
+    "targetText": "\"Thesis: The world has a beginning in time, and with regard\nto space is also limited. : Proof: For if it is assumed that the world\nhas no beginning in time, then an eternity must have elapsed up to every given\npoint of time, and consequently an infinite series of successive states of\nthings must have passed away in the world.",
+    "summary": "Dühring borrows Immanuel Kant's philosophical argument to claim the universe must have had a beginning in time, arguing an infinite past could never finish.",
+    "context": "Engels shows Dühring plagiarized Kant's antinomies while ignoring that Kant used them to show the limits of static logic.",
     "topics": [
       "Dialectics and Philosophy",
       "Idealism"
@@ -21,12 +21,82 @@
   },
   {
     "id": "ad-8-3",
-    "targetText": "The first sentence, it may be noted in passing, is a precious\nexample of Herr Dühring's axiomatic-tautological grandiloquence: where\nmagnitude does not change, it remains the same. Therefore the amount of\nmechanical force which exists in the world remains the same for all eternity.\nWe will overlook the fact that, in so far as this is correct, Descartes already\nknew and said it in philosophy nearly three hundred years ago; that in natural\nscience the theory of the conservation of energy has held sway for the last\ntwenty years; and that Herr Dühring, in limiting it to mechanical\nforce, does not in any way improve on it. But where was the mechanical force at\nthe time of the unchanging state? Herr Dühring obstinately refuses to give us\nany answer to this question.",
-    "summary": "Engels mocks Dühring's pompous tautologies (\"where magnitude does not change, it remains the same\") passed off as profound laws of nature.",
-    "context": "Empty verbal truisms cannot replace concrete scientific laws like the conservation of energy.",
+    "targetText": "The infinity of a series, however,\nconsists precisely in this, that it can never be completed by means of a\nsuccessive synthesis. Hence an infinite elapsed series of worlds is impossible,\nand consequently a beginning of the world is a necessary condition of its\nexistence.",
+    "summary": "Dühring treats infinity like a finite list that has to be counted to completion, concluding that an eternal universe is impossible.",
+    "context": "In dialectical materialism, infinity is an ongoing, contradictory process of matter in motion, not a completed static number.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-8-4",
+    "targetText": "For this reason\nan infinite aggregate of actual things cannot be regarded as a given whole nor,\ntherefore, as given at the same time. Hence it follows that the world\nis not infinite, as regards extension in space, but enclosed in limits.",
+    "summary": "Applying the same static logic to space, Dühring claims the universe cannot be spatially infinite because all its parts cannot be counted at once.",
+    "context": "Engels defends the materialist view that matter in motion has neither a beginning in time nor fixed boundaries in space.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-8-5",
+    "targetText": "The first sentence, it may be noted in passing, is a precious\nexample of Herr Dühring's axiomatic-tautological grandiloquence: where\nmagnitude does not change, it remains the same. Therefore the amount of\nmechanical force which exists in the world remains the same for all eternity.",
+    "summary": "Engels mocks Dühring's pompous circular reasoning, noting that stating \"where magnitude does not change, it remains the same\" is dressed up as a deep cosmic law.",
+    "context": "Empty verbal truisms cannot replace concrete scientific laws.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-8-6",
+    "targetText": "that in natural\nscience the theory of the conservation of energy has held sway for the last\ntwenty years; and that Herr Dühring, in limiting it to mechanical\nforce, does not in any way improve on it. But where was the mechanical force at\nthe time of the unchanging state?",
+    "summary": "Science already established the conservation of energy, and Dühring narrows it to mere mechanical force without explaining where that force was in his motionless primeval state.",
+    "context": "Dühring's static worldview traps him in contradictions whenever he tries to explain how motion began.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-8-7",
+    "targetText": "Eternity in time, infinity in\nspace, signify from the start, and in the simple meaning of the words, that\nthere is no end in any direction neither forwards nor backwards,\nupwards or downwards, to the right or to the left. This infinity is something\nquite different from that of an infinite series, for the latter always starts\nfrom one, with a first term.",
+    "summary": "Engels explains that real infinity in space and time has no boundary in any direction, unlike a mathematical series that begins from the number one.",
+    "context": "Confusing an abstract counting sequence starting at one with physical space and time leads Dühring into artificial paradoxes.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-8-8",
+    "targetText": "Infinity is a contradiction, and is full of\ncontradictions. From the outset it is a contradiction that an infinity is\ncomposed of nothing but finites, and yet this is the case. The limitedness of\nthe material world leads no less to contradictions than its unlimitedness, and\nevery attempt to get over these contradictions leads, as we have seen, to new\nand worse contradictions. It is just because infinity is a\ncontradiction that it is an infinite process, unrolling endlessly in time and\nin space.",
+    "summary": "Engels argues that real infinity is inherently contradictory because it is made up of finite things yet unfolds endlessly without limit.",
+    "context": "Where formal metaphysics sees contradiction as an impossibility, dialectics recognizes it as the very engine of an endless natural process.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-8-9",
+    "targetText": "For the basic\nforms of all being are space and time, and being out of time is just as gross\nan absurdity as being out of space.",
+    "summary": "Engels states a core materialist principle that space and time are the fundamental forms of all existence, making timeless existence just as absurd as spaceless existence.",
+    "context": "This directly refutes Dühring's attempt to imagine a timeless, motionless primordial universe.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-8-10",
+    "targetText": "If the world had ever been in a state in which no\nchange whatever was taking place, how could it pass from this state to\nalteration? The absolutely unchanging, especially when it has been in this\nstate from eternity, cannot possibly get out of such a state by itself and pass\nover into a state of motion and change. An initial impulse must therefore have\ncome from outside, from outside the universe, an impulse which set it in\nmotion. But as everyone knows, the \"initial impulse\" is only another expression\nfor God.",
+    "summary": "Engels shows that an absolutely unchanging universe could never start moving on its own, forcing Dühring to smuggle in an outside \"initial impulse\", which is just another name for God.",
+    "context": "Despite claiming to banish theology, mechanical materialism that separates matter from motion always ends up needing a divine first mover.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
     ]
   }
 ]
