@@ -18,5 +18,85 @@
       "Dialectics and Philosophy",
       "Historical Materialism"
     ]
+  },
+  {
+    "id": "ad-10-3",
+    "targetText": "In spite of all gradualness, the transition from one form of motion to another\nalways remains a leap, a decisive change. This is true of the transition from\nthe mechanics of celestial bodies to that of smaller masses on a particular\ncelestial body; it is equally true of the transition from the mechanics of\nmasses to the mechanics of molecules : including the forms of motion\ninvestigated in physics proper: heat, light, electricity, magnetism. In the\nsame way, the transition from the physics of molecules to the physics of atoms\n: chemistry : in turn involves a decided leap; and this is even\nmore clearly the case in the transition from ordinary chemical action to the\nchemism of albumen which we call life.",
+    "summary": "Engels counters Dühring's flat mechanical ladder with dialectics, showing that each higher level of matter, from mechanics to physics, chemistry, and life, emerges through a qualitative leap.",
+    "context": "Quantity transforms into quality at critical nodal points, so biology cannot be reduced to simple billiard-ball mechanics.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-10-4",
+    "targetText": "Once again, this is borrowed from Hegel, who in his\nLogic : the Doctrine of the Notion : makes the transition\nfrom chemism to life by means of teleology, or the science of purpose.",
+    "summary": "Engels reveals that Dühring's use of \"purpose\" to bridge chemistry and biology is lifted straight from Hegel, yet leads Dühring into treating nature as a conscious planner.",
+    "context": "Because Dühring lacks a materialist grasp of evolution, he slips back into quasi-religious ideas of nature having a will.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-10-5",
+    "targetText": "He discovered these causes\nin the disproportion between the immense number of germs [in the original Keime,\n'shoots','embryos'] created by nature and the\ninsignificant number of organisms which actually attain maturity. But as each\ngerm strives to develop, there necessarily arises a struggle for existence\nwhich manifests itself not merely as direct bodily combat or devouring, but\nalso as a struggle for space and light, even in the case of plants.",
+    "summary": "Engels summarizes Darwin's core mechanism, showing that overproduction of offspring creates competition for survival, space, and light across both plants and animals.",
+    "context": "Individuals with slight advantageous traits survive and pass them on, gradually transforming species through natural selection.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-10-6",
+    "targetText": "However great the blunder made by\nDarwin in accepting the Malthusian theory so naively and uncritically,\nnevertheless anyone can see at the first glance that no Malthusian spectacles\nare required to perceive the struggle for existence in nature : the\ncontradiction between the countless host of germs which nature so lavishly\nproduces and the small number of those which ever reach maturity",
+    "summary": "While criticizing Darwin for uncritically borrowing Thomas Malthus's population rhetoric, Engels notes that natural selection stands firmly on real biological facts.",
+    "context": "Marx and Engels separated Darwin's genuine scientific discovery of evolution from the bourgeois Malthusian ideology attached to it.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-10-7",
+    "targetText": "In recent times the idea of natural selection was extended, particularly by\nHaeckel, and the variation of species conceived as a result of the mutual\ninteraction of adaptation and heredity, in which process adaptation is taken as\nthe factor which produces variations, and heredity as the preserving factor.",
+    "summary": "Engels highlights Ernst Haeckel's dialectical development of Darwinism, framing evolution as the interplay between adaptation (change) and heredity (preservation).",
+    "context": "Engels valued Haeckel's work for bringing evolutionary biology closer to a conscious dialectical view of nature.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-10-8",
+    "targetText": "If therefore tree-frogs and leaf-eating insects are green, desert animals\nsandy-yellow, and animals of the polar regions mainly snow-white in colour,\nthey have certainly not adopted these colours on purpose or in conformity with\nany ideas; on the contrary, the colours can only be explained on the basis of\nphysical forces and chemical agents. And yet it cannot be denied that these\nanimals, because of those colours, are purposively adapted to the\nenvironment in which they live, in that they have become far less visible to\ntheir enemies.",
+    "summary": "Camouflage in frogs, insects, and polar animals proves that purposive adaptation arises naturally from physical and chemical processes without any conscious design.",
+    "context": "Dühring's claim that adaptation requires \"ideas\" pushes him straight back toward deism and a cosmic creator.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-10-9",
+    "targetText": "The assertion that Darwin traced all existing organisms back to one\nprimordial being is, to put it politely, a product of Herr Dühring's \"own free creation and imagination\" {43}. Darwin\nexpressly says on the last page but one of his Origin of species,\nsixth edition, that he regards\n\n\"all beings not as special creations, but as the lineal\ndescendants of some few beings\".",
+    "summary": "Engels refutes Dühring's fabrication that Darwin traced all life to a single primordial organism, quoting Darwin and Haeckel to show they proposed multiple independent origins.",
+    "context": "Dühring invented this straw man to ridicule evolutionary theory by comparing it to the biblical story of Adam.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-10-10",
+    "targetText": "two completely new\nsciences have arisen since Lamarck's time, and these are of decisive importance\non this question: research into the development of plant and animal germs\n(embryology) and research into the organic remains preserved in the various\nstrata of the earth's surface (palaeontology). There is in fact a peculiar\ncorrespondence between the gradual development of organic germs into mature\norganisms and the succession of plants and animals following each other in the\nhistory of the earth.",
+    "summary": "Engels points to embryology and palaeontology as the decisive scientific evidence that elevated evolution from Lamarck's early hypothesis into an established theory.",
+    "context": "He also notes that evolutionary theory is still young and will continue to be refined by future scientific discoveries.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
   }
 ]

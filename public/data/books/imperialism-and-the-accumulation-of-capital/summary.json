@@ -1,0 +1,69 @@
+{
+  "id": "imperialism-and-the-accumulation-of-capital",
+  "title": "Imperialism and the Accumulation of Capital",
+  "author": "Nikolai Bukharin",
+  "year": "1924",
+  "difficulty": "Advanced",
+  "readingTime": "3.6 hours",
+  "coverGradient": "linear-gradient(135deg, #4a154b 0%, #200122 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/bukharin/works/1924/impacck/index.htm",
+  "subject": "Political Economy",
+  "tags": [
+    "Political Economy",
+    "Imperialism and Colonialism",
+    "Crises of Capitalism",
+    "Monopoly and Finance Capital"
+  ],
+  "context": "Written in 1924 as a theoretical critique of Rosa Luxemburg's underconsumptionist thesis in The Accumulation of Capital, Nikolai Bukharin defends and elaborates Karl Marx's reproduction schemas from Volume II of Capital. Tracing how capital accumulates across Department I (means of production) and Department II (consumption goods), Bukharin grounds the economic roots of imperialism in rising organic composition of capital, monopoly concentration, and competition for super-profits and markets rather than a mathematical impossibility of realization under pure capitalism.",
+  "relatesToToday": "Clarifies why capitalist crises, stagnation, and imperial expansion stem from the anarchy of production, falling profit rates, and monopoly rivalry rather than a simple shortage of consumer demand that can be fixed by Keynesian stimulus.",
+  "keyTakeaways": [
+    "Marx's expanded reproduction schemas demonstrate that surplus value can be realized within a closed capitalist economy when Department I and Department II remain proportional.",
+    "Capitalist crises arise not from a static underconsumption gap, but from disproportionality, overproduction, and the tendency of the rate of profit to fall.",
+    "Imperialism is driven by finance capital's pursuit of higher profit rates, cheap raw materials, and protected spheres of capital export abroad rather than purely non-capitalist buyer markets.",
+    "Capitalist collapse is not an automatic mathematical breakdown, but the outcome of intensifying economic, imperialist, and revolutionary class contradictions."
+  ],
+  "chapters": [
+    {
+      "id": "expanded-reproduction-in-an-abstract-capitalist-society",
+      "title": "Expanded Reproduction in an Abstract Capitalist Society",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "money-and-expanded-reproduction",
+      "title": "Money and Expanded Reproduction",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "the-general-theory-of-the-market-and-crises",
+      "title": "The General Theory of the Market, and Crises!",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "the-economic-roots-of-imperialism",
+      "title": "The Economic Roots of Imperialism",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "the-theory-of-capitalist-collapse",
+      "title": "The Theory of Capitalist Collapse",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    }
+  ]
+}

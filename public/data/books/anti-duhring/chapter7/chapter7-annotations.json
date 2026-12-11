@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-7-1",
-    "targetText": "\"All-embracing being is one. In its\nself-sufficiency it has nothing alongside it or over it. To associate a second\nbeing with it would be to make it something that it is not, namely, a part or\nconstituent of a more comprehensive whole. Due to the fact that we extend our\nunified thought like a framework, nothing that should be comprised in\nthis thought-unity can retain a duality within itself. Nor, again, can anything\nescape this thought-unity... The essence of all thought consists in bringing\ntogether the elements of consciousness into a unity {D. Ph. 16} ... It is the\npoint of unity of the synthesis where the indivisible idea of the\nworld came into being and the universe, as the name itself implies, is\napprehended as something in which everything is united into\nunity\" {17}.",
-    "summary": "Engels critiques Dühring's attempt to deduce the entire structure of the universe from the bare, abstract concept of \"being\" (World Schematism).",
-    "context": "Deducing reality from pure thought is the hallmark of philosophical idealism, even when disguised as \"philosophy of reality.\"",
+    "targetText": "\"All-embracing being is one. In its\nself-sufficiency it has nothing alongside it or over it. To associate a second\nbeing with it would be to make it something that it is not, namely, a part or\nconstituent of a more comprehensive whole.",
+    "summary": "Dühring tries to deduce the entire structure of the universe from the single abstract concept of \"being,\" claiming that all existence is one unified whole.",
+    "context": "Engels shows that trying to derive real-world facts from pure thought is classic philosophical idealism.",
     "topics": [
       "Idealism",
       "Dialectics and Philosophy"
@@ -11,12 +11,92 @@
   },
   {
     "id": "ad-7-2",
-    "targetText": "But we shall see very soon that Herr Dühring's universe really\nstarts with a being which lacks all inner differentiation, all motion and\nchange, and is therefore in fact only a counterpart of the idea of nothing, and\ntherefore really nothing. Only out of this being-nothing develops the\npresent differentiated, changing state of the universe, which represents a\ndevelopment, a becoming; and it is only after we have grasped this\nthat we are able, even within this perpetual change, to",
-    "summary": "An undifferentiated \"being\" lacking motion or inner contradiction is indistinguishable from nothingness; Dühring secretly smuggles Hegelian categories back in while denouncing Hegel.",
-    "context": "Engels shows that real material unity of the world lies in its materiality and motion, not in a verbal formula.",
+    "targetText": "It is the\npoint of unity of the synthesis where the indivisible idea of the\nworld came into being and the universe, as the name itself implies, is\napprehended as something in which everything is united into\nunity\" {17}.",
+    "summary": "Dühring claims the universe is unified simply because human thought brings its elements together into a single mental idea.",
+    "context": "For Engels, the real unity of the world lies in its materiality, not in a clever play on words.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-7-3",
+    "targetText": "But we shall see very soon that Herr Dühring's universe really\nstarts with a being which lacks all inner differentiation, all motion and\nchange, and is therefore in fact only a counterpart of the idea of nothing, and\ntherefore really nothing.",
+    "summary": "Engels points out that an abstract \"being\" with no motion, change, or internal differences is indistinguishable from pure nothingness.",
+    "context": "Despite loudly attacking Hegel, Dühring ends up repeating the exact same abstract starting point as Hegelian idealism.",
     "topics": [
       "Dialectics and Philosophy",
       "Idealism"
+    ]
+  },
+  {
+    "id": "ad-7-4",
+    "targetText": "Only out of this being-nothing develops the\npresent differentiated, changing state of the universe, which represents a\ndevelopment, a becoming",
+    "summary": "Dühring claims that our changing, diverse universe somehow emerges out of this motionless, empty \"being-nothing.\"",
+    "context": "Engels argues that change and motion cannot magically appear out of static nothingness without real material contradictions.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-7-5",
+    "targetText": "That is a campaign which puts Austerlitz and Jena, Königgrätz\nand Sedan completely in the shade. [36] In a few sentences, hardly a page after we have\nmobilised the first axiom, we have already done away with, cast overboard,\ndestroyed, everything beyond the world : God and the heavenly hosts,\nheaven, hell and purgatory, along with the immortality of the soul.",
+    "summary": "Engels jokes that Dühring's first axiom claims to abolish God, heaven, and hell in a few lines, outdoing famous military victories like Austerlitz, Jena, Königgrätz, and Sedan.",
+    "context": "Materialist atheism cannot be established by verbal wordplay; it requires scientific and historical explanation of nature and religion.",
+    "topics": [
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-7-6",
+    "targetText": "In the first place, thought consists\njust as much in the taking apart of objects of consciousness into their\nelements as in the putting together of related elements into a unity. Without\nanalysis, no synthesis. Secondly, without making blunders thought can bring\ntogether into a unity only those elements of consciousness in which or in whose\nreal prototypes this unity already existed before. If I include a\nshoe-brush in the unity mammals, this does not help it to get mammary glands.",
+    "summary": "Engels refutes Dühring's claim that thought only unifies, explaining that thinking requires both analysis and synthesis, and that mental categories cannot create real unity where none exists.",
+    "context": "Grouping a shoe-brush with mammals in one's head does not give it mammary glands; similarly, thinking of \"being\" as unified does not prove the real world is unified.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-7-7",
+    "targetText": "The most comical part of the business is that Herr Dühring, in order to\nprove the non-existence of God from the idea of being, uses the ontological\nproof for the existence of God. This runs: when we think of God, we conceive\nhim as the sum total of all perfections. But the sum total of all perfections\nincludes above all existence, since. a non-existent being is necessarily\nimperfect. We must therefore include existence among the perfections of God.\nHence God must exist. Herr Dühring reasons in exactly the same way: when we\nthink of being, we conceive it as one idea. Whatever is\ncomprised in one idea is a unity. Being would not correspond to the\nidea of being if it were not a unity. Consequently it must be a unity.\nConsequently there is no God, and so on.",
+    "summary": "Engels exposes the irony that Dühring tries to disprove God using the exact same circular logic as the medieval ontological proof for God's existence.",
+    "context": "Both arguments falsely assume that because a concept contains a trait in our minds, reality must conform to that concept.",
+    "topics": [
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-7-8",
+    "targetText": "The real unity of\nthe world consists in its materiality, and this is proved not by a few juggled\nphrases, but by a long and wearisome development of philosophy and natural\nscience.",
+    "summary": "Engels states a foundational thesis of dialectical materialism, explaining that the world's real unity lies in its materiality, proven by centuries of philosophy and natural science rather than clever wordplay.",
+    "context": "Unlike Dühring's abstract \"being,\" material unity means all phenomena are interconnected forms of matter in motion.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-7-9",
+    "targetText": "This is precisely the Hegelian nodal dine of measure relations,\nin which, at certain definite nodal points, the purely quantitative increase or\ndecrease gives rise to a qualitative leap; for example, in the case of\nheated or cooled water, where boiling-point and freezing-point are the nodes at\nwhich : under normal pressure : the leap to a new state of\naggregation takes place, and where consequently quantity is transformed into\nquality.\n\nOur investigation has likewise tried to reach down to the roots, and it\nfinds the roots of the deep-rooted basic schemata of Herr Dühring to be : \nthe \"delirious fantasies\" of a Hegel,\nthe categories of Hegelian Logic, Part I, the Doctrine of Being, in\nstrictly old-Hegelian \"succession\" and\nwith hardly any attempt to cloak the plagiarism!",
+    "summary": "Engels reveals that Dühring's entire sequence of being, nothing, becoming, quality, quantity, and qualitative leaps is plagiarized directly from Hegel's Logic.",
+    "context": "The transformation of quantity into quality (like water boiling or freezing at specific temperatures) is a classic dialectical law first systematized by Hegel.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-7-10",
+    "targetText": "And not content with pilfering from his worst-slandered predecessor the\nlatter's whole scheme of being, Herr Dühring, after himself giving the\nabove-quoted example of the leaplike change from quantity into quality, says of\nMarx without the slightest perturbation:\n\n\"How ridiculous, for example, is the reference\"\n(made by Marx) \"to the Hegelian confused, hazy notion\nthat quantity is transformed into quality!\" {D. K. G. 498}.",
+    "summary": "Engels exposes Dühring's hypocrisy for stealing Hegel's law of quantity transforming into quality while mocking Karl Marx for using that exact same dialectical law.",
+    "context": "In Capital, Marx used the transformation of quantity into quality to show how a minimum sum of money must be reached before it can function as capital.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy"
     ]
   }
 ]

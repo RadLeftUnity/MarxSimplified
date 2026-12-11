@@ -1,0 +1,34 @@
+{
+  "id": "only-with-the-proletarian-woman",
+  "title": "Only in Conjunction With the Proletarian Woman Will Socialism Be Victorious",
+  "author": "Clara Zetkin",
+  "year": "1896",
+  "difficulty": "Medium",
+  "readingTime": "25 mins",
+  "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/zetkin/1896/10/women.htm",
+  "subject": "Women and Family",
+  "tags": [
+    "Women and Family",
+    "Class Struggle",
+    "Historical Materialism",
+    "Revolutionary Strategy and Party"
+  ],
+  "context": "Delivered by Clara Zetkin on October 16, 1896 at the Gotha Party Congress of the Social Democratic Party of Germany (SPD), this foundational address established the theoretical and organizational framework of the international socialist women's movement. Drawing on Friedrich Engels and August Bebel, Zetkin analyzes how capitalism shattered the pre-capitalist household economy, drew millions of working-class women into wage labor, and split the women's question along sharp class lines.",
+  "relatesToToday": "Clarifies the divide between corporate or liberal feminism and working-class socialist emancipation. Zetkin explains why upper-class women demand property and professional equality within capitalism while proletarian women must fight alongside working-class men against exploitation, low wages, and the double burden of factory and domestic labor.",
+  "keyTakeaways": [
+    "Women's oppression is rooted historically in private property and transformed into the modern women's question by industrial capitalism.",
+    "The women's question takes distinct class forms: property-holding elite women seek inheritance parity, middle-class women seek competitive access to professions, and proletarian women seek collective liberation from capitalist exploitation.",
+    "Proletarian women fight alongside men of their own class against the capitalist class rather than waging a battle between the sexes inside the working class.",
+    "Socialist agitation among women must organize female wage earners in trade unions, fight for shorter legal workdays and protection, and win women to class consciousness through accessible pamphlets and workplace stewards."
+  ],
+  "chapters": [
+    {
+      "id": "only-in-conjunction-with-the-proletarian-woman-will-socialism-be-victorious",
+      "title": "Only in Conjunction With the Proletarian Woman Will Socialism Be Victorious",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

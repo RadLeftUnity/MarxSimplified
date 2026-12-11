@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-21-1",
-    "targetText": "Secondly, if we confine ourselves to the cultivation of landed property\nconsisting of tracts of considerable size, the question arises: whose landed\nproperty is it? And then we find in the early history of all civilised peoples,\nnot the \"large landed proprietors\" whom Herr Dühring interpolates\nhere with his customary sleight of hand, which he calls \"natural dialectics\",\n[82] but tribal and\nvillage communities with common ownership of the land. From India to Ireland\nthe cultivation of landed property in tracts of considerable size was\noriginally carried on by such tribal and village communities; sometimes the\narable land was tilled jointly for account of the community, and sometimes in\nseparate parcels of land temporarily allotted to families by the community,\nwhile woodland and pastureland continued to be used in common. It is once again\ncharacteristic of \"the most exhaustive specialised studies\" made by\nHerr Dühring \"in the domain of politics and law\" {D. Ph. 537} that\nhe knows nothing of all this; that all his works breathe total ignorance of\nMaurer's epoch-making writings on the primitive constitution of the\nGerman mark, [83] the\nbasis of all German law, and of the ever-increasing mass of literature, chiefly\nstimulated by Maurer, which is devoted to proving the primitive common\nownership of the land among all civilised peoples of Europe and Asia, and to\nshowing the various forms of its existence and dissolution. Just as in the\ndomain of French and English law Herr Dühring \"himself acquired all his\nignorance\", great as it was, so it is with his even much greater\nignorance in the domain of German law. In this domain the man who flies into\nsuch a violent rage over the limited horizon of university professors is\nhimself today at the very most, still where the professors were twenty years\nago.",
-    "summary": "Historical evidence shows early agriculture began in communal village collectives rather than through violent conquest by individual large landowners.",
-    "context": "Engels refutes Dühring's claim that private property originated solely from violent subjugation.",
+    "targetText": "And then we find in the early history of all civilised peoples,\nnot the \"large landed proprietors\" whom Herr Dühring interpolates\nhere with his customary sleight of hand, which he calls \"natural dialectics\",\n[82] but tribal and\nvillage communities with common ownership of the land.",
+    "summary": "Early large-scale agriculture began in communal village and tribal collectives, not under individual \"large landed proprietors\" created by conquest.",
+    "context": "Engels refutes Dühring's claim that private landed property originated solely from violent subjugation.",
     "topics": [
       "Historical Materialism",
       "Political Economy"
@@ -11,13 +11,113 @@
   },
   {
     "id": "ad-21-2",
-    "targetText": "To Herr Dühring force is the absolute evil; the first act of force is to him\nthe original sin; his whole exposition is a jeremiad on the contamination of\nall subsequent history consummated by this original sin; a jeremiad on the\nshameful perversion of all natural and social laws by this diabolical power,\nforce. That force, however, plays yet another role in history, a revolutionary\nrole; that, in the words of Marx, it is the midwife of every old society\npregnant with a new one, that it is the instrument with the aid of which social\nmovement forces its way through and shatters the dead, fossilised political\nforms: of this there is not a word in Herr Dühring. It is only with sighs\nand groans that he admits the possibility that force will perhaps be necessary\nfor the overthrow of an economic system of exploitation: unfortunately,\nbecause all use of force demoralises the person who uses it. And this in spite\nof the immense moral and spiritual impetus which has been given by every\nvictorious revolution! And this in Germany, where a violent\ncollision: which may, after all, be forced on the people: would at\nleast have the advantage of wiping out the servility which has penetrated the\nnation's mentality following the humiliation of the Thirty Years' War. And this\nparson's mode of thought : dull, insipid and impotent: presumes to\nimpose itself on the most revolutionary party that history has known!",
-    "summary": "By treating force as an abstract \"original sin,\" Dühring misses its dialectical role in history: revolutionary force has repeatedly served as the midwife of new, higher social formations.",
-    "context": "Marxists reject both pacifist moralizing against force and idealist glorification of force as self-sufficient.",
+    "targetText": "In North America, by far the largest portion\nof the land was opened for cultivation by the labour of free farmers, while the\nbig landlords of the South, with their slaves and their rapacious tilling of\nthe land, exhausted the soil until it could grow only firs, so that the\ncultivation of cotton was forced further and further west.",
+    "summary": "Engels explicitly characterizes Southern US plantation slavery as economically destructive and rapacious, contrasting it with Dühring's claim that landlords and bondmen were needed to develop agriculture.",
+    "context": "This shows Engels's clear hostility toward modern chattel slavery even before his discussion of antiquity.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-21-3",
+    "targetText": "Slavery had been invented. It soon became the dominant form\nof production among all peoples who were developing beyond the old community,\nbut in the end was also one of the chief causes of their decay. It was slavery\nthat first made possible the division of labour between agriculture and\nindustry on a larger scale, and thereby also Hellenism, the flowering of the\nancient world. Without slavery, no Greek state, no Greek art and science,\nwithout slavery, no Roman Empire. But without the basis laid by Hellenism and\nthe Roman Empire, also no modern Europe.",
+    "summary": "Engels is tracing historical causality, not offering moral approval: ancient slavery generated the agricultural surplus and division of labour that made classical science, philosophy, and later European industry possible.",
+    "context": "Recognizing that one historical epoch laid the material foundation for the next is not a defense of that epoch's brutality.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-21-4",
+    "targetText": "We should never forget that our whole\neconomic, political and intellectual development presupposes a state of things\nin which slavery was as necessary as it was universally recognised. In this\nsense we are entitled to say: Without the slavery of antiquity no modern\nsocialism.",
+    "summary": "By \"without the slavery of antiquity no modern socialism,\" Engels means socialism requires the high productive capacity that evolved over millennia out of ancient class society, not that slavery was morally good.",
+    "context": "Engels is specifically discussing antiquity, not defending modern racialized chattel slavery in the Americas.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-21-5",
+    "targetText": "It is very easy to inveigh against slavery and similar things in general\nterms, and to give vent to high moral indignation at such infamies.\nUnfortunately all that this conveys is only what everyone knows, namely, that\nthese institutions of antiquity are no longer in accord with our present\nconditions and our sentiments, which these conditions determine. But it does\nnot tell us one word as to how these institutions arose, why they existed, and\nwhat role they played in history. And when we examine these questions, we are\ncompelled to say: however contradictory and heretical it may\nsound: that the introduction of slavery under the conditions prevailing at\nthat time was a great step forward.",
+    "summary": "Important distinction: in everyday speech, \"progressive\" or \"a great step forward\" sounds like moral praise. In historical materialism, it is an analytical term meaning an economic shift expanded productive forces beyond the previous stage, even while remaining an \"infamy.\"",
+    "context": "Engels explicitly condemns slavery as an infamy and \"barbaric and almost bestial means,\" warning that moralizing alone cannot explain why it arose or how to end class society.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-21-6",
+    "targetText": "This\nwas an advance even for the slaves; the prisoners of war, from whom the mass of\nthe slaves was recruited, now at least saved their lives, instead of being\nkilled as they had been before, or even roasted, as at a still earlier period.",
+    "summary": "Engels's \"advance\" here is a narrow historical comparison: once labour produced a surplus, enslaving war captives replaced the earlier tribal practice of executing or eating them. It is not a claim that slavery was humane.",
+    "context": "Understanding this specific baseline (execution vs. forced labour in early antiquity) prevents misreading Engels as defending slavery.",
+    "topics": [
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-21-7",
+    "targetText": "So long as the\nreally working population were so much occupied with their necessary labour\nthat they had no time left for looking after the common affairs of\nsociety: the direction of labour, affairs of state, legal matters, art,\nscience, etc.: so long was it necessary that there should constantly exist\na special class, freed from actual labour, to manage these affairs",
+    "summary": "Here \"necessary\" means materially constrained by low productivity, not morally right: before modern machinery, society produced too little surplus for everyone to share intellectual and administrative work.",
+    "context": "Engels immediately concludes that modern industry removes this scarcity, making every exploiting class \"superfluous and indeed a hindrance.\"",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-21-8",
+    "targetText": "Only the immense increase of the\nproductive forces attained by modern industry has made it possible to\ndistribute labour among all members of society without exception, and thereby\nto limit the labour-time of each individual member to such an extent that all\nhave enough free time left to take part in the general: both theoretical\nand practical: affairs of society. It is only now, therefore, that every\nruling and exploiting class has become superfluous and indeed a hindrance to\nsocial development, and it is only now, too, that it will be inexorably\nabolished, however much it may be in possession of \"direct force\".",
+    "summary": "Modern industrial productivity makes class exploitation historically obsolete: all labour can now be shared so every person has time for science, art, and self-governance.",
+    "context": "Far from defending slavery or class rule, Engels argues the material basis for abolishing all exploitation now exists.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ad-21-9",
+    "targetText": "When, therefore, Herr Dühring turns up his nose at Hellenism because it was\nfounded on slavery, he might with equal justice reproach the Greeks with having\nhad no steam-engines or electric telegraphs.",
+    "summary": "Condemning ancient Greece for lacking modern morality is as ahistorical as blaming it for lacking steam engines: each era is shaped by its material level of technology.",
+    "context": "Marxism judges historical epochs by their real material possibilities rather than timeless moral absolutes.",
+    "topics": [
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-21-10",
+    "targetText": "That force, however, plays yet another role in history, a revolutionary\nrole; that, in the words of Marx, it is the midwife of every old society\npregnant with a new one, that it is the instrument with the aid of which social\nmovement forces its way through and shatters the dead, fossilised political\nforms: of this there is not a word in Herr Dühring.",
+    "summary": "By treating force as an abstract \"original sin,\" Dühring misses its dialectical role: revolutionary force has repeatedly acted as the midwife that shatters outdated political systems.",
+    "context": "Marxists reject both pacifist moralizing against revolution and idealist glorification of force as self-sufficient.",
     "topics": [
       "Historical Materialism",
       "Revolution",
       "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ad-21-11",
+    "targetText": "It is only with sighs\nand groans that he admits the possibility that force will perhaps be necessary\nfor the overthrow of an economic system of exploitation: unfortunately,\nbecause all use of force demoralises the person who uses it. And this in spite\nof the immense moral and spiritual impetus which has been given by every\nvictorious revolution!",
+    "summary": "Engels mocks Dühring's moralizing claim that revolutionary struggle demoralizes the oppressed, pointing to the civic and intellectual awakening brought by victorious revolutions.",
+    "context": "For Engels, revolutionary self-emancipation breaks servility rather than degrading the working class.",
+    "topics": [
+      "Revolution",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-21-12",
+    "targetText": "Here we are only\nconcerned with establishing the fact that the exercise of a social function was\neverywhere the basis of political supremacy; and further that political\nsupremacy has existed for any length of time only when it discharged its social\nfunctions. However great the number of despotisms which rose and fell in Persia\nand India, each was fully aware that above all it was the entrepreneur\nresponsible for the collective maintenance of irrigation throughout the river\nvalleys, without which no agriculture was possible there. It was reserved for\nthe enlightened English to lose sight of this in India; they let the irrigation\ncanals and sluices fall into decay, and are now at last discovering, through\nthe regularly recurring famines, that they have neglected the one activity\nwhich might have made their rule in India at least as legitimate as that of\ntheir predecessors.",
+    "summary": "Political authority originally grew out of necessary public functions such as dispute resolution and collective irrigation, and lasted only while fulfilling them.",
+    "context": "Engels contrasts earlier Asian states that maintained vital river irrigation with British colonial rule in India, whose neglect of irrigation canals triggered recurring famines.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat",
+      "Imperialism and Colonialism"
     ]
   }
 ]

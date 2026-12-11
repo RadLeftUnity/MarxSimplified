@@ -125,9 +125,9 @@ export const ROLE_OPTIONS_BY_RELATION: Record<
     },
     {
       id: 'managerial-supervisory',
-      label: 'I am a manager or executive paid to supervise, schedule, or discipline other employees',
+      label: 'I manage, supervise, or schedule other employees in exchange for a wage or salary',
       description:
-        'I am paid a salary (and sometimes bonuses or stock) mainly to oversee other workers and hit company profit targets.',
+        'I coordinate staff or workplace tasks for an employer, but I do not own the company and still rely on a paycheck.',
     },
   ],
   'outside-wage': [
@@ -199,7 +199,7 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'monopoly-finance',
     classId: 'bourgeoisie',
     className: 'Bourgeoisie',
-    name: 'Monopoly and Finance Bourgeoisie',
+    name: 'Monopoly Bourgeoisie',
     summary:
       'The commanding core of the capitalist class that owns banks, major industrial monopolies, and dominant real-estate or tech empires.',
     relationToProduction:
@@ -241,7 +241,7 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'poor-bourgeoisie',
     classId: 'bourgeoisie',
     className: 'Bourgeoisie',
-    name: 'Struggling or Indebted Bourgeoisie',
+    name: 'Indebted Bourgeoisie',
     summary:
       'A business owner or landlord who employs wage-labor and extracts surplus value, even though debt or fierce competition leaves them with low personal income.',
     relationToProduction:
@@ -255,7 +255,7 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'small-boss',
     classId: 'petty-bourgeoisie',
     className: 'Petty Bourgeoisie',
-    name: 'Small Employer (Upper Petty Bourgeoisie)',
+    name: 'Small Employers',
     summary:
       'Owns a small shop, restaurant, or contracting firm and employs a few workers while still working alongside them.',
     relationToProduction:
@@ -269,7 +269,7 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'solo-artisan',
     classId: 'petty-bourgeoisie',
     className: 'Petty Bourgeoisie',
-    name: 'Traditional Small Proprietor',
+    name: 'Solo Proprietors',
     summary:
       'Independent artisan, solo shopkeeper, small farmer, or self-employed tradesperson working with personally owned tools without hiring employees.',
     relationToProduction:
@@ -279,25 +279,11 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     historicalRole:
       'A natural ally of the working class when offered cooperative credit and security against monopoly ruin, as shown in worker-peasant alliances.',
   },
-  'managerial-supervisory': {
-    id: 'managerial-supervisory',
-    classId: 'petty-bourgeoisie',
-    className: 'Petty Bourgeoisie',
-    name: 'Salaried Managerial and Supervisory Stratum',
-    summary:
-      'Managers, executives, and high-level supervisors who do not own major capital yet wield employer authority over workers.',
-    relationToProduction:
-      'Technically salaried, but performs the disciplinary and supervisory functions of capital, often compensated out of surplus value via bonuses or equity.',
-    classInterests:
-      'Preserving corporate hierarchy, managerial authority, stock valuations, and meritocratic status.',
-    historicalRole:
-      'Generally aligns with capital during workplace struggles, though lower-level supervisors pushed into precarity can sometimes break toward labor.',
-  },
   'productive-worker': {
     id: 'productive-worker',
     classId: 'proletariat',
     className: 'Proletariat',
-    name: 'Industrial and Productive Proletariat',
+    name: 'Industrial Proletariat',
     summary:
       'Factory, transport, logistics, construction, energy, and agricultural wage workers directly producing and moving social wealth.',
     relationToProduction:
@@ -311,9 +297,9 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'service-clerical',
     classId: 'proletariat',
     className: 'Proletariat',
-    name: 'Service and Precarious Proletariat',
+    name: 'Service Proletariat',
     summary:
-      'Retail, hospitality, healthcare, clerical, and gig workers selling labor-power under tight surveillance and unstable schedules.',
+      'Retail, hospitality, healthcare, clerical, supervisory, and gig workers selling labor-power under tight schedules and management pressure.',
     relationToProduction:
       'Owns no productive property and depends entirely on wages, experiencing intense speedup, algorithmic control, and low job security.',
     classInterests:
@@ -325,9 +311,9 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'labor-aristocracy',
     classId: 'proletariat',
     className: 'Proletariat',
-    name: 'High-Wage Proletariat (Labor Aristocracy)',
+    name: 'High-Wage Proletariat',
     summary:
-      'Well-paid technical, engineering, medical, or specialist wage workers with substantial savings who still depend on selling their labor-power.',
+      'Well-paid technical, engineering, medical, specialist, or senior managerial wage workers (often called the labor aristocracy) who still depend on selling their labor-power.',
     relationToProduction:
       'High personal wealth does not convert a wage worker into a capitalist: as long as most income comes from selling labor rather than owning capital, the relation remains proletarian.',
     classInterests:
@@ -339,9 +325,9 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'unemployed-proletariat',
     classId: 'proletariat',
     className: 'Proletariat',
-    name: 'Unemployed Proletariat (Reserve Army of Labor)',
+    name: 'Unemployed Proletariat',
     summary:
-      'Workers temporarily between jobs, laid off, or searching for wage work. Under capitalism, unemployment is a built-in feature rather than a personal failure.',
+      'Reserve army of labor: workers temporarily between jobs, laid off, or searching for wage work. Under capitalism, unemployment is a built-in feature rather than a personal failure.',
     relationToProduction:
       'Still belongs squarely to the working class: you own no productive property and must sell your labor-power to survive, even when employers temporarily shut you out of work.',
     classInterests:
@@ -353,7 +339,7 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'displaced-unemployed',
     classId: 'lumpenproletariat',
     className: 'Lumpenproletariat',
-    name: 'Structurally Displaced Reserve Stratum',
+    name: 'Displaced Stratum',
     summary:
       'Long-term unemployed, unhoused, or disabled people pushed outside regular wage employment by capitalist crises and automation.',
     relationToProduction:
@@ -367,7 +353,7 @@ export const CLASS_SUBVERSIONS: Record<string, ClassSubversion> = {
     id: 'informal-illicit',
     classId: 'lumpenproletariat',
     className: 'Lumpenproletariat',
-    name: 'Informal and Illicit Survival Stratum',
+    name: 'Informal Stratum',
     summary:
       'Individuals surviving outside formal wage contracts through underground hustling, grey markets, or criminalized trades.',
     relationToProduction:
@@ -404,13 +390,10 @@ export function resolveClassSubversion(
   }
 
   if (relation === 'sells-labor') {
-    if (role === 'managerial-supervisory') {
-      return CLASS_SUBVERSIONS['managerial-supervisory'];
-    }
     if (role === 'specialist-tech' || wealth === 'wealth-high') {
       return CLASS_SUBVERSIONS['labor-aristocracy'];
     }
-    if (role === 'service-clerical') {
+    if (role === 'service-clerical' || role === 'managerial-supervisory') {
       return CLASS_SUBVERSIONS['service-clerical'];
     }
     return CLASS_SUBVERSIONS['productive-worker'];
@@ -450,7 +433,7 @@ export function getWealthMismatchNote(
     return 'Being laid off or between jobs does not drop you out of the working class: whether you have a little savings to bridge the gap or are living paycheck to paycheck, you still have to sell your labor-power to survive and share the exact same interests as employed workers.';
   }
   if (relation === 'sells-labor' && role === 'managerial-supervisory') {
-    return 'Why salaried managers occupy a contradictory petty-bourgeois role: Although paid a salary rather than owning the company, managers enforce capitalist discipline over other workers and often receive bonuses tied to profit extraction.';
+    return 'Why salaried managers remain proletariat: Although employers hire managers to coordinate shifts or supervise workplace tasks, a salaried manager does not own the business and must sell their labor-power for a paycheck to live. Without productive property or ownership stake, their class position remains working class.';
   }
   return 'In Marxist analysis, class is defined by your objective relation to the means of production (whether you own productive capital, work your own small property, sell your labor-power, or are excluded from production) rather than income bracket or lifestyle.';
 }
@@ -468,7 +451,7 @@ export const CLASS_ORDER: Array<{
   {
     id: 'petty-bourgeoisie',
     title: 'Petty Bourgeoisie',
-    tagline: 'Owns small property or exercises supervisory authority between capital and labor.',
+    tagline: 'Owns small property and works it directly without large-scale hired labor.',
   },
   {
     id: 'proletariat',

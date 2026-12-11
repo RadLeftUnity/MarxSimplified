@@ -1,22 +1,100 @@
 [
   {
     "id": "ad-14-1",
-    "targetText": "Freedom does not consist in any dreamt-of independence from natural laws, but in the knowledge of these laws, and in the possibility this gives of systematically making them work towards definite ends. This holds good in relation both to the laws of external nature and to those which govern the bodily and mental existence of men themselves : two classes of laws which we can separate from each other at most only in thought but not in reality. Freedom of the will therefore means nothing but the capacity to make decisions with knowledge of the subject. Therefore the freer a man's judgment is in relation to a definite question, the greater is the necessity with which the content of this judgment will be determined; while the uncertainty, founded on ignorance, which seems to make an arbitrary choice among many different and conflicting possible decisions, shows precisely by this that it is not free, that it is controlled by the very object it should itself control. Freedom therefore consists in the control over ourselves and over external nature, a control founded on knowledge of natural necessity; it is therefore necessarily a product of historical development. The first men who separated themselves from the animal kingdom were in all essentials as unfree as the animals themselves, but each step forward in the field of culture was a step towards freedom. On the threshold of human history stands the discovery that mechanical motion can be transformed into heat: the production of fire by friction; at the close of the development so far gone through stands the discovery that heat can be transformed into mechanical motion: the steam-engine. : And, in spite of the gigantic liberating revolution in the social world which the steam-engine is carrying through, and which is not yet half completed, it is beyond all doubt that the generation of fire by friction has had an even greater effect on the liberation of mankind. For the generation of fire by friction gave man for the first time control over one of the forces of nature, and thereby separated him for ever from the animal kingdom. The steam-engine will never bring about such a mighty leap forward in human development, however important it may seem in our eyes as representing all those immense productive forces dependent on it : forces which alone make possible a state of society in which there are no longer class distinctions or anxiety over the means of subsistence for the individual, and in which for the first time there can be talk of real human freedom, of an existence in harmony with the laws of nature that have become known. But how young the whole of human history still is, and how ridiculous it would be to attempt to ascribe any absolute validity to our present views, is evident from the simple fact that all past history can be characterised as the history of the epoch from the practical discovery of the transformation of mechanical motion into heat up to that of the transformation of heat into mechanical motion.",
-    "summary": "Engels's classic dialectical formulation: freedom is not imaginary independence from natural and social laws, but understanding objective necessity and collectively harnessing it.",
-    "context": "This bridges Hegel's insight into necessity with materialist praxis and socialist planning.",
+    "targetText": "Freedom does not consist in any dreamt-of independence from natural laws, but in the knowledge of these laws, and in the possibility this gives of systematically making them work towards definite ends.",
+    "summary": "Engels defines freedom not as imaginary independence from natural and social laws, but as understanding how they work and using them deliberately for human goals.",
+    "context": "This materialist view turns Hegel's insight about necessity into a practical foundation for science and social planning.",
     "topics": [
       "Dialectics and Philosophy",
-      "Historical Materialism",
       "Theory and Philosophy"
     ]
   },
   {
     "id": "ad-14-2",
+    "targetText": "Freedom therefore consists in the control over ourselves and over external nature, a control founded on knowledge of natural necessity; it is therefore necessarily a product of historical development.",
+    "summary": "Real freedom is not arbitrary guesswork rooted in ignorance; it is self-control and mastery over nature achieved through historical progress in knowledge.",
+    "context": "Humanity did not start out free, but gained freedom step by step through labor and scientific discovery.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-14-3",
+    "targetText": "For the generation of fire by friction gave man for the first time control over one of the forces of nature, and thereby separated him for ever from the animal kingdom.",
+    "summary": "Engels highlights the discovery of making fire by friction as a greater leap toward human liberation than even the steam engine, because it gave humans their first direct control over a force of nature.",
+    "context": "Technological breakthroughs mark the major turning points in humanity's emergence from purely animal existence.",
+    "topics": [
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-14-4",
+    "targetText": "forces which alone make possible a state of society in which there are no longer class distinctions or anxiety over the means of subsistence for the individual, and in which for the first time there can be talk of real human freedom, of an existence in harmony with the laws of nature that have become known.",
+    "summary": "Modern industrial productive forces finally make it possible to end class divisions and material insecurity, opening the door to genuine human freedom.",
+    "context": "For Marxism, true freedom requires overcoming economic scarcity and class exploitation.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-14-5",
     "targetText": "The philosophy of reality's contempt for all past history is justified as follows:",
     "summary": "Unlike Dühring's ahistorical dismissal of past eras as mere error, Marxism grasps each historical epoch as a necessary stage in human technological and social development.",
     "context": "Historical materialism explains past institutions rather than simply condemning them morally.",
     "topics": [
       "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-14-6",
+    "targetText": "We must therefore state as a fact that modern French law, the only modern civil code, which rests on the social achievements of the great French Revolution and translates them into legal form, is completely unknown to Herr Dühring.",
+    "summary": "Engels exposes Dühring's boasted legal expertise by showing he is completely ignorant of the Code Napoléon, the modern French civil code born from the French Revolution.",
+    "context": "Dühring's attack on Ferdinand Lassalle's 1848 Cologne trial confused Prussian legal categories with the French criminal code actually used in the Rhineland.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-14-7",
+    "targetText": "Not only is French law, the only modern law, totally unknown to Herr Dühring; he is equally ignorant of the only Germanic law which has developed independently of Roman authority up to the present day and spread to all parts of the world : English law.",
+    "summary": "Engels demonstrates that Dühring also knows nothing of English common law, mistaking unanimous jury verdicts for an unattainable future ideal when England had practiced them for centuries.",
+    "context": "Dühring's supposedly universal legal philosophy turns out to be confined to the narrow horizon of old Prussian law.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-14-8",
+    "targetText": "and even his hatred of the Jews, which he carries to ridiculous extremes and exhibits on every possible occasion, is a feature which if not specifically Prussian is yet specific to the region east of the Elbe.",
+    "summary": "Engels calls out Dühring's virulent anti-Semitism as a backward regional prejudice inherited from medieval bigotry rather than any scientific or socialist principle.",
+    "context": "Dühring's claim that socialism should oppose Jewish populations reveals how deeply reactionary prejudices infect his system.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-14-9",
+    "targetText": "Hegel was the first to state correctly the relation between freedom and necessity. To him, freedom is the insight into necessity (die Einsicht in die Notwendigheit).\n\n\"Necessity is blind only in so far as it is not understood [begriffen].\"",
+    "summary": "Engels credits Hegel with resolving the paradox of free will by defining freedom as the insight into necessity, arguing that necessity is only blind when we do not understand it.",
+    "context": "This formulation underpins Marxist materialism, linking human liberation to scientific understanding and collective control over nature and society.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-14-10",
+    "targetText": "The commonplace that the continued stimulation of the same nerve or the continuation of the same stimulus fatigues each nerve or each nervous system, and that therefore in a normal condition nerve stimuli must be interrupted and varied : which for years has been stated in every textbook of physiology and is known to every philistine from his own experience : is first translated into the language of the philosophy of reality.",
+    "summary": "Engels mocks Dühring's grand \"law of difference\" as nothing more than an everyday physiological platitude about nerve fatigue and the pleasure of variety dressed up in pompous jargon.",
+    "context": "Throughout Anti-Dühring, Engels shows how Dühring disguises trivial commonplaces as profound, system-creating discoveries.",
+    "topics": [
+      "Theory and Philosophy",
       "Dialectics and Philosophy"
     ]
   }

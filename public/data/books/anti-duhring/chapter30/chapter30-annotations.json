@@ -2,7 +2,7 @@
   {
     "id": "ad-30-1",
     "targetText": "Accordingly, within the sphere of production everything remains\nmuch the same as before. In society up to now, however, an \"erroneous division\nof labour\" {327} has obtained, but as to what this is, and by what it is to be\nreplaced in the economic commune, we are only told:",
-    "summary": "Engels exposes the fatal flaw of Dühring's \"socialitarian\" commune: it leaves capitalist wage-labor, commodity production, and the old division of labor intact while merely swapping owners.",
+    "summary": "Engels exposes the fatal flaw of Dühring's \"socialitarian\" commune, noting that it leaves capitalist wage-labor, commodity production, and the old division of labor intact while merely swapping owners.",
     "context": "Genuine socialism must revolutionize the mode of production itself, not just tinker with distribution.",
     "topics": [
       "Socialist Construction",
@@ -12,13 +12,118 @@
   },
   {
     "id": "ad-30-2",
-    "targetText": "Certainly, to be able to see that the revolutionary elements which will do\naway with the old division of labour, along with the separation of town and\ncountry, and will revolutionise the whole of production; see that these\nelements are already contained in embryo in the production conditions of modern\nlarge-scale industry and that their development is hindered by the existing\ncapitalist mode of production : to be able to see these things, it is\nnecessary to have a somewhat wider horizon than the sphere of jurisdiction of\nPrussian law, than the country where production of schnaps and beet-sugar are\nthe key industries, and where commercial crises can be studied on the book\nmarket. To be able to see these things it is necessary to have some knowledge\nof real large-scale industry in its historical growth and in its present actual\nform, especially in the one country where it has its home and where alone it\nhas attained its classical development. Then no one will think of attempting to\nvulgarise modern scientific socialism and to degrade it into Herr Dühring's\nspecifically Prussian socialism.",
-    "summary": "Modern large-scale industry already contains the material embryo for overcoming the old division of labor and the antithesis between town and country under planned socialist production.",
-    "context": "Engels highlights how socialist planning enables balanced ecological and industrial development.",
+    "targetText": "Certainly, to be able to see that the revolutionary elements which will do\naway with the old division of labour, along with the separation of town and\ncountry, and will revolutionise the whole of production; see that these\nelements are already contained in embryo in the production conditions of modern\nlarge-scale industry and that their development is hindered by the existing\ncapitalist mode of production",
+    "summary": "Modern large-scale industry already contains the material basis for abolishing the old division of labor and the divide between city and countryside, but capitalism blocks this potential.",
+    "context": "Engels argues that socialist transformation frees existing productive capacities rather than retreating to small-scale craft.",
     "topics": [
       "Socialist Construction",
       "Planned Economy",
       "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-30-3",
+    "targetText": "to be able to see these things, it is\nnecessary to have a somewhat wider horizon than the sphere of jurisdiction of\nPrussian law, than the country where production of schnaps and beet-sugar are\nthe key industries, and where commercial crises can be studied on the book\nmarket.",
+    "summary": "Engels mocks Dühring's narrow Prussian perspective, which is shaped by agrarian distilleries and sugar refineries rather than advanced industrial capitalism.",
+    "context": "To understand modern socialism, one must study industrial capitalism where it is most fully developed.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-30-4",
+    "targetText": "To be able to see these things it is necessary to have some knowledge\nof real large-scale industry in its historical growth and in its present actual\nform, especially in the one country where it has its home and where alone it\nhas attained its classical development. Then no one will think of attempting to\nvulgarise modern scientific socialism and to degrade it into Herr Dühring's\nspecifically Prussian socialism.",
+    "summary": "Studying real large-scale industry in its classical home, England, prevents thinkers from shrinking scientific socialism into Dühring's provincial Prussian scheme.",
+    "context": "Marx and Engels based their analysis of capitalism on Britain because it was the most advanced industrial economy of their time.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-30-5",
+    "targetText": "To Herr Dühring, socialism in fact is not\nat all a necessary product of historical development and still less of the\ngrossly material economic conditions of today, directed toward the filling of\nthe stomach exclusively {231}. He's got it all worked out much better. His\nsocialism is a final and ultimate truth; \n\nit is \"the natural system of society\" {D. Ph.\n282}, whose roots are to be found in a \"universal principle of\njustice\" {D. C. 282},",
+    "summary": "Dühring rejects the materialist view of socialism as the product of historical economic development, presenting his own scheme instead as an eternal truth deduced from an abstract \"universal principle of justice.\"",
+    "context": "This idealist method repeats the error of early utopianism after scientific socialism had already grounded itself in political economy.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-30-6",
+    "targetText": "But unfortunately the under-consumption of the masses, the restriction of\nthe consumption of the masses to what is necessary for their maintenance and\nreproduction, is not a new phenomenon. It has existed as long as there have\nbeen exploiting and exploited classes.",
+    "summary": "Engels refutes Dühring's under-consumption theory of crises. Mass poverty has existed in every class society for millennia, so it cannot explain why periodic crises of overproduction only began with modern industrial capitalism.",
+    "context": "Explaining a variable modern phenomenon (ten-year industrial crashes) by a constant historical condition (exploitation) confuses a precondition with a specific cause.",
+    "topics": [
+      "Crises of Capitalism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-30-7",
+    "targetText": "In any case this much seems clear: the publicistic right of an economic\ncommune in its means of labour, is an exclusive right of property at least as\nagainst every other economic commune and also as against society and the state.",
+    "summary": "Dühring's \"economic communes\" hold exclusive property rights against one another and against society, which reproduces inequality between rich and poor communes and keeps workers competing with each other.",
+    "context": "Engels shows that cooperative or communal ownership without unified social planning still leaves the anarchy of competition intact.",
+    "topics": [
+      "Socialist Construction",
+      "Planned Economy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-30-8",
+    "targetText": "In every society in which production has developed spontaneously\n: and our present society is of this type : the situation is not\nthat the producers control the means of production, but that the means of\nproduction control the producers. In such a society each new lever of\nproduction is necessarily transformed into a new means for the subjection of\nthe producers to the means of production.",
+    "summary": "Where production develops blindly without a social plan, tools and machinery dominate the workers instead of serving them. The old division of labor stunts both rural peasants and urban factory hands.",
+    "context": "Engels notes that even the exploiting classes are narrowed and deformed by their specialized roles under the capitalist division of labor.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-30-9",
+    "targetText": "The utopians were already perfectly clear in their minds as to the effects\nof the division of labour, the stunting on the one hand of the labourer, and on\nthe other of the labour function, which is restricted to the lifelong uniform\nmechanical repetition of one and the same operation. The abolition of the\nantithesis between town and country was demanded by Fourier, as by Owen, as the\nfirst basic prerequisite for the abolition of the old division of labour\naltogether.",
+    "summary": "Early utopians like Charles Fourier and Robert Owen were far ahead of Dühring in recognizing that ending lifelong mechanical repetition requires uniting agriculture and industry and varying people's work.",
+    "context": "Engels defends the genuine insights of Fourier and Owen against Dühring's condescending dismissal of them.",
+    "topics": [
+      "Socialist Construction",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-30-10",
+    "targetText": "In making itself the master of all the means of production to use them in\naccordance with a social plan, society puts an end to the former subjection of\nmen to their own means of production. It goes without saying that society\ncannot free itself unless every individual is freed. The old mode of production\nmust therefore be revolutionised from top to bottom, and in particular the\nformer division of labour must disappear.",
+    "summary": "Planned socialist production liberates every individual from lifelong subjugation to a single narrow task, turning socially necessary work from a burden into a means of all-round human development.",
+    "context": "With everyone sharing in productive labor and capitalist waste eliminated, the required working day can be drastically shortened.",
+    "topics": [
+      "Socialist Construction",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "ad-30-11",
+    "targetText": "The technical\nbasis of modern industry is revolutionary. \"By means of machinery, chemical\nprocesses and other methods, it is continually causing changes not only in the\ntechnical basis of production, but also in the functions of the labourer, and\nin the social combinations of the labour-process.",
+    "summary": "Quoting Marx's Capital, Engels explains that modern industry constantly revolutionizes technology, making lifelong specialization obsolete and objectively demanding versatile, all-round workers.",
+    "context": "Capitalism enforces rigid job specialization even after machine industry has made universal mobility of labor technically necessary.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-30-12",
+    "targetText": "Accordingly, abolition of the antithesis between town and country is not\nmerely possible. It has become a direct necessity of industrial production\nitself, just as it has become a necessity of agricultural production and,\nbesides, of public health. The present poisoning of the air, water and land can\nbe put an end to only by the fusion of town and country; and only such fusion\nwill change the situation of the masses now languishing in the towns, and\nenable their excrement to be used for the production of plants instead of for\nthe production of disease.",
+    "summary": "Integrating town and country under a unified social plan is an ecological and public health necessity, ending industrial pollution of air, water, and soil while restoring natural nutrient cycles.",
+    "context": "This passage highlights Engels's ecological materialism, showing how capitalist urbanization disrupts both human health and soil fertility.",
+    "topics": [
+      "Planned Economy",
+      "Socialist Construction",
+      "Capitalist Exploitation"
     ]
   }
 ]

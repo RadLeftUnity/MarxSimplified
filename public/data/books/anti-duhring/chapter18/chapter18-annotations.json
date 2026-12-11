@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-18-1",
-    "targetText": "Political economy, in the widest sense, is the science of the\nlaws governing the production and exchange of the material means of subsistence\nin human society. Production and exchange are two different functions.\nProduction may occur without exchange, but exchange : being necessarily\nan exchange of products: cannot occur without production. Each of these\ntwo social functions is subject to the action of external influences which to a\ngreat extent are peculiar to it and for this reason each has, also to a great\nextent, its own special laws. But on the other hand, they constantly determine\nand influence each other to such an extent that they might be termed the\nabscissa and ordinate of the economic curve.",
-    "summary": "Engels defines political economy as a historical science investigating the laws governing production and exchange in different modes of production, not a set of eternal bourgeois rules.",
-    "context": "Because modes of production change historically, political economy cannot be identical for feudalism, capitalism, and socialism.",
+    "targetText": "Political economy, in the widest sense, is the science of the\nlaws governing the production and exchange of the material means of subsistence\nin human society. Production and exchange are two different functions.\nProduction may occur without exchange, but exchange : being necessarily\nan exchange of products: cannot occur without production.",
+    "summary": "Engels defines political economy as the historical science of production and exchange across different modes of production, not a set of eternal capitalist rules.",
+    "context": "Because economic systems change over time, the laws of feudalism, capitalism, and socialism cannot be identical.",
     "topics": [
       "Political Economy",
       "Historical Materialism"
@@ -11,13 +11,109 @@
   },
   {
     "id": "ad-18-2",
-    "targetText": "If for the impending overthrow of the present mode of distribution of the\nproducts of labour, with its crying contrasts of want and luxury, starvation\nand surfeit, we had no better guarantee than the consciousness that this mode\nof distribution is unjust, and that justice must eventually triumph, we should\nbe in a pretty bad way, and we might have a long time to wait. The mystics of\nthe Middle Ages who dreamed of the coming millennium were already conscious of\nthe injustice of class antagonisms. On the threshold of modern history, three\nhundred and fifty years ago, Thomas Münzer proclaimed it to the world. In the\nEnglish and the French bourgeois revolutions the same call resounded: and\ndied away. And if today the same call for the abolition of class antagonisms\nand class distinctions, which up to 1830 [68] had left the working and suffering classes cold,\nif today this call is re-echoed a millionfold, if it takes hold of one country\nafter another in the same order and in the same degree of intensity that modern\nindustry develops in each country, if in one generation it has gained a\nstrength that enables it to defy all the forces combined against it and to be\nconfident of victory in the near future: what is the reason for this? The\nreason is that modern large-scale industry has called into being on the one\nhand a proletariat, a class which for the first time in history can demand the\nabolition, not of this or that particular class organisation, or of this or\nthat particular class privilege, but of classes themselves, and which is in\nsuch a position that it must carry through this demand on pain of sinking to\nthe level of the Chinese coolie. On the other hand this same large-scale\nindustry has brought into being, in the bourgeoisie, a class which has the\nmonopoly of all the instruments of production and means of subsistence, but\nwhich in each speculative boom period and in each crash that follows it proves\nthat it has become incapable of any longer controlling the productive forces,\nwhich have grown beyond its power, a class under whose leadership society is\nracing to ruin like a locomotive whose jammed safety-valve the driver is too\nweak to open. In other words, the reason is that both the productive forces\ncreated by the modern capitalist mode of production and the system of\ndistribution of goods established by it have come into crying contradiction\nwith that mode of production itself, and in fact to such a degree that, if the\nwhole of modern society is not to perish, a revolution in the mode of\nproduction and distribution must take place, a revolution which will put an end\nto all class distinctions. On this tangible, material fact, which is impressing\nitself in a more or less clear form, but with insuperable necessity, on the\nminds of the exploited proletarians: on this fact, and not on the\nconceptions of justice and injustice held by any armchair philosopher, is\nmodern socialism's confidence in victory founded.",
-    "summary": "Socialism will triumph not because capitalism violates abstract moral \"justice,\" but because the contradiction between socialized production and private capitalist appropriation makes it objectively unsustainable.",
+    "targetText": "Every socialist worker, no matter of what nationality, knows quite well that\nforce only protects exploitation, but does not cause it; that the relation\nbetween capital and wage-labour is the basis of his exploitation, and that this\nwas brought about by purely economic causes and not at all by means of force.",
+    "summary": "Armed force and the state defend class exploitation, but the root cause of exploitation lies in economic property relations rather than violence alone.",
+    "context": "Engels separates Marxist economic analysis from Dühring's claim that political force alone creates class oppression.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-18-3",
+    "targetText": "If for the impending overthrow of the present mode of distribution of the\nproducts of labour, with its crying contrasts of want and luxury, starvation\nand surfeit, we had no better guarantee than the consciousness that this mode\nof distribution is unjust, and that justice must eventually triumph, we should\nbe in a pretty bad way, and we might have a long time to wait.",
+    "summary": "Moral outrage at inequality is not enough by itself to overthrow capitalism, because people have condemned injustice for centuries without ending class society.",
     "context": "Scientific socialism grounds revolution in material economic contradictions rather than moral sermons.",
     "topics": [
       "Historical Materialism",
-      "Political Economy",
       "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-18-4",
+    "targetText": "The\nreason is that modern large-scale industry has called into being on the one\nhand a proletariat, a class which for the first time in history can demand the\nabolition, not of this or that particular class organisation, or of this or\nthat particular class privilege, but of classes themselves",
+    "summary": "Modern large-scale industry created a working class whose material position drives it to abolish all class divisions, not merely swap one ruling class for another.",
+    "context": "Earlier revolts lacked the industrial productive base needed to end class society altogether.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ad-18-5",
+    "targetText": "In other words, the reason is that both the productive forces\ncreated by the modern capitalist mode of production and the system of\ndistribution of goods established by it have come into crying contradiction\nwith that mode of production itself, and in fact to such a degree that, if the\nwhole of modern society is not to perish, a revolution in the mode of\nproduction and distribution must take place, a revolution which will put an end\nto all class distinctions.",
+    "summary": "Capitalist booms, crashes, and private appropriation clash with socialized production, making a socialist revolution an objective material necessity.",
+    "context": "Confidence in socialism rests on this structural contradiction in capitalism, not on armchair philosophy.",
+    "topics": [
+      "Crises of Capitalism",
+      "Revolution",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-18-6",
+    "targetText": "The conditions under which men produce and exchange vary from country to\ncountry, and within each country again from generation to generation. Political\neconomy, therefore, cannot be the same for all countries and for all historical\nepochs. A tremendous distance separates the bow and arrow, the stone knife and\nthe acts of exchange among savages occurring only by way of exception, from the\nsteam-engine of a thousand horse power, the mechanical loom, the railways and\nthe Bank of England.",
+    "summary": "Because tools, technology, and social organization evolve across time and place, economic laws cannot be identical for every society in history.",
+    "context": "Engels establishes that political economy is a historical science rather than a set of timeless formulas.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-18-7",
+    "targetText": "But with the differences in distribution, class differences emerge.\nSociety divides into classes: the privileged and the dispossessed, the\nexploiters and the exploited, the rulers and the ruled; and the state, which\nthe natural groups of communities of the same tribe had at first arrived at\nonly in order to safeguard their common interests (e.g., irrigation in the\nEast) and for protection against external enemies, from this stage onwards\nacquires just as much the function of maintaining by force the conditions of\nexistence and domination of the ruling class against the subject class.",
+    "summary": "Once unequal distribution splits society into exploiters and exploited, public institutions originally built for shared tasks like irrigation become a state apparatus defending ruling-class power.",
+    "context": "This summarizes the Marxist theory of the state's emergence alongside class divisions.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-18-8",
+    "targetText": "Distribution, however, is not a merely passive result of production and\nexchange; it in its turn reacts upon both of these. Each new mode of production\nor form of exchange is at first retarded not only by the old forms and the\npolitical institutions which correspond to them, but also by the old mode of\ndistribution; it can secure the distribution which is suitable to it only in\nthe course of a long struggle.",
+    "summary": "While production determines distribution, the way goods are distributed actively feeds back into production and can accelerate or hinder economic change.",
+    "context": "Engels shows that historical materialism is dialectical, not a one-way mechanical determinism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-18-9",
+    "targetText": "From a scientific standpoint, this appeal to morality and justice does\nnot help us an inch further; moral indignation, however justifiable, cannot\nserve economic science as an argument, but only as a symptom. The task of\neconomic science is rather to show that the social abuses which have recently\nbeen developing are necessary consequences of the existing mode of production,\nbut at the same time also indications of its approaching dissolution,-and to\nreveal within the already dissolving economic form of motion, the elements of\nthe future new organisation of production and exchange which will put an end to\nthose abuses.",
+    "summary": "Widespread moral outrage signals that an economic system is decaying, but scientific socialism must trace the material contradictions that make a new society possible.",
+    "context": "Instead of preaching eternal justice, Marxist economics studies how capitalism breeds the forces of its own replacement.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-18-10",
+    "targetText": "To them, the new\nscience was not the expression of the conditions and requirements of their\nepoch, but the expression of eternal reason; the laws of production and\nexchange discovered by this science were not laws of a historically determined\nform of those activities, but eternal laws of nature; they were deduced from\nthe nature of man. But this man, when examined more closely, proved to be the\naverage burgher of that epoch, on the way to becoming a bourgeois, and his\nnature consisted in manufacturing and trading in accordance with the\nhistorically determined conditions of that period.",
+    "summary": "Eighteenth-century economists like Adam Smith mistook the behavior of emerging European capitalists for universal, eternal human nature.",
+    "context": "Engels points out that treating market competition as timeless nature blinds bourgeois economics to historical change.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-18-11",
+    "targetText": "\"Capital has not invented surplus-labour. Wherever a part of\nsociety possesses the monopoly of the means of production, the labourer, free\nor not free, must add to the working-time necessary for his own maintenance an\nextra working-time in order to produce the means of subsistence for the owners\nof the means of production, whether this proprietor be the Athenian\n[aristocrat], Etruscan theocrat, civis Romanus [Roman citizen], Norman baron,\nAmerican slave-owner, Wallachian Boyard, modern landlord or capitalist\"",
+    "summary": "Marx demonstrated that unpaid surplus labor exists whenever a ruling class monopolizes the means of production, whether under slavery, feudalism, or capitalism.",
+    "context": "Engels quotes Capital to show that Dühring's Robinson Crusoe and Friday parable merely copies Marx's insight while stripping away all historical analysis.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Historical Materialism"
     ]
   }
 ]

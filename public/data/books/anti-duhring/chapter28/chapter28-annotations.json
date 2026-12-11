@@ -1,23 +1,107 @@
 [
   {
     "id": "ad-28-1",
-    "targetText": "We saw in the \"Introduction\" [100] how the French philosophers of the eighteenth century, the forerunners of the Revolution, appealed to reason as the sole judge of all that is. A rational government, rational society, were to be founded; everything that ran counter to eternal reason was to be remorselessly done away with. We saw also that this eternal reason was in reality nothing but the idealised understanding of the eighteenth century citizen, just then evolving into the bourgeois. The French Revolution had realised this rational society and government. But, the new order of things, rational enough as compared with earlier conditions, turned out to be by no means absolutely rational. The state based upon reason completely collapsed. Rousseau's Contrat Social had found its realisation in the Reign of Terror, from which the bourgeoisie, who had lost confidence in their own political capacity, had taken refuge first in the corruption of the Directorate, and, finally, under the wing of the Napoleonic despotism. [101] The promised eternal peace was turned into an endless war of conquest. The society based upon reason had fared no better. The antagonism between rich and poor, instead of dissolving into general prosperity, had become intensified by the removal of the guild and other privileges, which had to some extent bridged it over, and by the removal of the charitable institutions of the Church. The development of industry upon a capitalistic basis made poverty and misery of the working masses conditions of existence of society. The number of crimes increased from year to year. Formerly, the feudal vices had openly stalked about in broad daylight; though not eradicated, they were now at any rate thrust into the background. In their stead, the bourgeois vices, hitherto practiced in secret, began to blossom all the more luxuriantly. Trade became to a greater and greater extent cheating. The \"fraternity\" of the revolutionary motto [102] was realised in the chicanery and rivalries of the battle of competition. Oppression by force was replaced by corruption; the sword, as the first social lever, by gold. The right of the first night was transferred from the feudal lords to the bourgeois manufacturers. Prostitution increased to an extent never heard of. Marriage itself remained, as before, the legally recognised form, the official cloak of prostitution, and, moreover, was supplemented by rich crops of adultery. In a word, compared with the splendid promises of the philosophers, the social and political institutions born of the \"triumph of reason\" were bitterly disappointing caricatures. All that was wanting was the men to formulate this disappointment and they came with the turn of the century. In 1802 Saint-Simon's Geneva letters appeared; in 1808 appeared Fourier's first work, [103] although the groundwork of his theory dated from 1799; on January 1, 1800, Robert Owen undertook the direction of New Lanark.",
-    "summary": "Engels traces how eighteenth-century bourgeois Enlightenment promises of \"reason\" and \"equality\" collided with the brutal reality of nineteenth-century industrial capitalism.",
-    "context": "Out of that disillusionment arose the great utopian socialists: Saint-Simon, Fourier, and Robert Owen.",
+    "targetText": "We saw also that this eternal reason was in reality nothing but the idealised understanding of the eighteenth century citizen, just then evolving into the bourgeois. The French Revolution had realised this rational society and government. But, the new order of things, rational enough as compared with earlier conditions, turned out to be by no means absolutely rational.",
+    "summary": "Engels explains that the Enlightenment's \"eternal reason\" was really the worldview of the rising bourgeoisie, and the society built by the French Revolution fell far short of universal rationality.",
+    "context": "This opening of Part III traces the historical roots of socialism out of the disillusionment with bourgeois revolutions.",
     "topics": [
       "Historical Materialism",
-      "Class Struggle"
+      "Revolution"
     ]
   },
   {
     "id": "ad-28-2",
-    "targetText": "The utopians, we saw, were utopians because they could be nothing else at a time when capitalist production was as yet so little developed. They necessarily had to construct the elements of a new society out of their own heads, because within the old society the elements of the new were not as yet generally apparent; for the basic plan of the new edifice they could only appeal to reason, just because they could not as yet appeal to contemporary history. But when now, almost eighty years after their time, Herr Dühring steps on to the stage and puts forward his claim to an \"authoritative\" {1} system of a new social order : not evolved out of the historically developed material at his disposal, as its necessary result : oh, no! : but constructed in his sovereign head, in his mind, pregnant with ultimate truths : then he, who scents epigones everywhere, is himself nothing but the epigone of the utopians, the latest utopian. He calls the great utopians \"social alchemists\" {237}. That may be so. Alchemy was necessary in its epoch. But since that time modern industry has developed the contradictions lying dormant in the capitalist mode of production into such crying antagonisms that the approaching collapse of this mode of production is, so to speak, palpable; that the new productive forces themselves can only be maintained and further developed by the introduction of a new mode of production corresponding to their present stage of development; that the struggle between the two classes engendered by the hitherto existing mode of production and constantly reproduced in ever sharper antagonism has affected all civilised countries and is daily becoming more violent; and that these historical interconnections the conditions of the social transformation which they make necessary, and the basic features of this transformation likewise determined by them, have also already been apprehended. And if Herr Dühring now manufactures a new utopian social order out of his sovereign brain instead of from the economic material available, he is not practicing mere \"social alchemy\". He is acting rather like a person who, after the discovery and establishment of the laws of modern chemistry, attempts to restore the old alchemy and to use atomic weights, molecular formulas, the quantivalence of atoms, crystallography and spectral analysis for the sole purpose of discovering : the philosopher's stone.",
-    "summary": "Saint-Simon, Fourier, and Owen were brilliant critics of capitalism, but their solutions remained utopian because industrial capitalism and the modern proletariat were not yet mature enough for scientific socialism.",
-    "context": "Engels treats the utopians with historical respect, contrasting their genuine insights with Dühring's reactionary arrogance.",
+    "targetText": "The antagonism between rich and poor, instead of dissolving into general prosperity, had become intensified by the removal of the guild and other privileges, which had to some extent bridged it over, and by the removal of the charitable institutions of the Church. The development of industry upon a capitalistic basis made poverty and misery of the working masses conditions of existence of society.",
+    "summary": "Instead of bringing general prosperity, the triumph of capitalism dismantled old guild protections and made mass working-class poverty a structural requirement of society.",
+    "context": "Capitalist industrialization sharpened class divisions between owners of capital and propertyless wage workers.",
+    "topics": [
+      "Class Struggle",
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-28-3",
+    "targetText": "The \"fraternity\" of the revolutionary motto [102] was realised in the chicanery and rivalries of the battle of competition. Oppression by force was replaced by corruption; the sword, as the first social lever, by gold.",
+    "summary": "The French Revolution's promise of \"fraternity\" turned into cutthroat market competition, where money replaced feudal force as the main instrument of social power.",
+    "context": "Engels illustrates how formal legal equality under capitalism masks new forms of economic domination.",
+    "topics": [
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-28-4",
+    "targetText": "In a word, compared with the splendid promises of the philosophers, the social and political institutions born of the \"triumph of reason\" were bitterly disappointing caricatures. All that was wanting was the men to formulate this disappointment and they came with the turn of the century.",
+    "summary": "Out of bitter disappointment with the gap between Enlightenment promises and capitalist reality emerged the first great utopian socialists at the turn of the nineteenth century.",
+    "context": "Saint-Simon, Fourier, and Robert Owen each formulated powerful critiques of early industrial capitalism.",
     "topics": [
       "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-28-5",
+    "targetText": "The utopians, we saw, were utopians because they could be nothing else at a time when capitalist production was as yet so little developed. They necessarily had to construct the elements of a new society out of their own heads, because within the old society the elements of the new were not as yet generally apparent",
+    "summary": "Engels defends the early utopian socialists historically, explaining that because industrial capitalism was still immature, they had to invent ideal societies in their heads rather than read them from real class forces.",
+    "context": "Unlike Dühring, Marx and Engels respected the utopians' insights while recognizing their historical limits.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-28-6",
+    "targetText": "But when now, almost eighty years after their time, Herr Dühring steps on to the stage and puts forward his claim to an \"authoritative\" {1} system of a new social order : not evolved out of the historically developed material at his disposal, as its necessary result : oh, no! : but constructed in his sovereign head",
+    "summary": "Writing eighty years later, Dühring repeats the utopian method of inventing a social blueprint out of pure thought instead of analyzing real historical conditions.",
+    "context": "Scientific socialism derives the future society from the actual contradictions of capitalism, not from an author's imagination.",
+    "topics": [
+      "Theory and Philosophy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-28-7",
+    "targetText": "But since that time modern industry has developed the contradictions lying dormant in the capitalist mode of production into such crying antagonisms that the approaching collapse of this mode of production is, so to speak, palpable; that the new productive forces themselves can only be maintained and further developed by the introduction of a new mode of production corresponding to their present stage of development",
+    "summary": "Modern industry has matured to the point where capitalism's contradictions are unmistakable and only a new, socialist mode of production can sustain the productive forces.",
+    "context": "Because these material conditions now exist, inventing utopian blueprints is as outdated as practicing alchemy after modern chemistry.",
+    "topics": [
+      "Historical Materialism",
+      "Crises of Capitalism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-28-8",
+    "targetText": "But to recognise the French Revolution as a class war between nobility, bourgeoisie, and the non-possessors, was, in the year 1802, a most pregnant discovery. In 1816, he declares that politics is the science of production, and foretells the complete absorption of politics by economics. The knowledge that economic conditions are the basis of political institutions appears here only in embryo. Yet what is here already very plainly expressed is the idea of the future conversion of political rule over men into an administration of things and a direction of processes of production : that is to say, the \"abolition of the state\", about which recently there has been so much noise.",
+    "summary": "Engels credits Henri de Saint-Simon with two brilliant breakthroughs, namely recognizing the French Revolution as a three-way class war and foreseeing the future replacement of political rule over people with the planned administration of production.",
+    "context": "Saint-Simon's vision of politics absorbed by economics directly foreshadowed the Marxist theory of the withering away of the state under communism.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-28-9",
+    "targetText": "Still more masterly is his criticism of the bourgeois form of the relations between the sexes, and the position of woman in bourgeois society. He was the first to declare that in any given society the degree of woman's emancipation is the natural measure of the general emancipation. [107] But Fourier is at his greatest in his conception of the history of society. He divides its whole course, thus far, into four stages of evolution : savagery, the patriarchate barbarism, civilisation. This last is identical with the so-called bourgeois society of today. He proves \n\n\"that the civilised stage raises every vice practiced by barbarism in a simple fashion into a form of existence, complex, ambiguous, equivocal, hypocritical\", \n\n that civilisation moves in a \"vicious circle\", in contradictions which it constantly reproduces without being able to solve them; hence it constantly arrives at the very opposite to that which it wants to attain, or pretends to want to attain, so that, e.g., \n\n\"under civilisation poverty is born of superabundance itself\".",
+    "summary": "Charles Fourier combined biting satire of bourgeois hypocrisy with a dialectical view of history, famously declaring that women's emancipation measures general emancipation and showing how capitalism breeds poverty out of superabundance.",
+    "context": "Engels notes that Fourier used dialectics as masterfully as his contemporary Hegel, recognizing that every historical stage rises and eventually declines.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Crises of Capitalism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-28-10",
+    "targetText": "His advance in the direction of communism was the turning-point in Owen's life. As long as he was simply a philanthropist, he was rewarded with nothing but wealth, applause, honour, and glory. He was the most popular man in Europe. Not only men of his own class, but statesmen and princes listened to him approvingly. But when he came out with his communist theories, that was quite another thing. Three great obstacles seemed to him especially to block the path to social reform: private property, religion, the present form of marriage.",
+    "summary": "Robert Owen transformed New Lanark into a model factory community, but once he openly advocated communism and attacked private property, polite society ostracized him and he turned directly to the working class.",
+    "context": "Owen pioneered the first factory labor legislation, trade union unity, and cooperative societies, laying practical groundwork for the British labor movement.",
+    "topics": [
       "Socialist Construction",
-      "Theory and Philosophy"
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
     ]
   }
 ]

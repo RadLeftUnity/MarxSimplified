@@ -1,24 +1,147 @@
 [
   {
     "id": "ad-31-1",
-    "targetText": "We have already seen that Dühringian economics comes down to the\nfollowing proposition: the capitalist mode of production is quite\ngood, and can remain in existence, but the capitalist mode of distribution\nis of evil, and must disappear. We now find that Herr Dühring's\n\"socialitarian\" system is nothing more than the carrying through of\nthis principle in fantasy. In fact, it turned out that Herr Dühring has\npractically nothing to take exception to in the mode of production : as\nsuch : of capitalist society, that he wants to retain the old division of\nlabour in all its essentials, and that he consequently has hardly a word to say\nin regard to production within his economic commune. Production is indeed a\nsphere in which robust facts are dealt with, and in which consequently\n\"rational fantasy\" {D. Ph. 46} should give but little scope to the\nsoaring of its free soul, because the danger of making a disgraceful blunder is\ntoo great. It is quite otherwise with distribution : which in Herr\nDühring's view has no connection whatever with production and is determined not\nby production but by a pure act of the will : distribution is the\npredestined field of his \"social alchemising\" {D. K. G. 237}.",
-    "summary": "Dühring's central illusion is trying to keep capitalist production while reforming distribution; Marxism proves distribution is determined by the mode of production.",
-    "context": "This parallels Marx's critique of Lassalleanism in the Critique of the Gotha Programme.",
+    "targetText": "We have already seen that Dühringian economics comes down to the\nfollowing proposition: the capitalist mode of production is quite\ngood, and can remain in existence, but the capitalist mode of distribution\nis of evil, and must disappear.",
+    "summary": "Dühring's core error is believing society can keep capitalist production intact while simply reforming how wealth is distributed.",
+    "context": "This mirrors the reformist illusion Marx criticized in his Critique of the Gotha Programme.",
     "topics": [
       "Political Economy",
-      "Reform and Revisionism",
-      "Socialist Construction"
+      "Reform and Revisionism"
     ]
   },
   {
     "id": "ad-31-2",
-    "targetText": "The only value known in economics is the value of commodities. What are\ncommodities? Products made in a society of more or less separate private\nproducers, and therefore in the first place private products. These private\nproducts, however, become commodities only when they are made, not for\nconsumption by their producers, but for consumption by others, that is, for\nsocial consumption; they enter into social consumption through exchange. The\nprivate producers are therefore socially interconnected, constitute a society.\nTheir products, although the private products of each individual, are therefore\nsimultaneously but unintentionally and as it were involuntarily, also social\nproducts. In what, then, consists the social character of these private\nproducts? Evidently in two peculiarities: first, that they all satisfy some\nhuman want, have a use-value not only for the producers but also for others,\nand secondly, that although they are products of the most varied individual\nlabour, they are at the same time products of human labour as such, of general\nhuman labour. In so far as they have a use-value also for other persons, they\ncan, generally speaking enter into exchange; in so far as general human labour,\nthe simple expenditure of human labour-power is incorporated in all of them,\nthey can be compared with each other in exchange, be assumed to be equal or\nunequal, according to the quantity of this labour embodied in each. In two\nequal products made individually, social conditions being equal, an unequal\nquantity of individual labour may be contained, but always only an equal\nquantity of general human labour. An unskilled smith may make five horseshoes\nin the time a skilful smith makes ten. But society does not form value from the\naccidental lack of skill of an individual, it recognises as general human\nlabour only labour of a normal average degree of skill at the particular time.\nIn exchange therefore, one of the five horseshoes made by the first smith has\nno more value than one of the ten made by the other in an equal time.\nIndividual labour contains general human labour only in so far as it is\nsocially necessary.",
-    "summary": "Once society takes direct possession of the means of production and plans labor-time directly, products cease to be commodities and the law of value gives way to direct social accounting.",
-    "context": "Engels explains why commodity-value categories are historical, not eternal.",
+    "targetText": "In fact, it turned out that Herr Dühring has\npractically nothing to take exception to in the mode of production : as\nsuch : of capitalist society, that he wants to retain the old division of\nlabour in all its essentials, and that he consequently has hardly a word to say\nin regard to production within his economic commune.",
+    "summary": "Because Dühring accepts the capitalist division of labor, his \"socialitarian\" commune leaves the actual organization of work and production virtually unchanged.",
+    "context": "Genuine socialism requires transforming how people produce together, not merely adjusting wages and prices.",
+    "topics": [
+      "Socialist Construction",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-31-3",
+    "targetText": "It is quite otherwise with distribution : which in Herr\nDühring's view has no connection whatever with production and is determined not\nby production but by a pure act of the will : distribution is the\npredestined field of his \"social alchemising\" {D. K. G. 237}.",
+    "summary": "Dühring treats distribution as an act of pure willpower disconnected from production, turning it into a playground for his utopian fantasies.",
+    "context": "Historical materialism demonstrates that how goods are distributed always depends on who owns and controls production.",
     "topics": [
       "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-31-4",
+    "targetText": "What are\ncommodities? Products made in a society of more or less separate private\nproducers, and therefore in the first place private products. These private\nproducts, however, become commodities only when they are made, not for\nconsumption by their producers, but for consumption by others, that is, for\nsocial consumption; they enter into social consumption through exchange.",
+    "summary": "Commodities are goods created by independent private producers not for their own use, but to be consumed by others through market exchange.",
+    "context": "Engels clarifies the exact historical definition of a commodity before explaining why value disappears under planned socialism.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-31-5",
+    "targetText": "The\nprivate producers are therefore socially interconnected, constitute a society.\nTheir products, although the private products of each individual, are therefore\nsimultaneously but unintentionally and as it were involuntarily, also social\nproducts.",
+    "summary": "Even though private producers work separately, market exchange links them together so that their private goods involuntarily become part of total social production.",
+    "context": "Under capitalism, this social connection is established blindly after production, rather than through conscious planning.",
+    "topics": [
+      "Political Economy",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "ad-31-6",
+    "targetText": "In what, then, consists the social character of these private\nproducts? Evidently in two peculiarities: first, that they all satisfy some\nhuman want, have a use-value not only for the producers but also for others,\nand secondly, that although they are products of the most varied individual\nlabour, they are at the same time products of human labour as such, of general\nhuman labour.",
+    "summary": "Every commodity has a double social character, combining use-value for other people with abstract, general human labor.",
+    "context": "This dual nature of commodities is the foundation of Marx's labor theory of value.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-31-7",
+    "targetText": "But society does not form value from the\naccidental lack of skill of an individual, it recognises as general human\nlabour only labour of a normal average degree of skill at the particular time.\nIn exchange therefore, one of the five horseshoes made by the first smith has\nno more value than one of the ten made by the other in an equal time.\nIndividual labour contains general human labour only in so far as it is\nsocially necessary.",
+    "summary": "Value is determined not by how slow an individual worker is, but by socially necessary labor time, meaning the average time required under normal conditions and skill.",
+    "context": "Engels uses the example of two blacksmiths to make Marx's concept of socially necessary labor time concrete.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-31-8",
+    "targetText": "An economic commune of\na hundred working members would then produce in a day commodities to the value\nof twelve hundred marks; and in a year of 300 working-days, 360,000 marks. It\npays the same sum to its members, each of whom does as he likes with his share,\nwhich is twelve marks a day or 3,600 marks a year. At the end of a year, and at\nthe end of a hundred years, the commune is no richer than it was at the\nbeginning.",
+    "summary": "If a commune distributes 100 percent of its output to individual members as wages, society has zero surplus left to maintain, expand, or modernize production, forcing individuals to accumulate privately instead.",
+    "context": "Marx made the same point in his Critique of the Gotha Programme, showing that social deductions for investment, reserves, and public services are essential in any socialist economy.",
+    "topics": [
+      "Socialist Construction",
       "Planned Economy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-31-9",
+    "targetText": "So have your choice: Either the economic commune exchanges \"equal\nlabour for equal labour\" {257}, and in this case it cannot accumulate a\nfund for the maintenance and extension of production, but only the individual\nmembers can do this; or it does form such a fund, but in this case it does not\nexchange \"equal labour for equal labour\".",
+    "summary": "Dühring's commune faces an inescapable dilemma. Either it pays out the full value of labor and stagnates while members accumulate private wealth, or it withholds a social fund and violates its own rule of \"equal labor for equal labor.\"",
+    "context": "Withholding a surplus fund while selling goods at full value reproduces Marxian surplus-value inside Dühring's supposedly egalitarian commune.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
       "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-31-10",
+    "targetText": "But in the trading between the commune and its members the money\nis not money at all, it does not function in any way as money. It\nserves as a mere labour certificate; to use Marx's phrase, it is \"merely\nevidence of the part taken by the individual in the common labour, and of his\nright to a certain portion of the common produce destined for\nconsumption\", and in carrying out this function, it is \"no more\n'money' than a ticket for the theatre\".",
+    "summary": "When a socialist society issues tokens certifying hours worked so members can draw from common consumption goods, those tokens are labor certificates, not real money.",
+    "context": "Engels contrasts genuine labor certificates (used temporarily as a transition) with Dühring's insistence on retaining metallic gold and silver money.",
+    "topics": [
+      "Socialist Construction",
+      "Planned Economy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-31-11",
+    "targetText": "On the\nother hand, by accepting money in payment without any question, the commune\nleaves open the door to the possibility that this money may have been obtained\notherwise than by the individual's own labour. Non olet. [122] The commune does\nnot know where it comes from. But in this way all conditions are created\npermitting metallic money, which hitherto played the role of a mere labour\ncertificate, to exercise its real money function.",
+    "summary": "Because metallic money can be hoarded, inherited, and spent without tracing its origin, retaining real money in Dühring's commune inevitably revives debt, usury, banking, and capitalist class rule.",
+    "context": "Economic laws assert themselves regardless of legal decrees; keeping gold money restores the very financial power Dühring claims to abolish.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-31-12",
+    "targetText": "From the moment when society enters into possession of the means of\nproduction and uses them in direct association for production, the labour of\neach individual, however varied its specifically useful character may be,\nbecomes at the start and directly social labour. The quantity of social labour\ncontained in a product need not then be established in a roundabout way; daily\nexperience shows in a direct way how much of it is required on the average.",
+    "summary": "Once society directly owns the means of production, labor becomes directly social from the outset, and society can measure production costs directly in labor hours without needing commodity \"value\" or money.",
+    "context": "Planning compares the social usefulness of different goods against the labor time required to produce them, rendering value relations obsolete.",
+    "topics": [
+      "Planned Economy",
+      "Socialist Construction",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-31-13",
+    "targetText": "We have already seen above (\"Political Economy\", VI) that it is a\ncontradiction in itself to speak of the value of labour. As under certain\nsocial relations labour produces not only products but also value, and this\nvalue is measured by labour, the latter can as little have a separate value as\nweight, as such, can have a separate weight, or heat, a separate temperature.",
+    "summary": "Speaking of the \"value of labor\" is a logical contradiction because labor is the measure of value itself. Under capitalism, workers sell their labor-power as a commodity, not their labor.",
+    "context": "Confusing labor with labor-power led both Lassallean and Dühringian theorists to demand the impossible \"full proceeds of labor.\"",
+    "topics": [
+      "Wage Labor",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-31-14",
+    "targetText": "The \"exchange of labour for labour on the principle of equal valuation\"\n{256}, in so far as it has any meaning, that is to say, the mutual\nexchangeability of products of equal social labour, hence the law of value, is\nthe fundamental law of precisely commodity production, hence also of its\nhighest form, capitalist production.",
+    "summary": "Dühring, like Proudhon before him, tries to cure capitalism's evils by universalizing the law of value, failing to see that the law of value is the very foundation of commodity production and capitalist exploitation.",
+    "context": "Engels likens this to trying to abolish Catholicism by electing a \"true\" Pope, rather than overcoming commodity production altogether.",
+    "topics": [
+      "Political Economy",
+      "Reform and Revisionism",
+      "Theory and Philosophy"
     ]
   }
 ]

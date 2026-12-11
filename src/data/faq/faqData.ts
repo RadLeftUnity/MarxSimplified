@@ -5,9 +5,12 @@ import { plannedEconomyFaqs } from './plannedEconomy';
 import { theStateFaqs } from './theState';
 import { stateCapitalismFaqs } from './stateCapitalism';
 import { imperialismFaqs } from './imperialism';
+import { palestineFaqs } from './palestine';
 import { anarchismFaqs } from './anarchism';
 import { privatePropertyFaqs } from './privateProperty';
 import { revolutionFaqs } from './revolution';
+import { religionFaqs } from './religion';
+import { raceFaqs } from './race';
 import { womenAndFamilyFaqs } from './womenAndFamily';
 import { ussrFaqs } from './ussr';
 import { chinaFaqs } from './china';
@@ -27,9 +30,12 @@ export const FAQ_ITEMS: FAQItem[] = [
   ...theStateFaqs,
   ...stateCapitalismFaqs,
   ...imperialismFaqs,
+  ...palestineFaqs,
   ...anarchismFaqs,
   ...privatePropertyFaqs,
   ...revolutionFaqs,
+  ...religionFaqs,
+  ...raceFaqs,
   ...womenAndFamilyFaqs,
   ...ussrFaqs,
   ...chinaFaqs,

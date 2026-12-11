@@ -1,23 +1,135 @@
 [
   {
     "id": "ad-32-1",
-    "targetText": "With the two last chapters we have about exhausted the economic\ncontent of Herr Dühring's \"new socialitarian\nsystem\" {D. Ph. 295}. The only point we might add is that his\n\"universal range of historical survey\"\n{D. K. G. 2} does not in the least prevent him from safeguarding his own\nspecial interests, even apart from the moderate surplus consumption referred to\nabove. As the old division of labour continues to exist in the socialitarian\nsystem, the economic commune will have to reckon not only with architects and\nporters {500}, but also with professional writers, and the question will then\narise how authors' rights are to be dealt with. This question is one\nwhich occupies Herr Dühring's attention more than any other. Everywhere,\nfor example, in connection with Louis Blanc and Proudhon {D. C. 302; D. K. G.\n482-83}, the reader stumbles across the question of authors' rights,\nuntil it is finally brought safely into the haven of \"sociality\", after a circumstantial\ndiscussion occupying nine full pages of the Cursus, in the form of a\nmysterious \"remuneration of labour\"\n{D. C. 307} : whether with or without moderate surplus consumption, is\nnot stated. A chapter on the position of fleas in the natural system of society\nwould have been just as appropriate and in any case far less tedious.",
-    "summary": "Engels examines Dühring's authoritarian, bureaucratic prescriptions for the state, family, religion, and education, exposing how little they break from Prussian bourgeois convention.",
-    "context": "Engels contrasts Dühring's petty-bourgeois moralizing with genuine socialist transformation of social life.",
+    "targetText": "As the old division of labour continues to exist in the socialitarian\nsystem, the economic commune will have to reckon not only with architects and\nporters {500}, but also with professional writers, and the question will then\narise how authors' rights are to be dealt with.",
+    "summary": "Because Dühring preserves the old division of labor between mental and manual work, his future commune must still figure out how to pay professional writers for authors' rights.",
+    "context": "Engels uses Dühring's obsession with copyright to show how bourgeois property relations survive inside his supposedly socialist scheme.",
     "topics": [
-      "The State and Dictatorship of the Proletariat",
-      "Family and Gender",
-      "Socialist Construction"
+      "Socialist Construction",
+      "Political Economy"
     ]
   },
   {
     "id": "ad-32-2",
-    "targetText": "May the reader permit us to take leave of our subject, which has\noften been dry and gloomy enough, on a note of facetiousness and\nreconciliation. So long as we had to deal with the separate issues raised, our\njudgment was bound by the objective, incontrovertible facts, and on the basis\nof these facts it was often enough necessarily sharp and even hard. Now when\nphilosophy, economics and socialitarian system all lie behind us; when we have\nbefore us the picture of the author as a whole, which we had previously to\njudge in detail : now human considerations can come into the foreground;\nat this point we shall be permitted to trace back to personal causes many\notherwise incomprehensible scientific errors and conceits, and to sum up our\nverdict against Herr Dühring in the words: mental incompetence due to\nmegalomania.",
-    "summary": "Engels closes Anti-Dühring by noting that the long polemic forced him to systematically articulate the Marxist worldview across philosophy, political economy, and socialism.",
-    "context": "This turned a defensive polemic into a classic Marxist textbook.",
+    "targetText": "Everywhere,\nfor example, in connection with Louis Blanc and Proudhon {D. C. 302; D. K. G.\n482-83}, the reader stumbles across the question of authors' rights,\nuntil it is finally brought safely into the haven of \"sociality\", after a circumstantial\ndiscussion occupying nine full pages of the Cursus, in the form of a\nmysterious \"remuneration of labour\"\n{D. C. 307}",
+    "summary": "Dühring spends nine pages defending intellectual property and special pay for authors, smuggling bourgeois privilege back into his \"socialitarian\" system.",
+    "context": "Engels mocks this self-serving preoccupation as completely out of place in a serious theory of socialism.",
+    "topics": [
+      "Socialist Construction",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "ad-32-3",
+    "targetText": "So long as we had to deal with the separate issues raised, our\njudgment was bound by the objective, incontrovertible facts, and on the basis\nof these facts it was often enough necessarily sharp and even hard.",
+    "summary": "Closing the book, Engels emphasizes that his harsh criticism throughout the polemic was grounded in objective facts rather than personal hostility.",
+    "context": "Anti-Dühring began as a defense of Marxist theory against Dühring's growing influence in the German Social Democratic Party.",
     "topics": [
       "Theory and Philosophy",
       "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-32-4",
+    "targetText": "at this point we shall be permitted to trace back to personal causes many\notherwise incomprehensible scientific errors and conceits, and to sum up our\nverdict against Herr Dühring in the words: mental incompetence due to\nmegalomania.",
+    "summary": "After dismantling Dühring's system across philosophy, economics, and socialism, Engels concludes with a blunt verdict, attributing Dühring's errors to sheer megalomania.",
+    "context": "Though written as a polemic against one rival, this systematic rebuttal turned Anti-Dühring into a foundational textbook of Marxism.",
+    "topics": [
+      "Theory and Philosophy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-32-5",
+    "targetText": "\"The sovereignty of the\nindividual\" {268} forms the basis of the Dühringian state of the\nfuture; it is not to be suppressed by the rule of the majority, but to find its\nreal culmination in it.",
+    "summary": "Dühring tries to blend Rousseau's social contract with Hegelian jargon to claim that absolute state compulsion somehow fulfills \"the sovereignty of the individual.\"",
+    "context": "Engels exposes this as philosophical wordplay that leaves bourgeois state authority intact.",
+    "topics": [
+      "Idealism",
+      "The State and Dictatorship of the Proletariat",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-32-6",
+    "targetText": "With this end in view there will be \"legislative and judicial\nauthority\", which, however, \"must remain in the hands of the\ncommunity\" {272}; and there will also be an alliance for defence, which\nwill find expression in \"joint action in the army or in an executive\nsection for the maintenance of internal security\" {273}, \n\nthat is to say, there will also be army, police, gendarmerie.",
+    "summary": "Despite claiming to build a free society, Dühring keeps a standing army, courts, police, and gendarmes, proving that his system has not overcome class antagonisms or the repressive state.",
+    "context": "Engels points out that Dühring's \"free society\" simply reproduces the Prussian police state in slightly softened form.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-32-7",
+    "targetText": "All religion, however, is nothing but the fantastic reflection in men's\nminds of those external forces which control their daily life, a reflection in\nwhich the terrestrial forces assume the form of supernatural forces.",
+    "summary": "Engels offers the classic materialist explanation of religion. It is a distorted mental reflection of real natural and social forces that dominate people's daily lives like alien powers.",
+    "context": "Early humans personified unexplained forces of nature; later class societies added social and historical forces into religious imagery.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-32-8",
+    "targetText": "What is above all necessary for this, is a\nsocial act. And when this act has been accomplished, when society, by\ntaking possession of all means of production and using them on a planned basis,\nhas freed itself and all its members from the bondage in which they are now\nheld by these means of production which they themselves have produced but which\nconfront them as an irresistible alien force, when therefore man no longer\nmerely proposes, but also disposes : only then will the last alien force\nwhich is still reflected in religion vanish; and with it will also vanish the\nreligious reflection itself, for the simple reason that then there will be\nnothing left to reflect.",
+    "summary": "Religion cannot be argued away by pure theory or abolished by police decrees. It will only wither away naturally when planned socialism frees humanity from blind economic domination by its own products.",
+    "context": "So long as capitalism subjects workers and capitalists alike to uncontrollable crises and insecurity, the material root of religious alienation persists.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "ad-32-9",
+    "targetText": "Herr Dühring, however, cannot wait until religion dies this, its natural,\ndeath. He proceeds in more deep-rooted fashion. He out-Bismarcks Bismarck; he\ndecrees sharper May laws [127] not merely against Catholicism, but against all\nreligion whatsoever; he incites his gendarmes of the future against religion,\nand thereby helps it to martyrdom and a prolonged lease of life.",
+    "summary": "Engels criticizes Dühring's authoritarian ban on religious worship, warning that using state police to suppress religion only turns believers into martyrs and strengthens religious attachment.",
+    "context": "Engels compares Dühring's ban to Bismarck's anti-Catholic \"May laws\" of the 1870s, which backfired and rallied Catholic resistance.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "ad-32-10",
+    "targetText": "Just as Herr Dühring at an earlier point imagined that the\ncapitalist mode of production could be replaced by the social without\ntransforming production itself, so now he fancies that the modern bourgeois\nfamily can be torn from its whole economic foundations without changing its\nentire form.",
+    "summary": "Dühring treats the patriarchal, inheritance-based family as eternal, failing to see that transforming private housework into socialized industry creates the material basis for freer family and gender relations.",
+    "context": "Engels cites Marx's observation in Capital that modern industry draws women and youth into social production outside the home, undermining the old patriarchal family.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-32-11",
+    "targetText": "The national narrow-mindedness of modern man is still much too\ncosmopolitan for Herr Dühring. He wants also to do away with the two levers\nwhich in the world as it is today give at least the opportunity of rising above\nthe narrow national standpoint: knowledge of the ancient languages, which opens\na wider common horizon at least to those people of various nationalities who\nhave had a classical education; and knowledge of modern languages, through the\nmedium of which alone the people of different nations can make themselves\nunderstood by one another and acquaint themselves with what is happening beyond\ntheir own borders.",
+    "summary": "Engels condemns Dühring's proposal to strip foreign and classical languages from school curricula, arguing that learning other languages is essential for internationalism and understanding one's own language historically.",
+    "context": "Engels points out that Dühring ignores the entire nineteenth-century revolution in historical linguistics led by Bopp, Grimm, and Diez.",
+    "topics": [
+      "Socialist Construction",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-32-12",
+    "targetText": "This spineless and meaningless ranting is really pitiful when\none compares it with the passage in Capital, pages 508 to 515, in\nwhich Marx develops the thesis that \"from the Factory system budded, as Robert\nOwen has shown us in detail, the germ of the education of the future, an\neducation that will, in the case of every child over a given age, combine\nproductive labour with instruction and gymnastics, not only as one of the\nmethods of adding to the efficiency of production, but as the only method of\nproducing fully developed human beings\".",
+    "summary": "Against Dühring's rigid Prussian school plan, Engels presents Marx and Owen's vision of polytechnical education combining productive work, intellectual study, and physical training to develop well-rounded human beings.",
+    "context": "This principle became a cornerstone of socialist educational theory after 1917.",
+    "topics": [
+      "Socialist Construction",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-32-13",
+    "targetText": "It is obviously an advantage to prevent the birth of a human being who\nwould only be a defective creature\" {D. Ph. 246}. \n\nAnother passage runs: \n\n\"Philosophic thought can find no difficulty ... in\ncomprehending the right of the unborn world to the best possible composition...\nConception and, if need be, also birth offer the opportunity for preventive, or\nin exceptional cases selective, care in this connection\" {395-96}.",
+    "summary": "Engels exposes and satirizes Dühring's authoritarian proto-eugenics, where state moralists would police marriage, conception, and even birth to \"perfect\" humanity.",
+    "context": "Engels mocks Dühring as a pompous high priest out of Mozart's Magic Flute whose rigid schemes inevitably collapse into absurdity.",
+    "topics": [
+      "Idealism",
+      "The State and Dictatorship of the Proletariat"
     ]
   }
 ]

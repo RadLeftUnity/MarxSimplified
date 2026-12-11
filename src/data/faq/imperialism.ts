@@ -109,60 +109,6 @@ export const imperialismFaqs: FAQItem[] = [
     ]
   },
   {
-    "id": "why-marxists-oppose-israel-zionism",
-    "question": "Why are socialists so opposed to Israel when it is the only democracy in the Middle East?",
-    "category": "Imperialism",
-    "shortAnswer": "Marxists oppose Israel because it is a Western-sponsored settler-colonial outpost founded on the violent ethnic cleansing of the indigenous Palestinian population and operating as the primary military enforcer for US imperialism in the Middle East [1].",
-    "detailedAnswer": "Marxist opposition to Israel and Zionism is rooted in anti-colonialism, anti-imperialism, and historical materialism, standing in total opposition to anti-Semitism, which Marxists have actively fought against across history.\n\nAt the core of this analysis is settler-colonial dispossession. The Zionist movement sought to establish an exclusive ethno-nationalist state in an already populated land. In 1948, Zionist paramilitary forces carried out the Nakba (Catastrophe), violently expelling over 750,000 indigenous Palestinians, carrying out massacres in villages like Deir Yassin, and depopulating more than 500 Palestinian towns. Israel perpetuates this colonial dispossession today through illegal settlements, the separation wall, military checkpoints, home demolitions, and the genocidal siege of Gaza.\n\nBeyond its settler-colonial foundation, Israel functions as an unsinkable aircraft carrier for Western imperialism. Sponsored by the British Empire through the 1917 Balfour Declaration to divide the Arab world and protect the Suez Canal, Israel was later adopted by the United States following World War II as its primary regional garrison state, receiving hundreds of billions in military aid and diplomatic vetoes at the UN. As former US diplomat and president Joe Biden acknowledged in 1986: \"If there were not an Israel, the United States of America would have to invent an Israel to protect her interests in the region.\" Israel serves to suppress progressive Arab nationalism, protect Western corporate control over Middle Eastern oil, and destroy regional sovereignty.\n\nIn response, revolutionary Palestinian Marxists, such as Ghassan Kanafani and George Habash of the Popular Front for the Liberation of Palestine (PFLP), demonstrated that the liberation of Palestine is organically connected to the international working-class struggle against world capitalism. Marxists defend the Palestinian right to self-determination and armed resistance against colonial occupation, advocating for the total dismantling of Zionist apartheid and the establishment of a single, secular, democratic state across historic Palestine with the full right of return for all refugees.",
-    "takeaways": [
-      "Zionism is a settler-colonial movement that established an ethno-state through the violent ethnic cleansing of the Palestinian population.",
-      "Israel acts as a forward military garrison for US imperialism to safeguard oil hegemony and suppress regional sovereignty.",
-      "Marxist opposition to Israel is grounded in anti-colonial solidarity, completely distinct from anti-Semitic religious hatred.",
-      "Marxists support a single, secular, democratic Palestine from the river to the sea with full right of return for all refugees."
-    ],
-    "relatedAnnotations": [
-      {
-        "bookId": "the-revolutionary-proletariat-and-the-right-of-nations-to-self-determination",
-        "chapterId": "the-revolutionary-proletariat-and-the-right-of-nations-to-self-determination",
-        "annotationId": "the-revolutionary-proletariat-and-the-right-of-nations-to-self-determination-ann-2",
-        "bookTitle": "The Revolutionary Proletariat and the Right of Nations to Self-Determination",
-        "chapterTitle": "The Revolutionary Proletariat and the Right of Nations to Self-Determination",
-        "author": "V.I. Lenin",
-        "quote": "That is why the focal point in the Social-Democratic programme must be that division of nations into oppressor and oppressed which forms the essence of imperialism, and is deceitfully evaded by the social-chauvinists and Kautsky.",
-        "summary": "Lenin establishes that the core of an anti-imperialist program is defending oppressed nations against predatory imperialist oppressor states.",
-        "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)"
-      }
-    ],
-    "relatedCountries": [
-      {
-        "countryId": "palestine",
-        "countryName": "Palestine",
-        "flagEmoji": "🇵🇸",
-        "summary": "Explore the British Mandate, the 1948 Nakba, Marxist-Leninist resistance organizations like the PFLP, and the anti-colonial struggle for liberation.",
-        "timelinePhaseId": "palestine-nakba-1948"
-      }
-    ],
-    "sources": [
-      {
-        "citationId": "kanafani-the-1936-1939-revolt-in-palestine"
-      },
-      {
-        "citationId": "1965-zionist-colonialism-in-palestine"
-      },
-      {
-        "citationId": "papp-the-ethnic-cleansing-of-palestine"
-      }
-    ],
-    "relatedTopics": [
-      "Imperialism and Colonialism"
-    ],
-    "glossaryTerms": [
-      "zionist-settler-colonialism",
-      "1948-nakba",
-      "imperialism"
-    ]
-  },
-  {
     "id": "why-is-africa-poor-unequal-exchange",
     "question": "Why is Africa still poor despite receiving trillions of dollars in Western humanitarian aid and investment?",
     "category": "Imperialism",
@@ -460,7 +406,7 @@ export const imperialismFaqs: FAQItem[] = [
     "question": "Aren't color revolutions just organic pro-democracy uprisings against corrupt authoritarian regimes?",
     "category": "Imperialism",
     "shortAnswer": "A 'color revolution' is a modern imperialist regime-change doctrine pioneered by Western intelligence agencies and state-funded NGOs (NED, USAID, CANVAS) that mobilizes trained middle-class youth, street spectacles, and manufactured election-fraud narratives to overthrow sovereign governments and install pro-Western neoliberal comprador regimes without direct military invasion [1][2].",
-    "detailedAnswer": "Beginning in the late 1980s and escalating through the post-Soviet period, Western imperialist strategists recognized that direct military invasions (such as the Vietnam War) generated intense domestic anti-war opposition and international condemnation. In response, intelligence agencies (the CIA and MI6) and specialized state-funded foundations developed the doctrine of the \"color revolution\" (or \"soft coup\").\n\nThe theoretical framework for this doctrine was formulated by political scientist Gene Sharp (the Albert Einstein Institution) in works like \"From Dictatorship to Democracy\". Commissioned and weaponized by US intelligence apparatuses, Sharp codified 198 methods of non-violent action, weaponizing strikes, symbolic colors, street theater, consumer boycotts, and student mobilizations to paralyze state institutions and induce security forces to defect.\n\nTo execute these operations openly, Western powers built a vast institutional apparatus functioning as an \"overt CIA.\" As Allen Weinstein, co-founder of the National Endowment for Democracy (NED), openly admitted in a 1991 Washington Post interview: \"A lot of what we do today was done covertly 25 years ago by the CIA.\" Western governments funnel hundreds of millions of dollars through the NED, USAID, the International Republican Institute (IRI), and private billionaire foundations (such as George Soros's Open Society Foundations) into target countries to finance opposition political parties, private newspapers, digital influencer channels, and youth training centers (such as Otpor! and CANVAS in Serbia) that build parallel networks to contest elections.\n\nIn practice, color revolutions follow a synchronized operating playbook. First, during economic preparation, US sanctions or IMF debt conditions manufacture inflation, currency devaluation, and supply shortages, creating legitimate public economic discontent. Next, in a manufactured election crisis, Western-funded NGOs and Western embassies declare national election results \"fraudulent\" within minutes of poll closures, regardless of certified vote tallies. This triggers street mobilization and branding, where trained youth groups occupy central city squares, adopting a unifying symbolic color or flower (as seen in the 2000 Bulldozer Revolution in Serbia, the 2003 Rose Revolution in Georgia, the 2004 Orange Revolution in Ukraine, the 2005 Tulip Revolution in Kyrgyzstan, and the 2009 Green Movement in Iran). Simultaneously, diplomatic and media synchronization kicks in: Western corporate media networks immediately broadcast saturated 24/7 coverage depicting the protesters as peaceful democrats and the sovereign government as brutal tyrants, while Western heads of state demand the leader's resignation.\n\nThe class reality and economic aftermath expose the true purpose of these operations. Far from bringing democracy, every successful color revolution installed a neoliberal comprador regime that immediately carried out the demands of Western finance capital by privatizing state assets, cutting social welfare, opening natural resources to Western multinational corporations, and aligning the country militarily with NATO or US foreign policy.",
+    "detailedAnswer": "Beginning in the late 1980s and escalating through the post-Soviet period, Western imperialist strategists recognized that direct military invasions (such as the Vietnam War) generated intense domestic anti-war opposition and international condemnation. In response, intelligence agencies (the CIA and MI6) and specialized state-funded foundations developed the doctrine of the \"color revolution\" (or \"soft coup\").\n\nThe theoretical framework for this doctrine was formulated by political scientist Gene Sharp (the Albert Einstein Institution) in works like \"From Dictatorship to Democracy\". Commissioned and weaponized by US intelligence apparatuses, Sharp codified 198 methods of non-violent action, weaponizing strikes, symbolic colors, street theater, consumer boycotts, and student mobilizations to paralyze state institutions and induce security forces to defect.\n\nTo execute these operations openly, Western powers built a vast institutional apparatus functioning as an \"overt CIA.\" As Allen Weinstein, co-founder of the National Endowment for Democracy (NED), openly admitted in a 1991 Washington Post interview: \"A lot of what we do today was done covertly 25 years ago by the CIA.\" Western governments funnel hundreds of millions of dollars through the NED, USAID, the International Republican Institute (IRI), and private billionaire foundations (such as George Soros's Open Society Foundations) into target countries to finance opposition political parties, private newspapers, digital influencer channels, and youth training centers (such as Otpor! and CANVAS in Serbia) that build parallel networks to contest elections.\n\nIn practice, color revolutions follow a synchronized operating playbook. First, during economic preparation, US sanctions or IMF debt conditions manufacture inflation, currency devaluation, and supply shortages, creating legitimate public economic discontent. Next, in a manufactured election crisis, Western-funded NGOs and Western embassies declare national election results \"fraudulent\" within minutes of poll closures, regardless of certified vote tallies. This triggers street mobilization and branding, where trained youth groups occupy central city squares, adopting a unifying symbolic color or flower (as seen in the 2000 Bulldozer Revolution in Serbia, the 2003 Rose Revolution in Georgia, the 2004 Orange Revolution in Ukraine, the 2005 Tulip Revolution in Kyrgyzstan, and the 2009 Green Movement in Iran). Simultaneously, diplomatic and media synchronization kicks in, as Western corporate media networks immediately broadcast saturated 24/7 coverage depicting the protesters as peaceful democrats and the sovereign government as brutal tyrants, while Western heads of state demand the leader's resignation.\n\nThe class reality and economic aftermath expose the true purpose of these operations. Far from bringing democracy, every successful color revolution installed a neoliberal comprador regime that immediately carried out the demands of Western finance capital by privatizing state assets, cutting social welfare, opening natural resources to Western multinational corporations, and aligning the country militarily with NATO or US foreign policy.",
     "takeaways": [
       "A color revolution is a soft-coup doctrine replacing direct military invasion with trained street mobilizations and NGO psychological warfare.",
       "Agencies like the NED and USAID openly perform regime-change funding previously conducted covertly by the CIA.",
@@ -658,6 +604,128 @@ export const imperialismFaqs: FAQItem[] = [
       "imperialism",
       "finance-capital",
       "colonialism"
+    ]
+  },
+  {
+    "id": "why-is-europe-so-developed",
+    "question": "Why is Europe so developed compared to the rest of the world?",
+    "category": "Imperialism",
+    "shortAnswer": "Western Europe did not pull ahead through superior culture or free markets. Its industrial development was financed by centuries of primitive accumulation: Indigenous genocide and silver plunder in the Americas, the transatlantic slave trade, the forced de-industrialization of India and China, heavy state protectionism, and ongoing neocolonial unequal exchange.",
+    "detailedAnswer": "Eurocentric textbooks explain Europe's wealth as the natural reward for Enlightenment science, Protestant work ethic, or \"free-market institutions.\" Historical materialism tells a completely different story. As late as 1500 to 1700, China, Mughal India, and major Islamic centers were at least as urbanized, commercially vibrant, and technologically advanced as Western Europe. Europe pulled ahead not in isolation, but by violently reorganizing the entire world economy around its own enrichment.\n\nFirst came what Karl Marx called \"primitive accumulation\" in Capital (Chapter 31), the bloody birth of European capitalism. Spanish, Portuguese, British, French, and Dutch empires seized the Americas, wiping out tens of millions of Indigenous people and extracting mountains of silver and gold from mines like Potosi. That stolen bullion financed European trade in Asia and fueled European banking.\n\nSecond, European maritime powers built the transatlantic slave trade, kidnapping over 12 million Africans to work sugar, tobacco, and cotton plantations in the Americas. Slave-grown raw cotton fed Lancashire's textile mills, while slave-trade profits financed British ports (Liverpool, Bristol), insurance houses (Lloyd's), banks (Barclays), and early steam-engine investments.\n\nThird, Europe actively underdeveloped its rivals through military coercion and protectionism, not \"free trade.\" Britain did not outcompete India's world-leading textile industry fairly; instead, the British East India Company and Crown slapped steep tariffs on Indian cloth, crushed Bengali weavers, extracted an estimated $45 trillion in unrequited colonial taxes and goods, and turned India into a captive market for British factories. In China, Britain waged the Opium Wars to force open markets at gunpoint.\n\nFourth, inside Europe itself, states used violent land enclosures to force peasants into wage-labour and relied on tariffs, naval blockades, and state subsidies to build domestic industry before ever preaching \"free trade\" to weaker nations. Finally, after formal decolonization in the 20th century, Western Europe and the United States locked in this head start through monopoly finance capital, IMF and World Bank debt traps, patent monopolies, unequal exchange (draining trillions annually in cheap minerals, food, and labour), and coups against sovereign leaders like Patrice Lumumba and Thomas Sankara. Europe's development and the Global South's underdevelopment are two halves of a single global system.",
+    "takeaways": [
+      "Before 1700, China and India matched or surpassed Europe in manufacturing, urbanization, and commerce.",
+      "American silver plunder and the transatlantic slave trade provided the capital and raw cotton that ignited Europe's Industrial Revolution.",
+      "Britain forcibly de-industrialized India through colonial taxation and tariffs, while forcing China open in the Opium Wars.",
+      "Modern unequal exchange, debt traps, and monopoly patents continue draining trillions from the Global South to Western financial centers."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "imperialism",
+        "chapterId": "iv-export-of-capital",
+        "annotationId": "imperialism-chapter7-1",
+        "bookTitle": "Imperialism, the Highest Stage of Capitalism",
+        "chapterTitle": "IV. Export of Capital",
+        "author": "Vladimir Lenin",
+        "quote": "Typical of the old capitalism, when free competition held undivided sway, was the export of goods. Typical of the latest stage of capitalism, when monopolies rule, is the export of capital.",
+        "summary": "Under monopoly capitalism, wealthy imperialist nations export financial capital (loans and foreign investments) to extract perpetual dividends from colonized and peripheral nations.",
+        "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)"
+      },
+      {
+        "bookId": "a-united-front-against-debt",
+        "chapterId": "a-united-front-against-debt",
+        "annotationId": "sankara-debt-1",
+        "bookTitle": "A United Front Against Debt",
+        "chapterTitle": "A United Front Against Debt",
+        "author": "Thomas Sankara",
+        "quote": "Debt’s origins come from colonialism’s origins. Those who lend us money are those who colonized us.",
+        "summary": "Sankara traces the material origins of third-world sovereign debt directly to European colonialism and ongoing financial extraction.",
+        "coverGradient": "linear-gradient(135deg, #8b1e0f 0%, #1b381e 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "uk",
+        "countryName": "United Kingdom",
+        "flagEmoji": "🇬🇧",
+        "summary": "Explore British primitive accumulation, colonial plunder in India, and the global financial empire.",
+        "timelinePhaseId": "uk-empire-accumulation"
+      },
+      {
+        "countryId": "france",
+        "countryName": "France",
+        "flagEmoji": "🇫🇷",
+        "summary": "Explore French colonial extraction, the CFA franc system, and neocolonial interventions in Africa.",
+        "timelinePhaseId": "france-colonial-empire"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "1867-capital-volume-1",
+        "note": "Chapter 31 details primitive accumulation through colonial conquest, slavery, and state violence."
+      },
+      {
+        "citationId": "lenin-imperialism-the-highest-stage-of-capitalism-1916",
+        "note": "Explains how monopoly finance capital divides the world into rich rentier states and exploited peripheries."
+      },
+      {
+        "citationId": "1987-a-united-front-against-debt-speech-to-the-oau-addis-ababa"
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "Political Economy"
+    ],
+    "glossaryTerms": [
+      "primitive-accumulation",
+      "imperialism",
+      "colonialism",
+      "unequal-exchange",
+      "neocolonialism"
+    ]
+  },
+  {
+    "id": "did-colonization-improve-backwards-cultures",
+    "question": "Didn't colonization bring civilization, infrastructure, and progress to 'backward' cultures?",
+    "category": "Imperialism",
+    "shortAnswer": "No. Colonial empires built railways and ports solely to extract stolen minerals and crops to Europe while destroying local industries, causing massive famines, committing genocides, and leaving colonized populations overwhelmingly illiterate upon independence.",
+    "detailedAnswer": "Apologists for empire claim that European colonialism modernized \"backward\" societies by building railroads, introducing medicine, and ending local abuses. Historical evidence turns this myth upside down.\n\nColonial infrastructure was never built to develop colonized nations. Railways in British India, Belgian Congo, and French West Africa ran strictly from mines and plantations to export ports, connecting resource extraction zones to European ships while leaving neighbouring African or Asian cities unconnected. Meanwhile, Britain systematically dismantled India's world-leading textile industry and imposed colonial taxes that triggered catastrophic famines killing tens of millions, while King Leopold's Belgian regime murdered roughly 10 million Congolese people for rubber. When colonized countries finally won independence in the mid-twentieth century, literacy rates in many colonies remained under 15 percent.\n\nThe moral claim that empire ended \"backward\" customs is equally hypocritical, since European colonizers invented modern racialized chattel slavery, ran concentration camps in Kenya and Namibia, and deliberately hardened caste, ethnic, and patriarchal divisions to enforce divide-and-rule. Societies overcome oppressive traditions through their own internal struggles and sovereignty, which is why post-colonial socialist revolutions in China, Vietnam, Cuba, and Burkina Faso eradicated mass illiteracy and extreme poverty in decades after expelling foreign empires.",
+    "takeaways": [
+      "Colonial railways and ports were designed solely to ship looted raw materials to Europe, not build domestic industry.",
+      "Colonial rule destroyed local manufacturing, triggered deadly famines, and left colonized nations overwhelmingly illiterate.",
+      "Empires practiced genocide, forced labour, and divide-and-rule while pretending to bring \"civilization.\"",
+      "Independent anti-colonial and socialist revolutions achieved far faster gains in literacy, health, and women's rights than centuries of empire."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "neo-colonialism",
+        "chapterId": "introduction",
+        "annotationId": "neo-colonialism-ch1-ann-2",
+        "bookTitle": "Neo-Colonialism, the Last Stage of Imperialism",
+        "chapterTitle": "Introduction",
+        "author": "Kwame Nkrumah",
+        "quote": "The result of neo-colonialism is that foreign capital is used for the exploitation rather than for the development of the less developed parts of the world. Investment under neo-colonialism increases rather than decreases the gap between the rich and the poor countries of the world.",
+        "summary": "Foreign capital under neo-colonialism extracts super-profits rather than constructing sovereign productive capacity.",
+        "coverGradient": "linear-gradient(135deg, #1b4332 0%, #081c15 100%)"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "1965-neo-colonialism-the-last-stage-of-imperialism"
+      },
+      {
+        "citationId": "1867-capital-volume-1"
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ],
+    "glossaryTerms": [
+      "colonialism",
+      "imperialism",
+      "primitive-accumulation",
+      "unequal-exchange"
     ]
   }
 ];

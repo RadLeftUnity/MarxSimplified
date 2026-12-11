@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-20-1",
-    "targetText": "But let us look a little more closely at this omnipotent \"force\" of Herr Dühring's. Crusoe enslaved Friday \"sword in hand\" {D. C. 23}. Where did he get the sword? Even on the imaginary islands of the Robinson Crusoe epic, swords have not, up to now, been known to grow on trees, and Herr Dühring provides no answer to this question. If Crusoe could procure a sword for himself, we are equally entitled to assume that one fine morning Friday might appear with a loaded revolver in his hand, and then the whole \"force\" relationship is inverted. Friday commands, and it is Crusoe who has to drudge. We must apologise to the readers for returning with such insistence to the Robinson Crusoe and Friday story, which properly belongs to the nursery and not to the field of science : but how can we help it? We are obliged to apply Herr Dühring's axiomatic method conscientiously, and it is not our fault if in doing so we have to keep all the time within the field of pure childishness. So, then, the revolver triumphs over the sword; and this will probably make even the most childish axiomatician comprehend that force is no mere act of the will, but requires the existence of very real preliminary conditions before it can come into operation, namely, instruments, the more perfect of which gets the better of the less perfect; moreover, that these instruments have to be produced, which implies that the producer of more perfect instruments of force, vulgo arms, gets the better of the producer of the less perfect instruments, and that, in a word, the triumph of force is based on the production of arms, and this in turn on production in general : therefore, on \"economic power\", on the \"economic situation\", on the material means which force has at its disposal.",
-    "summary": "Engels's famous Robinson Crusoe critique: Crusoe could not enslave Friday \"sword in hand\" without an economy capable of producing the sword and sustaining slavery.",
-    "context": "Even military violence presupposes economic production, metallurgy, logistics, and social organization.",
+    "targetText": "Crusoe enslaved Friday \"sword in hand\" {D. C. 23}. Where did he get the sword? Even on the imaginary islands of the Robinson Crusoe epic, swords have not, up to now, been known to grow on trees, and Herr Dühring provides no answer to this question.",
+    "summary": "Engels mocks Dühring's claim that Crusoe enslaved Friday purely through 'force' by asking a simple materialist question: where did the sword come from?",
+    "context": "Violence never acts in a vacuum; weapons and the power to use them always depend on prior economic production.",
     "topics": [
       "Historical Materialism",
       "Political Economy"
@@ -11,12 +11,104 @@
   },
   {
     "id": "ad-20-2",
-    "targetText": "In the American War of Independence, [74] these unwieldy lines were met by bands of rebels, who although not drilled were all the better able to shoot from their rifled guns; they were fighting for their vital interests, and therefore did not desert like the mercenaries; nor did they do the English the favour of encountering them also in line and on clear, even ground. They came on in open formation, a series of rapidly moving troops of sharpshooters, under cover of the woods. Here the line was powerless and succumbed to its invisible and inaccessible opponents. Skirmishing was reinvented: a new method of warfare which was the result of a change in the human war material.",
-    "summary": "Engels traces how changes in economic production and class composition (from feudal mercenaries to bourgeois-democratic citizen-soldiers) repeatedly revolutionized military tactics and warfare.",
-    "context": "Nothing depends more directly on economic conditions than the army, navy, and weapons technology.",
+    "targetText": "If Crusoe could procure a sword for himself, we are equally entitled to assume that one fine morning Friday might appear with a loaded revolver in his hand, and then the whole \"force\" relationship is inverted. Friday commands, and it is Crusoe who has to drudge.",
+    "summary": "If Friday obtained a loaded revolver, the balance of force would flip overnight, proving that superior weaponry, not abstract willpower, decides who dominates.",
+    "context": "This thought experiment exposes the emptiness of explaining class rule through willpower or pure force alone.",
     "topics": [
       "Historical Materialism",
       "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-20-3",
+    "targetText": "force is no mere act of the will, but requires the existence of very real preliminary conditions before it can come into operation, namely, instruments, the more perfect of which gets the better of the less perfect",
+    "summary": "Force is not just an act of will; it requires real material tools and weapons, and whoever has better-produced instruments prevails.",
+    "context": "Military power ultimately rests on industrial capacity, technology, and economic organization.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-20-4",
+    "targetText": "In the American War of Independence, [74] these unwieldy lines were met by bands of rebels, who although not drilled were all the better able to shoot from their rifled guns; they were fighting for their vital interests, and therefore did not desert like the mercenaries",
+    "summary": "In the American War of Independence, motivated citizen-fighters with rifled guns outmaneuvered rigid European mercenary lines because they were fighting for their own interests.",
+    "context": "Changes in class composition and political motivation directly transform how wars are fought.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-20-5",
+    "targetText": "They came on in open formation, a series of rapidly moving troops of sharpshooters, under cover of the woods. Here the line was powerless and succumbed to its invisible and inaccessible opponents. Skirmishing was reinvented: a new method of warfare which was the result of a change in the human war material.",
+    "summary": "Open-formation skirmishing defeated rigid line tactics because free farmers and citizens could fight independently without deserting.",
+    "context": "Engels shows that military tactics evolve alongside social and economic conditions rather than from pure genius alone.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-20-6",
+    "targetText": "Force, nowadays, is the army and navy, and both, as we all know to our cost, are \"devilishly expensive\". Force, however, cannot make any money; at most it can take away money that has already been made: and this does not help much either: as we have seen, also to our cost, in the case of the French milliards. [73] In the last analysis, therefore, money must be provided through the medium of economic production; and so once more force is conditioned by the economic situation, which furnishes the means for the equipment and maintenance of the instruments of force.",
+    "summary": "Modern armies and navies cannot generate wealth on their own; they are costly institutions financed and supplied by industrial production.",
+    "context": "Even war reparations depend on the underlying productive economy, proving military force rests on economic power.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-20-7",
+    "targetText": "At the beginning of the fourteenth century, gunpowder came from the Arabs to Western Europe, and, as every school child knows, completely revolutionised the methods of warfare. The introduction of gunpowder and fire-arms, however, was not at all an act of force, but a step forward in industry, that is, an economic advance. Industry remains industry, whether it is applied to the production or the destruction of things. And the introduction of fire-arms had a revolutionising effect not only on the conduct of war itself, but also on the political relationships of domination and subjection. The procurement of powder and fire-arms required industry and money, and both of these were in the hands of the burghers of the towns.",
+    "summary": "Gunpowder and firearms were industrial innovations, not acts of pure force, and because towns held the money and workshops to make them, they broke the feudal knights' military monopoly.",
+    "context": "Technological and economic shifts directly reshaped medieval class power.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-20-8",
+    "targetText": "What the American Revolution had begun the French Revolution [75] completed, also in the military sphere. It also could oppose to the well-trained mercenary armies of the Coalition only poorly trained but great masses of soldiers, the levy of the entire nation. But these masses had to protect Paris, that is, to hold a definite area, and for this purpose victory in open mass battle was essential. Mere skirmishes would not achieve enough; a form had to be found to make use of large masses and this form was discovered in the column.",
+    "summary": "The French Revolution's mass citizen armies gave rise to flexible column tactics and skirmishing, shattering the rigid mercenary armies of Europe's monarchs.",
+    "context": "Engels shows that social revolutions transform warfare by changing who fights and what they fight for.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-20-9",
+    "targetText": "Militarism dominates and is swallowing Europe. But this militarism also bears within itself the seed of its own destruction. Competition among the individual states forces them, on the one hand, to spend more money each year on the army and navy, artillery, etc., thus more and more hastening their financial collapse; and, on the other hand, to resort to universal compulsory military service more and more extensively, thus in the long run making the whole people familiar with the use of arms, and therefore enabling them at a given moment to make their will prevail against the warlords in command.",
+    "summary": "Engels predicts that Europe's arms race will destroy militarism from within by bankrupting states and teaching the entire working population how to use weapons.",
+    "context": "Written in 1877, this dialectical forecast anticipated the social upheavals and mutinies that later erupted during the First World War.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Revolution",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "ad-20-10",
+    "targetText": "The modern warship is not only a product, but at the same time a specimen of modern large-scale industry, a floating factory: producing mainly, to be sure, a lavish waste of money.",
+    "summary": "The steam-powered ironclad warship is literally a floating factory, embodying heavy industry while draining public budgets.",
+    "context": "Naval armaments illustrate how modern warfare is completely fused with industrial capitalism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-20-11",
+    "targetText": "Naval political force, which reposes on modern warships, proves to be not at all \"direct\" but on the contrary mediated by economic power, highly developed metallurgy, command of skilled technicians and highly productive coal-mines.",
+    "summary": "Naval supremacy is never raw political willpower; it depends directly on steel mills, skilled engineers, and coal mines.",
+    "context": "This delivers the final blow to Dühring's claim that direct political force governs economic life.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
     ]
   }
 ]

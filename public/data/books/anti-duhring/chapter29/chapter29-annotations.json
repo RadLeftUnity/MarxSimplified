@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-29-1",
-    "targetText": "The materialist conception of history starts from the\nproposition that the production and, next to production, the exchange of things\nproduced, is the basis of all social structure; that in every society that has\nappeared in history, the manner in which wealth is distributed and society\ndivided into classes or estates is dependent upon what is produced, how it is\nproduced, and how the products are exchanged. From this point of view the final\ncauses of all social changes and political revolutions are to be sought, not in\nmen's brains, not in man's better insight into eternal truth and justice, but\nin changes in the modes of production and exchange. They are to be sought, not\nin the philosophy, but in the economics of each particular\nepoch. The growing perception that existing social institutions are\nunreasonable and unjust, that reason has become unreason, and right wrong, is\nonly proof that in the modes of production and exchange changes have silently\ntaken place with which the social order, adapted to earlier economic\nconditions, is no longer in keeping. From this it also follows that the means\nof getting rid of the incongruities that have been brought to light must also\nbe present, in a more or less developed condition, within the changed modes of\nproduction themselves. These means are not to be invented, spun out of\nthe head, but discovered with the aid of the head in the existing\nmaterial facts of production.",
-    "summary": "Engels states the core thesis of historical materialism: the mode of production and exchange forms the real basis of every social structure, class division, and political revolution.",
-    "context": "This famous passage became the foundational summary of scientific socialism.",
+    "targetText": "The materialist conception of history starts from the\nproposition that the production and, next to production, the exchange of things\nproduced, is the basis of all social structure; that in every society that has\nappeared in history, the manner in which wealth is distributed and society\ndivided into classes or estates is dependent upon what is produced, how it is\nproduced, and how the products are exchanged.",
+    "summary": "Engels states the core thesis of historical materialism, explaining that the mode of production and exchange forms the real foundation of social structure and class divisions.",
+    "context": "This chapter later became the theoretical core of Socialism Utopian and Scientific.",
     "topics": [
       "Historical Materialism",
       "Political Economy"
@@ -11,8 +11,18 @@
   },
   {
     "id": "ad-29-2",
-    "targetText": "State interference in social relations\nbecomes, in one domain after another, superfluous, and then dies out of itself;\nthe government of persons is replaced by the administration of things, and by\nthe conduct of processes of production. The state is not \"abolished\". It\ndies out. This gives the measure of the value of the phrase \"a free\npeople's state\", both as to its justifiable use at times by agitators, and as\nto its ultimate scientific insufficiency [117]; and also of the demands of the so-called\nanarchists for the abolition of the state out of hand.",
-    "summary": "Once the proletariat seizes state power and socializes the means of production, class antagonisms vanish and the state as an instrument of class rule \"dies out\" (withers away), replaced by the administration of things.",
+    "targetText": "From this point of view the final\ncauses of all social changes and political revolutions are to be sought, not in\nmen's brains, not in man's better insight into eternal truth and justice, but\nin changes in the modes of production and exchange. They are to be sought, not\nin the philosophy, but in the economics of each particular\nepoch.",
+    "summary": "Political revolutions and new ideals of justice do not drop from the sky; they arise when economic production outgrows old social institutions.",
+    "context": "Solutions to social crises must be discovered in existing material conditions rather than invented from abstract ideals.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ad-29-3",
+    "targetText": "State interference in social relations\nbecomes, in one domain after another, superfluous, and then dies out of itself;\nthe government of persons is replaced by the administration of things, and by\nthe conduct of processes of production. The state is not \"abolished\". It\ndies out.",
+    "summary": "Once the proletariat socializes the means of production and class antagonisms vanish, the state as an instrument of class rule \"dies out\" (withers away), replaced by the administration of production.",
     "context": "Lenin drew directly on this passage in The State and Revolution to refute both anarchist immediate-abolitionism and reformist worship of the bourgeois state.",
     "topics": [
       "The State and Dictatorship of the Proletariat",
@@ -21,14 +31,123 @@
     ]
   },
   {
-    "id": "ad-29-3",
+    "id": "ad-29-4",
+    "targetText": "It\ndoes not prevent the ruling class, once having the upper hand, from\nconsolidating its power at the expense of the working class, from turning its\nsocial leadership into an exploitation of the masses.",
+    "summary": "Explaining the material origin of classes does not excuse their brutality, as Engels emphasizes that class division was enforced through violence, robbery, trickery, and fraud.",
+    "context": "Historical materialism distinguishes between explaining why exploitation emerged and condemning how ruling classes wield power.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-29-5",
+    "targetText": "But if, upon this showing, division into classes has a certain historical\njustification, it has this only for a given period, only under given social\nconditions. It was based upon the insufficiency of production. It will be swept\naway by the complete development of modern productive forces.",
+    "summary": "As in Chapter 21, \"historical justification\" means a material explanation for why classes persisted under low productivity, not a moral defense of slavery or oppression. Modern productive forces now make all class rule obsolete.",
+    "context": "Once scarcity is overcome by modern industry, maintaining a ruling class becomes a reactionary hindrance to human development.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-29-6",
     "targetText": "To accomplish this act of universal emancipation is the historical mission\nof the modern proletariat. To thoroughly comprehend the historical conditions\nand thus the very nature of this act, to impart to the now oppressed class a\nfull knowledge of the conditions and of the meaning of the momentous act it is\ncalled upon to accomplish, this is the task of the theoretical expression of\nthe proletarian movement, scientific socialism.",
-    "summary": "The historic mission of the modern proletariat is universal human emancipation through the socialization of production and the abolition of all class divisions.",
+    "summary": "The historic mission of the modern proletariat is universal human emancipation through socialized production and the abolition of all class divisions.",
     "context": "Scientific socialism equips the working class with full consciousness of the conditions and nature of its own emancipatory act.",
     "topics": [
       "Class Struggle",
       "Revolution",
       "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-29-7",
+    "targetText": "The new productive forces have already\noutgrown the capitalistic mode of using them. And this conflict between\nproductive forces and modes of production is not a conflict engendered in the\nmind of man, like that between original sin and divine justice. It exists, in\nfact, objectively, outside us, independently of the will and actions even of\nthe men that have brought it on. Modern socialism is nothing but the reflex, in\nthought, of this conflict in fact; its ideal reflection in the minds, first, of\nthe class directly suffering under it, the working class.",
+    "summary": "The clash between modern industrial capacity and capitalist property relations is an objective material fact, not a moral invention. Scientific socialism is the conscious theoretical reflection of this real conflict as experienced by the working class.",
+    "context": "Unlike utopian socialists who appealed to timeless reason, Engels roots socialist theory in the concrete contradictions of industrial capitalism.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-29-8",
+    "targetText": "Thus, the products now produced socially were not\nappropriated by those who had actually set in motion the means of production\nand actually produced the commodities, but by the capitalists. The\nmeans of production, and production itself had become in essence socialised.\nBut they were subjected to a form of appropriation which presupposes the\nprivate production of individuals, under which, therefore, everyone owns his\nown product and brings it to market.",
+    "summary": "Engels identifies the fundamental contradiction of capitalism. Production has become collective and socialized inside large factories, yet private capitalists still appropriate the resulting wealth as if it were individual property.",
+    "context": "In medieval craft workshops, the individual producer owned both tools and product; capitalism socialized the labor process while keeping private ownership intact.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-29-9",
+    "targetText": "But every society based upon the production of\ncommodities has this peculiarity: that the producers have lost control over\ntheir own social interrelations. Each man produces for himself with such means\nof production as he may happen to have, and for such exchange as he may require\nto satisfy his remaining wants. No one knows how much of his particular article\nis coming on the market, nor how much of it will be wanted.",
+    "summary": "In a commodity-producing society, producers work in isolation for an unknown market and lose conscious control over their own social relations. Economic laws assert themselves behind their backs through blind competition.",
+    "context": "This explains what Engels means by \"the product governs the producers,\" a condition socialism ends through conscious planning.",
+    "topics": [
+      "Political Economy",
+      "Planned Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "ad-29-10",
+    "targetText": "The contradiction between socialised production and\ncapitalistic appropriation now presents itself as an antagonism between the\norganisation of production in the individual workshop, and the anarchy\nof production in society generally.",
+    "summary": "Capitalism combines strict, scientific planning inside each individual factory with chaotic, unplanned anarchy across the market as a whole.",
+    "context": "This antagonism drives cutthroat competition, commercial wars, and the ruthless elimination of smaller producers.",
+    "topics": [
+      "Crises of Capitalism",
+      "Planned Economy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-29-11",
+    "targetText": "But the perfecting of machinery\nis making human labour superfluous. If the introduction and increase of\nmachinery means the displacement of millions of manual by a few\nmachine-workers, improvement in machinery means the displacement of more and\nmore of the machine-workers themselves. It means, in the last instance, the\nproduction of a number of available wage-workers in excess of the average needs\nof capital, the formation of a complete industrial reserve army",
+    "summary": "Competition compels capitalists to continually upgrade machinery, displacing workers and creating a permanent \"industrial reserve army\" of the unemployed that keeps wages depressed.",
+    "context": "Engels draws on his own 1845 work The Condition of the Working Class in England and Marx's Capital to show how automation under capitalism intensifies exploitation.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "ad-29-12",
+    "targetText": "As a matter of fact, since 1825, when the first general crisis broke out,\nthe whole industrial and commercial world, production and exchange among all\ncivilised peoples and their more or less barbaric hangers-on, are thrown out of\njoint about once every ten years. Commerce is at a standstill, the markets are\nglutted, products accumulate, as multitudinous as they are unsaleable, hard\ncash disappears, credit vanishes, factories are closed, the mass of the workers\nare in want of the means of subsistence, because they have produced too much of\nthe means of subsistence",
+    "summary": "Beginning in 1825, capitalism has suffered recurring ten-year crises of overproduction, where workers go hungry precisely because they have produced more goods than the market can profitably sell.",
+    "context": "Charles Fourier called this a \"crisis from plethora,\" highlighting the absurdity of poverty caused by abundance under private ownership.",
+    "topics": [
+      "Crises of Capitalism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-29-13",
+    "targetText": "But the transformation, either into joint-stock companies, or into state\nownership, does not do away with the capitalistic nature of the productive\nforces. In the joint-stock companies this is obvious. And the modern state,\nagain, is only the organisation that bourgeois society takes on in order to\nsupport the general external conditions of the capitalist mode of production\nagainst the encroachments as well of the workers as of individual capitalists.\nThe modern state, no matter what its form, is essentially a capitalist machine,\nthe state of the capitalists, the ideal personification of the total national\ncapital.",
+    "summary": "Nationalization or state ownership under capitalism does not abolish exploitation or create socialism. The bourgeois state remains a \"capitalist machine\" acting on behalf of the total national capital while workers stay wage-laborers.",
+    "context": "Engels directly refutes the reformist illusion that state-run enterprises like railways or postal monopolies equal socialism without a proletarian revolution.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Reform and Revisionism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-29-14",
+    "targetText": "With the seizing of the means of production by society production of\ncommodities is done away with, and, simultaneously, the mastery of the product\nover the producer. Anarchy in social production is replaced by systematic,\ndefinite organisation. The struggle for individual existence disappears. Then\nfor the first time man, in a certain sense, is finally marked off from the rest\nof the animal kingdom, and emerges from mere animal conditions of existence\ninto really human ones.",
+    "summary": "Socializing the means of production ends commodity anarchy and places society's economic forces under conscious human control, marking humanity's leap from the \"kingdom of necessity\" to the \"kingdom of freedom.\"",
+    "context": "Rather than a static utopia, Engels defines socialism as the beginning of genuinely conscious human history.",
+    "topics": [
+      "Socialist Construction",
+      "Planned Economy",
+      "Historical Materialism"
     ]
   }
 ]

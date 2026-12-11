@@ -11,12 +11,83 @@
   },
   {
     "id": "ad-26-2",
-    "targetText": "In this presentation of rent as the whole surplus-product\nobtained in agriculture, Herr Dühring comes up against both English farmer's\nprofit and the division, based on English farming and recognised by all\nclassical political economy, of that surplus-product into rent of land and\nfarmer's profit, and hence against the pure, precise conception of\nrent. What does Herr Dühring do? He pretends not to have the slightest inkling\nof the division of the surplus-product of agriculture into farmer's profit and\nrent, and therefore of the whole rent theory of classical political economy; he\npretends that the question of what farmer's profit really is has never yet been\nraised \"in this definite form\" {157}, that at issue is a subject which has\nnever yet been investigated and about which there is no knowledge but only\nillusion and uncertainty. And he flees from fatal England: where, without\nthe intervention of any theoretical school, the surplus-product of agriculture\nis so remorselessly divided into its elements: rent of land and profit on\ncapital: to the country so beloved by him, where the Prussian law\nexercises dominion, where self-management is in full patriarchal bloom, where\n\"the landlord understands by rent the income from his plots of land\" and the\nJunkers' views on rent still claim to be authoritative for science: where\ntherefore Herr Dühring can still hope to slip through with his confused ideas\nof rent and profit and even to find credence for his latest discovery: that\nrent of land is paid not by the farmer to the landlord but by the landlord to\nthe farmer.",
-    "summary": "Dühring's theory of land rent ignores classical political economy's distinction between ground rent, capitalist farmer's profit, and agricultural wages.",
-    "context": "Marx's theory of differential and absolute rent in Capital Volume III provides the rigorous materialist explanation.",
+    "targetText": "In this presentation of rent as the whole surplus-product\nobtained in agriculture, Herr Dühring comes up against both English farmer's\nprofit and the division, based on English farming and recognised by all\nclassical political economy, of that surplus-product into rent of land and\nfarmer's profit, and hence against the pure, precise conception of\nrent.",
+    "summary": "Engels points out that Dühring lumps all agricultural surplus together as rent, ignoring classical political economy's distinction between ground rent paid to the landlord and profit earned by the capitalist farmer.",
+    "context": "In Capital Volume III, Marx builds on this classical distinction to explain both differential and absolute rent.",
     "topics": [
       "Political Economy",
       "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-26-3",
+    "targetText": "He pretends not to have the slightest inkling\nof the division of the surplus-product of agriculture into farmer's profit and\nrent, and therefore of the whole rent theory of classical political economy; he\npretends that the question of what farmer's profit really is has never yet been\nraised \"in this definite form\" {157}",
+    "summary": "Rather than engaging with classical rent theory, Dühring pretends the distinction between agricultural profit and land rent has never been properly studied.",
+    "context": "Engels exposes this as a rhetorical dodge to avoid confronting English capitalist agriculture, where rent and profit are clearly separated.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-26-4",
+    "targetText": "And he flees from fatal England: where, without\nthe intervention of any theoretical school, the surplus-product of agriculture\nis so remorselessly divided into its elements: rent of land and profit on\ncapital: to the country so beloved by him, where the Prussian law\nexercises dominion, where self-management is in full patriarchal bloom",
+    "summary": "Dühring retreats from the advanced capitalist farming of England to backward Prussian estates, where landlords directly manage their land and blur rent with profit.",
+    "context": "This shows how Dühring mistakes local, semi-feudal Prussian conditions for universal economic laws.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-26-5",
+    "targetText": "Law No. 1. \"The productivity of the economic instruments,\nnatural resources and human energy is increased by inventions and\ndiscoveries\" {65}. \n\nWe are overcome with astonishment. Herr Dühring treats us as\nMolière's newly baked nobleman is treated by the wag who announces to him the\nnews that all through his life he has been speaking prose without knowing it.",
+    "summary": "Engels mocks Dühring's \"Law No. 1\" (that inventions raise productivity) as an obvious truism dressed up in pompous language to look like a scientific discovery.",
+    "context": "Unlike Dühring's empty axioms, Marxist political economy investigates how specific social relations either spur or fetter technological development.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-26-6",
+    "targetText": "Law No. 2. Division of Labour: \"The cleaving of trades and\nthe dissection of activities raises the productivity of labour\" {D. C. 73}. \n\nIn so far as this is true, it also has been a commonplace since\nAdam Smith. How far it is true will be shown in Part III. \n\nLaw No. 3. \"Distance and transport are the chief\ncauses which hinder or facilitate the co-operation of the productive forces\"\n{91}. \n\nLaw No. 4. \"The industrial state has an incomparably greater population\ncapacity than the agricultural state\" {107}. \n\nLaw No. 5. \"In the economy nothing takes place without a material interest\"\n{126}.",
+    "summary": "Dühring's remaining \"natural laws\" on division of labor, transport, population capacity, and material interest are contentless commonplaces that explain nothing about capitalist crises or exploitation.",
+    "context": "Engels notes that Part III will examine the real, contradictory effects of the capitalist division of labor on workers.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-26-7",
+    "targetText": "The theory of land rent is a part of political economy which is\nspecifically English, and necessarily so, because it was only in England that\nthere existed a mode of production under which rent had in fact been separated\nfrom profit and interest. In England, as is well known, large landed estates\nand large-scale agriculture predominate. The landlords lease their land in\nlarge, often very large, farms, to tenant-farmers who possess sufficient\ncapital to work them and, unlike our peasants, do not work themselves but\nemploy the labour of hands and day-labourers on the lines of full-fledged\ncapitalist entrepreneurs. Here, therefore, we have the three classes of\nbourgeois society and the form of income peculiar to each: the landlord,\ndrawing rent of land; the capitalist, drawing profit; and the labourer, drawing\nwages.",
+    "summary": "Classical rent theory arose in England because capitalist farming there cleanly separated the three great classes of bourgeois society, namely landlords drawing rent, capitalist tenant-farmers drawing profit, and wage-laborers drawing wages.",
+    "context": "Where peasant farming or semi-feudal estates still predominate, rent, profit, and wages appear blurred together in practice.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-26-8",
+    "targetText": "\"The revenue derived from labour is called wages. That\nderived from stock, by the person who manages or employs it, is called\nprofit... The revenue which proceeds altogether from land, is called rent, and\nbelongs to the landlord... When those three different sorts of revenue belong\nto different persons they are readily distinguished; but when they belong to\nthe same they are sometimes confounded with one another, at least in common\nlanguage.",
+    "summary": "Engels quotes Adam Smith's Wealth of Nations to prove that classical political economy had already explained how rent, profit, and wages appear combined when an owner farms their own land.",
+    "context": "This directly refutes Dühring's claim that economists had ignored owner-managed estates.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-26-9",
+    "targetText": "Firstly, that the farmer\n\"reduces\" the rent of the landowner, so that, according to Herr Dühring, it is\nnot, as was considered hitherto, the farmer who pays rent to the landowner, but\nthe landowner who pays rent to the farmer: certainly a\n\"from the ground up original view\" {D. Ph. 525}.",
+    "summary": "By treating farmer's profit as a deduction that \"reduces\" the landlord's rent, Dühring turns reality upside down and implies the landlord pays the capitalist tenant-farmer.",
+    "context": "In reality, ground rent is a surplus-profit paid out of agricultural surplus-value to the landowner for access to the soil.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
     ]
   }
 ]

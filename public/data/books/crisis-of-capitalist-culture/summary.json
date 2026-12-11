@@ -1,0 +1,54 @@
+{
+  "id": "crisis-of-capitalist-culture",
+  "title": "Crisis of Capitalist Culture",
+  "author": "Nikolai Bukharin",
+  "year": "1934",
+  "difficulty": "Medium",
+  "readingTime": "20 mins",
+  "coverGradient": "linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/bukharin/works/1934/capitalist-culture.htm",
+  "subject": "Fascism",
+  "tags": [
+    "Fascism",
+    "Crises of Capitalism",
+    "Theory and Philosophy",
+    "Class Struggle"
+  ],
+  "context": "Published in New Masses in December 1934 after Hitler's rise to power and the crushing of the Austrian workers' uprising, Nikolai Bukharin analyzes how the structural crisis of interwar capitalism forced finance capital to abandon liberal parliamentarism for fascist dictatorship. Dissecting bourgeois philosophy, irrationalism, and pseudo-revolutionary fascist demagogy, Bukharin contrasts capitalist cultural decay with socialist construction.",
+  "relatesToToday": "Demonstrates how decaying capitalism channels economic crisis into far-right nationalism, anti-scientific irrationalism, and militarized state repression when working-class revolution threatens private property.",
+  "keyTakeaways": [
+    "Fascism is a militarized, totalitarian reorganization of bourgeois dictatorship serving finance capital under anti-capitalist demagogy.",
+    "Comparing communist dictatorship of the proletariat with fascist dictatorship erases opposing class contents: one dismantles exploitation while the other defends finance capital.",
+    "Economic stagnation breeds an ideological crisis across bourgeois philosophy, science, and culture, replacing rational inquiry with mysticism and racial hierarchy."
+  ],
+  "chapters": [
+    {
+      "id": "crisis-of-capitalist-culture",
+      "title": "Crisis of Capitalist Culture (Overview)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "i-the-paradox-of-fascism",
+      "title": "I: The 'Paradox' of Fascism",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "ii-the-crisis-and-fascist-ideology",
+      "title": "II: The Crisis and Fascist Ideology",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "iii-the-crisis-in-bourgeois-ideas",
+      "title": "III: The Crisis in Bourgeois Ideas",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 [
   {
     "id": "ad-13-1",
-    "targetText": "We have already had more than one occasion to make ourselves\nacquainted with Herr Dühring's method. It consists in dissecting each\ngroup of objects of knowledge to what is claimed to be their simplest elements,\napplying to these elements similarly simple and what are claimed to be\nself-evident axioms, and then continuing to operate with the aid of the results\nso obtained. Even a problem in the sphere of social life",
+    "targetText": "We have already had more than one occasion to make ourselves\nacquainted with Herr Dühring's method. It consists in dissecting each\ngroup of objects of knowledge to what is claimed to be their simplest elements,\napplying to these elements similarly simple and what are claimed to be\nself-evident axioms, and then continuing to operate with the aid of the results\nso obtained.",
     "summary": "Engels critiques Dühring's abstract method of inventing \"two men\" as a moral axiom outside history, repeating the old bourgeois social-contract fiction.",
     "context": "Historical materialism analyzes real class relations rather than imaginary isolated individuals.",
     "topics": [
@@ -11,13 +11,96 @@
   },
   {
     "id": "ad-13-2",
-    "targetText": "The idea of equality, both in its bourgeois and in its proletarian form, is\ntherefore itself a historical product, the creation of which required definite\nhistorical conditions that in turn themselves presuppose a long previous\nhistory. It is therefore anything but an eternal truth. And if today it is\ntaken for granted by the general public : in one sense or another : \nif, as Marx says, it \"already possesses the fixity of a popular prejudice\", [52] this is not the\neffect of its axiomatic truth, but the effect of the general diffusion and the\ncontinued appropriateness of the ideas of the eighteenth century. If therefore\nHerr Dühring is able without more ado to let his famous two men conduct their\neconomic relations on the basis of equality, this is so because it seems quite\nnatural to popular prejudice. And in fact Herr Dühring calls his philosophy\nnatural because it is derived solely from things which seem to him\nquite natural. But why they seem natural to him is a question which of course\nhe does not ask.",
-    "summary": "Equality is not an eternal moral truth: bourgeois equality meant abolishing feudal privileges to free commodity exchange, while proletarian equality demands the abolition of classes themselves.",
-    "context": "Engels traces how the demand for equality evolved historically from ancient slavery and Christianity to modern scientific socialism.",
+    "targetText": "And it is\nsignificant of the specifically bourgeois character of these human rights that\nthe American constitution, [51] the first to recognise the rights of man, in the\nsame breath confirms the slavery of the coloured races existing in America:\nclass privileges are proscribed, race privileges sanctified.",
+    "summary": "Engels explicitly condemns modern racialized chattel slavery, pointing out that the US Constitution abolished feudal class privileges while enshrining racial slavery in law.",
+    "context": "This exposes the hypocrisy of bourgeois \"universal human rights\" and refutes any reading of Engels as an apologist for slavery.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "ad-13-3",
+    "targetText": "The idea of equality, both in its bourgeois and in its proletarian form, is\ntherefore itself a historical product, the creation of which required definite\nhistorical conditions that in turn themselves presuppose a long previous\nhistory. It is therefore anything but an eternal truth.",
+    "summary": "Equality is not an eternal moral truth; bourgeois equality meant abolishing feudal privileges for market exchange, while proletarian equality demands abolishing classes.",
+    "context": "Engels traces how the demand for equality evolved historically from ancient society to modern scientific socialism.",
     "topics": [
       "Historical Materialism",
       "Class Struggle",
       "Socialist Construction"
+    ]
+  },
+  {
+    "id": "ad-13-4",
+    "targetText": "If therefore\nHerr Dühring is able without more ado to let his famous two men conduct their\neconomic relations on the basis of equality, this is so because it seems quite\nnatural to popular prejudice. And in fact Herr Dühring calls his philosophy\nnatural because it is derived solely from things which seem to him\nquite natural. But why they seem natural to him is a question which of course\nhe does not ask.",
+    "summary": "Dühring treats eighteenth-century bourgeois ideas of equality as timeless \"natural\" axioms because he never investigates their historical origins.",
+    "context": "Uncritical appeals to \"human nature\" usually mistake the dominant ideas of one's own era for eternal laws.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-13-5",
+    "targetText": "This is only giving a new twist to the old favourite ideological method,\nalso known as the a priori method, which consists in ascertaining the\nproperties of an object, by logical deduction from the concept of the object,\ninstead of from the object itself. First the concept of the object is\nfabricated from the object; then the spit is turned round, and the object is\nmeasured by its reflexion, the concept.",
+    "summary": "Engels exposes Dühring's axiomatic approach as the old idealist a priori method, which invents an abstract concept from reality and then tries to force reality to obey that concept.",
+    "context": "Instead of studying real historical societies, this method projects the thinker's own era back onto nature as an eternal rule.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-13-6",
+    "targetText": "In the first place, two people, even as such, may be unequal in sex, and this\nsimple fact leads us on at once to the idea that the simplest elements of\nsociety : if we accept this childishness for a moment : are not two\nmen, but a man and a woman, who found a family, the simplest and first\nform of association for the purpose of production.",
+    "summary": "Engels points out that Dühring's imaginary pair of \"entirely equal\" men ignores sexual difference and the family as the earliest productive association.",
+    "context": "If the two figures are treated as heads of households, Dühring's scheme immediately presupposes the subordination of women rather than universal equality.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-13-7",
+    "targetText": "Two shipwrecked people are alone on an island, and form a\nsociety. Their wills are, formally, entirely equal, and this is acknowledged by\nboth. But from a material standpoint there is great inequality. A has\ndetermination and energy, B is irresolute, lazy and flabby. A is quick-witted,\nB stupid. How long will it be before A regularly imposes his will on B, first\nby persuasion, subsequently by dint of habit, but always in form voluntarily?",
+    "summary": "Using two shipwrecked people on an island, Engels shows that formal equality of wills easily turns into material inequality and voluntary servitude.",
+    "context": "History, including medieval serfdom and post-1806 Prussia, shows that economic dependence often forces people into subordination without direct violence.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-13-8",
+    "targetText": "So not only moral but also mental inequality is enough to remove\nthe \"entire equality\" of the two wills and to call into being a\nmorality by which all the infamous deeds of civilised robber states against\nbackward peoples, down to the Russian atrocities in Turkestan, can be\njustified.",
+    "summary": "Engels traces Dühring's successive retreats from equality, showing how his exceptions for \"moral\" and \"mental\" inequality rationalize colonial massacres and imperial conquest.",
+    "context": "Citing General Kaufmann's 1873 slaughter of the Yomuds in Turkestan, Engels condemns \"equalisation by force\" as an apology for empire.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-13-9",
+    "targetText": "Trade on a large scale, that is to say, particularly\ninternational and, even more so, world trade, requires free owners of\ncommodities who are unrestricted in their movements and as such enjoy equal\nrights; who may exchange their commodities on the basis of laws that are equal\nfor them all, at least in each particular place. The transition from handicraft\nto manufacture presupposes the existence of a number of free workers : \nfree on the one hand from the fetters of the guild and on the other from the\nmeans whereby they could themselves utilise their labour-power : workers\nwho can contract with the manufacturer for the hire of their labour-power, and\nhence, as parties to the contract, have rights equal to his.",
+    "summary": "Engels explains the materialist origin of modern bourgeois equality in world trade and capitalist wage labor, where both commodity owners and workers must meet as legally equal contracting parties.",
+    "context": "This practical equality of labor in market exchange also found theoretical expression in the law of value.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-13-10",
+    "targetText": "The proletarians took the bourgeoisie at its word:\nequality must not be merely apparent, must not apply merely to the sphere of\nthe state, but must also be real, must also be extended to the social, economic\nsphere.",
+    "summary": "The working class turned the bourgeoisie's own slogan of equality against capitalism, demanding real social and economic equality instead of purely formal legal rights.",
+    "context": "Engels concludes that the only scientific content of the proletarian demand for equality is the abolition of classes.",
+    "topics": [
+      "Class Struggle",
+      "Socialist Construction",
+      "Revolution"
     ]
   }
 ]

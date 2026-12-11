@@ -1,0 +1,34 @@
+{
+  "id": "toward-a-theory-of-the-imperialist-state",
+  "title": "Toward a Theory of the Imperialist State",
+  "author": "Nikolai Bukharin",
+  "year": "1915",
+  "difficulty": "Advanced",
+  "readingTime": "1.1 hours",
+  "coverGradient": "linear-gradient(135deg, #1b263b 0%, #0d1b2a 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/bukharin/works/1915/state.htm",
+  "subject": "The State and Dictatorship of the Proletariat",
+  "tags": [
+    "The State and Dictatorship of the Proletariat",
+    "Imperialism and Colonialism",
+    "Monopoly and Finance Capital",
+    "Revolution"
+  ],
+  "context": "Written in 1915 amid World War I and published posthumously in 1925, Toward a Theory of the Imperialist State is Nikolai Bukharin's pioneering analysis of how finance capital merges with the bourgeois state into militarized 'state-capitalist trusts'. Debated directly with V.I. Lenin ahead of The State and Revolution, the essay traces the historical nature of the state, critiques Second International reformists who supported imperialist war, and argues that workers must smash the imperialist state apparatus.",
+  "relatesToToday": "Illuminates why modern capitalist states expand surveillance, militarism, corporate bailouts, and trade wars during geopolitical crises: state power acts as the unified political-economic executive of monopoly capital.",
+  "keyTakeaways": [
+    "The state is never a neutral arbiter above society; its socially useful infrastructure serves as a condition for preserving and expanding class exploitation.",
+    "Under monopoly capitalism, finance capital fuses banks, industrial trusts, and state ministries into militarized 'New Leviathan' state-capitalist trusts.",
+    "Social-patriotic reformists who rally behind national war budgets subordinate proletarian internationalism to imperialist state-capitalist trusts.",
+    "Working-class emancipation requires smashing the centralized imperialist state machine rather than peacefully inheriting it."
+  ],
+  "chapters": [
+    {
+      "id": "toward-a-theory-of-the-imperialist-state",
+      "title": "Toward a Theory of the Imperialist State",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

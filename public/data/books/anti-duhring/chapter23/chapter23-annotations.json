@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-23-1",
-    "targetText": "It is this simple fact, taking place daily before our eyes in present-day\ncapitalist society, which is here stated by Marx. This fact is so indisputable\nthat even Herr Dühring does not venture to dispute it either in his\nCursus or in his history of political economy ; and the Marxian\npresentation is so simple and lucid that no one but Herr Dühring \"is left\nin complete obscurity\" by it. Because of his complete obscurity he\nmistakes the commodity value, which alone Marx was for the time being concerned\nwith investigating, for \"the natural cost\", which makes the\nobscurity still more complete, and even for the \"absolute value\",\nwhich so far as our knowledge goes has never before had currency in political\neconomy. But whatever Herr Dühring may understand by the natural cost, and\nwhichever of his five kinds of value may have the honour to represent absolute\nvalue, this much at least is sure: that Marx is not discussing any of these\nthings, but only the value of commodities; and that in the whole section of\nCapital which deals with value there is not even the slightest\nindication of whether or to what extent Marx considers this theory of the value\nof commodities applicable also to other forms of society.",
-    "summary": "Engels refutes Dühring's attack on Marx's reduction of skilled (compound) labor to multiples of simple labor, showing it is an objective, daily reality of capitalist commodity exchange.",
-    "context": "Skilled labor transfers more value per hour because training and reproduction of that skill embody prior social labor.",
+    "targetText": "It is this simple fact, taking place daily before our eyes in present-day\ncapitalist society, which is here stated by Marx. This fact is so indisputable\nthat even Herr Dühring does not venture to dispute it either in his\nCursus or in his history of political economy ; and the Marxian\npresentation is so simple and lucid that no one but Herr Dühring \"is left\nin complete obscurity\" by it.",
+    "summary": "Engels defends Marx's explanation of how skilled labor counts as a multiple of simple labor, noting that market exchange performs this reduction every day.",
+    "context": "Skilled labor produces more value per hour because training and developing that skill required prior social labor.",
     "topics": [
       "Political Economy",
       "Wage Labor"
@@ -11,13 +11,84 @@
   },
   {
     "id": "ad-23-2",
-    "targetText": "How then are we to solve the whole important question of the higher wages\npaid for compound labour? In a society of private producers, private\nindividuals or their families pay the costs of training the qualified worker;\nhence the higher price paid for qualified labour-power accrues first of all to\nprivate individuals: the skilful slave is sold for a higher price, and the\nskilful wage-earner is paid higher wages. In a socialistically organised\nsociety, these costs are borne by society, and to it therefore belong the\nfruits, the greater values produced by compound labour. The worker himself has\nno claim to extra pay. And from this, incidentally, follows the moral that at\ntimes there is a drawback to the popular demand of the workers for \"the full\nproceeds of labour\". [87]",
-    "summary": "In socialist society, where society itself bears the cost of training workers, the extra value created by skilled labor belongs to society as a whole rather than to private individuals.",
-    "context": "Engels draws out the socialist implication of Marx's distinction between simple and compound labor.",
+    "targetText": "Marx is not discussing any of these\nthings, but only the value of commodities; and that in the whole section of\nCapital which deals with value there is not even the slightest\nindication of whether or to what extent Marx considers this theory of the value\nof commodities applicable also to other forms of society.",
+    "summary": "Marx's theory of value in Capital specifically analyzes capitalist commodity production, not an eternal law for every past or future society.",
+    "context": "Dühring confuses Marx's historical analysis of capitalism with a timeless, universal formula.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-23-3",
+    "targetText": "In a society of private producers, private\nindividuals or their families pay the costs of training the qualified worker;\nhence the higher price paid for qualified labour-power accrues first of all to\nprivate individuals: the skilful slave is sold for a higher price, and the\nskilful wage-earner is paid higher wages.",
+    "summary": "Under capitalism, because individuals or their families pay for education and training, skilled workers receive higher wages to cover the higher cost of producing their labor power.",
+    "context": "The wage difference reflects private training costs rather than an inherent moral hierarchy of work.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-23-4",
+    "targetText": "In a socialistically organised\nsociety, these costs are borne by society, and to it therefore belong the\nfruits, the greater values produced by compound labour. The worker himself has\nno claim to extra pay.",
+    "summary": "In a socialist society where education and training are publicly funded, the extra value created by skilled labor belongs to society as a whole rather than to private individuals.",
+    "context": "Engels draws out this practical conclusion to critique naive slogans demanding \"the full proceeds of labor\" for each individual.",
     "topics": [
       "Political Economy",
       "Socialist Construction",
       "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-23-5",
+    "targetText": "But the question of how the distinct value of so-called skilled labour is to be\nconceived is left in complete obscurity. It is true that in our theory also\nonly the labour-time expended can be the measure of the natural cost and\ntherefore of the absolute value of economic things; but here the labour-time of\neach individual must be considered absolutely equal, to start with",
+    "summary": "Dühring attacks Marx's analysis of skilled labor by asserting that every individual's labor-time must be treated as equal in value from the outset.",
+    "context": "Engels shows that Dühring conflates an analytical law of capitalist commodity exchange with a moral rule for paying equal wages in a future commune.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-23-6",
+    "targetText": "Skilled\nlabour counts only as simple labour intensified, or rather, as multiplied\nsimple labour, a given quantity of skilled being considered equal to a greater\nquantity of simple labour. Experience shows that this reduction is constantly\nbeing made. A commodity may be the product of the most skilled labour, but its\nvalue, by equating it to the product of simple unskilled labour, represents a\ndefinite quantity of the latter labour alone. The different proportions in\nwhich different sorts of labour are reduced to unskilled labour as their\nstandard, are established by a social process that goes on behind the backs of\nthe producers, and, consequently, appear to be fixed by custom\".",
+    "summary": "Marx explains that in commodity-producing societies, market exchange automatically converts complex skilled labor into definite multiples of simple unskilled labor.",
+    "context": "This reduction happens objectively through exchange ratios rather than through conscious planning by individual producers.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-23-7",
+    "targetText": "Unfortunately Marx put a short footnote to the passage in Capital\ncited above: \"The reader must note that we are not speaking here of the\nwages or value that the labourer gets for a given\nlabour-time, but of the value of the commodity in which that\nlabour-time is materialised.\" Marx, who seems here to have had a\npresentiment of the coming of his Dühring, therefore safeguards himself against\nan application of his statements quoted above even to the wages which are paid\nin existing society for compound labour.",
+    "summary": "Engels cites Marx's own footnote in Capital, which explicitly warns readers not to confuse the value of a commodity with the wages paid to the worker.",
+    "context": "Dühring ignores this warning and falsely accuses Marx of defending unequal socialist pay based on class prejudice.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "ad-23-8",
+    "targetText": "But labour is the creator of all values. It alone gives the products found in\nnature value in the economic sense. Value itself is nothing else than the\nexpression of the socially necessary human labour materialised in an object.\nLabour can therefore have no value. One might as well speak\nof the value of value, or try to determine the weight, not of a heavy body, but\nof heaviness itself, as speak of the value of labour, and try to determine it.",
+    "summary": "Because value is simply materialized human labor, labor itself cannot have a value, just as heaviness cannot have a weight.",
+    "context": "Recognizing that workers sell labor-power rather than labor is essential for socialism, which aims to end the commodity status of human labor-power.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-23-9",
+    "targetText": "And from it comes the further realisation that\ndistribution, in so far as it is governed by purely economic considerations,\nwill be regulated by the interests of production, and that production is most\nencouraged by a mode of distribution which allows all members of\nsociety to develop, maintain and exercise their capacities with maximum\nuniversality. It is true that, to the mode of thought of the educated classes\nwhich Herr Dühring has inherited, it must seem monstrous that in time to come\nthere will no longer be any professional porters or architects, and that the\nman who for half an hour gives instructions as an architect will also act as a\nporter for a period, until his activity as an architect is once again required.",
+    "summary": "Socialist distribution will serve the full development of every person's abilities, eventually dissolving the rigid lifelong split between manual laborers and intellectual specialists.",
+    "context": "Engels contrasts Dühring's narrow bourgeois horizon, which assumes lifelong porters and architects, with communism's goal of all-round human development.",
+    "topics": [
+      "Socialist Construction",
+      "Class Struggle"
     ]
   }
 ]

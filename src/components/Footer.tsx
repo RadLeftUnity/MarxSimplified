@@ -10,8 +10,6 @@ import {
   Search,
   Sliders,
   ArrowUp,
-  ExternalLink,
-  Globe,
   FileText,
   Eye,
 } from 'lucide-react';
@@ -145,16 +143,6 @@ export const Footer: React.FC<FooterProps> = ({
                 title="GitHub Repository"
               >
                 <GitHubIcon className="site-footer-github-icon" />
-              </a>
-              <a
-                href="https://www.marxists.org/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="site-footer-pill-link"
-              >
-                <Globe className="site-footer-pill-icon" />
-                <span>Marxists.org</span>
-                <ExternalLink className="site-footer-ext-icon" />
               </a>
             </div>
           </div>

@@ -218,7 +218,7 @@ export const revolutionFaqs: FAQItem[] = [
     "question": "Don't strikes just hurt regular people, and isn't fighting for higher wages pointless if prices just go up?",
     "category": "Revolution",
     "shortAnswer": "No. Economic strikes do not cause general price inflation; as Karl Marx proved, wage increases compel capitalists to surrender a portion of their profits. Beyond immediate wage defense, strikes serve as the vital 'school of war' where workers discover their collective power, shatter bourgeois illusions, and build the organization needed to challenge capitalist rule.",
-    "detailedAnswer": "Corporate media and bourgeois politicians routinely condemn strikes as selfish disruptions that inconvenience consumers and fuel inflation, arguing that wage gains are self-defeating because businesses will simply raise prices. Marxism refutes this claim through rigorous political economy and historical class analysis.\n\nFirst, wage increases do not cause general price inflation. In Value, Price and Profit (1865), Karl Marx directly addressed and demolished the claim that a general rise in wages causes a general rise in commodity prices [1]. Market prices are determined not by the arbitrary whim of the employer, but by the socially necessary labor time required to produce a commodity. When workers win a wage increase through collective struggle, the capitalist cannot simply hike prices at will without losing market share to competitors. Instead, what changes is the distribution of newly created value: the portion going to wages rises, while the portion pocketed as capitalist surplus value (profit) falls. Strikes directly claw back surplus value stolen from workers.\n\nBeyond refuting inflation myths, strikes are a defensive necessity against capitalist exploitation. Under capitalism, labor-power is treated as a commodity bought and sold on the market. If workers do not actively organize and threaten to halt production, competitive market pressures relentlessly force employers to lengthen working hours, intensify labor, cut safety standards, and reduce real wages to the absolute minimum required for biological survival. Striking is the only structural mechanism workers possess to resist this downward pressure.\n\nMoreover, strikes serve as a vital school of class consciousness. As Vladimir Lenin emphasized, strikes are not merely economic transactions; they are the 'school of war' for the working class. During ordinary times, workers are isolated and encouraged to compete with each other for shifts and promotions. A strike breaks this competitive isolation, demonstrating that individual survival depends on collective solidarity. Furthermore, when the state dispatches police, injunctions, and corporate media to break pickets, workers visually realize that the capitalist state is not an impartial referee, but the armed guardian of the employing class.\n\nAt the same time, Marxists recognize the limits of trade unionism alone. While defending wages is indispensable, Marx warned trade unions against remaining trapped in a perpetual treadmill of defensive skirmishes against the effects of capitalism without attacking its root cause. Capitalists continually maneuver to neutralize wage victories through automation, currency devaluation, and capital flight. Therefore, working-class struggle must advance beyond the conservative trade-union slogan of 'A fair day's wage for a fair day's work' to inscribe upon its banner the ultimate revolutionary objective: 'Abolition of the wages system!' [2]",
+    "detailedAnswer": "Corporate media and bourgeois politicians routinely condemn strikes as selfish disruptions that inconvenience consumers and fuel inflation, arguing that wage gains are self-defeating because businesses will simply raise prices. Marxism refutes this claim through rigorous political economy and historical class analysis.\n\nFirst, wage increases do not cause general price inflation. In Value, Price and Profit (1865), Karl Marx directly addressed and demolished the claim that a general rise in wages causes a general rise in commodity prices [1]. Market prices are determined not by the arbitrary whim of the employer, but by the socially necessary labor time required to produce a commodity. When workers win a wage increase through collective struggle, the capitalist cannot simply hike prices at will without losing market share to competitors. Instead, what changes is the distribution of newly created value, as the portion going to wages rises while the portion pocketed as capitalist surplus value (profit) falls. Strikes directly claw back surplus value stolen from workers.\n\nBeyond refuting inflation myths, strikes are a defensive necessity against capitalist exploitation. Under capitalism, labor-power is treated as a commodity bought and sold on the market. If workers do not actively organize and threaten to halt production, competitive market pressures relentlessly force employers to lengthen working hours, intensify labor, cut safety standards, and reduce real wages to the absolute minimum required for biological survival. Striking is the only structural mechanism workers possess to resist this downward pressure.\n\nMoreover, strikes serve as a vital school of class consciousness. As Vladimir Lenin emphasized, strikes are not merely economic transactions; they are the 'school of war' for the working class. During ordinary times, workers are isolated and encouraged to compete with each other for shifts and promotions. A strike breaks this competitive isolation, demonstrating that individual survival depends on collective solidarity. Furthermore, when the state dispatches police, injunctions, and corporate media to break pickets, workers visually realize that the capitalist state is not an impartial referee, but the armed guardian of the employing class.\n\nAt the same time, Marxists recognize the limits of trade unionism alone. While defending wages is indispensable, Marx warned trade unions against remaining trapped in a perpetual treadmill of defensive skirmishes against the effects of capitalism without attacking its root cause. Capitalists continually maneuver to neutralize wage victories through automation, currency devaluation, and capital flight. Therefore, working-class struggle must advance beyond the conservative trade-union slogan of 'A fair day's wage for a fair day's work' to inscribe upon its banner the ultimate revolutionary objective: 'Abolition of the wages system!' [2]",
     "takeaways": [
       "Wage increases won through strikes do not cause general inflation; they reduce the capitalist's share of surplus value.",
       "Without collective withdrawal of labor, competitive market forces inevitably drive wages down to the bare physiological minimum.",
@@ -271,6 +271,62 @@ export const revolutionFaqs: FAQItem[] = [
       "surplus-value",
       "class-consciousness",
       "class-struggle"
+    ]
+  },
+  {
+    "id": "how-does-a-revolution-happen-step-by-step",
+    "question": "If people want to replace capitalism, how does a revolution actually happen step by step? Do we just protest until the government gives up?",
+    "category": "Revolution",
+    "shortAnswer": "No, governments and billionaires never surrender power just from street marches. Drawing on V.I. Lenin's What Is To Be Done?, real revolution requires building political education beyond narrow wage demands, creating a disciplined revolutionary organization and independent workers' media, earning trust inside unions and communities, and replacing the old state with workers' councils when crisis hits [1][2].",
+    "detailedAnswer": "Many people imagine a revolution is either a single chaotic weekend of riots or simply marching with signs until politicians feel guilty and step down. Neither works, because ruling classes control the police, army, courts, banks, and major media.\n\nIn What Is To Be Done? (1902), V.I. Lenin laid out why spontaneous anger is never enough on its own. Left purely to spontaneous strikes, workers naturally win better pay or safer shifts (what Lenin called \"trade-union consciousness\"), yet the overall capitalist system stays intact [1]. Turning everyday frustration into real systemic change happens in connected stages.\n\nFirst comes political education and shared theory, because \"Without revolutionary theory there can be no revolutionary movement\" [1]. Organizers help working people connect separate grievances (high rent, low wages, war, racism, police abuse) to the single capitalist system causing them. Second, activists build a stable, disciplined revolutionary organization alongside independent working-class media to coordinate strategy and preserve hard-won lessons across years rather than burning out after one protest [2].\n\nThird, those organizers patiently do grassroots work inside unions, tenant associations, and neighbourhoods so working people trust them as reliable \"tribunes of the people\" fighting every injustice. Fourth, when an acute historical crisis strikes (such as economic collapse or disastrous war) and the old ruling class can no longer govern as usual, workers form democratic councils (soviets) in workplaces and neighbourhoods, win over rank-and-file soldiers, and replace the corporate-controlled state with a workers' government capable of reorganizing the economy for human need.",
+    "takeaways": [
+      "Spontaneous marches and strikes alone burn out or win only temporary concessions unless paired with political organization.",
+      "Lenin's What Is To Be Done? stresses connecting economic struggles to a broader political education and independent media.",
+      "A stable revolutionary organization preserves strategy, trains local organizers, and earns trust in unions and communities.",
+      "During a deep crisis, democratic workers' councils and mass solidarity replace the old state rather than merely petitioning it."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "what-is-to-be-done",
+        "chapterId": "the-spontaneity-of-the-masses-and-the-consciousness-of-the-social-democrats",
+        "annotationId": "witbd-chapter3-1",
+        "bookTitle": "What Is To Be Done?",
+        "chapterTitle": "The Spontaneity of the Masses and the Consciousness of the Social-Democrats",
+        "author": "V.I. Lenin",
+        "quote": "The history of all countries shows that the working class, exclusively by its own effort, is able to develop only trade union consciousness",
+        "summary": "Lenin points out that spontaneous worker struggles naturally limit themselves to immediate workplace demands (trade unionism) unless connected to socialist theory.",
+        "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)"
+      },
+      {
+        "bookId": "what-is-to-be-done",
+        "chapterId": "the-primitiveness-of-the-economists-and-the-organization-of-the-revolutionaries",
+        "annotationId": "witbd-chapter5-2",
+        "bookTitle": "What Is To Be Done?",
+        "chapterTitle": "The Primitiveness of the Economists and the Organization of the Revolutionaries",
+        "author": "V.I. Lenin",
+        "quote": "the spontaneous struggle of the proletariat will not become its genuine “class struggle” until this struggle is led by a strong organisation of revolutionaries.",
+        "summary": "Spontaneous worker protests are essential, but they cannot achieve systemic transformation without an organized, disciplined political leadership.",
+        "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "1917-the-state-and-revolution",
+        "note": "Explains how workers replace the old state machine with democratic councils."
+      },
+      {
+        "citationId": "1924-the-foundations-of-leninism"
+      }
+    ],
+    "relatedTopics": [
+      "Revolution",
+      "Revolutionary Strategy and Party",
+      "Class Struggle"
+    ],
+    "glossaryTerms": [
+      "vanguard-party",
+      "class-consciousness",
+      "revolution"
     ]
   }
 ];

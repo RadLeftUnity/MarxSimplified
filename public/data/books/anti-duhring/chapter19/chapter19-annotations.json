@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-19-1",
-    "targetText": "We must first point out that only one with as much self-esteem as Herr\nDühring could regard this view as so very \"original\", which it is\nnot in the least. The idea that political acts, grand performances of state,\nare decisive in history is as old as written history itself, and is the main\nreason why so little material has been preserved for us in regard to the really\nprogressive evolution of the peoples which has taken place quietly, in the\nbackground, behind these noisy scenes on the stage. This idea dominated all the\nconceptions of historians in the past, and the first blow against it was\ndelivered only by the French bourgeois historians of the Restoration period [69]; the only\n\"original\" thing about it is that Herr Dühring once again knows\nnothing of all this.",
-    "summary": "Dühring's \"force theory\" (claiming political violence creates economic property relations) merely repeats the oldest, superficial historiography that ignores underlying economic conditions.",
-    "context": "Engels turns historical materialism against idealist political determinism.",
+    "targetText": "The idea that political acts, grand performances of state,\nare decisive in history is as old as written history itself, and is the main\nreason why so little material has been preserved for us in regard to the really\nprogressive evolution of the peoples which has taken place quietly, in the\nbackground, behind these noisy scenes on the stage.",
+    "summary": "Dühring's \"force theory\" merely repeats old-fashioned historiography that obsesses over kings and battles while ignoring underlying economic development.",
+    "context": "Engels contrasts historical materialism with idealist political determinism.",
     "topics": [
       "Historical Materialism",
       "The State and Dictatorship of the Proletariat"
@@ -11,13 +11,107 @@
   },
   {
     "id": "ad-19-2",
-    "targetText": "This course of things, expressed historically, is the history of the\ndevelopment of the bourgeoisie. If \"political\nconditions are the decisive cause of the economic situation\" {D.\nK. G. 230-31}, then the modern bourgeoisie cannot have developed in struggle\nwith feudalism, but must be the latter's voluntarily begotten pet child.\nEveryone knows that what took place was the opposite. Originally an oppressed\nestate liable to pay dues to the ruling feudal nobility, recruited from all\nmanner of serfs and villains, the burghers conquered one position after another\nin their continuous struggle with the nobility, and finally, in the most highly\ndeveloped countries, took power in its stead; in France, by directly\noverthrowing the nobility; in England, by making it more and more bourgeois and\nincorporating it as their own ornamental head. And how did they accomplish\nthis? Simply through a change in the \"economic situation\",\nwhich sooner or later, voluntarily or as the outcome of combat, was followed by\na change in the political conditions. The struggle of the bourgeoisie against\nthe feudal nobility is the struggle of town against country, industry against\nlanded property, money economy against natural economy; and the decisive weapon\nof the bourgeoisie in this struggle was its means of economic power,\nconstantly increasing through the development of industry, first handicraft,\nand then, at a later stage, progressing to manufacture, and through the\nexpansion of commerce. During the whole of this struggle political force was on\nthe side of the nobility, except for a period when the Crown played the\nbourgeoisie against the nobility, in order to keep one estate in check by means\nof the other [71]; but\nfrom the moment when the bourgeoisie, still politically powerless, began to\ngrow dangerous owing to its increasing economic power, the Crown resumed its\nalliance with the nobility, and by so doing called forth the bourgeois\nrevolution, first in England and then in France. The \"political\nconditions\" in France had remained unaltered, while the\n\"economic situation\" had outgrown them. Judged by his\npolitical status the nobleman was everything, the burgher nothing; but judged\nby his social position the burgher now formed the most important class in the\nstate, while the nobleman had been shorn of all his social functions and was\nnow only drawing payment, in the revenues that came to him, for these functions\nwhich had disappeared. Nor was that all. Bourgeois production in its entirety\nwas still hemmed in by the feudal political forms of the Middle Ages, which\nthis production: not only manufacture, but even handicraft\nindustry: had long outgrown; it had remained hemmed in by all the\nthousandfold guild privileges and local and provincial customs barriers which\nhad become mere irritants and fetters on production. The bourgeois revolution\nput an end to this. Not, however, by adjusting the economic situation to suit\nthe political conditions, in accordance with Herr Dühring's precept: this\nwas precisely what the nobles and the Crown had been vainly trying to do for\nyears: but by doing the opposite, by casting aside the old mouldering\npolitical rubbish and creating political conditions in which the new \"economic\nsituation\" could exist and develop. And in this political and legal atmosphere\nwhich was suited to its needs it developed brilliantly, so brilliantly that the\nbourgeoisie has already come close to occupying the position held by the\nnobility in 1789: it is becoming more and more not only socially superfluous,\nbut a social hindrance; it is more and more becoming separated from productive\nactivity, and, like the nobility in the past, becoming more and more a class\nmerely drawing revenues; and it has accomplished this revolution in its own\nposition and the creation of a new class, the proletariat, without any\nhocus-pocus of force whatever, in a purely economic way. Even more: it did not\nin any way will this result of its own actions land activities: on the\ncontrary, this result established itself with irresistible force, against the\nwill and contrary to the intentions of the bourgeoisie; its own productive\nforces have grown beyond its control, and, as if necessitated by a law of\nnature, are driving the whole of bourgeois society towards ruin, or revolution.\nAnd if the bourgeois now make their appeal to force in order to save the\ncollapsing \"economic situation\" from the final crash, this only shows that they\nare labouring under the same delusion as Herr Dühring: the delusion that \"political conditions are the decisive cause of the economic\nsituation\"; this only shows that they imagine, just as Herr Dühring\ndoes, that by making use of \"the primary\", \"the direct political force\", they\ncan remodel those \"facts of the second order\" {D.\nPh. 538}, the economic situation and its inevitable development; and that\ntherefore the economic consequences of the steam-engine and the modern\nmachinery driven by it, of world trade and the banking and credit developments\nof the present day, can be blown out of existence by them with Krupp guns and\nMauser rifles. [72]",
-    "summary": "Historically, the modern bourgeoisie rose through economic development inside feudalism before seizing political power to smash feudal restrictions, proving economic transformation precedes and shapes political force.",
-    "context": "Force is an economic power and historical midwife, not an autonomous prime mover.",
+    "targetText": "Slavery in the United States of\nAmerica was based far less on force than on the English cotton industry; in\nthose districts where no cotton was grown or which, unlike the border states,\ndid not breed slaves for the cotton-growing states, it died out of itself\nwithout any force being used, simply because it did not pay.",
+    "summary": "Engels is not minimizing the daily violence of US chattel slavery; he is refuting Dühring's claim that force alone creates economic systems, showing instead that British industrial cotton demand drove plantation slavery.",
+    "context": "Where enslaved labour was unprofitable in northern states, slaveowners abandoned it, proving economic profitability shaped the institution.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "ad-19-3",
+    "targetText": "The struggle of the bourgeoisie against\nthe feudal nobility is the struggle of town against country, industry against\nlanded property, money economy against natural economy; and the decisive weapon\nof the bourgeoisie in this struggle was its means of economic power,\nconstantly increasing through the development of industry, first handicraft,\nand then, at a later stage, progressing to manufacture, and through the\nexpansion of commerce.",
+    "summary": "The bourgeoisie defeated feudalism not because it held political force first, but because growing commerce and industry gave it superior economic power.",
+    "context": "Economic transformation inside feudal society preceded the bourgeois political revolutions.",
     "topics": [
       "Historical Materialism",
       "Class Struggle",
       "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-19-4",
+    "targetText": "The bourgeois revolution\nput an end to this. Not, however, by adjusting the economic situation to suit\nthe political conditions, in accordance with Herr Dühring's precept: this\nwas precisely what the nobles and the Crown had been vainly trying to do for\nyears: but by doing the opposite, by casting aside the old mouldering\npolitical rubbish and creating political conditions in which the new \"economic\nsituation\" could exist and develop.",
+    "summary": "Revolutions in England and France succeeded by sweeping away outdated feudal laws to fit the new capitalist economy, the exact reverse of Dühring's theory.",
+    "context": "Political institutions must ultimately adapt to the mode of production, not the other way around.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "ad-19-5",
+    "targetText": "the\nbourgeoisie has already come close to occupying the position held by the\nnobility in 1789: it is becoming more and more not only socially superfluous,\nbut a social hindrance; it is more and more becoming separated from productive\nactivity, and, like the nobility in the past, becoming more and more a class\nmerely drawing revenues",
+    "summary": "Just as the feudal nobility once became parasitic, the modern bourgeoisie increasingly draws passive revenues while losing control over the productive forces it unleashed.",
+    "context": "Capitalism itself creates the proletariat and the economic crises driving society toward socialism.",
+    "topics": [
+      "Class Struggle",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "ad-19-6",
+    "targetText": "And if the bourgeois now make their appeal to force in order to save the\ncollapsing \"economic situation\" from the final crash, this only shows that they\nare labouring under the same delusion as Herr Dühring",
+    "summary": "When capitalists rely on state violence to save a crisis-ridden economy, they share Dühring's illusion that guns can override fundamental economic laws.",
+    "context": "Military force cannot permanently resolve the internal contradictions of capitalist production.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "ad-19-7",
+    "targetText": "The formation of\npolitical relationships is historically the fundamental\nthing, and instances of economic dependence are only\neffects or special cases, and are consequently always facts of a\nsecond order.",
+    "summary": "Dühring states his core idealist thesis that political domination comes first in history, while economic systems are merely secondary results of force.",
+    "context": "Engels spends the next three chapters dismantling this claim by showing that political power itself depends on economic conditions.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "ad-19-8",
+    "targetText": "For the\nquestion then arises: how did Crusoe come to enslave Friday? Just for the fun\nof it? By no means. On the contrary, we see that Friday \"is compelled to\nrender economic service as a slave or as a mere tool and is maintained\nalso only as a tool\" {D. C. 9}. Crusoe enslaved Friday only in order that\nFriday should work for Crusoe's benefit. And how can he derive any benefit for\nhimself from Friday's labour? Only through Friday producing by his labour more\nof the necessaries of life than Crusoe has to give him to keep him fit to work.",
+    "summary": "Engels turns Dühring's own Robinson Crusoe example upside down; Crusoe enslaved Friday to extract surplus labor, proving economic gain is the real goal and force is only the tool.",
+    "context": "Because the goal is more fundamental than the means, economic exploitation drives political subjugation rather than the reverse.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "ad-19-9",
+    "targetText": "Crusoe, \"sword in\nhand\" {D. C. 23}, makes Friday his slave. But in order to manage this,\nCrusoe needs something else besides his sword. Not everyone can make use of a\nslave. In order to be able to make use of a slave, one must possess two kinds\nof things: first, the instruments and material for his slave's labour;\nand secondly, the means of bare subsistence for him. Therefore, before slavery\nbecomes possible, a certain level of production must already have been reached\nand a certain inequality of distribution must already have appeared.",
+    "summary": "Force alone cannot create slavery; the enslaver must already possess tools, raw materials, and food surpluses produced by prior economic development.",
+    "context": "This explains why early communal societies with low productivity did not practice large-scale slavery.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-19-10",
+    "targetText": "Private property by no means makes its appearance in history as the result\nof robbery or force. On the contrary. It already existed, though limited to\ncertain objects, in the ancient primitive communities of all civilised peoples.\nIt developed into the form of commodities within these communities, at first\nthrough barter with foreigners.",
+    "summary": "Private property evolved gradually through barter and commodity exchange between communities, not from an original act of theft.",
+    "context": "As Engels notes, robbery can transfer existing property, but property itself must first arise from economic production and exchange.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-19-11",
+    "targetText": "\"the laws of appropriation\nor of private property, laws that are based on the production and circulation\nof commodities, become by their own inner and inexorable dialectic changed into\ntheir opposite. The exchange of equivalents, the original operation with which\nwe started, has now become turned round in such a way that there is only an\napparent exchange. This is owing to the fact, first, that the capital which is\nexchanged for labour-power is itself but a portion of the product of\nothers' labour appropriated without an equivalent; and, secondly, that\nthis capital must not only be replaced by its producer, but replaced together\nwith an added surplus...",
+    "summary": "Even if everyone exchanges equal values fairly, commodity production dialectically transforms into capitalism, where owners appropriate unpaid surplus labor through wage contracts.",
+    "context": "Engels cites Marx to prove that modern capitalist exploitation requires no theft or extra-economic force to operate.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Wage Labor"
     ]
   }
 ]

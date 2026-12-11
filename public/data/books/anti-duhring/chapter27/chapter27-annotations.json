@@ -11,12 +11,143 @@
   },
   {
     "id": "ad-27-2",
-    "targetText": "What, then, is the final result of our analysis of Dühring's\n\"very own system\" of political economy? Nothing, except the fact that with all\nthe great words and the still more mighty promises we are just as much duped as\nwe were in the Philosophy. His theory of value, this \"touchstone of\nthe worth of economic systems\" {499}, amounts to this: that by value Herr\nDühring understands five totally different and directly contradictory things,\nand, therefore, to put it at its best, himself does not know what he wants. The\n\"natural laws of all economics\" {D. C. 4}, ushered in with such pomp, prove to\nbe merely universally familiar and often not even properly understood\nplatitudes of the worst description. The sole explanation of economic facts\nwhich his \"very own\" system can give us is that they are the result of \"force\",\na term with which the philistine of all nations has for thousands of years\nconsoled himself for everything unpleasant that happens to him, and which\nleaves us just where we were. Instead however of investigating the origin and\neffects of this force, Herr Dühring expects us to content ourselves gratefully\nwith the mere word \"force\" as the last final cause and ultimate\nexplanation of all economic phenomena. Compelled further to elucidate\ncapitalist exploitation of labour, he first represents it in a general way as\nbased on taxes and price surcharges, thereby completely appropriating the\nProudhonian \"deduction\" (prélèvement), and then proceeding to explain\nit in detail by means of Marx's theory of surplus-labour, surplus-product and\nsurplus-value. In this way he manages to bring about a happy reconciliation of\ntwo totally contradictory modes of outlook, by copying down both without taking\nhis breath. And just as in philosophy he could not find enough hard words for\nthe very Hegel whom he was so constantly exploiting and at the same time\nemasculating, so in the Kritische Geschichte the most baseless\ncalumniation of Marx only serves to conceal the fact that everything in the\nCursus about capital and labour which makes any sense at all is\nlikewise an emasculated plagiarism of Marx. His ignorance, which in the\nCursus puts the \"large landowner\" at the beginning of the history of\nthe civilised peoples, and knows not a word of the common ownership of land in\nthe tribal and village communities, which is the real starting-point of all\nhistory : this ignorance, at the present day almost incomprehensible, is\nwell-nigh surpassed by the ignorance which, in the Kritische\nGeschichte, thinks not little of itself because of \"the universal breadth\nof its historical survey\" {2}, and of which we have given only a few deterrent\nexamples. In a word: first the colossal \"effort\" of self-admiration, of\ncharlatan blasts on his own trumpet, of promises each surpassing the other; and\nthen the \"result\" {109}: exactly nil.",
-    "summary": "Engels concludes Part II: Dühring's \"own system\" of political economy delivers nothing beyond recycled vulgar economics dressed up in bombastic rhetoric.",
-    "context": "This closes the Political Economy section before Part III on Socialism.",
+    "targetText": "His theory of value, this \"touchstone of\nthe worth of economic systems\" {499}, amounts to this: that by value Herr\nDühring understands five totally different and directly contradictory things,\nand, therefore, to put it at its best, himself does not know what he wants.",
+    "summary": "Engels summarizes the failure of Dühring's political economy by noting that his theory of value mixes up five contradictory definitions.",
+    "context": "This closes Part II on Political Economy by showing that Dühring lacks even a coherent foundation for value.",
     "topics": [
       "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-27-3",
+    "targetText": "The sole explanation of economic facts\nwhich his \"very own\" system can give us is that they are the result of \"force\",\na term with which the philistine of all nations has for thousands of years\nconsoled himself for everything unpleasant that happens to him, and which\nleaves us just where we were.",
+    "summary": "Dühring's signature explanation for economic inequality is simply \"force,\" which treats political violence as an ultimate cause without explaining its economic roots.",
+    "context": "Marxism instead shows that property relations and class power grow out of the material mode of production.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-27-4",
+    "targetText": "Compelled further to elucidate\ncapitalist exploitation of labour, he first represents it in a general way as\nbased on taxes and price surcharges, thereby completely appropriating the\nProudhonian \"deduction\" (prélèvement), and then proceeding to explain\nit in detail by means of Marx's theory of surplus-labour, surplus-product and\nsurplus-value.",
+    "summary": "To explain capitalist exploitation, Dühring awkwardly combines Proudhon's idea of unfair price markups with Marx's theory of surplus-value.",
+    "context": "Engels highlights how Dühring publicly attacks Marx while quietly borrowing Marx's core economic concepts.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
       "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "ad-27-5",
+    "targetText": "His ignorance, which in the\nCursus puts the \"large landowner\" at the beginning of the history of\nthe civilised peoples, and knows not a word of the common ownership of land in\nthe tribal and village communities, which is the real starting-point of all\nhistory",
+    "summary": "Dühring falsely places private large landowners at the dawn of human history, ignoring the historical reality of communal land ownership in early societies.",
+    "context": "Engels and Marx drew on anthropological research to show that private property in land emerged relatively late in human development.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-27-6",
+    "targetText": "In fact, Marx says in Capital: \"Political economy\n ... as an independent science, first sprang into being during the period of\nmanufacture\"; and in Zur Kritik der politischen Oekonomie, page\n29, that \"classical political economy ... dates from William Petty in\nEngland and Boisguillebert in France, and closes with Ricardo in the former\ncountry and Sismondi in the latter\".",
+    "summary": "Marx traces classical political economy from William Petty in England and Pierre de Boisguillebert in France through David Ricardo and Jean Charles Léonard de Sismondi, ending when bourgeois economics turned apologetic.",
+    "context": "This periodization distinguishes genuinely scientific bourgeois economists from the later \"vulgar\" economists who defended capitalism against the rising working class.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-27-7",
+    "targetText": "Aristotle's thesis, that \n\n\"twofold is the use of every object... The one is\npeculiar to the object as such, the other is not, as a sandal which may be\nworn, and is also exchangeable. Both are uses of the sandal, for even he who\nexchanges the sandal for the money or food he is in want of, makes use of the\nsandal as a sandal. But not in its natural way. For it has not been made for\nthe sake of being exchanged\" : \n\nthis thesis, Herr Dühring maintains, is \"not only\nexpressed in a really platitudinous and scholastic way\" {18}; but those\nwho see in it a \"differentiation between use-value and\nexchange-value\" fall besides into the \"ridiculous frame of\nmind\" {19} of forgetting that \"in the most recent period\" and\n\"in the framework of the most advanced system\": which of\ncourse is Herr Dühring's own system: nothing has been left of use-value\nand exchange-value.",
+    "summary": "Marx defends Aristotle's brilliant early distinction between use-value and exchange-value, as well as his analysis of money circulation, against Dühring's sneering dismissal of ancient Greek thought.",
+    "context": "In Capital Volume I, Marx praised Aristotle as the first thinker to analyze the value-form, noting that slave society prevented him only from discovering human labor as the common substance of value.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-27-8",
+    "targetText": "in 1609, that is four years before the\nBreve trattato, Thomas Mun's A Discourse of Trade etc., had\nappeared. The particular significance of this book was that, even in its first\nedition, it was directed against the original monetary system which\nwas then still defended in England as being the policy of the state; hence it\nrepresented the conscious self-separation of the mercantile system\nfrom the system which gave it birth.",
+    "summary": "Marx corrects Dühring's second-hand account of mercantilism, showing that Thomas Mun's 1609 work (and not Antonio Serra's 1613 treatise) marked the decisive break from crude bullionism to true mercantile theory.",
+    "context": "Rather than reading primary sources, Dühring copied his chronology uncritically from Friedrich List.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-27-9",
+    "targetText": "In his Treatise on Taxes and Contributions (first edition\n1662), Petty gives a perfectly clear and correct analysis of the magnitude of\nvalue of commodities. In illustrating this magnitude at the outset by the equal\nvalue of precious metals and corn on which the same quantity of labour has been\nexpended, he says the first and the last \"theoretical\" word on the\nvalue of the precious metals. But he also lays it down in a definite and\ngeneral form that the values of commodities must be measured by equal\nlabour.",
+    "summary": "Marx rescues William Petty's reputation from Dühring's condescension, showing that Petty clearly formulated the labor theory of value in 1662 and pioneered economic statistics.",
+    "context": "Petty's insight that equal quantities of labor determine the relative value of silver and grain laid the foundation for all classical political economy.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-27-10",
+    "targetText": "Boisguillebert asserts that the precious metals\ncould be replaced, in the normal monetary functions which they fulfil in\ncommodity circulation, by credit money (un morceau de papier). Law on\nthe other hand imagines that any \"increase\" whatever in the number\nof these \"pieces of paper\" increases the wealth of a nation. Herr\nDühring draws from this the conclusion that Boisguillebert's \n\n\"turn of thought already harboured a new turn in\nmercantilism\" {83}",
+    "summary": "Dühring falsely links Boisguillebert to John Law's speculative paper-money scheme, failing to see that Boisguillebert opposed mercantilism and merely noted that paper can serve as a circulation token.",
+    "context": "John Law's Mississippi Bubble used paper notes to draw real gold and silver from the public into the French royal treasury.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "ad-27-11",
+    "targetText": "In regard to interest, however, Locke followed Petty's parallel between\nrent of money and rent of land, while North goes further and opposes interest\nas rent of stock to land rent, and the stocklords to the landlords. And while\nLocke accepts free play for the rate of interest, as demanded by Petty, only\nwith reservations, North accepts it unconditionally. \n\nHerr Dühring: himself still a bitter mercantilist in the \"more\nsubtle\" {55} sense: surpasses himself when he dismisses Dudley\nNorth's Discourses upon Trade with the comment that they were\nwritten \"in the direction of free trade\" {64}.",
+    "summary": "Marx traces how John Locke and Dudley North built directly on Petty's theories of interest and money, noting that North's 1691 treatise was a rigorous, uncompromising defense of free trade.",
+    "context": "Dühring skips over the rich English economic debates between 1691 and 1752 in order to elevate David Hume as an isolated genius.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-27-12",
+    "targetText": "In other words, Hume is here describing the effect of a\nrevolution in the value of the precious metals, namely, a depreciation, or,\nwhich is the same thing, a revolution in the measure of value of the\nprecious metals. He correctly ascertains that, in the slow process of\nreadjusting the prices of commodities, this depreciation \"increases the price\nof labour\" : vulgo, wages: only in the last instance; that\nis to say, it increases the profit made by merchants and industrialists at the\ncost of the labourer (which he, however, thinks is just as it should be), and\nthus \"quickens diligence\". But he does not set himself the task of\nanswering the real scientific question, namely, whether and in what way an\nincrease in the supply of the precious metals, their value remaining the same,\naffects the prices of commodities; and he lumps together every\n\"increase of the precious metals\" with their depreciation.",
+    "summary": "Marx exposes the flaw in David Hume's quantity theory of money, showing that Hume borrowed heavily from Jacob Vanderlint and Joseph Massie and confused an increase in money supply with a fall in the intrinsic value of gold and silver.",
+    "context": "Hume treated money as a mere fictitious token rather than a commodity whose own value is determined by labor-time.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-27-13",
+    "targetText": "As is known, the physiocrats divide society into three classes: (1) The\nproductive, i.e., the class which is actually engaged in agriculture : \ntenant-farmers and agricultural labourers; they are called productive, because\ntheir labour yields a surplus: rent. (2) The class which appropriates this\nsurplus, including the landowners and their retainers, the prince and in\ngeneral all officials paid by the state, and finally also the Church in its\nspecial character as appropriator of tithes. For the sake of brevity, in what\nfollows we call the first class simply \"farmers\", and the second class\n\"landlords\". (3) The industrial or sterile class; sterile because, in the view\nof the physiocrats, it adds to the raw materials delivered to it by the\nproductive class only as much value as it consumes in means of subsistence\nsupplied to it by that same class. Quesnay's Tableau was intended to\nportray how the total annual product of a country (concretely, France)\ncirculates among these three classes and facilitates annual reproduction.",
+    "summary": "Marx explains the three-class framework of François Quesnay's Tableau économique (productive agriculturalists, rent-appropriating landlords, and \"sterile\" industrialists) to illuminate how annual social reproduction works.",
+    "context": "Quesnay's 1758 Tableau was the first macroeconomic model of how goods and money circulate between classes to reproduce society each year, deeply influencing Marx's Capital Volume II.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "ad-27-14",
+    "targetText": "We have seen that the Tableau: this both simple\nand, for its time, brilliant depiction of the annual process of reproduction\nthrough the medium of circulation: gives a very exact answer to the\nquestion of what becomes of this net product in the course of national-economic\ncirculation.",
+    "summary": "After walking through Quesnay's three circulation steps, Marx concludes that the Tableau clearly accounts for how agricultural rent and industrial goods circulate, proving that Dühring's charge of \"mysticism\" simply reflects his own ignorance.",
+    "context": "In the Tableau, the two milliards of money paid as rent by farmers flow back to them through purchases of food and raw materials by landlords and artisans.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-27-15",
+    "targetText": "In a word: according to the Kritische Geschichte the only value all\nearlier economists had was to serve either as \"rudiments\" {1} of Herr Dühring's\n\"authoritative\" {1} and deeper foundations, or, because of their unsound\ndoctrines, as a foil to the latter. In political economy, however, there are\nalso some heroes who represent not only \"rudiments\" of the \"deeper foundation\"\n{D. C. 11}, but \"principles\" {5} from which this foundation, as was prescribed\nin Herr Dühring's natural philosophy, is not \"developed\" {353} but actually\n\"composed\": for example, the \"incomparably great and eminent\" {16}\nList, who, for the benefit of German manufacturers, puffed up the\n\"more subtle\" mercantilistic teachings of a Ferrier and others into \"mightier\"\nwords; also Care, who reveals the true essence of his wisdom in the\nfollowing sentence: \n\n\"Ricardo's system is one of discords ... its whole tends to\nthe production of hostility among classes ... his book is the true manual of\nthe demagogue, who seeks power by means of agrarianism, war, and plunder\";",
+    "summary": "Dühring praises nationalist protectionist Friedrich List and class-harmony apologist Henry Carey while attacking Ricardo, precisely because Ricardo's labor theory of value laid bare the antagonism between wages, profit, and rent.",
+    "context": "Marx notes that serious students are better off reading standard economics textbooks than relying on Dühring's distorted, self-aggrandizing history.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
     ]
   }
 ]

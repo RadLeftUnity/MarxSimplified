@@ -178,7 +178,7 @@ export const cubaFaqs: FAQItem[] = [
     "question": "Didn't the 2021 protests in Cuba prove that ordinary Cubans are fed up with the communist regime?",
     "category": "Cuba",
     "shortAnswer": "The July 11, 2021 protests in Cuba were the direct outcome of an escalating US economic siege: 243 Trump-Biden sanctions deliberately blocking fuel, medical oxygen, and food during the COVID-19 pandemic, coupled with an astroturfed Miami digital bot blitz ('SOS Cuba') and NED financing designed to induce social collapse [1][2].",
-    "detailedAnswer": "On July 11, 2021 (known as \"11J\"), scattered demonstrations and riots broke out across several Cuban towns and cities. Western corporate media immediately seized upon the images, claiming that the Cuban working class had risen up to demand the overthrow of the communist government. Historical materialism and investigative journalism reveal the real structural forces behind the event, beginning with the US strategy of economic asphyxiation rooted in the 1960 Mallory Doctrine. The economic distress that triggered public frustration was not caused by socialist planning, but by the most comprehensive and criminal economic blockade in modern history. This policy was explicitly codified in the infamous April 1960 US State Department memorandum written by Lester D. Mallory: \"Every possible means should be undertaken promptly to weaken the economic life of Cuba... to bring about hunger, desperation and overthrow of government.\" Under President Donald Trump, the US imposed 243 additional punitive sanctions: placing Cuba on the fraudulent \"State Sponsors of Terrorism\" list, cutting off all family remittances through Western Union, penalizing international banks that process Cuban trade, and sanctioning foreign ships that deliver petroleum to the island. When the COVID-19 pandemic completely froze Cuba's tourism revenues, the Biden administration maintained every single one of Trump's 243 sanctions, preventing Cuba from importing spare parts for power plants and blocking the import of medical ventilators and oxygen supplies.\n\nThis economic siege was paired with a Miami bot farm and digital soft-coup blitz under the banner of \"SOS Cuba.\" Spanish digital analyst Julián Macías Tovar conducted an in-depth data forensic investigation of the \"SOS Cuba\" social media campaign that exploded in early July 2021, revealing that over two million tweets using the #SOSCuba hashtag were generated within days by automated bot farms, newly created accounts, and multi-account automation tools operated from Florida and Spain. Accounts systematically posted fake images, using photographs of mass celebrations in Egypt, street protests in Spain, and even pro-revolutionary rallies in Havana, and labeling them as \"anti-communist uprisings\" to manipulate international opinion. Meanwhile, US government-funded agencies (such as USAID and the NED) poured tens of millions of dollars into anti-government influencer platforms (ADN Cuba, CiberCuba) and cultural groups (the San Isidro Movement), tasking them with turning pandemic hardships into calls for violent regime change and US military intervention. This followed years of documented covert groundwork: over 2,000 US diplomatic cables from USINT Havana released by WikiLeaks (later compiled and published by Havana as *Las Razones de Cuba*) revealed how US diplomats systematically cultivated, funded, trained, and supplied anti-government youth networks, bloggers, and opposition figures on the island long before 2021.\n\nThe class character of the protests further exposed their reactionary direction. While many ordinary citizens joined street rallies out of legitimate exhaustion with blackouts and food lines, the leadership and organized core of the demonstrations attacked socialist public property: rioters overturned police cars, looted state-owned medical clinics and stores, threw stones at pediatric hospitals (such as in Cárdenas), and attacked health workers. The political slogans shouted were not working-class demands for improved distribution, but the reactionary slogans formulated by Miami exile elites, calling for an end to socialism, chanting \"Patria y Vida\", and pleading for the US military to launch a \"humanitarian bombing\" of their own country.\n\nIn response, Cuba mounted a mass defense of the revolution. Unlike capitalist governments that deploy water cannons and live ammunition against strikers, Cuban President Miguel Díaz-Canel immediately walked unescorted through the streets of San Antonio de los Baños to listen to the grievances of ordinary residents. Díaz-Canel then appeared on national television, delivering his famous address: \"The order to fight has been given: the revolutionaries to the streets!\" Within hours, hundreds of thousands of Cuban workers, students, medical brigades, and trade unionists mobilized across the island, outnumbering the demonstrators by massive margins, securing neighborhoods, and demonstrating the deep, conscious popular support of the Cuban masses for their socialist revolution.",
+    "detailedAnswer": "On July 11, 2021 (known as \"11J\"), scattered demonstrations and riots broke out across several Cuban towns and cities. Western corporate media immediately seized upon the images, claiming that the Cuban working class had risen up to demand the overthrow of the communist government. Historical materialism and investigative journalism reveal the real structural forces behind the event, beginning with the US strategy of economic asphyxiation rooted in the 1960 Mallory Doctrine. The economic distress that triggered public frustration was not caused by socialist planning, but by the most comprehensive and criminal economic blockade in modern history. This policy was explicitly codified in the infamous April 1960 US State Department memorandum written by Lester D. Mallory, which stated, \"Every possible means should be undertaken promptly to weaken the economic life of Cuba... to bring about hunger, desperation and overthrow of government.\" Under President Donald Trump, the US imposed 243 additional punitive sanctions, placing Cuba on the fraudulent \"State Sponsors of Terrorism\" list, cutting off all family remittances through Western Union, penalizing international banks that process Cuban trade, and sanctioning foreign ships that deliver petroleum to the island. When the COVID-19 pandemic completely froze Cuba's tourism revenues, the Biden administration maintained every single one of Trump's 243 sanctions, preventing Cuba from importing spare parts for power plants and blocking the import of medical ventilators and oxygen supplies.\n\nThis economic siege was paired with a Miami bot farm and digital soft-coup blitz under the banner of \"SOS Cuba.\" Spanish digital analyst Julián Macías Tovar conducted an in-depth data forensic investigation of the \"SOS Cuba\" social media campaign that exploded in early July 2021, revealing that over two million tweets using the #SOSCuba hashtag were generated within days by automated bot farms, newly created accounts, and multi-account automation tools operated from Florida and Spain. Accounts systematically posted fake images, using photographs of mass celebrations in Egypt, street protests in Spain, and even pro-revolutionary rallies in Havana, and labeling them as \"anti-communist uprisings\" to manipulate international opinion. Meanwhile, US government-funded agencies (such as USAID and the NED) poured tens of millions of dollars into anti-government influencer platforms (ADN Cuba, CiberCuba) and cultural groups (the San Isidro Movement), tasking them with turning pandemic hardships into calls for violent regime change and US military intervention. This followed years of documented covert groundwork, as over 2,000 US diplomatic cables from USINT Havana released by WikiLeaks (later compiled and published by Havana as *Las Razones de Cuba*) revealed how US diplomats systematically cultivated, funded, trained, and supplied anti-government youth networks, bloggers, and opposition figures on the island long before 2021.\n\nThe class character of the protests further exposed their reactionary direction. While many ordinary citizens joined street rallies out of legitimate exhaustion with blackouts and food lines, the leadership and organized core of the demonstrations attacked socialist public property; rioters overturned police cars, looted state-owned medical clinics and stores, threw stones at pediatric hospitals (such as in Cárdenas), and attacked health workers. The political slogans shouted were not working-class demands for improved distribution, but the reactionary slogans formulated by Miami exile elites, calling for an end to socialism, chanting \"Patria y Vida\", and pleading for the US military to launch a \"humanitarian bombing\" of their own country.\n\nIn response, Cuba mounted a mass defense of the revolution. Unlike capitalist governments that deploy water cannons and live ammunition against strikers, Cuban President Miguel Díaz-Canel immediately walked unescorted through the streets of San Antonio de los Baños to listen to the grievances of ordinary residents. Díaz-Canel then appeared on national television, issuing his famous call to action, \"The order to fight has been given: the revolutionaries to the streets!\" Within hours, hundreds of thousands of Cuban workers, students, medical brigades, and trade unionists mobilized across the island, outnumbering the demonstrators by massive margins, securing neighborhoods, and demonstrating the deep, conscious popular support of the Cuban masses for their socialist revolution.",
     "takeaways": [
       "The 11J protests were triggered by the deliberate US economic siege: 243 maximum-pressure sanctions blocking fuel and medicine during COVID-19.",
       "Data forensic analysis proved that the #SOSCuba campaign was driven by automated bot farms operating from Miami and Spain.",
@@ -235,6 +235,350 @@ export const cubaFaqs: FAQItem[] = [
       "national-endowment-for-democracy-ned",
       "anti-imperialism",
       "state"
+    ]
+  },
+  {
+    "id": "was-pre-revolutionary-cuba-a-prosperous-paradise",
+    "question": "Wasn't Cuba a wealthy, prosperous country before Fidel Castro's 1959 revolution?",
+    "category": "Cuba",
+    "shortAnswer": "No. Pre-1959 Cuba was a US semi-colony ruled by Fulgencio Batista's brutal dictatorship, where US monopolies controlled 90 percent of mines and 80 percent of utilities, rural illiteracy topped 40 percent, Mafia casinos dominated Havana, and Afro-Cubans faced rigid segregation.",
+    "detailedAnswer": "Exile nostalgia often points to 1950s postcards of Havana luxury hotels as proof that pre-revolutionary Cuba was thriving. Those hotels existed for wealthy American tourists while the Cuban majority lived in deep poverty.\n\nUnder the 1952–1959 military dictatorship of Fulgencio Batista (who seized power in a US-backed coup and tortured and murdered roughly 20,000 political opponents), US corporations owned roughly 90 percent of Cuba's mines and telephone/electric utilities, 80 percent of its public services, and over 40 percent of prime sugar land. Havana's nightlife was run as a playground for American Mafia syndicates like Meyer Lansky's, while outside the tourist strip rural workers endured seasonal \"dead time\" unemployment for half the year.\n\nAcross the countryside, over 40 percent of adults could not read or write, nearly half of rural homes lacked electricity or indoor plumbing, and parasitic diseases ravaged children because most doctors were concentrated in wealthy Havana neighborhoods. Afro-Cubans faced formal segregation in beaches, parks, and professional jobs. The 1959 Revolution transformed that semi-colony into a sovereign nation guaranteeing land reform, universal healthcare, and free education.",
+    "takeaways": [
+      "US monopolies owned the vast majority of Cuba's utilities, mines, and prime sugar land under Batista's dictatorship.",
+      "Havana luxury casinos and Mafia tourism masked over 40% rural illiteracy and widespread seasonal unemployment.",
+      "Afro-Cubans were barred from segregated beaches, social clubs, and most professional careers before 1959.",
+      "The 1959 Revolution redistributed land to peasants and expanded healthcare and literacy to the entire island."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "imperialism",
+        "chapterId": "iv-export-of-capital",
+        "annotationId": "imperialism-chapter7-1",
+        "bookTitle": "Imperialism, the Highest Stage of Capitalism",
+        "chapterTitle": "IV. Export of Capital",
+        "author": "V.I. Lenin",
+        "quote": "Typical of the old capitalism, when free competition held undivided sway, was the export of goods. Typical of the latest stage of capitalism, when monopolies rule, is the export of capital.",
+        "summary": "Under old competitive capitalism, nations exported physical manufactured goods. Under monopoly capitalism, wealthy nations export financial capital (loans and foreign investments) to extract perpetual dividends.",
+        "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore Batista's dictatorship, the 1959 Revolution, and socialist transformation.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism",
+      "Revolution"
+    ],
+    "glossaryTerms": [
+      "imperialism",
+      "neocolonialism",
+      "revolution"
+    ]
+  },
+  {
+    "id": "cuba-1961-literacy-campaign-and-education",
+    "question": "How did Cuba eliminate illiteracy and build one of the highest education levels in Latin America?",
+    "category": "Cuba",
+    "shortAnswer": "In 1961, revolutionary Cuba mobilized roughly 250,000 volunteer teachers, students, and workers into the countryside, teaching over 700,000 people to read and write in a single year and cutting illiteracy from 23.6 percent to 3.9 percent.",
+    "detailedAnswer": "One of the Cuban Revolution's very first acts was treating education as a universal human right rather than a privilege for wealthy urban families.\n\nIn 1961, Cuba declared the \"Year of Education\" and turned former military barracks into schools. Roughly 100,000 teenagers (the Conrado Benítez Brigades), joined by 150,000 adult workers and teachers, traveled to remote mountain villages and sugar plantations carrying lanterns, primers, and chalk. Living alongside peasant families, they taught over 700,000 Cubans to read and write in twelve months, slashing national illiteracy from 23.6 percent to 3.9 percent.\n\nBuilding on that foundation, Cuba established completely free education from daycare through university and doctoral degrees, backed by free textbooks, school meals, and stipends. UNESCO consistently ranks Cuban primary students among the highest-performing in Latin America. Cuba also shared its expertise globally through the \"Yo, sí puedo\" (Yes, I Can) literacy method, helping millions of adults learn to read across Venezuela, Bolivia, Nicaragua, and Africa.",
+    "takeaways": [
+      "The 1961 Cuban Literacy Campaign mobilized ~250,000 volunteers and taught over 700,000 people to read in one year.",
+      "Illiteracy fell from 23.6% to 3.9% in 1961 and is near zero today.",
+      "Education is completely free from preschool through graduate university degrees.",
+      "Cuba's \"Yo, sí puedo\" literacy program has taught millions across Latin America and Africa."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "anti-duhring",
+        "chapterId": "subject-matter-and-method",
+        "annotationId": "ad-18-5",
+        "bookTitle": "Anti-Dühring",
+        "chapterTitle": "Subject Matter and Method",
+        "author": "Friedrich Engels",
+        "quote": "In other words, the reason is that both the productive forces created by the modern capitalist mode of production and the system of distribution of goods established by it have come into crying contradiction with that mode of production itself, and in fact to such a degree that, if the whole of modern society is not to perish, a revolution in the mode of production and distribution must take place, a revolution which will put an end to all class distinctions.",
+        "summary": "Capitalist booms, crashes, and private appropriation clash with socialized production, making a socialist revolution an objective material necessity.",
+        "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore Cuba's 1961 literacy campaign and universal education achievements.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Socialist Construction",
+      "Class Struggle"
+    ],
+    "glossaryTerms": [
+      "socialism",
+      "planned-economy"
+    ]
+  },
+  {
+    "id": "cuba-internationalism-angola-and-medical-brigades",
+    "question": "Why did Cuba send troops to Africa and doctors around the world?",
+    "category": "Cuba",
+    "shortAnswer": "Cuba practiced anti-imperialist solidarity rather than profit-seeking intervention. Over 300,000 Cuban volunteers fought in Angola (1975–1988) to defeat apartheid South Africa's invasion, helping liberate Namibia and end apartheid, while Cuban medical brigades have treated millions across the Global South.",
+    "detailedAnswer": "Western commentators often portray Cuba's overseas missions as \"foreign meddling,\" ignoring both why they happened and how colonized peoples welcomed them.\n\nIn 1975, newly independent Angola was invaded from the south by apartheid South Africa's military (backed by Washington) and from the north by CIA-backed proxies. At Angola's request, Cuba launched Operation Carlota, sending hundreds of thousands of volunteer soldiers, teachers, and engineers over thirteen years. At the decisive 1987–1988 Battle of Cuito Cuanavale, Cuban, Angolan, and Namibian forces broke the apartheid army's myth of invincibility, forcing South Africa out of Namibia and accelerating the collapse of apartheid itself. Upon his release from prison, Nelson Mandela visited Havana and declared that Cuito Cuanavale was the turning point for the liberation of Southern Africa.\n\nCuba extended the same proletarian internationalism to medicine. Even under a crushing US blockade, Cuba's Henry Reeve Medical Brigades respond to earthquakes, Ebola outbreaks, and pandemics worldwide, and Havana's Latin American School of Medicine (ELAM) has trained tens of thousands of doctors from Africa, Latin America, and low-income US communities free of charge.",
+    "takeaways": [
+      "Cuban forces helped Angola defeat apartheid South Africa's invasion, winning Namibian independence and hastening apartheid's fall.",
+      "Nelson Mandela praised Cuban internationalism at Cuito Cuanavale as decisive for Southern African liberation.",
+      "Cuba's Henry Reeve Brigades provide emergency disaster and epidemic relief worldwide without debt conditions.",
+      "ELAM trains tens of thousands of doctors from poor communities globally, including the United States, tuition-free."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "the-revolutionary-proletariat-and-the-right-of-nations-to-self-determination",
+        "chapterId": "the-revolutionary-proletariat-and-the-right-of-nations-to-self-determination",
+        "annotationId": "the-revolutionary-proletariat-and-the-right-of-nations-to-self-determination-ann-2",
+        "bookTitle": "The Revolutionary Proletariat and the Right of Nations to Self-Determination",
+        "chapterTitle": "The Revolutionary Proletariat and the Right of Nations to Self-Determination",
+        "author": "V.I. Lenin",
+        "quote": "That is why the focal point in the Social-Democratic programme must be that division of nations into oppressor and oppressed which forms the essence of imperialism, and is deceitfully evaded by the social-chauvinists and Kautsky.",
+        "summary": "Lenin establishes that the core of an anti-imperialist program is defending oppressed nations against predatory imperialist oppressor states.",
+        "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore Cuban anti-imperialist solidarity in Angola and global medical missions.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism",
+      "Socialist Construction"
+    ],
+    "glossaryTerms": [
+      "proletarian-internationalism",
+      "anti-imperialism"
+    ]
+  },
+  {
+    "id": "cuba-2022-family-code-and-lgbtq-rights",
+    "question": "Didn't revolutionary Cuba persecute LGBTQ+ people, and how did it pass one of the world's most progressive Family Codes?",
+    "category": "Cuba",
+    "shortAnswer": "Cuba honestly acknowledges the serious injustice of its 1965–1968 UMAP labour camps, which Fidel Castro later condemned and apologized for. Decades of grassroots organizing, free gender-affirming healthcare, and mass neighbourhood assemblies culminated in the 2022 Family Code, approved by 66.85 percent of voters.",
+    "detailedAnswer": "Critics often freeze Cuban history in the mid-1960s while ignoring both the self-criticism and transformation that followed.\n\nIn 1965, amid acute fears of US invasion and lingering machismo carried over from pre-revolutionary society, the Cuban military created UMAP (Military Units to Aid Production) camps where conscientious objectors, religious dissidents, and gay men faced forced labour and mistreatment. After protests by Cuban artists and intellectuals, the government shut down the camps in 1968. Decades later, Fidel Castro publicly accepted responsibility, calling the persecution a \"great injustice.\"\n\nIn 1979, Cuba decriminalized homosexuality, decades before the 2003 US Supreme Court ruling in Lawrence v. Texas. Led by Mariela Castro and the National Center for Sex Education (CENESEX), Cuba expanded public education against homophobia, included gender-affirming care in free national healthcare (2008), and banned workplace discrimination. In September 2022, following nearly 80,000 grassroots community consultations, Cuban voters approved the new Family Code by 66.85 percent in a national referendum, legalizing same-sex marriage, same-sex adoption, shared caregiving rights, and stronger protections for women, children, and elders.",
+    "takeaways": [
+      "The 1965–1968 UMAP camps were a grave error that the Cuban government shut down and Fidel Castro later apologized for.",
+      "Cuba decriminalized homosexuality in 1979 and added gender-affirming care to free public healthcare in 2008.",
+      "Nearly 80,000 community meetings shaped the 2022 Family Code before its 66.85% referendum victory.",
+      "The 2022 Family Code established marriage equality, equal adoption rights, and broad family protections."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "anti-duhring",
+        "chapterId": "equality",
+        "annotationId": "ad-13-3",
+        "bookTitle": "Anti-Dühring",
+        "chapterTitle": "Equality.",
+        "author": "Friedrich Engels",
+        "quote": "The idea of equality, both in its bourgeois and in its proletarian form, is therefore itself a historical product, the creation of which required definite historical conditions that in turn themselves presuppose a long previous history. It is therefore anything but an eternal truth.",
+        "summary": "Equality is not an eternal moral truth: bourgeois equality meant abolishing feudal privileges for market exchange, while proletarian equality demands abolishing classes.",
+        "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore Cuba's 2022 Family Code referendum and socialist democracy.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Family and Gender",
+      "Socialist Construction"
+    ],
+    "glossaryTerms": [
+      "socialism",
+      "class-consciousness"
+    ]
+  },
+  {
+    "id": "cuba-special-period-and-agroecology",
+    "question": "How did Cuba survive the 1990s 'Special Period' after losing Soviet trade?",
+    "category": "Cuba",
+    "shortAnswer": "When the USSR collapsed, Cuba lost over 80 percent of its trade and fuel imports overnight while Washington tightened its blockade. Instead of imposing IMF privatization, Cuba kept every school and hospital open, pioneered urban organic farming, and built a domestic biotech industry.",
+    "detailedAnswer": "When the Soviet bloc collapsed in 1991, US officials predicted Fidel Castro's government would fall within weeks. Cuba suddenly lost roughly 85 percent of its foreign trade, petroleum supplies, fertilizers, and spare parts, while the US passed the 1992 Torricelli Act and 1996 Helms-Burton Act to block ships and foreign firms from trading with the island.\n\nDuring this \"Special Period in Time of Peace,\" GDP fell by over a third, blackouts lasted hours, and daily caloric intake dropped sharply. Yet unlike post-Soviet Russia or capitalist Latin America under IMF structural adjustment, Cuba refused to privatize hospitals, close rural schools, or lay off workers onto the street.\n\nInstead, Cuban scientists, farmers, and neighbourhoods improvised sustainable solutions. Cities converted vacant lots into thousands of urban organic gardens (organopónicos) using biological pest control instead of imported chemicals, making Havana a global model of urban agroecology. Simultaneously, state investment in biotechnology produced domestic vaccines, cancer therapies, and later five sovereign COVID-19 vaccines, allowing Cuba to emerge from the crisis with its social safety net intact.",
+    "takeaways": [
+      "Losing Soviet trade cut Cuba's imports by over 80% overnight while US sanctions tightened.",
+      "Cuba rejected IMF-style privatization, keeping free healthcare, schools, and basic food rations running.",
+      "Urban organic farms (organopónicos) helped feed cities without imported oil or chemical fertilizers.",
+      "Long-term public investment in science enabled Cuba to build an independent biotechnology sector."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "anti-duhring",
+        "chapterId": "subject-matter-and-method",
+        "annotationId": "ad-18-5",
+        "bookTitle": "Anti-Dühring",
+        "chapterTitle": "Subject Matter and Method",
+        "author": "Friedrich Engels",
+        "quote": "In other words, the reason is that both the productive forces created by the modern capitalist mode of production and the system of distribution of goods established by it have come into crying contradiction with that mode of production itself, and in fact to such a degree that, if the whole of modern society is not to perish, a revolution in the mode of production and distribution must take place, a revolution which will put an end to all class distinctions.",
+        "summary": "Capitalist booms, crashes, and private appropriation clash with socialized production, making a socialist revolution an objective material necessity.",
+        "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore Cuba's Special Period resilience, agroecology, and domestic biotech.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Planned Economy",
+      "Socialist Construction"
+    ],
+    "glossaryTerms": [
+      "planned-economy",
+      "socialism",
+      "imperialism"
+    ]
+  },
+  {
+    "id": "why-do-cubans-leave-cuba-migration",
+    "question": "If Cuba has strong healthcare and education, why do Cubans still migrate to the United States?",
+    "category": "Cuba",
+    "shortAnswer": "Because Washington deliberately strangles Cuba's economy with a 60-year blockade and banking blacklists to create hardship, while simultaneously granting Cubans privileged fast-track US residency rights denied to neighbouring capitalist nations like Haiti or Honduras.",
+    "detailedAnswer": "Mainstream media treats Cuban migration as a referendum on socialism while ignoring the massive US policy distortion driving it.\n\nFirst, as declassified 1960 US State Department memos explicitly stated, the blockade exists to deny money and supplies to Cuba in order to \"bring about hunger, desperation and overthrow of government.\" Recent Trump and Biden-era sanctions, including placing Cuba on the \"State Sponsors of Terrorism\" list, cut off international banking, tourism revenue, fuel shipments, and medical supply chains, creating severe inflation and blackouts.\n\nSecond, for decades the United States offered Cubans unique legal incentives unavailable to anyone else in Latin America under the 1966 Cuban Adjustment Act, giving Cubans automatic residency pathways while deporting Haitians, Guatemalans, and Hondurans fleeing US-backed capitalist poverty and gang violence. Economic migration out of a small island under siege by the world's richest superpower proves the cruelty of imperialist sanctions, not the failure of Cuban healthcare or education.",
+    "takeaways": [
+      "Declassified US memos confirm the blockade's goal is inducing economic desperation and shortages.",
+      "Banking blacklists and sanctions block fuel, remittances, and tourism, fueling inflation and migration.",
+      "The Cuban Adjustment Act gave Cubans fast-track US residency denied to migrants from nearby capitalist countries.",
+      "Lifting the US blockade would immediately ease economic pressure driving Cubans to emigrate."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "the-state-and-revolution",
+        "chapterId": "class-society-and-the-state",
+        "annotationId": "staterev-ch2-1",
+        "bookTitle": "The State and Revolution",
+        "chapterTitle": "Chapter 1: Class Society and the State",
+        "author": "V.I. Lenin",
+        "quote": "The state is a product and a manifestation of the irreconcilability of class antagonisms. The state arises where, when and insofar as class antagonism objectively cannot be reconciled.",
+        "summary": "Lenin restates the fundamental Marxist definition of the state as an organ of class rule arising solely because class conflicts cannot be peacefully harmonized within an exploitative society.",
+        "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore how US economic sanctions and migration laws shape Cuba.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "historian-foreign-relations-of-the-united-states-1958-1960-leste",
+        "note": "Declassified 1960 US memo detailing the strategy of inducing hunger and desperation in Cuba."
+      },
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Imperialism and Colonialism",
+      "Socialist Construction"
+    ],
+    "glossaryTerms": [
+      "imperialism",
+      "anti-imperialism",
+      "socialism"
+    ]
+  },
+  {
+    "id": "cuba-racism-and-afro-cuban-equality",
+    "question": "How did the Cuban Revolution address racism and Afro-Cuban inequality?",
+    "category": "Cuba",
+    "shortAnswer": "The 1959 Revolution outlawed racial segregation in beaches, clubs, housing, and employment overnight, dramatically narrowing gaps in literacy, life expectancy, and professional representation, though unequal remittances from predominantly white US exiles later re-widened economic disparities.",
+    "detailedAnswer": "Before 1959, Cuba practiced rigid racial segregation modeled closely on the US Jim Crow South. Afro-Cubans were barred from private beaches, upscale hotels, and white-collar professions, confined largely to low-paid sugar cutting, domestic work, and overcrowded tenements.\n\nWithin months of taking power, the revolutionary government abolished legal segregation, opened all beaches and social clubs to everyone, enacted sweeping urban rent reductions, and launched universal literacy and healthcare campaigns that transformed Afro-Cuban life expectancy and university enrollment. By the 1980s, racial disparities in infant mortality, schooling, and life expectancy had shrunk far more than in the United States.\n\nAt the same time, Cuban Marxists openly recognize that racism did not vanish completely. Because the wealthier Cuban bourgeoisie who fled to Miami after 1959 were overwhelmingly white, dollar remittances sent back during the 1990s Special Period disproportionately benefited white Cuban households, creating new inequalities in tourism and private-sector access. In response, Cuba established its National Program Against Racism and Racial Discrimination to tackle lingering cultural prejudice and economic disparities.",
+    "takeaways": [
+      "The 1959 Revolution dismantled Jim Crow-style segregation in jobs, housing, beaches, and clubs.",
+      "Universal literacy, healthcare, and free universities dramatically narrowed racial gaps in health and education.",
+      "Dollar remittances from predominantly white Miami exiles re-introduced economic disparities during the Special Period.",
+      "Cuba's National Program Against Racism targets lingering structural and cultural inequality."
+    ],
+    "relatedAnnotations": [
+      {
+        "bookId": "anti-duhring",
+        "chapterId": "equality",
+        "annotationId": "ad-13-3",
+        "bookTitle": "Anti-Dühring",
+        "chapterTitle": "Equality.",
+        "author": "Friedrich Engels",
+        "quote": "The idea of equality, both in its bourgeois and in its proletarian form, is therefore itself a historical product, the creation of which required definite historical conditions that in turn themselves presuppose a long previous history. It is therefore anything but an eternal truth.",
+        "summary": "Equality is not an eternal moral truth: bourgeois equality meant abolishing feudal privileges for market exchange, while proletarian equality demands abolishing classes.",
+        "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)"
+      }
+    ],
+    "relatedCountries": [
+      {
+        "countryId": "cuba",
+        "countryName": "Cuba",
+        "flagEmoji": "🇨🇺",
+        "summary": "Explore Afro-Cuban emancipation and ongoing anti-racist policy in Cuba.",
+        "timelinePhaseId": "cuba-present-constitution-family-code"
+      }
+    ],
+    "sources": [
+      {
+        "citationId": "2020-we-are-cuba-how-a-revolutionary-people-have-survived-in-a-p"
+      }
+    ],
+    "relatedTopics": [
+      "Class Struggle",
+      "Socialist Construction"
+    ],
+    "glossaryTerms": [
+      "socialism",
+      "class-struggle",
+      "anti-imperialism"
     ]
   }
 ];

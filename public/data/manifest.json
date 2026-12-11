@@ -263,6 +263,24 @@
       ]
     },
     {
+      "id": "crisis-of-capitalist-culture",
+      "title": "Crisis of Capitalist Culture",
+      "author": "Nikolai Bukharin",
+      "year": "1934",
+      "difficulty": "Medium",
+      "readingTime": "20 mins",
+      "shortDescription": "Published in New Masses in December 1934 after Hitler's rise to power and the crushing of the Austrian workers' uprising, Nikolai Bukharin analyzes how the structural crisis of interwar capitalism forced finance capital to abandon liberal parliamentarism for fascist dictatorship. Dissecting bourgeois philosophy, irrationalism, and pseudo-revolutionary fascist demagogy, Bukharin contrasts capitalist cultural decay with socialist construction.",
+      "coverColor": "#4e1a3b",
+      "coverGradient": "linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)",
+      "subject": "Fascism",
+      "tags": [
+        "Fascism",
+        "Crises of Capitalism",
+        "Theory and Philosophy",
+        "Class Struggle"
+      ]
+    },
+    {
       "id": "das-kapital-vol-1",
       "title": "Capital: Volume 1 (The Process of Production of Capital)",
       "author": "Karl Marx",
@@ -574,6 +592,24 @@
       ]
     },
     {
+      "id": "imperialism-and-the-accumulation-of-capital",
+      "title": "Imperialism and the Accumulation of Capital",
+      "author": "Nikolai Bukharin",
+      "year": "1924",
+      "difficulty": "Advanced",
+      "readingTime": "3.6 hours",
+      "shortDescription": "Written in 1924 as a theoretical critique of Rosa Luxemburg's underconsumptionist thesis in The Accumulation of Capital, Nikolai Bukharin defends and elaborates Karl Marx's reproduction schemas from Volume II of Capital. Tracing how capital accumulates across Department I (means of production) and Department II (consumption goods), Bukharin grounds the economic roots of imperialism in rising organic composition of capital, monopoly concentration, and competition for super-profits and markets rather than a mathematical impossibility of realization under pure capitalism.",
+      "coverColor": "#4a154b",
+      "coverGradient": "linear-gradient(135deg, #4a154b 0%, #200122 100%)",
+      "subject": "Political Economy",
+      "tags": [
+        "Political Economy",
+        "Imperialism and Colonialism",
+        "Crises of Capitalism",
+        "Monopoly and Finance Capital"
+      ]
+    },
+    {
       "id": "imperialism-and-world-economy",
       "title": "Imperialism and World Economy",
       "author": "Nikolai Bukharin",
@@ -864,6 +900,24 @@
         "People's Democratic Dictatorship",
         "Maoism",
         "Mao Zedong"
+      ]
+    },
+    {
+      "id": "only-with-the-proletarian-woman",
+      "title": "Only in Conjunction With the Proletarian Woman Will Socialism Be Victorious",
+      "author": "Clara Zetkin",
+      "year": "1896",
+      "difficulty": "Medium",
+      "readingTime": "25 mins",
+      "shortDescription": "Delivered by Clara Zetkin on October 16, 1896 at the Gotha Party Congress of the Social Democratic Party of Germany (SPD), this foundational address established the theoretical and organizational framework of the international socialist women's movement. Drawing on Friedrich Engels and August Bebel, Zetkin analyzes how capitalism shattered the pre-capitalist household economy, drew millions of working-class women into wage labor, and split the women's question along sharp class lines.",
+      "coverColor": "#8b0000",
+      "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+      "subject": "Women and Family",
+      "tags": [
+        "Women and Family",
+        "Class Struggle",
+        "Historical Materialism",
+        "Revolutionary Strategy and Party"
       ]
     },
     {
@@ -1536,6 +1590,24 @@
         "Peasantry",
         "Socialism",
         "Lenin"
+      ]
+    },
+    {
+      "id": "toward-a-theory-of-the-imperialist-state",
+      "title": "Toward a Theory of the Imperialist State",
+      "author": "Nikolai Bukharin",
+      "year": "1915",
+      "difficulty": "Advanced",
+      "readingTime": "1.1 hours",
+      "shortDescription": "Written in 1915 amid World War I and published posthumously in 1925, Toward a Theory of the Imperialist State is Nikolai Bukharin's pioneering analysis of how finance capital merges with the bourgeois state into militarized 'state-capitalist trusts'. Debated directly with V.I. Lenin ahead of The State and Revolution, the essay traces the historical nature of the state, critiques Second International reformists who supported imperialist war, and argues that workers must smash the imperialist state apparatus.",
+      "coverColor": "#1b263b",
+      "coverGradient": "linear-gradient(135deg, #1b263b 0%, #0d1b2a 100%)",
+      "subject": "The State and Dictatorship of the Proletariat",
+      "tags": [
+        "The State and Dictatorship of the Proletariat",
+        "Imperialism and Colonialism",
+        "Monopoly and Finance Capital",
+        "Revolution"
       ]
     },
     {

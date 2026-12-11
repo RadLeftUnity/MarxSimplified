@@ -1,9 +1,9 @@
 [
   {
     "id": "ad-15-1",
-    "targetText": "\"The first and most important principle of the basic\nlogical properties of being refers to the exclusion of contradiction.\nContradiction is a category which can only appertain to a combination of\nthoughts, but not to reality. There are no contradictions in things, or, to put\nit another way, contradiction accepted as reality is itself the apex of\nabsurdity {D. Ph. 30} ... The antagonism of forces measured against each other\nand moving in opposite directions is in fact the basic form of all actions m\nthe life of the world and its creatures. But this opposition of the directions\ntaken by the forces of elements and individuals does not in the slightest\ndegree coincide with the idea of absurd contradictions {31} ... We can be\ncontent here with having cleared the fogs which generally rise from the\nsupposed mysteries of logic by presenting a clear picture of the actual\nabsurdity of contradictions in reality and with having shown the uselessness of\nthe incense which has been burnt here and there in honour of the dialectics of\ncontradiction : the very clumsily carved wooden doll which is substituted\nfor the antagonistic world schematism\" {32}",
-    "summary": "Dühring's claim that \"there are no contradictions in things\" exemplifies static formal metaphysics, which cannot explain motion, life, or historical transformation.",
-    "context": "Engels argues that motion itself is a living contradiction, as things are simultaneously in one place and passing to another.",
+    "targetText": "\"The first and most important principle of the basic\nlogical properties of being refers to the exclusion of contradiction.\nContradiction is a category which can only appertain to a combination of\nthoughts, but not to reality. There are no contradictions in things, or, to put\nit another way, contradiction accepted as reality is itself the apex of\nabsurdity {D. Ph. 30}",
+    "summary": "Dühring claims that contradictions exist only in confused thoughts, never in real things, treating reality as static and free of internal tension.",
+    "context": "Engels argues that this rigid formal logic cannot explain motion, change, or life itself, which are driven by internal contradictions.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
@@ -11,9 +11,9 @@
   },
   {
     "id": "ad-15-2",
-    "targetText": "We have already seen earlier, when discussing world schematism, that in\nconnection with this Hegelian nodal line of measure relations : in which\nquantitative change suddenly passes at certain points into qualitative\ntransformation : Herr Dühring had a little accident: in a weak moment he\nhimself recognised and made use of this line. We gave there one of the\nbest-known examples : that of the change of the aggregate states of\nwater, which under normal atmospheric pressure changes at 0° C from the liquid\ninto the solid state, and at 100°C from the liquid into the gaseous state, so\nthat at both these turning-points the merely quantitative change of temperature\nbrings about a qualitative change in the condition of the water.",
-    "summary": "Engels explains the dialectical law of the transformation of quantity into quality: gradual quantitative accumulations reach a nodal point where a qualitative leap occurs.",
-    "context": "Water boiling or freezing, chemical compounds, and social revolutions all exhibit quantitative-to-qualitative leaps.",
+    "targetText": "The antagonism of forces measured against each other\nand moving in opposite directions is in fact the basic form of all actions m\nthe life of the world and its creatures. But this opposition of the directions\ntaken by the forces of elements and individuals does not in the slightest\ndegree coincide with the idea of absurd contradictions {31}",
+    "summary": "Dühring tries to replace dialectical contradiction with simple opposing mechanical forces, but fails to see that real development arises from internal unity and struggle of opposites.",
+    "context": "Simple opposing forces only push against each other externally, whereas dialectical contradictions transform things from within.",
     "topics": [
       "Dialectics and Philosophy",
       "Theory and Philosophy"
@@ -21,13 +21,93 @@
   },
   {
     "id": "ad-15-3",
-    "targetText": "Just as with Marx a definite, though varying, minimum sum of\nexchange-values was necessary to make possible its transformation into capital,\nso with Napoleon a detachment of cavalry had to be of a definite minimum number\nin order to make it possible for the force of discipline, embodied in closed\norder and planned utilisation, to manifest itself and rise superior even to\ngreater numbers of irregular cavalry, in spite of the latter being better\nmounted, more dexterous horsemen and fighters, and at least as brave as the\nformer. But what does this prove as against Herr Dühring? Was not Napoleon\nmiserably vanquished in his conflict with Europe? Did he not suffer defeat\nafter defeat? And why? Solely in consequence of having introduced the confused,\nhazy Hegelian notion into cavalry tactics!",
-    "summary": "In Capital, Marx showed that a mere sum of money only becomes capital when it reaches a quantitative minimum capable of employing wage-laborers and generating surplus-value.",
-    "context": "Engels illustrates how Marx applied Hegel's nodal line of measure relations concretely to political economy.",
+    "targetText": "We have already seen earlier, when discussing world schematism, that in\nconnection with this Hegelian nodal line of measure relations : in which\nquantitative change suddenly passes at certain points into qualitative\ntransformation : Herr Dühring had a little accident: in a weak moment he\nhimself recognised and made use of this line.",
+    "summary": "Engels points out that Dühring mocks Hegel's dialectics yet accidentally relies on the law that gradual quantitative changes eventually trigger sudden qualitative transformations.",
+    "context": "This law, known as the transformation of quantity into quality, explains how small incremental shifts lead to major breakthroughs.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-15-4",
+    "targetText": "the change of the aggregate states of\nwater, which under normal atmospheric pressure changes at 0° C from the liquid\ninto the solid state, and at 100°C from the liquid into the gaseous state, so\nthat at both these turning-points the merely quantitative change of temperature\nbrings about a qualitative change in the condition of the water.",
+    "summary": "Water freezing at 0°C and boiling at 100°C shows how a steady, quantitative change in temperature produces a sudden qualitative change in physical state.",
+    "context": "Engels uses everyday physics to demonstrate that dialectical leaps are real features of nature, not mystical wordplay.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-15-5",
+    "targetText": "Just as with Marx a definite, though varying, minimum sum of\nexchange-values was necessary to make possible its transformation into capital,",
+    "summary": "In Capital, Marx showed that a sum of money only becomes capital once it crosses a minimum threshold large enough to hire wage workers and generate surplus value.",
+    "context": "This applies the quantity-into-quality law directly to economics, showing how wealth changes its social character at scale.",
     "topics": [
       "Dialectics and Philosophy",
       "Political Economy",
       "Wage Labor"
+    ]
+  },
+  {
+    "id": "ad-15-6",
+    "targetText": "so with Napoleon a detachment of cavalry had to be of a definite minimum number\nin order to make it possible for the force of discipline, embodied in closed\norder and planned utilisation, to manifest itself and rise superior even to\ngreater numbers of irregular cavalry",
+    "summary": "Engels cites Napoleon's observation on cavalry squadrons to show that group organization and discipline only become decisive above a certain numerical size.",
+    "context": "Military tactics, like economics and chemistry, follow the dialectical rule that scale changes capability.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "ad-15-7",
+    "targetText": "True, so long as we consider things as at rest and lifeless, each one by\nitself, alongside and after each other, we do not run up against any\ncontradictions in them. We find certain qualities which are partly common to,\npartly different from, and even contradictory to each other, but which in the\nlast-mentioned case are distributed among different objects and therefore\ncontain no contradiction within. Inside the limits of this sphere of\nobservation we can get along on the basis of the usual, metaphysical mode of\nthought. But the position is quite different as soon as we consider things in\ntheir motion, their change, their life, their reciprocal influence on one\nanother. Then we immediately become involved in contradictions. Motion itself\nis a contradiction: even simple mechanical change of position can only come\nabout through a body being at one and the same moment of time both in one place\nand in another place, being in one and the same place and also not in it. And\nthe continuous origination and simultaneous solution of this contradiction is\nprecisely what motion is.",
+    "summary": "Static formal logic works fine when examining isolated, motionless objects, but as soon as we study motion and change, real contradiction appears.",
+    "context": "Engels explains that motion itself is a physical contradiction because a moving body occupies and leaves a given point at the same instant.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-15-8",
+    "targetText": "If simple mechanical change of position contains a contradiction this is\neven more true of the higher forms of motion of matter, and especially of\norganic life and its development. We saw above that life consists precisely and\nprimarily in this : that a being is at each moment itself and yet\nsomething else. Life is therefore also a contradiction which is present in\nthings and processes themselves, and which constantly originates and resolves\nitself; and as soon as the contradiction ceases, life, too, comes to an end,\nand death steps in.",
+    "summary": "Living organisms embody dialectical contradiction because every cell and organism is continuously renewing itself, remaining the same being while constantly becoming something else.",
+    "context": "When this internal contradiction of metabolism and change stops, life ends.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-15-9",
+    "targetText": "In its operations with variable quantities mathematics itself enters the\nfield of dialectics, and it is significant that it was a dialectical\nphilosopher, Descartes, who introduced this advance. The relation between the\nmathematics of variable and the mathematics of constant quantities is in\ngeneral the same as the relation of dialectical to metaphysical thought.",
+    "summary": "When Descartes introduced variable quantities into mathematics, the discipline crossed from static formal logic into dialectics.",
+    "context": "Just as constant numbers mirror rigid metaphysics, variables and calculus mirror a world in constant motion and relationship.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "ad-15-10",
+    "targetText": "Marx\nsays: The fact that a sum of values can be transformed into capital only when\nit has reached a certain size, varying according to the circumstances, but in\neach case definite minimum size : this fact is a proof of the\ncorrectness of the Hegelian law. Herr Dühring makes him say:\nBecause, according to the Hegelian law, quantity changes into quality,\n\"therefore an advance, when it reaches a\ncertain size, becomes capital\" {D. K. G. 498}. That is to say, the\nvery opposite.",
+    "summary": "Engels catches Dühring inverting Marx's argument; Marx used concrete economic thresholds to confirm Hegel's law of quantity into quality, rather than deducing capital from abstract Hegelian logic.",
+    "context": "Materialist dialectics tests general laws against real empirical data instead of using philosophy to invent facts.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "ad-15-11",
+    "targetText": "Here therefore we have a whole series of qualitatively different bodies,\nformed by the simple quantitative addition of elements, and in fact always in\nthe same proportion. This is most clearly evident in cases where the quantity\nof all the elements of the compound changes in the same proportion. Thus, in\nthe normal paraffins CnH2n+2, the lowest is methane, CH4,\na gas; the highest known, hexadecane, C16H34, is a solid\nbody forming colourless crystals which melts at 21° and boils only at 278°.\nEach new member of both series comes into existence through the addition of\nCH2, one atom of carbon and two atoms of hydrogen, to the molecular formula of\nthe preceding member, and this quantitative change in the molecular formula\nproduces each time a qualitatively different body.",
+    "summary": "Organic chemistry provides a clear natural proof of quantity turning into quality; adding identical CH2 units transforms a gas like methane into liquid fuels and solid crystals.",
+    "context": "Engels cites Marx's footnote on Laurent and Gerhardt's molecular theory to show that modern science relies on dialectical leaps.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
     ]
   }
 ]

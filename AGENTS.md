@@ -3,7 +3,8 @@
 ## Formatting and Typography
 
 - **Avoid Em-dashes**: Do not use em-dashes (`—` or `--`) in any newly created chapter summaries, sentence annotations, code comments, or user-facing documentation.
-- **Alternatives**: Use colons (`:`), semicolons (`;`), parentheses (`( ... )`), or commas (`,`) instead of em-dashes to structure parenthetical thoughts or split sentences.
+- **Alternatives**: Use commas (`,`), semicolons (`;`), parentheses (`( ... )`), or concise separate sentences instead of em-dashes to structure parenthetical thoughts or split sentences.
+- **Reduce Overuse of Colons (`:`)**: Do not overuse colons in bodies of text (FAQ answers, history summaries, annotations, or educational prose). Avoid repetitive `Heading:` lead-ins, `X: Y` sentence splits, or multiple colons in the same paragraph. Prefer natural, flowing prose connected with commas, periods, conjunctions, or semicolons, reserving colons for introducing formal lists or block quotes.
 - **Historical Text Citing**: If copying or citing historical source text that contains an em-dash, replace it with a colon or parentheses to maintain absolute typographical consistency across original texts and annotations.
 - **Avoid Heavy Use of Ampersands (`&`)**: Avoid unnecessary ampersands (`&` or `&amp;`) in UI labels, tab headers, section titles, country metadata, and prose annotations. Use the word `and` or concise rephrasing instead (e.g., `Timeline and History` instead of `Timeline & History`, `Primary Allies and Solidarity Partners` instead of `Primary Allies & Solidarity Partners`). Reserve `&` only for official proper names or established brand trademarks where indispensable.
 

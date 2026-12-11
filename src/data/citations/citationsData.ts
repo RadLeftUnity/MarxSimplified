@@ -4304,7 +4304,7 @@ export const MODULAR_CITATIONS: ModularCitation[] = [
     "id": "kenny-socialism-betrayed-behind-the-collapse-of-the-soviet-union",
     "title": "Socialism Betrayed: Behind the Collapse of the Soviet Union",
     "authorOrPublisher": "International Publishers / Roger Keeran and Thomas Kenny",
-    "url": "https://welshundergroundnetwork.com/wp-content/uploads/2020/05/socialism-betrayed.pdf",
+    "url": "https://archive.org/details/SocialismBetrayed",
     "summary": "Rigorous Marxist economic analysis showing how the second economy, market-oriented revisionism, and Gorbachev's Perestroika dismantled socialist planning from within.",
     "category": "Historical Archive",
     "year": "2004"
@@ -6765,6 +6765,78 @@ export const MODULAR_CITATIONS: ModularCitation[] = [
     "summary": "Historical account of 1968 student-worker revolution, 1973 socialist constitution, bank nationalization, and 1977 Zia coup.",
     "category": "Historical Archive",
     "url": "https://archive.org/details/zulfibhuttoofpak00wolp"
+  },
+  {
+    "id": "gould-1981-mismeasure-of-man",
+    "title": "The Mismeasure of Man",
+    "authorOrPublisher": "Stephen Jay Gould",
+    "year": "1981",
+    "category": "Historical Archive",
+    "summary": "Critique of biological determinism, documenting measurement bias in 19th-century craniometry, Cyril Burt's fabricated twin data, and the statistical reification of general intelligence (g).",
+    "url": "https://archive.org/details/mismeasureofman00goul_0"
+  },
+  {
+    "id": "lewontin-1972-apportionment-human-diversity",
+    "title": "The Apportionment of Human Diversity",
+    "authorOrPublisher": "Richard C. Lewontin (Evolutionary Biology, Vol. 6)",
+    "year": "1972",
+    "category": "Economic and Data",
+    "summary": "Landmark population-genetics study demonstrating that roughly 85% of human genetic variation occurs within local populations rather than between racialized groups.",
+    "url": "https://doi.org/10.1007/978-1-4684-9063-3_14"
+  },
+  {
+    "id": "neisser-1996-apa-intelligence-knowns-unknowns",
+    "title": "Intelligence: Knowns and Unknowns (APA Task Force Report)",
+    "authorOrPublisher": "Ulric Neisser et al. (American Psychological Association)",
+    "year": "1996",
+    "category": "Official / UN / Legal",
+    "summary": "Official American Psychological Association consensus report concluding there is no empirical support for a genetic explanation of racial group IQ differences.",
+    "url": "https://doi.org/10.1037/0003-066X.51.2.77"
+  },
+  {
+    "id": "turkheimer-2003-ses-modifies-heritability-iq",
+    "title": "Socioeconomic Status Modifies Heritability of IQ in Young Children",
+    "authorOrPublisher": "Eric Turkheimer et al. (Psychological Science)",
+    "year": "2003",
+    "category": "Economic and Data",
+    "summary": "Demonstrates that in impoverished families, shared environment accounts for roughly 60% of IQ variance while genetic heritability drops near zero, proving poverty suppresses cognitive potential.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14629696/"
+  },
+  {
+    "id": "aapa-2019-statement-on-race-and-racism",
+    "title": "AAPA Statement on Race and Racism",
+    "authorOrPublisher": "American Association of Physical Anthropologists",
+    "year": "2019",
+    "category": "Official / UN / Legal",
+    "summary": "Consensus position statement confirming race is a social classification rather than a biological category, while racism produces real embodied health and socioeconomic disparities.",
+    "url": "https://bioanth.org/about/position-statements/aapa-statement-race-and-racism-2019/"
+  },
+  {
+    "id": "wicherts-2010-systematic-review-sub-saharan-african-iq",
+    "title": "A Systematic Literature Review of the Average IQ of Sub-Saharan Africans",
+    "authorOrPublisher": "Jelte M. Wicherts, Conor V. Dolan, and Han L. J. van der Maas (Intelligence, Vol. 38)",
+    "year": "2010",
+    "category": "Economic and Data",
+    "summary": "Systematic audit exposing Richard Lynn's cherry-picking (selecting 11 studies averaging 67 out of 42 available), unexplained score reductions, and severe cultural, linguistic, and test-familiarity bias in Western-normed IQ tests.",
+    "url": "https://doi.org/10.1016/j.intell.2009.05.002"
+  },
+  {
+    "id": "flynn-1987-massive-iq-gains-14-nations",
+    "title": "Massive IQ Gains in 14 Nations: What IQ Tests Really Measure",
+    "authorOrPublisher": "James R. Flynn (Psychological Bulletin, Vol. 101)",
+    "year": "1987",
+    "category": "Economic and Data",
+    "summary": "Foundational study demonstrating rapid multi-generational IQ gains (5 to 25 points per generation) across 14 countries driven by schooling, nutrition, and environment rather than genetics.",
+    "url": "https://doi.org/10.1037/0033-2909.101.2.171"
+  },
+  {
+    "id": "btselem-water-discrimination-oslo",
+    "title": "Water Crisis and Resource Control in the Occupied West Bank",
+    "authorOrPublisher": "B'Tselem",
+    "year": "2023",
+    "category": "Official / UN / Legal",
+    "summary": "Documents how Israel's Mekorot and the Oslo-era Joint Water Committee deny Palestinians equitable access to shared Mountain Aquifer water, leaving Area C communities reliant on costly water tankers while settlements receive full supply.",
+    "url": "https://www.btselem.org/water"
   }
 ];
 
