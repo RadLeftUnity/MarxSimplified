@@ -1,0 +1,40 @@
+[
+  {
+    "id": "malthus-pop-ch18-1",
+    "targetText": "A capital employed upon land may be unproductive to the individual that employs it and yet be highly productive to the society. A capital employed in trade, on the contrary, may be highly productive to the individual, and yet be almost totally unproductive to the society: and this is the reason why I should call manufacturing labour unproductive, in comparison of that which is employed in agriculture, and not for the reason given by the French economists.",
+    "explanation": "Malthus distorts the concept of productive labor to flatter landed proprietors and belittle industrial labor, failing to grasp how value and surplus value are created. In Capital and Theories of Surplus Value, Marx clarifies that under capitalism productive labor is labor that produces surplus value for capital, whereas Malthus confuses physical food output with social wealth in order to defend agrarian interests.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch18-2",
+    "targetText": "The consumable commodities of silks, laces, trinkets, and expensive furniture, are undoubtedly a part of the revenue of the society; but they are the revenue only of the rich, and not of the society in general.",
+    "explanation": "Malthus rightly notes that luxury goods are consumed solely by the wealthy, yet he never questions the class exploitation that places vast surplus value in their hands. In The Accumulation of Capital, Rosa Luxemburg exposes how Malthus later used this exact luxury consumption of landlords and unproductive strata as a supposed cure for capitalist overproduction, revealing his utter servility to parasitic ruling classes.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch18-3",
+    "targetText": "While from the law of primogeniture, and other European customs, land bears a monopoly price, a capital can never be employed in it with much advantage to the individual; and, therefore, it is not probable that the soil should be properly cultivated.",
+    "explanation": "Here Malthus momentarily admits that feudal and aristocratic land monopolies obstruct agricultural productivity. Yet instead of calling for the expropriation of landlord estates, he immediately neutralizes his own observation by insisting that even the best land reforms cannot overcome population pressure, thereby shielding landed property from revolutionary challenge.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch18-4",
+    "targetText": "The perpetual tendency in the race of man to increase beyond the means of subsistence is one of the general laws of animated nature which we can have no reason to expect will change.",
+    "explanation": "By elevating a flawed bourgeois hypothesis into an immutable law of animated nature, Malthus shuts the door on scientific socialism. Marx proved in Capital, Volume I that there is no universal, abstract law of population outside specific historical modes of production, and that socialist planning abolishes the capitalist reserve army of labor.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "id": "poverty-of-philosophy",
+  "title": "The Poverty of Philosophy",
+  "author": "Karl Marx",
+  "year": "1847",
+  "difficulty": "Hard",
+  "readingTime": "4.4 hours",
+  "coverGradient": "linear-gradient(135deg, #4a154b 0%, #200122 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/",
+  "subject": "Political Economy",
+  "tags": [
+    "Political Economy",
+    "Historical Materialism",
+    "Anarchism"
+  ],
+  "context": "Written in French in 1847 as a direct reply to Pierre-Joseph Proudhon's System of Economical Contradictions, or The Philosophy of Poverty, this book is Karl Marx's first published systematic exposition of historical materialism and scientific political economy. Marx dismantles Proudhon's idealist dialectics, his petty-bourgeois theory of constituted value, and his opposition to strikes and workers' combinations.",
+  "relatesToToday": "Clarifies why market-socialist and mutualist schemes that try to fix capitalism by reforming money or prices fail, and why organized working-class struggle is indispensable for revolutionary change.",
+  "keyTakeaways": [
+    "Economic categories are theoretical expressions of historical relations of production, not eternal ideas in the mind.",
+    "Value is determined by socially necessary labor-time under anarchy of production, not by Proudhon's moral wish for constituted value.",
+    "Trade unions and strikes transform atomized wage workers into an organized class capable of overthrowing capitalist rule."
+  ],
+  "chapters": [
+    {
+      "id": "foreword",
+      "title": "Foreword",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "preface-to-the-first-german-edition",
+      "title": "Preface to the First German Edition",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "introduction-to-the-second-german-edition",
+      "title": "Introduction to the Second German Edition",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "the-antithesis-of-use-value-and-exchange-value",
+      "title": "The Antithesis of Use Value and Exchange Value",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "constituted-value-of-synthetic-value",
+      "title": "Constituted Value of Synthetic Value",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "application-of-the-law-of-the-proportionality-of-value",
+      "title": "Application of the Law of the Proportionality of Value",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "the-method",
+      "title": "The Method",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "division-of-labour-and-machinery",
+      "title": "Division of Labour and Machinery",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "competition-and-monopoly",
+      "title": "Competition and Monopoly",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "property-or-ground-rent",
+      "title": "Property or Ground Rent",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "strikes-and-combinations-of-workers",
+      "title": "Strikes and Combinations of Workers",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    }
+  ]
+}

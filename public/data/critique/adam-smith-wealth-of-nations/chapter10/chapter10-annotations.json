@@ -1,0 +1,55 @@
+[
+  {
+    "id": "crit-smith-10-1",
+    "targetText": "The increase of stock, which raises wages, tends to lower profit. When the stocks of many rich merchants are turned into the same trade, their mutual competition naturally tends to lower its profit; and when there is a like increase of stock in all the different trades carried on in the same society, the same competition must produce the same effect in them all.",
+    "summary": "Smith attributes the falling rate of profit entirely to increased competition among growing capitals crowding into the same trades.",
+    "context": "In Capital, Volume III, Marx demonstrated that competition only equalizes profits into a general average rate; it cannot explain why the general rate of profit itself falls over time. The real cause lies in the rising organic composition of capital, where capitalists spend a growing share on machinery and raw materials (constant capital) relative to living labor (variable capital). Since only living labor creates surplus value, the rate of profit relative to total capital invested tends to decline as productive forces advance.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-10-2",
+    "targetText": "According, therefore, as the usual market rate of interest varies in any country, we may be assured that the ordinary profits of stock must vary with it, must sink as it sinks, and rise as it rises. The progress of interest, therefore, may lead us to form some notion of the progress of profit.",
+    "summary": "Smith treats the market rate of interest as a direct, reliable indicator of the ordinary rate of profit in a country.",
+    "context": "While interest is indeed a portion of surplus value paid by industrial and commercial capitalists to money-capitalists, Marx showed in Capital, Volume III that the rate of interest is governed by the supply and demand for loanable money-capital and does not move in lockstep with industrial profit. During commercial crises, for instance, industrial profits collapse while the demand for cash to settle debts drives interest rates sharply upward.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-10-3",
+    "targetText": "The great fortunes so suddenly and so easily acquired in Bengal and the other British settlements in the East Indies may satisfy us that, as the wages of labour are very low, so the profits of stock are very high in those ruined countries. The interest of money is proportionably so. In Bengal, money is frequently lent to the farmers at forty, fifty, and sixty per cent and the succeeding crop is mortgaged for the payment.",
+    "summary": "Smith notes that ruined colonial territories like Bengal exhibit depressed wages alongside extraordinary profits and usurious interest rates.",
+    "context": "Smith treats Bengal's ruin merely as an illustration of capital scarcity raising profits, obscuring the active role of British colonial plunder. As Marx detailed in his writings on India and in Capital, Volume I, the East India Company systematically destroyed Bengal's textile industry, imposed crushing land taxes, and drained wealth back to Britain, turning colonial subjugation into a primary engine of primitive accumulation.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-10-4",
+    "targetText": "In a country which had acquired that full complement of riches which the nature of its soil and climate, and its situation with respect to other countries, allowed it to acquire; which could, therefore, advance no further, and which was not going backwards, both the wages of labour and the profits of stock would probably be very low.",
+    "summary": "Smith imagines a stationary state where a nation reaches its natural ceiling of wealth and both wages and profits sink to a minimum.",
+    "context": "This stationary-state model reflects a bourgeois ahistorical view that treats capitalism's limits as natural boundaries of soil and geography rather than internal class contradictions. Capitalism cannot simply settle into peaceful stagnation; as Lenin showed in Imperialism, the Highest Stage of Capitalism, falling domestic profitability and overaccumulation drive monopoly capital into aggressive capital export, colonial annexation, and inter-imperialist war.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-10-5",
+    "targetText": "In raising the price of commodities the rise of wages operates in the same manner as simple interest does in the accumulation of debt. The rise of profit operates like compound interest. Our merchants and master-manufacturers complain much of the bad effects of high wages in raising the price, and thereby lessening the sale of their goods both at home and abroad. They say nothing concerning the bad effects of high profits. They are silent with regard to the pernicious effects of their own gains. They complain only of those of other people.",
+    "summary": "Smith exposes the hypocrisy of employers who blame high wages for high prices while ignoring the compounding effect of their own high profits.",
+    "context": "Here Smith displays the scientific honesty of classical political economy in its progressive phase, siding against merchant hypocrisy. Yet his \"adding-up\" theory of price, which treats wages and profit as independent cost components added onto commodities, was refuted by Marx in Value, Price and Profit. A general rise in wages does not automatically raise commodity prices; instead, it reduces the capitalist's surplus value and lowers the rate of profit.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  }
+]

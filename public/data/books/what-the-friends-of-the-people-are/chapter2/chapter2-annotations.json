@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fotpa-2-1",
+    "targetText": "This philosopher takes a purely metaphysical view of social relations as of a simple mechanical aggregation of various institutions, a simple mechanical concatenation of various phenomena. He plucks out one of these phenomena: the cultivators ownership of the land in its medieval forms: and thinks that it can be transplanted to all other forms, just as a brick can be transferred from one building to another.",
+    "summary": "Lenin exposes the metaphysical error of Narodnik eclecticism, which treats social institutions like interchangeable bricks. Medieval peasant landownership cannot be lifted out of its feudal context and grafted onto a society governed by commodity production.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "fotpa-2-2",
+    "targetText": "And here again his argument is utterly absurd: he plucks out one phenomenon (land dispossession), without even attempting to present it as an element of a now different system of production relations based on commodity economy, which necessarily begets competition among the commodity producers, inequality, the ruin of some and the enrichment of others.",
+    "summary": "Rather than treating peasant impoverishment as an isolated misfortune, Lenin situates it within the laws of commodity production. Competition among small producers inevitably polarizes the countryside into a rural bourgeoisie and a propertyless proletariat.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "fotpa-2-3",
+    "targetText": "Their practical programme was directly determined by this conviction; this programme was to join in the struggle of the proletariat against the bourgeoisie, the struggle of the propertyless classes against the propertied, which constitutes the principal content of economic reality in Russia, from the most out-of-the-way village to the most up-to date and perfected factory.",
+    "summary": "Lenin shows how Marxist theory translates directly into revolutionary practice. Recognizing that capitalist exploitation already shapes both village and factory leads Social-Democrats to unite with the class struggle of the propertyless against the propertied.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "fotpa-2-4",
+    "targetText": "It was only natural that the Social-Democrats should direct all their attention to, and base all their hopes on, this class, that they should reduce their programme to the development of its class consciousness, and direct all their activities towards helping it rise to wage a direct political struggle against the present regime, and towards drawing the whole Russian proletariat into this struggle.",
+    "summary": "Because large-scale industry concentrates and organizes urban factory workers, Lenin identifies the industrial proletariat as the vanguard capable of leading the broader working population in a political struggle against autocracy and capitalism.",
+    "topics": [
+      "Revolutionary Strategy and Party",
+      "Class Struggle"
+    ]
+  }
+]

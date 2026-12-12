@@ -1,0 +1,93 @@
+[
+  {
+    "id": "pop-9-1",
+    "targetText": "If the immediate object of the lover is the woman, the\nimmediate object of industrial emulation is the product and not the profit.\n\nCompetition is not industrial emulation, it is commercial emulation.",
+    "summary": "Proudhon conflates human emulation in production with commercial competition for capitalist profit.",
+    "explanation": "Defending competition against Fourierist socialists, Proudhon argues that emulation is impossible without profit. Marx exposes this sleight of hand by separating genuine industrial emulation, which focuses on improving the product, from commercial competition, which subordinates production to private profit and periodic speculative crazes.",
+    "context": "In Chapter 9, Marx dismantles Proudhon's defense of competition as an eternal law of human psychology.",
+    "topics": [
+      "Political Economy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-9-2",
+    "targetText": "If we imagine that decrees are all that is needed to get away\nfrom competition, we shall never get away from it. And if we go so far\nas to propose to abolish competition while retaining wages, we shall be\nproposing nonsense by royal decree. But nations do not proceed by royal\ndecree. Before framing such ordinances, they must at least have changed\nfrom top to bottom the conditions of their industrial and political existence,\nand consequently their whole manner of being.",
+    "summary": "Competition cannot be abolished by legal decree while wage labour remains intact.",
+    "explanation": "Proudhon mocks guaranteed employment by claiming it would ruin industry, while Marx points out that abolishing competition requires transforming the entire mode of production and abolishing wage labour. Marx adds that human nature itself is not fixed, since all history is a continuous transformation of human nature.",
+    "context": "Marx critiques both naive reformist decrees and Proudhon's claim that human nature permanently requires market competition.",
+    "topics": [
+      "Historical Materialism",
+      "Wage Labor",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "pop-9-3",
+    "targetText": "M. Proudhon, not understanding that the establishment\nof competition was bound up with the actual development of the men of the\n18th century, makes of competition a necessity of the human soul,\nin partibus infidelium",
+    "summary": "The French Revolution established free competition to meet 18th-century bourgeois needs, not because competition is an eternal necessity of the soul.",
+    "explanation": "Proudhon cites the 1789 abolition of medieval guilds as proof that competition is a decree of fate. Marx replies that 18th-century revolutionaries smashed guilds because feudal restrictions blocked emerging bourgeois productive forces, just as 19th-century workers face new historical needs that require moving beyond competition.",
+    "context": "Marx historicizes the French Revolution's economic reforms against Proudhon's ahistorical metaphysics.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-9-4",
+    "targetText": "It must be carefully noted that competition always becomes the\nmore destructive for bourgeois relations in proportion as it urges\non a feverish creation of new productive forces, that is, of the material\nconditions of a new society. In this respect at least, the bad side of\ncompetition would have its good points.",
+    "summary": "Competition undermines capitalism by relentlessly developing the productive forces that prepare the material basis for socialism.",
+    "explanation": "Even while cataloguing the misery, civil strife, and moral decay caused by competition, Proudhon misses its revolutionary historical role. By forcing capitalists to constantly revolutionize technology and scale up production, competition creates the socialized productive capacity that makes a new socialist order possible.",
+    "context": "This insight anticipates the Communist Manifesto's analysis of how the bourgeoisie produces its own gravediggers.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "pop-9-5",
+    "targetText": "Thesis: Feudal monopoly, before competition.\n\nAntithesis: Competition.\n\nSynthesis: Modern monopoly, which is the negation of feudal monopoly,\nin so far as it implies the system of competition, and the negation of\ncompetition in so far as it is monopoly.",
+    "summary": "Bourgeois monopoly is not a simple opposite of competition, but the historical synthesis of feudal monopoly and free competition.",
+    "explanation": "Proudhon treats modern monopoly as the mere antithesis of competition. Correcting his dialectics, Marx shows that competition first arose as the negation of feudal guild monopolies, and modern capitalist monopoly emerged out of competition itself as the negation of the negation.",
+    "context": "Marx beats Proudhon at his own Hegelian triad by grounding the transition from feudalism to monopoly capitalism in real history.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-9-6",
+    "targetText": "In practical life we find not only competition, monopoly and the\nantagonism between them, but also the synthesis of the two, which is not\na formula, but a movement. Monopoly produces competition, competition produces\nmonopoly. Monopolists are made from competition; competitors become monopolists.",
+    "summary": "In real capitalism, competition and monopoly continually generate one another rather than forming a static formula.",
+    "explanation": "Marx rejects Proudhon's search for a divine synthetic formula to reconcile competition and monopoly. In reality, competition concentrates capital into monopolies, while monopolies can only survive by competing internationally and driving sharper competition among workers.",
+    "context": "Lenin later built directly on this analysis in Imperialism, the Highest Stage of Capitalism when studying how monopoly grows out of free competition.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-9-7",
+    "targetText": "And what can we say of this walking which has no other object\nin view than that of destroying the bourgeois by taxes, whereas taxes are\nthe very means of giving the bourgeois the wherewithal to preserve themselves\nas the ruling class??",
+    "summary": "Taxation does not abolish bourgeois rule; it finances the state apparatus that preserves capitalist class power.",
+    "explanation": "Proudhon imagines that 'social genius' invents taxes as an antidote to monopoly in order to pay the proletariat. Marx points out that taxes on consumption and industry do not dismantle capitalism, because the state uses tax revenues to maintain the political and military machinery of the ruling bourgeoisie.",
+    "context": "Marx critiques Proudhon's naive view of state taxation as an instrument of egalitarian redistribution.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-9-8",
+    "targetText": "As for the logical sequence of taxes, of the balance of trade, of\ncredit : in the understanding of M. Proudhon : we could only remark that\nthe English bourgeoisie, on attaining its political constitution under\nWilliam of Orange, created all at once a new system of taxes, public credit,\nand the system of protective duties, as soon as it was in a position freely\nto develop its conditions of existence.",
+    "summary": "Modern taxation, public credit, and tariffs emerged together as a unified system when the bourgeoisie won political power.",
+    "explanation": "Refuting Proudhon's idea that taxes, trade balances, and credit unfolded sequentially in pure reason, Marx cites the Glorious Revolution of 1688 in England. Once the bourgeoisie consolidated state power under William of Orange, it instituted all of these fiscal institutions simultaneously to serve industrial capital.",
+    "context": "Marx closes Chapter 9 by dismissing Proudhon's chapters on police, taxes, credit, and population as disconnected from real economic history.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  }
+]

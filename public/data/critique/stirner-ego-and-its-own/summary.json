@@ -1,0 +1,140 @@
+{
+  "id": "stirner-ego-and-its-own",
+  "title": "The Ego and Its Own",
+  "author": "Max Stirner",
+  "year": "1844",
+  "difficulty": "Hard",
+  "readingTime": "11.2 hours",
+  "coverGradient": "linear-gradient(135deg, #3b2f2f 0%, #1f1717 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/archive/stirner/ego-and-its-own.htm",
+  "isCritique": true,
+  "ideology": "Anarchism",
+  "subject": "Anarchism",
+  "tags": [
+    "Critique",
+    "Anarchism"
+  ],
+  "context": "Published in Leipzig in 1844 (dated 1845) by Young Hegelian philosopher Max Stirner (Johann Kaspar Schmidt), The Ego and Its Own is the foundational text of egoist individualism. Stirner rejects all social institutions, moral duties, states, and socialist movements as mental \"spooks\" enslaving the unique individual. Karl Marx and Friedrich Engels wrote the largest section of The German Ideology (\"Saint Max\") specifically to dismantle Stirner's idealist worldview.",
+  "relatesToToday": "Exposes the philosophical roots of modern hyper-individualism, egoist anarchism, and right-libertarian anti-collectivism, showing how treating society and class as mere illusions leaves capitalist property and power intact.",
+  "keyTakeaways": [
+    "Stirner reduces real material institutions like the state, money, and class oppression to mere fixed ideas or spooks inside individual consciousness.",
+    "By claiming that anyone can become free simply by changing their attitude of egoistic \"ownness,\" Stirner replaces real revolutionary struggle with purely mental liberation.",
+    "Stirner's \"Union of Egoists\" and defense of \"My Power\" mirror bourgeois market competition and petty-bourgeois property relations under an anti-statist disguise."
+  ],
+  "suggestedReads": [
+    {
+      "title": "The German Ideology (Part III: Saint Max)",
+      "author": "Karl Marx and Friedrich Engels",
+      "bookId": "german-ideology",
+      "chapterId": "iii-the-leipzig-council-saint-max",
+      "annotationId": "gi-4-1",
+      "reason": "Marx and Engels's direct, point-by-point refutation of Max Stirner, exposing how his egoism turns real material relations into Hegelian wordplay."
+    },
+    {
+      "title": "The German Ideology (Part I: Feuerbach)",
+      "author": "Karl Marx and Friedrich Engels",
+      "bookId": "german-ideology",
+      "chapterId": "i-feuerbach-opposition-of-the-materialist-and-idealist-outlooks",
+      "annotationId": "gi-2-1",
+      "reason": "Establishes the materialist conception of history against Young Hegelian idealism, showing that ideas and consciousness arise from real material production."
+    },
+    {
+      "title": "Anarchism or Socialism?",
+      "author": "Joseph Stalin",
+      "bookId": "anarchism-or-socialism",
+      "chapterId": "introduction",
+      "annotationId": "anarchism-socialism-ch1-ann-1",
+      "reason": "Contrasts individualist anarchism's starting point of the isolated ego with proletarian socialism's focus on collective class emancipation."
+    },
+    {
+      "title": "On Authority",
+      "author": "Friedrich Engels",
+      "bookId": "on-authority",
+      "chapterId": "on-authority",
+      "annotationId": "on-authority-ch1-ann-1",
+      "reason": "Explains why modern large-scale production and collective social organization make absolute individualist anti-authoritarianism impossible."
+    },
+    {
+      "title": "Anarchism and Socialism (Historical Development of Anarchism)",
+      "author": "Georgi Plekhanov",
+      "bookId": "plekhanov-anarchism-and-socialism",
+      "chapterId": "chapter-iii-the-historical-development-of-the-anarchist-doctrine",
+      "annotationId": "plekhanov-anarch-4-1",
+      "reason": "Examines Max Stirner's egoism as the philosophical ancestor of individualist anarchism and exposes its bourgeois core."
+    },
+    {
+      "title": "On the Jewish Question (Part I: Political Emancipation)",
+      "author": "Karl Marx",
+      "bookId": "on-the-jewish-question",
+      "chapterId": "part-1-political-emancipation",
+      "annotationId": "jq-1-1",
+      "reason": "Critiques the bourgeois conception of the isolated egoistic individual in civil society, contrasting formal individual rights with human emancipation."
+    },
+    {
+      "title": "Ludwig Feuerbach and the End of Classical German Philosophy (Part 4: Marx)",
+      "author": "Friedrich Engels",
+      "bookId": "ludwig-feuerbach",
+      "chapterId": "part-4-marx",
+      "annotationId": "lf-5-1",
+      "reason": "Explains how Marx and Engels broke with Young Hegelian idealism (including Feuerbach and Stirner) to establish dialectical and historical materialism."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "preface-all-things-are-nothing-to-me",
+      "title": "Preface (All Things Are Nothing To Me)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "part-1-a-human-life",
+      "title": "Part 1, Section I (A Human Life)",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "part-1-ancients-and-moderns",
+      "title": "Part 1, Section II (The Ancients and The Moderns)",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "part-1-the-free",
+      "title": "Part 1, Section II.3 (The Free and Liberalism)",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "part-2-ownness-and-the-owner",
+      "title": "Part 2, Section I (Ownness and The Owner)",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "part-2-my-power",
+      "title": "Part 2, Section II.1 (My Power)",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "part-2-my-intercourse",
+      "title": "Part 2, Section II.2 (My Intercourse)",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "part-2-self-enjoyment-and-unique-one",
+      "title": "Part 2, Section II.3 and III (My Self-Enjoyment and The Unique One)",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    }
+  ]
+}

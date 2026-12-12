@@ -1,4 +1,4 @@
-import { authorsData } from '../data/authorsData';
+import { authorsData, type AuthorProfile } from '../data/authorsData';
 
 export const getAuthorImageUrl = (author: string): string => {
   if (!author) return '';
@@ -17,6 +17,7 @@ export const getAuthorImageUrl = (author: string): string => {
     return match.imageUrl;
   }
 
+  if (lower.includes('eleanor')) return '/images/authors/eleanor-marx.jpg';
   if (lower.includes('marx')) return '/images/authors/marx.jpg';
   if (lower.includes('engels')) return '/images/authors/engels.jpg';
   if (lower.includes('lenin')) return '/images/authors/lenin.jpg';
@@ -33,6 +34,19 @@ export const getAuthorImageUrl = (author: string): string => {
   if (lower.includes('kanafani')) return '/images/authors/kanafani.jpg';
   if (lower.includes("sa'b") || lower.includes('sab') || lower.includes('saab')) return '/images/authors/hasan-sab.jpg';
   if (lower.includes('trotsky')) return '/images/authors/trotsky.jpg';
+  if (lower.includes('proudhon')) return '/images/authors/proudhon.jpg';
+  if (lower.includes('stirner')) return '/images/authors/stirner.jpg';
+  if (lower.includes('rand')) return '/images/authors/ayn-rand.jpg';
+  if (lower.includes('kropotkin')) return '/images/authors/kropotkin.jpg';
+  if (lower.includes('plekhanov')) return '/images/authors/plekhanov.jpg';
+  if (lower.includes('smith')) return '/images/authors/adam-smith.jpg';
+  if (lower.includes('mussolini')) return '/images/authors/mussolini.jpg';
+  if (lower.includes('kautsky')) return '/images/authors/kautsky.jpg';
+  if (lower.includes('bernstein')) return '/images/authors/bernstein.jpg';
+  if (lower.includes('bakunin')) return '/images/authors/bakunin.jpg';
+  if (lower.includes('ricardo')) return '/images/authors/ricardo.jpg';
+  if (lower.includes('malthus')) return '/images/authors/malthus.jpg';
+  if (lower.includes('locke')) return '/images/authors/locke.jpg';
 
   return '';
 };
@@ -96,4 +110,28 @@ export const getAuthorFramework = (author: string): string => {
   if (lower.includes('trotsky')) return 'Trotskyism';
 
   return '';
+};
+
+/**
+ * Finds the matching visible AuthorProfile (excluded from hidden Critique authors)
+ * for a book's author string, normalizing spacing variants like "V. I. Lenin".
+ */
+export const findVisibleAuthorProfile = (author: string): AuthorProfile | undefined => {
+  if (!author) return undefined;
+  const normalized = author.toLowerCase().replace(/v\.\s+i\./g, 'v.i.').trim();
+  const visible = authorsData.filter((a) => !a.hiddenOnAuthorsPage);
+
+  const exact = visible.find((a) => a.name.toLowerCase() === normalized);
+  if (exact) return exact;
+
+  // Match Eleanor Marx before Karl Marx so "Eleanor Marx" does not fall back to Marx.
+  if (normalized.includes('eleanor')) {
+    return visible.find((a) => a.id === 'eleanor-marx');
+  }
+
+  return visible.find((a) => {
+    const aName = a.name.toLowerCase();
+    const lastName = aName.split(' ').pop() || aName;
+    return normalized.includes(aName) || normalized.includes(lastName);
+  });
 };

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "crit-smith-11-1",
+    "targetText": "The whole of the advantages and disadvantages of the different employments of labour and stock must, in the same neighbourhood, be either perfectly equal or continually tending to equality. If in the same neighbourhood, there was any employment evidently either more or less advantageous than the rest, so many people would crowd into it in the one case, and so many would desert it in the other, that its advantages would soon return to the level of other employments.",
+    "summary": "Smith claims that free mobility of labor and capital automatically equalizes the net advantages of all different occupations.",
+    "context": "Smith lumps together the \"employments of labour\" and the \"employments of stock\" as if workers and capitalists operate on symmetrical terms. In reality, capital can shift across industries to equalize the rate of profit, whereas workers face steep barriers of skill, poverty, geographic immobility, and reserve army unemployment. Worse still, under capitalism, the hardest and most dangerous manual jobs consistently pay the lowest wages, directly refuting Smith's claim of compensating advantages.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-11-2",
+    "targetText": "This at least would be the case in a society where things were left to follow their natural course, where there was perfect liberty, and where every man was perfectly free both to choose what occupation he thought proper, and to change it as often as he thought proper.",
+    "summary": "Smith equates laissez-faire capitalism with a \"natural course\" of \"perfect liberty\" in which every individual freely chooses and changes occupations.",
+    "context": "This is classic bourgeois idealism. As Marx showed in Capital, Volume I, the wage laborer is \"free\" only in a double sense, free from feudal bondage and free from owning any means of production. Far from enjoying perfect liberty to choose an occupation, the propertyless worker is compelled by economic necessity to submit to capitalist exploitation simply to survive.",
+    "topics": [
+      "Idealism",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-11-3",
+    "targetText": "Pecuniary wages and profit, indeed, are everywhere in Europe extremely different according to the different employments of labour and stock. But this difference arises partly from certain circumstances in the employments themselves, which, either really, or at least in the imaginations of men, make up for a small pecuniary gain in some, and counterbalance a great one in others; and partly from the policy of Europe, which nowhere leaves things at perfect liberty.",
+    "summary": "Smith explains real-world disparities in wages and profits as the result of non-monetary job traits and state interference with market liberty.",
+    "context": "By blaming state policy and subjective \"imaginations of men\" for persistent inequality, Smith treats capitalist market relations as inherently harmonious. Historical materialism demonstrates that the bourgeois state does not distort an otherwise equal market; rather, state institutions actively enforce property rights, suppress labor organization, and maintain the class hierarchy that generates unequal wages and concentrated profits.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "pol-indiff-1-1",
+    "targetText": "\"The working class must not constitute itself a political party; it must not, under any pretext, engage in political action, for to combat the state is to recognize the state: and this is contrary to eternal principles. Workers must not go on strike; for to struggle to increase one's wages or to prevent their decrease is like recognizing wages: and this is contrary to the eternal principles of the emancipation of the working class!",
+    "summary": "Marx satirizes the abstentionist dogma that forbids workers from forming parties or striking in order to avoid recognizing the state or wage labor.",
+    "explanation": "By paraphrasing the anarchist position in its own uncompromising logic, Marx exposes its absurdity. Refusing to fight for wages or engage in political action does not abolish wage slavery or the bourgeois state; it simply leaves workers defenseless against daily exploitation.",
+    "context": "Written in 1873 following the Hague Congress of the First International, where Bakunin's followers opposed forming independent working-class political parties.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "pol-indiff-1-2",
+    "targetText": "\"If the political struggle of the working class assumes violent forms and if the workers replace the dictatorship of the bourgeois class with their own revolutionary dictatorship, then they are guilty of the terrible crime of lèse-principe; for, in order to satisfy their miserable profane daily needs and to crush the resistance of the bourgeois class, they, instead of laying down their arms and abolishing the state, give to the state a revolutionary and transitory form.",
+    "summary": "Anarchist dogma condemns the proletariat for establishing a transitional workers' state to suppress bourgeois counterrevolution.",
+    "explanation": "Marx highlights the central strategic divide between Marxism and anarchism on the state question. While anarchists demand the immediate abolition of the state on paper, Marx insists that the victorious working class must wield a revolutionary, transitional state to defeat capitalist resistance and reorganize production.",
+    "context": "Reflects the lessons of the 1871 Paris Commune, which Marx and Engels analyzed as the first historical example of the dictatorship of the proletariat.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Anarchism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "pol-indiff-1-3",
+    "targetText": "For all arms with which to fight must be drawn from society as it is and the fatal conditions of this struggle have the misfortune of not being easily adapted to the idealistic fantasies which these doctors in social science have exalted as divinities, under the names of Freedom, Autonomy, Anarchy.",
+    "summary": "Workers must fight using the real institutions and conditions of existing society rather than abstract idealist slogans.",
+    "explanation": "Marx rejects idealist politics that measure real struggles against timeless abstractions like Freedom or Anarchy. The proletariat can only build its power through actual material terrain, including unions, strikes, and political organization, rather than waiting for society to conform to a philosophical blueprint.",
+    "context": "Critiques the Bakuninist vocabulary of absolute autonomy and anti-authoritarianism promoted inside the Italian and Spanish sections of the International.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pol-indiff-1-4",
+    "targetText": "The first socialists (Fourier, Owen, Saint-Simon, etc.), since social conditions were not sufficiently developed to allow the working class to constitute itself as a militant class, were necessarily obliged to limit themselves to dreams about the model society of the future and were led thus to condemn all the attempts such as strikes, combinations or political movements set in train by the workers to improve their lot. But while we cannot repudiate these patriarchs of socialism, just as chemists cannot repudiate their forebears the alchemists, we must at least avoid falling back into their mistakes, which, if we were to commit them, would be inexcusable.",
+    "summary": "Early utopian socialists condemned strikes because the working class was still immature, making a modern return to their errors inexcusable.",
+    "explanation": "Marx applies a historical-materialist lens to socialist theory itself. Fourier, Owen, and Saint-Simon wrote before modern industry had forged a self-conscious proletariat, so their model blueprints were historically understandable; repeating that anti-strike sectarianism in the 1870s, however, ignores the real development of the labor movement.",
+    "context": "Echoes the distinction between utopian and scientific socialism first developed by Marx and Engels in the Communist Manifesto (1848).",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pol-indiff-1-5",
+    "targetText": "This brings us to the oracle of these doctors of social science, M. Proudhon. While the master had the courage to declare himself energetically opposed to all economic activities (combinations, strikes, etc.) which contradicted his redemptive theories of mutualism, at the same time through his writings and personal participation, he encouraged the working-class movement, and his disciples do not dare to declare themselves openly against it.",
+    "summary": "Marx traces political indifferentism back to Proudhon, whose mutualist doctrines openly opposed trade unions and strikes.",
+    "explanation": "Marx points out the hypocrisy of later Proudhonists and anarchists who dared not openly condemn strikes once the labor movement grew strong, even though their own theoretical founder explicitly opposed worker combinations. Exposing this lineage reveals that anti-political anarchism grew out of petty-bourgeois mutualism.",
+    "context": "Refers to Pierre-Joseph Proudhon's 1865 work On the Political Capacities of the Working Classes and Marx's earlier 1847 polemic The Poverty of Philosophy.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "pol-indiff-1-6",
+    "targetText": "First eternal principle: 'Wage rates determine the price of commodities.' \n\nEven those who have no knowledge of political economy and who are unaware that the great bourgeois economist Ricardo in his Principles of Political Economy, published in 1817, has refuted this long-standing error once and for all, are however aware of the remarkable fact that British industry can sell its products at a price far lower than that of any other nation, although wages are relatively higher in England than in any other European country.",
+    "summary": "Marx refutes Proudhon's claim that higher wages simply raise prices, citing both Ricardo and the competitiveness of higher-wage British industry.",
+    "explanation": "Proudhon argued against strikes by claiming that wage increases merely drive up commodity prices and leave workers no better off. Marx notes that classical political economy had already disproved this fallacy, since productivity and capitalist profit margins, not wage rates alone, govern prices.",
+    "context": "Marx had previously dismantled this same wage-price fallacy in his 1865 address Value, Price and Profit before the General Council of the First International.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pol-indiff-1-7",
+    "targetText": "The master preached indifference in matters of economics : so as to protect bourgeois freedom or competition, our only guarantee. His disciples preach indifference in matters of politics : so as to protect bourgeois freedom, their only guarantee.",
+    "summary": "Both Proudhon's economic abstentionism and his disciples' political abstentionism end up shielding capitalist competition and bourgeois rule.",
+    "explanation": "Marx concludes by linking economic and political indifferentism as two sides of the same petty-bourgeois coin. Whether workers are told to avoid strikes in the economy or to avoid parties in politics, the practical result is the preservation of capitalist freedom to exploit.",
+    "context": "Summarizes the core strategic argument of the First International against Bakuninist and Proudhonist abstentionism in Europe.",
+    "topics": [
+      "Anarchism",
+      "Revolutionary Strategy and Party",
+      "Class Struggle"
+    ]
+  }
+]

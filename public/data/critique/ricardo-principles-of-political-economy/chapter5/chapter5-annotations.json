@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch5-1",
+    "targetText": "This restless desire on the part of all\nthe employers of stock, to quit a less profitable for a more\nadvantageous business, has a strong tendency to equalize the rate\nof profits of all, or to fix them in such proportions, as may in\nthe estimation of the parties, compensate for any advantage which\none may have, or may appear to have over the other.",
+    "explanation": "Ricardo accurately describes how capitalist competition equalizes the general rate of profit across branches of production. However, because he skips the mediating concept of prices of production, he cannot explain how this equalization reconciles with the labor theory of value. In Capital Vol. III, Marx shows that capital mobility redistributes total surplus value into an average profit, transforming values into prices of production.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch5-2",
+    "targetText": "It is this competition which so adjusts the exchangeable\nvalue of commodities, that after paying the wages for the labour\nnecessary to their production, and all other expenses required to\nput the capital employed in its original state of efficiency, the\nremaining value or overplus will in each trade be in proportion\nto the value of the capital employed.",
+    "explanation": "While Ricardo celebrates the market mechanism for apportioning capital without gluts, he ignores the systemic anarchy of capitalist production. In Capital Vol. I and Vol. III, Marx demonstrates that this blind pursuit of profit inevitably leads to disproportionality, overproduction, and periodic economic crises rather than harmonious self-regulation.",
+    "topics": ["Political Economy", "Crises of Capitalism"]
+  }
+]

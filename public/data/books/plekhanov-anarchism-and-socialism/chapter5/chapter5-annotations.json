@@ -1,0 +1,74 @@
+[
+  {
+    "id": "plekhanov-anarch-5-1",
+    "targetText": "In his Critique of Pure Reason Kant has demonstrated the impossibility of proving the existence of God, because everything outside experience must escape us absolutely. In his Critique of Practical Reason Kant admitted the existence of God in the name of morality. But he has never declared that God was a topsy-turvey image of our own soul. What Proudhon attributes to Kant, indubitably belongs to Feuerbach.",
+    "summary": "Exposes Proudhon's philosophical confusion between Immanuel Kant and Ludwig Feuerbach.",
+    "explanation": "Proudhon boasted of applying Kant's method to government, claiming that just as Kant showed God was an inverted image of humanity, Proudhon would show the State was an inverted image of liberty. Plekhanov demonstrates that Proudhon attributed Feuerbach's theory of religion to Kant and then used this garbled premise to dismiss the State as a mere illusion.",
+    "context": "Proudhon's essays in La Voix du Peuple (1849-1850) sought to establish anarchism on a philosophical foundation.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-5-2",
+    "targetText": "In every society I distinguish two kinds of constitution,\" says he; \"the one which I call social, the other which is its political constitution; the first innate in humanity, liberal, necessary, its development consisting above all in weakening, and gradually eliminating the second, which is essentially factitious, restrictive, and transitory.",
+    "summary": "Critiques Proudhon's dualism between an innate \"social constitution\" and an artificial \"political constitution.\"",
+    "explanation": "By treating the political state and class distinctions as an unnatural invention caused by human ignorance, Proudhon falls straight back into the Utopian notion of an unchanging human nature. He cannot explain why states historically arose from material property relations.",
+    "context": "Proudhon developed this contrast in Les Confessions d'un Revolutionnaire (1849) after the defeat of the June 1848 workers' uprising in Paris.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-5-3",
+    "targetText": "Every class-struggle is a political struggle. Whosoever repudiates the political struggle, by this very act gives up all part and lot in the class-struggle. And so it was with Proudhon. From the beginning of the Revolution of 1848 he preached the reconciliation of classes.",
+    "summary": "Links Proudhon's rejection of political struggle directly to his 1848 advocacy of class collaboration.",
+    "explanation": "Refusing to organize the proletariat as an independent political party did not make Proudhon more revolutionary; it led him to urge workers to hold out their hands to employers. Plekhanov identifies this oscillation between extreme radicalism and extreme conservatism as the hallmark of petty-bourgeois socialism.",
+    "context": "During the 1848 French Revolution, Proudhon issued an electoral circular in Doubs calling for harmony between wage-earners and employers.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-5-4",
+    "targetText": "Small property and small parcelled-out production, its economic basis, was always the dream of Proudhon. The huge modern mechanical workshop always inspired him with profound aversion.",
+    "summary": "Identifies Proudhon's economic ideal as the preservation of small private property and petty commodity production.",
+    "explanation": "Proudhon hated modern large-scale industry and communism alike. Instead of socializing the means of production, he proposed \"constituting value\" and mutual free credit so every small producer could exchange goods at cost price, freezing an idealized petty-bourgeois economy forever.",
+    "context": "Marx thoroughly refuted Proudhon's economic doctrines in The Poverty of Philosophy (1847) and A Contribution to the Critique of Political Economy (1859).",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-5-5",
+    "targetText": "Politically the programme is only the application to public relations of a concept (the \"contract\") drawn from the domain of the private right of a society of producers of commodities. \"Constituted value\" in economics, the \"contract\" in politics : these are the whole scientific \"truth\" of Proudhon.",
+    "summary": "Shows that Proudhon's political theory of the \"contract\" generalizes private commodity exchange into public law.",
+    "explanation": "In a market of independent small proprietors, individuals relate through voluntary contracts of exchange. Proudhon takes this narrow juridical form of commodity society and mistakes it for absolute liberty, imagining it can replace all public administration, law, and class power.",
+    "context": "Proudhon outlined his contract theory in General Idea of the Revolution in the Nineteenth Century (1851).",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-5-6",
+    "targetText": "Thus \"No more parties! No politics!\" when it is a question of the class struggle : and \"Hurrah for politics! Hurrah for electoral agitation! Hurrah for State interference!\" when it is a question of realizing the vapid and meagre Utopia of Proudhon!",
+    "summary": "Exposes the contradiction between Proudhon's anti-statist slogans and his practical appeals to state intervention.",
+    "explanation": "Despite denouncing the State as a fiction, Proudhon urged the Provisional Government to guarantee 5 percent interest to businesses and called on workers' associations to contest the 1852 elections to enact his credit scheme. Theoretically, his federalism merely replaced one centralized state with many small local states.",
+    "context": "Plekhanov closes the chapter by quoting Friedrich Engels' Anti-Duhring to contrast Proudhon's federalism with the Marxist view that a proletarian state withers away only after socializing production and abolishing classes.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  }
+]

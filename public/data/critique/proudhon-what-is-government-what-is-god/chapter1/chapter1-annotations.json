@@ -1,0 +1,62 @@
+[
+  {
+    "id": "proudhon-gov-god-ch1-1",
+    "targetText": "Philosophy is as incapable of demonstrating Government as it is of proving God. Authority, like Divinity, is not a matter of knowing; it is, I repeat, a matter of faith.",
+    "explanation": "Proudhon begins from philosophical idealism, treating the state as an article of blind faith rather than a concrete historical institution. As Lenin explains in The State and Revolution, the state is not an inexplicable mystery; it is a real apparatus of armed force and bureaucracy that arises whenever society splits into irreconcilable classes.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "proudhon-gov-god-ch1-2",
+    "targetText": "Thus, morals, justice, order, laws, are no longer things revealed from on high, imposed on our free will by a so-called creator, unknown, unintelligible; they are things that are as proper and essential as our faculties and organs, as our flesh and blood.",
+    "explanation": "While borrowing Ludwig Feuerbach and Immanuel Kant's insight that religion reflects human qualities, Proudhon replaces theological dogma with an equally ahistorical human nature. Historical materialism shows that morals, justice, and laws are not innate biological traits but superstructures shaped by specific modes of production and class rule.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "proudhon-gov-god-ch1-3",
+    "targetText": "Why do we believe in Government? From where, in human society, comes that idea of Authority, of Power; that fiction of a superior Person, called the State?",
+    "explanation": "Calling the state a fiction of the mind ignores the material prisons, courts, and armies that enforce bourgeois property relations. In Socialism and Religion, Lenin emphasizes that both ideological illusions and coercive state power are rooted in real economic exploitation, not mere misunderstandings in people's heads.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "proudhon-gov-god-ch1-4",
+    "targetText": "For all the rest, we do not accept the government of man by man, any more than the exploitation of man by man...",
+    "explanation": "By equating all political authority with exploitation, Proudhon leaves the working class without a political instrument to defeat the bourgeoisie. Engels refutes this stance in On Authority, proving that a victorious revolution must use organized proletarian power to suppress counterrevolution and coordinate modern industry.",
+    "topics": [
+      "Anarchism",
+      "Revolution",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "proudhon-gov-god-ch1-5",
+    "targetText": "In order to bring about the disengagement and realization of all these terms, until now shrouded beneath the old proprietary symbols, what must we do? Let the workers guarantee work and outlets to one another; to that end, let them accept, as currency, their reciprocal obligations.",
+    "explanation": "Here Proudhon reveals his petty-bourgeois reformism, proposing that workers overcome capitalism simply by exchanging mutual credit notes without seizing the means of production. In his Letter to J.B. von Schweitzer and The Poverty of Philosophy, Marx showed that altering credit and circulation leaves capitalist exploitation and wage labor completely intact.",
+    "topics": [
+      "Political Economy",
+      "Reform and Revisionism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "proudhon-gov-god-ch1-6",
+    "targetText": "Now, what is the formula of that political and liberal guarantee? presently, universal suffrage, later, free contract...",
+    "explanation": "Reducing political liberation to bourgeois universal suffrage and individual free contract reflects the standpoint of small proprietors rather than the industrial proletariat. Marx's The Eighteenth Brumaire of Louis Bonaparte demonstrates how universal suffrage under bourgeois rule served to consolidate reaction rather than emancipate the working class.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  }
+]

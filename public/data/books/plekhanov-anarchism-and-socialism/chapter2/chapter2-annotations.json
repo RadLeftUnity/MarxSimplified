@@ -1,0 +1,68 @@
+[
+  {
+    "id": "plekhanov-anarch-2-1",
+    "targetText": "The French Materialists of the 18th century while waging relentless war against all the \"infames\" whose yoke weighed upon the French of this period, by no means scorned the search after what they called \"perfect legislation,\" i.e., the best of all possible legislations, such legislation as should secure to \"human beings\" the greatest sum of happiness, and could be alike applicable to all existing societies, for the simple reason that it was \"perfect\" and therefore the most \"natural.\"",
+    "summary": "Links 18th-century French Materialism and Utopian Socialism through their shared quest for timeless, perfect legislation.",
+    "explanation": "Plekhanov begins by identifying a common idealist flaw in Enlightenment materialism and early socialism. Both schools treated social reform as a matter of discovering universal laws suited to an abstract humanity, rather than analyzing the specific economic conditions and class forces of a historical epoch.",
+    "context": "Thinkers like Baron d'Holbach and Claude Adrien Helvetius attacked feudal absolutism and clericalism in pre-revolutionary France using rationalist appeals to nature.",
+    "topics": [
+      "Theory and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-2-2",
+    "targetText": "If the \"philosophers\" in this branch of their investigations arrived at conclusions of incontestable though very relative value, they unconsciously owed this to the fact that they constantly abandoned their abstract standpoint of human nature in general, and took up that of a more or less idealized nature of a man of the Third Estate. This man \"felt\" and \"reasoned,\" after a fashion very clearly defined by his social environment. It was his \"nature\" to believe firmly in bourgeois property, representative government, freedom of trade (\"laissez faire, laissez passer!\" the \"nature\" of this man was always crying out), and so on.",
+    "summary": "Exposes how Enlightenment appeals to universal human nature actually masked the class interests of the rising bourgeoisie.",
+    "explanation": "Applying historical materialism, Plekhanov strips away the illusion of timeless reason. What French philosophers called eternal human nature was in fact the ideological reflection of the Third Estate, expressing the capitalist demand for free markets, private property, and constitutional rule against feudalism.",
+    "context": "Karl Marx and Friedrich Engels made a similar critique in The German Ideology and the Communist Manifesto, showing how rising classes present their particular interests as universal.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-2-3",
+    "targetText": "The Utopian is one who, starting from an abstract principle, seeks for a perfect social organization. The abstract principle which served as starting point of the Utopians was that of human nature.",
+    "summary": "Defines the Utopian method as deducing an ideal society from an abstract principle of human nature.",
+    "explanation": "Plekhanov gives a precise scientific definition of Utopianism so it is not reduced to a vague insult. Unlike scientific socialism, which studies real contradictions inside capitalism, Utopianism invents blueprints from fixed assumptions about human passions, character, or natural rights.",
+    "context": "Engels similarly contrasted Utopian and scientific socialism in Socialism, Utopian and Scientific (1880), which heavily influenced Plekhanov's framework.",
+    "topics": [
+      "Theory and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-2-4",
+    "targetText": "Men are born to command or to serve. We cannot wonder, therefore, if in society we see masters and servants, since human nature wills it so. It was all very well for La Bibliotheque Impartiale to repudiate these communist speculations. The point of view from which it itself looked upon social phenomena, the point of view of human nature, it had in common with the Utopian Morelly.",
+    "summary": "Shows that conservative defenders of class hierarchy used the exact same human-nature abstraction as the Utopians.",
+    "explanation": "Because human nature is an empty abstraction, it can be filled with opposite political conclusions. Both Morelly's egalitarian communism and his conservative critics' defense of masters and servants rested on unhistorical assertions about what human beings supposedly are by nature.",
+    "context": "In 1753, the French journal La Bibliotheque Impartiale attacked Morelly's communist work Basiliade by claiming inequality was rooted in natural human laziness and subordination.",
+    "topics": [
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-2-5",
+    "targetText": "Either human nature is, as Morelly thought, invariable, and then it explains nothing in history, which shows us constant variations in the relations of man to society; or it does vary according to the circumstances in which men live, and then, far from being the cause, it is itself the effect of historical evolution.",
+    "summary": "States the logical dilemma that destroys human nature as an explanation for historical change.",
+    "explanation": "Plekhanov sharpens the materialist critique into a decisive either-or. An unchanging human nature cannot account for changing social institutions, while a changing human nature requires an explanation of the material environment that transforms it. Pre-Marxist thinkers lacked a scientific account of how social environments evolve.",
+    "context": "This builds directly on Marx's Theses on Feuerbach (1845), which argued that human essence is not an abstraction inherent in each individual, but the ensemble of social relations.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-2-6",
+    "targetText": "Before we leave them let us remind the reader that in human nature, an extremely thin and therefore not very satisfying abstraction, the Utopians really appealed, not to human nature in general, but to the idealized nature of the men of their own day, belonging to the class whose social tendencies they represented.",
+    "summary": "Concludes that Utopian appeals to human nature unconsciously reflected the social tendencies of their own era and class.",
+    "explanation": "Plekhanov sets up the transition to scientific socialism and anarchism. Just as Utopian socialists saw real social conditions only dimly through the veil of human nature, later anarchist theorists would repeat this error while claiming to break with all dogma.",
+    "context": "In later chapters, Plekhanov uses this exact diagnostic tool to expose Max Stirner and Pierre-Joseph Proudhon as petty-bourgeois Utopians.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  }
+]

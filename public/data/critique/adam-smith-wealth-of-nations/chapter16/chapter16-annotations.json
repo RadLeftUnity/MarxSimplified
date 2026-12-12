@@ -1,0 +1,56 @@
+[
+  {
+    "id": "crit-smith-16-1",
+    "targetText": "There is one sort of labour which adds to the value of the subject upon which it is bestowed: there is another which has no such effect. The former, as it produces a value, may be called productive; the latter, unproductive labour. Thus the labour of a manufacturer adds, generally, to the value of the materials which he works upon, that of his own maintenance, and of his master's profit.",
+    "summary": "Smith defines productive labor as labor that reproduces the value of the worker's wages plus a profit for the capitalist employer.",
+    "context": "In Theories of Surplus Value, Marx celebrated this definition as one of Smith's greatest scientific insights. Under capitalism, \"productive\" does not mean socially useful in the abstract; it specifically means labor exchanged directly with capital to produce surplus value. Smith's second, conflicting criterion, that labor must be embodied in a durable material commodity, was later corrected by Marx, who showed that workers in capitalist transport or commercial services can also be exploited to generate surplus value.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-16-2",
+    "targetText": "The sovereign, for example, with all the officers both of justice and war who serve under him, the whole army and navy, are unproductive labourers. They are the servants of the public, and are maintained by a part of the annual produce of the industry of other people.",
+    "summary": "Smith classifies the monarch, judiciary, army, navy, clergy, and state officials as unproductive laborers supported by the surplus of productive workers.",
+    "context": "This bold polemic expressed the revolutionary anti-feudal stance of the rising industrial bourgeoisie, attacking aristocratic courts, standing armies, and established churches as parasitic drains on production. Once the bourgeoisie consolidated power, however, vulgar economics abandoned Smith's candor and reclassified police, judges, and financiers as \"productive\" contributors to national income, obscuring how the bourgeois state apparatus lives off surplus value extracted from the working class.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-16-3",
+    "targetText": "Parsimony, and not industry, is the immediate cause of the increase of capital. Industry, indeed, provides the subject which parsimony accumulates. But whatever industry might acquire, if parsimony did not save and store up, the capital would never be the greater.",
+    "summary": "Smith attributes the growth of capital primarily to the moral virtue of capitalist parsimony rather than to labor.",
+    "context": "In Capital, Volume I, Marx dismantled this \"abstinence\" myth of accumulation. Capital does not grow because capitalists heroically pinch pennies; it grows through the capitalization of unpaid surplus value produced by wage workers. Whether a capitalist consumes lavishly or reinvests, the entire accumulated fund originates in the surplus labor of the proletariat, which the capitalist is driven by competition to reinvest under pain of ruin.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Idealism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-16-4",
+    "targetText": "What is annually saved is as regularly consumed as what is annually spent, and nearly in the same time too; but it is consumed by a different set of people.",
+    "summary": "Smith argues that money saved and invested as capital is immediately spent on productive workers rather than hoarded out of circulation.",
+    "context": "This formulation became a cornerstone of Say's Law, the bourgeois dogma that all savings automatically translate into investment and that general overproduction is impossible. Marx refuted this in Capital, Volume II and Theories of Surplus Value, proving that the separation of purchase and sale in money circulation always contains the possibility of crisis. Capitalists do not automatically hire workers with every saved penny; when profitability falls, money is hoarded and workers are thrown into unemployment.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-16-5",
+    "targetText": "Great nations are never impoverished by private, though they sometimes are by public prodigality and misconduct. The whole, or almost the whole public revenue, is in most countries employed in maintaining unproductive hands.",
+    "summary": "Smith contends that private capitalists always enrich society on balance, whereas state spending threatens national wealth through unproductive expenditure.",
+    "context": "Smith treats the state as an external, wasteful intruder upon private accumulation, ignoring how the bourgeois state's wars, colonial conquests, and public debts actively served as levers of primitive accumulation for British capital. Far from being purely \"unproductive\" for the bourgeoisie, military spending and state debt forged global markets, crushed working-class resistance, and guaranteed monopoly profits.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  }
+]

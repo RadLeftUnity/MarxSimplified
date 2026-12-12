@@ -1,0 +1,166 @@
+[
+  {
+    "id": "crit-rand-1-1",
+    "targetText": "Political economy came into prominence in the nineteenth century, in the era of philosophy's post-Kantian disintegration, and no one rose to check its premises or to challenge its base. Implicitly, uncritically, and by default, political economy accepted as its axioms the fundamental tenets of collectivism.",
+    "summary": "Rand opens with an idealist narrative, claiming that classical political economy failed because nineteenth-century philosophy disintegrated into Kantianism and uncritically adopted collectivism.",
+    "context": "In The German Ideology, Marx and Engels demonstrated that economic theories and philosophical systems do not float above society as independent causes; they reflect concrete material relations of production. Classical political economy, from Adam Smith to David Ricardo, was not collectivist; it was the theoretical expression of the rising industrial bourgeoisie fighting feudal restrictions, which later turned into vulgar apologetics once the proletariat emerged as a revolutionary class.",
+    "topics": [
+      "Idealism",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-rand-1-2",
+    "targetText": "The concept Of man as a free, independent individual profoundly alien to the culture of Europe. It was a tri culture down to its roots; in European thinking, the tribe w the entity, the unit, and man was only one of its expendab cells.",
+    "summary": "Rand caricatures all pre-capitalist European history as a monolithic tribalism, blaming culture and ideas for feudal bondage while crediting capitalism with inventing individual freedom.",
+    "context": "Historical materialism shows that feudalism was not a matter of Europeans holding tribal ideas; it was a specific mode of production based on landed property and extra-economic coercion of serfs by a feudal nobility. As Marx noted in the Grundrisse, the isolated, self-sufficient individual of bourgeois theory is itself a late historical product of developed commodity exchange and socialized labor, not a timeless starting point suppressed by tribal culture.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-rand-1-3",
+    "targetText": "the institution of private property, in the full, legal meaning of the term, was brought into existence only by capitalism. In the pre-capitalist eras, private property existed de facto, but not de jure, i.e., by custom and sufferance, not by right or by law. In law and in principle, all property belonged to the head of the tribe, the king, and was held only by his permisSion, which could be revoked at any time, at his pleasure.",
+    "summary": "Rand asserts that legal private property did not exist before capitalism because monarchs theoretically held ultimate title over all land and estates.",
+    "context": "This claim collapses thousands of years of class society into absolute monarchy. Slave-owning Rome developed an extensive legal code of private property (dominium) centuries before capitalism, and feudalism was structured around layered hereditary property rights, charters, and guild monopolies. What capitalism actually introduced was bourgeois private property in the means of production, freed from feudal obligations and built upon the violent expropriation of the peasantry's common lands.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-rand-1-4",
+    "targetText": "Thus Europe's thinkers did not notice the fact that during the nineteenth century, the galley slaves had been replaced by the inventors of steamboats, and the village blacksmiths by the owners of blut furnace, and they went on thinking in such terms (such contradictions in terms) as \"wage slavery\" or \"the antisocial selfishnes of industrialists who take so much from society without giving anything in retum\": on the unchallenged axiom that wealth is an anonymous, social, tribal product.",
+    "summary": "Rand dismisses the concept of wage slavery as a contradiction in terms, claiming industrialists replaced galley slaves with inventors and furnace owners.",
+    "context": "Galley slaves and village blacksmiths were not replaced by steamboat inventors and furnace owners; they were replaced by a propertyless industrial proletariat working in factories and mines owned by capitalists. In Wage-Labour and Capital, Marx explained why wage labor is a form of slavery. While a chattel slave is sold once and for all, the wage worker is forced by lack of means of subsistence to sell their labor power piecemeal to the capitalist class as a whole.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-rand-1-5",
+    "targetText": "There is, of course, no such thing as a \"social surplus.\" All wealth is produced by somebody and belongs to somebody.",
+    "summary": "Rand denies the existence of a social surplus, insisting that all wealth is strictly individual in both origin and ownership.",
+    "context": "Marxist political economy defines surplus product and surplus value precisely as the output produced by workers beyond what is required to reproduce their own labor power. Under capitalism, production is thoroughly socialized, involving thousands of interconnected workers across supply chains, yet appropriation remains private. Denying the social surplus simply hides the mechanism by which the capitalist class appropriates unpaid labor.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-rand-1-6",
+    "targetText": "A process of thought is an enormously complex process Of identification and integration, which only an individual mind can perform. lhere is no euch thing as a collecüve brain.",
+    "summary": "From the biological fact that brains are individual organs, Rand leaps to the conclusion that production and knowledge are purely individual achievements.",
+    "context": "Individual cognition always relies on accumulated social knowledge, language, tools, and cooperative labor inherited from past and present generations. In Capital, Volume I, Marx showed that capitalist manufacturing and modern industry multiply productivity precisely through cooperation and the collective worker, turning science and socialized labor into powers of capital that the individual isolated producer could never achieve alone.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-rand-1-7",
+    "targetText": "In regard to political economy, this last requires special emphasis: man has to work and produce in order to support his life. He has to support his life by his own effort and by the guidance of his own mind. If he Cannot dispose of the product of his effort, he cannot dispose of his effort; if he cannot dispose of his effort, he Cannot dispose of his life.",
+    "summary": "Rand derives capitalist property rights from an individual's right to keep the product of their own labor.",
+    "context": "This argument contains a fatal contradiction for capitalism itself. If every producer has a moral right to the full product of their own effort, then capitalism violates that right daily, because wage workers do not own the commodities they produce; the capitalist owns them and pays workers only the value of their labor power. As Marx noted in the Communist Manifesto, capitalism abolishes hard-won, self-earned personal property for nine-tenths of society in order to concentrate means of production in the hands of a tiny bourgeoisie.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-rand-1-8",
+    "targetText": "In a capitalist society, all human relationships are voluntary. Men are free to cooperate or not, to deal with One another or not, as their own individual judgments, convictions, and interests dictate. They can deal with one another only in terms of and by means Of reason, i.e„ by means of discussion. persuasion, and contractual agreement, by voluntary choice to mutual benefit.",
+    "summary": "Rand defines capitalism as a realm of pure voluntary exchange devoid of physical force or coercion.",
+    "context": "This idealized picture erases both the violent birth of capitalism and its daily structural compulsion. In Capital, Volume I, Part VIII, Marx documented how primitive accumulation relied on bloody state violence, enclosures, colonial plunder, and the transatlantic slave trade to separate producers from the land. Once that separation is complete, economic compulsion replaces direct chains, leaving workers free only to choose which capitalist will exploit them or starve.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "crit-rand-1-9",
+    "targetText": "\"The common good\" (or •the public interest\") is an undefined and undefinable concept: there is no such entity as \"the tribe\" or \"the public\"; the tribe (or the public or society) is only a number of individual men. Nothing can be good for the tribe as such; \"good\" and \"value\" pertain only to a living organism: to an individual living organism: not to a disembodied aggregate of relationships.",
+    "summary": "Rand rejects the concept of the common good as meaningless mysticism, arguing that society is merely a collection of isolated individuals.",
+    "context": "While Marxism also criticizes the bourgeois fiction of a 'public interest' that hides irreconcilable class antagonisms, it does so from the opposite direction. Society is not a disembodied mystical entity, nor is it an atomized heap of individuals; it is the ensemble of real social and class relations. Under capitalism, the 'common good' serves as an ideological cover for bourgeois class rule, whereas under socialism, collective ownership aligns social production with the material needs of the working majority.",
+    "topics": [
+      "Idealism",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-rand-1-10",
+    "targetText": "If he believes that the beneficiaries of such actions are irrelevant (or interchangeable), he will regard wholesale slaughter as his moral duty in the service of a \"higher\" good. It is the intrinsic theory of values that produces a Robespierre, a Lenin, a Stalin, or a Hitler. It is not an accident that Eichmann was a Kantian.",
+    "summary": "Rand lumps Lenin and Stalin together with Hitler and Eichmann, blaming revolutionary socialism and fascism alike on an abstract philosophical error called the intrinsic theory of values.",
+    "context": "Equating Marxist-Leninist revolutions with fascism is classic Cold War anti-communist propaganda that ignores material history and class content. Fascism was the open terrorist dictatorship of the most reactionary finance capital, unleashed to crush the working-class movement and wage imperialist war. By contrast, the Bolshevik Revolution overthrew landlord-capitalist rule, ended Russia's participation in the imperialist slaughter of World War I, and mobilized the Soviet working class to defeat Nazi Germany.",
+    "topics": [
+      "Idealism",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-rand-1-11",
+    "targetText": "Of value to whom? And, within the broad field of objectivity, the market value of a product does not reflect its philosophically objective value, but only its socially objective value.",
+    "summary": "Rand invents the term socially objective value to rescue market prices from the charge of subjectivism while denying any intrinsic or labor-based measure of value.",
+    "context": "By defining market price as the sum of individual buyer judgments, Rand simply repackages bourgeois subjective utility theory under an objective-sounding label. As Marx showed in Capital and Value, Price and Profit, market prices fluctuate around values determined by the socially necessary labor time required for production. Furthermore, 'market judgments' are never equal votes; they are weighted by class purchasing power, so luxury goods for billionaires outweigh basic necessities for the poor.",
+    "topics": [
+      "Political Economy",
+      "Idealism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-rand-1-12",
+    "targetText": "(The small minority of adults who are unable rather than unwilling to work, have to rely on voluntary charity; misfortune is not a claim to slave labor; there is no such thing as the right to consume, control, and destroy those without whom one would be unable to survive. As to depressions and mass unemployment, they are not caused by the free market, but by government interference into the economy.)",
+    "summary": "Rand relegates the disabled and elderly to private charity while asserting that economic depressions and mass unemployment are caused solely by government interference.",
+    "context": "Historical evidence refutes the claim that laissez-faire markets are immune to crises. Throughout the nineteenth century, when state regulation was minimal, capitalism suffered severe periodic crashes in 1825, 1837, 1847, 1857, 1873, and 1893. As Marx and Engels explained in the Communist Manifesto and Capital, crises of overproduction are rooted in the fundamental contradiction between socialized production and private appropriation, alongside the falling rate of profit and the reserve army of the unemployed.",
+    "topics": [
+      "Crises of Capitalism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-rand-1-13",
+    "targetText": "The man at the top of the intellectual pyramid contributes the most to all those below him, but gets nothing except his material payment, receiving no intellectual bonus from others to add to the value of his time. The man at the bottom who, left to himself, would starve in his hopeless ineptitude, contributes nothing to those above him, but receives the bonus of all of their brains. Such is the nature of the \"competition\" between the stro and the weak of the intellect. Such is the attern \"exploitation\" for which you have damned tle strong.",
+    "summary": "Quoting her novel Atlas Shrugged, Rand portrays capitalists as intellectual titans who carry helpless workers on their backs, inverting exploitation into benevolence.",
+    "context": "This elitist mythology confuses capitalist ownership with scientific and engineering labor. In modern industry, scientists, engineers, and technicians are themselves salaried employees whose inventions are patented and owned by corporate shareholders. Meanwhile, as Lenin emphasized in Imperialism, the Highest Stage of Capitalism, the actual owners of capital increasingly become parasitic coupon-clippers divorced from production, living off dividends and surplus value created by the collective working class.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-rand-1-14",
+    "targetText": "America's abundance was not created by public sacrifices to \"the common good,\" but by the productive genius of free men who pursued their own personal interests and the making of their own private fortunes. did not starve the people to pay for America's industrialization. They gave the people better jobs, higher wages, and cheaper goods with every new machine they invented, with every scientific discovery or technological advance: and thus the whole country was moving forward and profiting, not suffering, every step Of the way.",
+    "summary": "Rand presents United States industrialization as a peaceful, mutually beneficial triumph of individual entrepreneurs without suffering or coercion.",
+    "context": "This sanitized narrative erases the actual material foundations of United States capitalism. American capital accumulation depended on the genocidal dispossession of Indigenous nations, centuries of chattel slavery in the cotton economy that fueled early industrial banking and textiles, brutal suppression of strikes by state militias and private armies, and imperialist expansion across Latin America and the Pacific. Any wage gains won by industrial workers were wrested from capitalists through militant labor organization, not gifted voluntarily.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Class Struggle",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-rand-1-15",
+    "targetText": "Thus, what existed in practice, in the nineteenth century, was not pure capitalism, but variously mixed economies. Since controls necessitate and breed further controls, it was the statist element of the mixtures that wrecked them; it was the free, capitalist element that took the blame.",
+    "summary": "Rand concludes that pure laissez-faire capitalism has never actually been tried, blaming every historical failure, monopoly, and crisis on state interference.",
+    "context": "This defense treats capitalism as an untestable Platonic ideal rather than a real historical mode of production. In reality, the capitalist state has never been an external intruder into a pure market; from the start, the bourgeoisie used state power to enforce property titles, crush labor unions, subsidize railroads and industry, and wage imperialist wars for markets. As Lenin demonstrated in Imperialism, free-competition capitalism inevitably concentrates capital into monopolies that fuse with the state, making Rand's pure capitalism a historical impossibility.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Crises of Capitalism",
+      "Idealism"
+    ]
+  }
+]

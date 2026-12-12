@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch8-1",
+    "targetText": "Under a system of perfectly free commerce, each country\nnaturally devotes its capital and labour to such employments as\nare most beneficial to each. This pursuit of individual advantage\nis admirably connected with the universal good of the whole.",
+    "explanation": "Ricardo idealizes capitalist world trade as a harmonious division of labor that benefits all nations equally. In Capital Vol. I and Vol. III, and later in Rosa Luxemburg's The Accumulation of Capital, Marxists demonstrate that international trade under capitalism is driven by uneven development, colonial coercion, and the ruin of non-capitalist handicrafts, locking weaker nations into subordinate roles.",
+    "topics": ["Imperialism and Colonialism", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch8-2",
+    "targetText": "Foreign trade, then, though highly beneficial to a country,\nas it increases the amount and variety of the objects on which\nrevenue may be expended, and affords, by the abundance and\ncheapness of commodities, incentives to saving, and to the\naccumulation of capital, has no tendency to raise the profits of\nstock, unless the commodities imported be of that description on\nwhich the wages of labour are expended.",
+    "explanation": "Ricardo rightly sees that foreign trade only raises the domestic profit rate when cheaper imported food or clothing lowers the value of labor-power. Yet he ignores how cheap imported raw materials also cheapen constant capital and raise the rate of profit, a crucial counter-tendency to the falling rate of profit that Marx analyzes in Capital Vol. III.",
+    "topics": ["Political Economy", "Capitalist Exploitation", "Wage Labor"]
+  },
+  {
+    "id": "ricardo-ppe-ch8-3",
+    "targetText": "The\nlabour of 100 Englishmen cannot be given for that of 80\nEnglishmen, but the produce of the labour of 100 Englishmen may\nbe given for the produce of the labour of 80 Portuguese, 60\nRussians, or 120 East Indians.",
+    "explanation": "Ricardo observes that international trade allows unequal quantities of national labor to exchange against one another because capital and labor do not move freely across borders. In Capital Vol. III, Marx explains that the more industrially advanced country sells its commodities above their individual value yet below their international competitors' prices, systematically extracting surplus profit from less developed nations.",
+    "topics": ["Imperialism and Colonialism", "Capitalist Exploitation", "Political Economy"]
+  }
+]

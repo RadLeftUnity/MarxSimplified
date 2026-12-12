@@ -1,0 +1,41 @@
+[
+  {
+    "id": "malthus-pop-ch21-1",
+    "targetText": "On the labouring classes, therefore, the effects of opening our ports for the free importation of foreign corn, will be greatly to lower their wages, and to subject them to much greater fluctuations of price.",
+    "explanation": "Malthus tries to frighten the working class into supporting protectionist tariffs that keep bread artificially expensive, claiming that high grain prices guarantee high money wages. In Capital, Volume I and his speeches on free trade, Marx exposes this deception, showing that landlords wanted dear corn to inflate ground rent, while industrialists wanted cheap corn to lower the value of labor power and raise surplus value; neither faction acted in the interests of the proletariat.",
+    "topics": [
+      "Wage Labor",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch21-2",
+    "targetText": "Of the class of landholders, it may be truly said, that though they do not so actively contribute to the production of wealth, as either of the classes just noticed, there is no class in society whose interests are more nearly and intimately connected with the prosperity of the state.",
+    "explanation": "Here Malthus drops all disguise and openly identifies the welfare of the British state with the parasitic class of non-producing landlords. In The Accumulation of Capital, Rosa Luxemburg highlights this passage and Malthus's broader Corn Law advocacy to prove that his entire political economy was crafted to defend aristocratic ground rent and state-backed unearned income.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch21-3",
+    "targetText": "Every five thousand pounds laid out on the land, not only repays the usual profits of stock, but generates an additional value, which goes to the landlord. And this additional value is not a mere benefit to a particular individual, or set of individuals, but affords the most steady home demand for the manufactures of the country, the most effective fund for its financial support, and the largest disposable force for its army and navy.",
+    "explanation": "Malthus celebrates ground rent as a magical gift of nature that sustains national demand, taxes, and military power, concealing that rent is simply a portion of surplus value extracted from agricultural wage laborers. Rosa Luxemburg refutes this argument in The Accumulation of Capital, showing that Malthus invents an economic justification for landlord parasitism by pretending their luxury spending solves capitalist realization crises.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Crises of Capitalism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch21-4",
+    "targetText": "But certainly the legislature has nothing to do with securing to any classes of its subjects a particular rate of profits in their different trades. This is not the province of a government; and it is unfortunate that any language should be used which may convey such an impression, and make people believe that their rulers ought to listen to the accounts of their gains and losses.",
+    "explanation": "While urging Parliament to enact an eighty-shilling corn tariff that directly guarantees landlord rents and agrarian profits, Malthus advises politicians to disguise this class legislation as neutral national security. Lenin's analysis of the bourgeois state shows that ruling classes routinely mask naked economic self-interest behind appeals to national independence and public order.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  }
+]

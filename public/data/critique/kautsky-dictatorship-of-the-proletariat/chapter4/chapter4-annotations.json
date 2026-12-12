@@ -1,0 +1,31 @@
+[
+  {
+    "id": "kautsky-dop-ch4-1",
+    "targetText": "The control of the Government is the most important duty of Parliament, and in this it can be replaced by no other institution.",
+    "explanation": "This assertion directly contradicts Marx and Lenin on the nature of proletarian state power. In *The State and Revolution*, Lenin cites Marx's *The Civil War in France* to show that the Paris Commune replaced bourgeois parliamentarism with a working body combining legislative and executive power, because bourgeois parliaments merely serve as a screen behind which the real bureaucratic and military machinery operates.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "kautsky-dop-ch4-2",
+    "targetText": "Before the united pressure of the other classes, which may include the landed gentry, the lower clergy, the industrial capitalists, the absolute regime must give way. In a greater or lesser degree it must concede freedom of the Press, of public meeting, of organisation, and a Parliament.",
+    "explanation": "Kautsky treats the constitutional compromises of bourgeois revolutions as a permanent model of class-neutral progress. In *The Proletarian Revolution and the Renegade Kautsky*, Lenin stresses that bourgeois parliamentarism and formal liberties were shaped to protect capitalist property, and that even under universal suffrage the bourgeoisie retains decisive control through wealth, the press, and the state bureaucracy.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "kautsky-dop-ch4-3",
+    "targetText": "In capitalist society, with its constantly changing conditions, the classes cannot be stereotyped in fixed grooves. All social conditions are in a state of flux.",
+    "explanation": "By blurring class boundaries into a \"formless fluctuating mass,\" Kautsky weakens the Marxist concept of the proletariat as a distinct exploited class with irreconcilable interests against the bourgeoisie. This theoretical vagueness underpins his later claim that the proletariat cannot be clearly defined for Soviet suffrage and should instead dissolve into general bourgeois citizenship.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism",
+      "Reform and Revisionism"
+    ]
+  }
+]

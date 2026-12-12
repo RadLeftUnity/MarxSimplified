@@ -1,0 +1,73 @@
+{
+  "id": "proudhon-circulation-of-capital",
+  "title": "Interest and Principal: The Circulation of Capital",
+  "author": "Pierre-Joseph Proudhon",
+  "year": "1849",
+  "difficulty": "Medium",
+  "readingTime": "10 mins",
+  "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/subject/economics/proudhon/1849/the-circulation-of-capital-not-capital.html",
+  "isCritique": true,
+  "ideology": "Anarchism",
+  "subject": "Anarchism",
+  "tags": [
+    "Critique",
+    "Anarchism"
+  ],
+  "context": "Published in 1849 in La Voix du Peuple as part of Pierre-Joseph Proudhon's debate with bourgeois laissez-faire economist Frederic Bastiat, this text argues that interest on loans is robbery and proposes abolishing interest through gratuitous public credit and a single tax on capital. It is included in the Critique archive to examine petty-bourgeois mutualist economics alongside Marxist political economy.",
+  "relatesToToday": "Demonstrates why monetary and banking reforms alone (such as zero-interest credit schemes or currency tinkering) cannot end capitalist exploitation while private ownership of production and wage labor remain intact.",
+  "keyTakeaways": [
+    "Proudhon locates exploitation in lending at interest and circulation rather than in the extraction of unpaid surplus-value during production.",
+    "He adopts J.B. Say's vulgar economic premise that circulation and transport themselves create value, confusing exchange with production.",
+    "His proposed remedy of free credit and banking reform leaves industrial capital, wage labor, and the bourgeois state untouched."
+  ],
+  "suggestedReads": [
+    {
+      "title": "The Housing Question (Part 1: How Proudhon Solves the Housing Question)",
+      "author": "Friedrich Engels",
+      "bookId": "the-housing-question",
+      "chapterId": "part-1",
+      "annotationId": "ann-hq-ch2-surplus-value-basic-evil",
+      "reason": "Directly refutes Proudhon's proposal to abolish interest and substitute moralistic attacks on rent and credit for the abolition of surplus-value."
+    },
+    {
+      "title": "Grundrisse (Chapter on Money)",
+      "author": "Karl Marx",
+      "bookId": "grundrisse",
+      "chapterId": "chapter-on-money",
+      "reason": "Dismantles Proudhonian credit and labor-money reform schemes, showing why monetary circulation cannot overcome contradictions rooted in commodity production."
+    },
+    {
+      "title": "Capital: Volume 1 (Commodities)",
+      "author": "Karl Marx",
+      "bookId": "das-kapital-vol-1",
+      "chapterId": "commodities",
+      "annotationId": "das-kapital-vol-1-commodities-ann-1",
+      "reason": "Establishes the labor theory of value and explains why value originates in socially necessary labor-time rather than circulation."
+    },
+    {
+      "title": "Value, Price and Profit (Production and Wages)",
+      "author": "Karl Marx",
+      "bookId": "value-price-profit",
+      "chapterId": "production-and-wages",
+      "reason": "Explains concisely how surplus-value is generated in the production process through unpaid labor, not by cheating or interest in exchange."
+    },
+    {
+      "title": "Capital: Volume 3 (Cost-Price and Profit)",
+      "author": "Karl Marx",
+      "bookId": "das-kapital-vol-3",
+      "chapterId": "cost-price-and-profit",
+      "annotationId": "das-kapital-vol-3-cost-price-and-profit-ann-1",
+      "reason": "Shows how surplus-value splits into industrial profit, commercial profit, interest, and ground rent, exposing why attacking interest alone leaves exploitation intact."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "interest-and-principal",
+      "title": "Interest and Principal (1849)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

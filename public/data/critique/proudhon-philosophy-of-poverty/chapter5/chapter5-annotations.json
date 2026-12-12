@@ -1,0 +1,89 @@
+[
+  {
+    "id": "crit-proudhon-phil-5-1",
+    "targetText": "The introduction of machinery into industry is accomplished in opposition to the law of division, and as if to reestablish the equilibrium profoundly compromised by that law.",
+    "summary": "Proudhon treats machinery as an abstract logical antithesis sent to restore equilibrium against the division of labor.",
+    "context": "In The Poverty of Philosophy (1847), Marx refuted this neat dialectical schema. Machinery did not arise to heal the division of labor; under capitalism, mechanized factories arose out of manufacture and intensified the technical division of labor, subjugating workers even more completely to capital.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-2",
+    "targetText": "To us, on the contrary, facts are not matter, : for we do not know what the word matter means, : but visible manifestations of invisible ideas.",
+    "summary": "Proudhon explicitly rejects materialism, claiming matter is unknowable and reducing real economic facts to expressions of invisible ideas.",
+    "context": "This is textbook subjective idealism and agnosticism. As Engels in Ludwig Feuerbach and Lenin in Materialism and Empirio-criticism demonstrated, denying objective material reality reduces science to mental constructs and leaves the door open to mysticism.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-3",
+    "targetText": "In society the incessant appearance of machinery is the antithesis, the inverse formula, of the division of labor; it is the protest of the industrial genius against parcellaire and homicidal labor. What is a machine, in fact? A method of reuniting divers particles of labor which division had separated.",
+    "summary": "Proudhon imagines that machinery reunites fragmented labor and protests against deskilling.",
+    "context": "Marx proved the exact opposite in Capital (Vol. 1, Ch. 15). Under capitalist industry, machinery strips the remaining skill from the worker, transfers it to the automated mechanism, replaces adult artisans with cheaper child and female labor, and reduces the worker to a living appendage of the machine.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-4",
+    "targetText": "Today workmen's coalitions and strikes seem to have stopped throughout England, and the economists rightly rejoice over this return to order, - let us say even to common sense.",
+    "summary": "Proudhon joins bourgeois economists in celebrating the decline of strikes and workers' coalitions in England as a return to common sense.",
+    "context": "In The Poverty of Philosophy (Ch. 2, Section 5), Marx cited Proudhon's hostility to strikes to expose his petty-bourgeois fear of the proletariat. Far from being senseless, trade unions and strikes are the essential school of solidarity through which workers resist wage cuts and organize as a class.",
+    "topics": [
+      "Class Struggle",
+      "Anarchism",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-5",
+    "targetText": "With machinery and the workshop, divine right : that is, the principle of authority : makes its entrance into political economy.",
+    "summary": "Proudhon equates industrial coordination in the modern workshop with \"divine right\" and an abstract principle of authority.",
+    "context": "Engels directly answered this anarchist confusion in On Authority (1872). Large-scale industry, railways, and mechanized workshops require coordinated direction regardless of the social system; what makes factory authority oppressive under capitalism is private ownership and exploitation, not technical coordination.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-6",
+    "targetText": "How reconcile, in fact, this participation of the workman in the profits with the rights of inventors, contractors, and capitalists, of whom the first have to reimburse themselves for large outlays, as well as for their long and patient efforts; the second continually endanger the wealth they have acquired, and take upon themselves alone the chances of their enterprises, which are often very hazardous; and the third could sustain no reduction of their dividends without in some way losing their savings?",
+    "summary": "Proudhon defends the profit and dividend claims of capitalists and contractors as rightful rewards for risk and savings.",
+    "context": "This passage echoes standard bourgeois apologetics. In Capital, Marx demonstrated that capitalist \"savings\" and investment capital originate in previously extracted surplus-value, and that workers bear far greater risk through unemployment, injury, and poverty than capitalists do through market fluctuations.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-7",
+    "targetText": "Whatever the pace of mechanical progress; though machines should be invented a hundred times more marvellous than the mule-jenny, the knitting- machine, or the cylinder press; though forces should be discovered a hundred times more powerful than steam, : very far from freeing humanity, securing its leisure, and making the production of everything gratuitous, these things would have no other effect than to multiply labor, induce an increase of population, make the chains of serfdom heavier, render life more and more expensive, and deepen the abyss which separates the class that commands and enjoys from the class that obeys and suffers.",
+    "summary": "Proudhon claims that technological progress itself can never liberate humanity or increase leisure, inevitably worsening servitude.",
+    "context": "Marx drew a sharp line in Capital (Vol. 1, Ch. 15) between machinery as a productive force and its capitalist employment. Under capitalism, machinery lengthens the working day and intensifies exploitation; under socialism, socialized machinery shortens necessary labor-time and expands free time for all.",
+    "topics": [
+      "Historical Materialism",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-5-8",
+    "targetText": "Arrived at the second station of our Calvary, instead of abandoning ourselves to sterile contemplations, let us be more and more attentive to the teachings of destiny. The guarantee of our liberty lies in the progress of our torture.",
+    "summary": "Proudhon closes with religious fatalism, urging readers to accept capitalist exploitation as a providential Calvary that guarantees future liberty.",
+    "context": "Treating workers' suffering as a redemptive \"torture\" ordained by destiny disarms the working class. Marxism-Leninism rejects fatalistic endurance and teaches that liberty is won only through conscious, organized proletarian revolution to abolish capitalism.",
+    "topics": [
+      "Idealism",
+      "Anarchism",
+      "Class Struggle"
+    ]
+  }
+]

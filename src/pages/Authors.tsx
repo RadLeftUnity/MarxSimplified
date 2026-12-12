@@ -1,4 +1,5 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { User, BookOpen, ChevronLeft, ChevronRight, Tag, ArrowLeft } from 'lucide-react';
 import type { Book } from '../components/BookCard';
 import { authorsData } from '../data/authorsData';
@@ -24,21 +25,42 @@ export const Authors: React.FC<AuthorsProps> = ({
   onBack,
   progressMap: _progressMap = {},
 }) => {
-  const [selectedAuthorId, setSelectedAuthorId] = useState<string>(authorsData[0].id);
-  const [authorsPage, setAuthorsPage] = useState<number>(1);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const visibleAuthors = useMemo(
+    () => authorsData.filter((a) => !a.hiddenOnAuthorsPage),
+    []
+  );
+  const requestedAuthorId = searchParams.get('author') || '';
+  const initialIndex = visibleAuthors.findIndex((a) => a.id === requestedAuthorId);
+  const [selectedAuthorId, setSelectedAuthorId] = useState<string>(
+    initialIndex >= 0 ? visibleAuthors[initialIndex].id : (visibleAuthors[0]?.id || '')
+  );
+  const [authorsPage, setAuthorsPage] = useState<number>(
+    initialIndex >= 0 ? Math.floor(initialIndex / AUTHORS_PER_PAGE) + 1 : 1
+  );
   const [booksPage, setBooksPage] = useState<number>(1);
+
+  useEffect(() => {
+    if (!requestedAuthorId) return;
+    const idx = visibleAuthors.findIndex((a) => a.id === requestedAuthorId);
+    if (idx >= 0) {
+      setSelectedAuthorId(visibleAuthors[idx].id);
+      setAuthorsPage(Math.floor(idx / AUTHORS_PER_PAGE) + 1);
+      setBooksPage(1);
+    }
+  }, [requestedAuthorId, visibleAuthors]);
 
   // Active selected author profile
   const selectedAuthor = useMemo(() => {
-    return authorsData.find((a) => a.id === selectedAuthorId) || authorsData[0];
-  }, [selectedAuthorId]);
+    return visibleAuthors.find((a) => a.id === selectedAuthorId) || visibleAuthors[0];
+  }, [selectedAuthorId, visibleAuthors]);
 
   // Paginated authors list for left pane
-  const totalAuthorPages = Math.max(1, Math.ceil(authorsData.length / AUTHORS_PER_PAGE));
+  const totalAuthorPages = Math.max(1, Math.ceil(visibleAuthors.length / AUTHORS_PER_PAGE));
   const paginatedAuthors = useMemo(() => {
     const start = (authorsPage - 1) * AUTHORS_PER_PAGE;
-    return authorsData.slice(start, start + AUTHORS_PER_PAGE);
-  }, [authorsPage]);
+    return visibleAuthors.slice(start, start + AUTHORS_PER_PAGE);
+  }, [authorsPage, visibleAuthors]);
 
   // Associated books for selected author
   const associatedBooks = useMemo(() => {
@@ -47,7 +69,8 @@ export const Authors: React.FC<AuthorsProps> = ({
       const bAuthor = b.author.toLowerCase();
       const aName = selectedAuthor.name.toLowerCase();
       // Match partial names (e.g. Marx in Karl Marx & Friedrich Engels)
-      if (aName === 'karl marx') return bAuthor.includes('marx');
+      if (aName === 'karl marx') return bAuthor.includes('karl marx') || (bAuthor.includes('marx') && !bAuthor.includes('eleanor'));
+      if (aName === 'eleanor marx') return bAuthor.includes('eleanor');
       if (aName === 'friedrich engels') return bAuthor.includes('engels');
       if (aName === 'v.i. lenin') return bAuthor.includes('lenin');
       if (aName === 'mao zedong') return bAuthor.includes('mao');
@@ -72,6 +95,7 @@ export const Authors: React.FC<AuthorsProps> = ({
   const handleSelectAuthor = (authorId: string) => {
     setSelectedAuthorId(authorId);
     setBooksPage(1);
+    setSearchParams({ author: authorId }, { replace: true });
   };
 
   return (
@@ -90,7 +114,7 @@ export const Authors: React.FC<AuthorsProps> = ({
         <aside className="authors-left-pane">
           <div className="pane-header-title">
             <User className="pane-header-icon text-gold" />
-            <h3>Authors Index ({authorsData.length})</h3>
+            <h3>Authors Index ({visibleAuthors.length})</h3>
           </div>
 
           <div className="authors-cards-grid">

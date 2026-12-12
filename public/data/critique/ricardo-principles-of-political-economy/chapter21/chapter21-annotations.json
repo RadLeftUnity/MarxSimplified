@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch21-1",
+    "targetText": "Value, then, essentially differs from riches, for value\ndepends not on abundance, but on the difficulty or facility of\nproduction. The labour of a million of men in manufactures, will\nalways produce the same value, but will not always produce the\nsame riches.",
+    "explanation": "This crucial distinction separates use value from exchange value, refuting vulgar economists like Say who conflate utility with value. In Capital Vol. I, Chapter 1, Marx builds upon Ricardo's insight by uncovering the dual character of labor itself, showing that concrete labor produces material riches (use values) while abstract labor creates value.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "ricardo-ppe-ch21-2",
+    "targetText": "By\nconstantly increasing the facility of production, we constantly\ndiminish the value of some of the commodities before produced,\nthough by the same means we not only add to the national riches,\nbut also to the power of future production.",
+    "explanation": "Ricardo notes that rising productivity devalues existing stocks of commodities even as it expands physical output. In Capital Vol. III, Marx develops this into a core mechanism of capitalist crisis, showing how rapid technological devaluation of fixed capital destroys individual capitals and triggers waves of bankruptcy.",
+    "topics": ["Crises of Capitalism", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch21-3",
+    "targetText": "That commodity is alone invariable, which at all times\nrequires the same sacrifice of toil and labour to produce it. Of\nsuch a commodity we have no knowledge, but we may hypothetically\nargue and speak about it, as if we had; and may improve our\nknowledge of the science, by shewing distinctly the absolute\ninapplicability of all the standards which have been hitherto\nadopted.",
+    "explanation": "Ricardo admits that no physical commodity can serve as an invariable measure of value because every product's labor time fluctuates. Marx resolves this problem in Capital Vol. I by showing that value is not a physical substance needing an unchanging yardstick, but a dynamic social relation measured by socially necessary labor time.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "crit-kropotkin-15-1",
+    "targetText": "Looking at society and its political organization from a different\nstandpoint than that of all the authoritarian schools : for we start from\na free individual to reach a free society, instead of beginning by the State to\ncome down to the individual : we follow the same method in economic\nquestions. We study the needs of the individuals, and the means by which they\nsatisfy them, before discussing Production, Exchange, Taxation, Government, and\nso on. At first sight the difference may appear trifling, but in reality it\nupsets all the canons of official Political Economy.",
+    "summary": "Kropotkin grounds economics in the abstract \"free individual\" and individual needs rather than social relations of production.",
+    "context": "In the Grundrisse and A Contribution to the Critique of Political Economy, Marx criticized starting from the isolated individual as an eighteenth-century bourgeois illusion. Human beings always produce within historically specific social and class relations, and their needs themselves are shaped by the level of the productive forces.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-15-2",
+    "targetText": "If you open the works of any economist you will find that he begins with\nPRODUCTION, i. e., by the analysis of the means employed nowadays for\nthe creation of wealth: division of labour, the factory, its machinery, the\naccumulation of capital. From Adam Smith to Marx, all have proceeded along\nthese lines.",
+    "summary": "Kropotkin lumps Marx together with bourgeois economists like Adam Smith for analyzing the mode of production first.",
+    "context": "Whereas Smith naturalized capitalist production as eternal, Marx analyzed capitalist production precisely to expose the historical origin of exploitation, surplus value, and class struggle. Starting with production is essential because you cannot reorganize consumption or distribution without transforming who owns and plans the means of production.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-15-3",
+    "targetText": "Take, for instance, over-production, a word which every day re-echoes in our\nears. Is there a single economist, academician, or candidate for academical\nhonours, who has not supported arguments, proving that economic crises are due\nto over-production : that at a given moment more cotton, more cloth, more\nwatches are produced than are needed! Have we not, all of us, thundered against\nthe rapacity of the capitalists who are obstinately bent on producing more than\ncan possibly be consumed!\n\nHowever, on careful examination all these reasonings prove unsound.",
+    "summary": "Kropotkin dismisses the concept of capitalist over-production crises as an illusion of bourgeois economists.",
+    "context": "Marx and Engels demonstrated in Capital and Socialism Utopian and Scientific that capitalist crises are crises of relative over-production, meaning more commodities are produced than can be sold at a profit because workers' wages are restricted by exploitation. Denying over-production obscures the anarchic, crisis-ridden laws of capital accumulation.",
+    "topics": [
+      "Political Economy",
+      "Planned Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-15-4",
+    "targetText": "Not only does the ever-growing need of comfort remain unsatisfied, but the\nstrict necessities of life are often wanting. Therefore, \"surplus\nproduction\" does not exist, at least not in the sense given to\nit by the theorists of Political Economy.",
+    "summary": "Kropotkin reduces capitalist crisis theory to simple under-consumption, missing the contradiction between social production and private appropriation.",
+    "context": "Marxism does not claim people have too many goods in absolute terms during a crisis. Rather, it shows that because production is governed by profit rather than a unified economic plan, capital periodically over-accumulates relative to profitable markets, proving the need for planned socialized production.",
+    "topics": [
+      "Political Economy",
+      "Planned Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-15-5",
+    "targetText": "Let us also observe that if the needs of the individual are taken as the\nstarting-point of our political economy, we cannot fail to reach Communism, an\norganization which enables us to satisfy all needs in the most thorough and\neconomical way. While if we start from our present method of production, and\naim at gain and surplus value, without asking whether our production\ncorresponds to the satisfaction of needs, we necessarily arrive at Capitalism,\nor at most at Collectivism : both being but two different forms of the\npresent wages' system.",
+    "summary": "Kropotkin treats communism as a logical deduction from starting with needs, and falsely equates socialist planning with profit-driven capitalism.",
+    "context": "Satisfying all social needs in the most economical way cannot happen spontaneously from consumer wishes; it requires balance sheets, proportional allocation of heavy and light industry, and centralized coordination of resources. By dismissing socialist accounting as identical to capitalism, Kropotkin leaves society with no practical mechanism to plan production.",
+    "topics": [
+      "Planned Economy",
+      "Socialist Construction",
+      "Anarchism"
+    ]
+  }
+]

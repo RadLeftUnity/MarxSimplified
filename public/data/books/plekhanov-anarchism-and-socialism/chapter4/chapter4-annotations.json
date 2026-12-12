@@ -1,0 +1,71 @@
+[
+  {
+    "id": "plekhanov-anarch-4-1",
+    "targetText": "For \"the first time\" Proudhon spoke of Anarchism was in his celebrated book, Qu'est-ce que le Proprieté, ou Recherches sur le principe du droit et du Gouvernement, the first edition of which had already appeared in 1840. It is true that he \"expounds\" very little of it here; he only devotes a few pages to it. And before he set about expounding the Anarchist theory \"in 1848,\" the job had already been done by a German, Max Stirner (the pseudonym of Caspar Schmidt) in 1845, in his book Der Einzige und sein Eigenthum. Max Stirner has therefore a well defined claim to be the father of Anarchism.",
+    "summary": "Corrects Kropotkin's timeline and identifies Max Stirner as the first systematic theorist of anarchism.",
+    "explanation": "At his 1883 Lyons trial, Peter Kropotkin credited Proudhon in 1848 with founding anarchism. Plekhanov sets the historical record straight, noting Proudhon's brief 1840 remarks and showing that Max Stirner's 1845 treatise provided the first full philosophical statement of anarchist individualism.",
+    "context": "Max Stirner (1806-1856) belonged to the Young Hegelian circle in Berlin; Marx and Engels devoted the largest section of The German Ideology to dismantling Der Einzige und sein Eigenthum.",
+    "topics": [
+      "Anarchism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-4-2",
+    "targetText": "God is only the product of phantasy, is only a spook. Agreed. But what is this humanity the love of which you prescribe to me? Is not this also a spook, an abstract thing, a creature of the imagination? Where is this humanity of yours? Where does it exist but in the minds of men, in the minds of individuals? The only reality, therefore, is the individual, with his wants, his tendencies, his will.",
+    "summary": "Traces how Stirner pushed Feuerbach's critique of religion to absolute egoism.",
+    "explanation": "Ludwig Feuerbach argued that God is an alienated projection of human essence, urging humanity to love itself instead. Stirner replied that \"Humanity\" is just another religious phantom ruling over concrete persons, concluding that only the individual Ego is real.",
+    "context": "Stirner's attack on Feuerbach marked the extreme limit of Young Hegelian philosophical radicalism before Marx's turn to historical materialism.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-4-3",
+    "targetText": "Every State is a despotism, whether it is the despotism of one or many, or whether, as one might suppose would be the case in a Republic, all are masters, i.e., one tyrannizes over the rest. For this is the case whenever a given law, the expressed will perhaps of some assemblage of the people, is immediately to become a law to the individual, which he must obey, and which it is his duty to obey.",
+    "summary": "Presents Stirner's rejection of all states, including democratic republics, as tyranny over the individual will.",
+    "explanation": "From his egoist premise, Stirner rejects even direct democracy because yesterday's collective decision binds today's individual. Plekhanov notes that this conclusion is an empty tautology once one declares \"I recognize nothing above myself,\" offering no concrete analysis of how states arise from class divisions.",
+    "context": "Marxists distinguish between the bourgeois state as an organ of class rule and proletarian democracy as the transition toward a classless society.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-4-4",
+    "targetText": "To begin with, the incontestable merit of Stirner consists in his having openly and energetically combatted the sickly sentimentalism of the bourgeois reformers and of many of the Utopian Socialists, according to which the emancipation of the proletariat would be brought about by the virtuous activity of \"devoted\" persons of all classes, and especially of those of the possessing-class.",
+    "summary": "Acknowledges Stirner's merit in mocking philanthropic illusions while noting his failure to grasp real class struggle.",
+    "explanation": "Plekhanov credits Stirner for recognizing that the poor create the wealth of the rich and cannot rely on the generosity of their exploiters. Yet because Stirner frames conflict as isolated Egos fighting other Egos, he cannot explain collective class solidarity or what follows after overthrowing the rich.",
+    "context": "Early 1840s German \"True Socialists\" often preached universal love across classes, which Marx and Engels also ridiculed in the Communist Manifesto.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-4-5",
+    "targetText": "Tom, Dick and Harry have relations with one another that do not depend upon the will of their \"Ego,\" but are imposed upon them by the structure of the society in which they live. To criticize social institutions in the name of the \"Ego,\" is therefore to abandon the only profitable point of view in the case, i.e., that of society, of the laws of its existence and evolution, and to lose oneself in the mists of abstraction. But it is just in these mists that the \"Nominalist\" Stirner delights. I am I : that is his starting-point; not I is not I : that is his result. I + I + I + etc. : is his social Utopia. It is subjective Idealism, pure and simple applied to social and political criticism. It is the suicide of idealist speculation.",
+    "summary": "Demonstrates that Stirner's concrete \"Ego\" is itself a pure subjective-idealist abstraction.",
+    "explanation": "Stirner imagined he was escaping abstractions like \"Man\" by starting from the individual Ego. Plekhanov replies that an Ego stripped of real social and economic relations is just as abstract as any mathematical unit, representing the final collapse of idealist philosophy.",
+    "context": "Published in the same year as Stirner's book (1845), Marx and Engels' The Holy Family already inaugurated the materialist dialectical critique of Young Hegelianism.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-4-6",
+    "targetText": "It is the soul of a producer of commodities that speaks through the mouth of Stirner. If he falls foul of the State, it is because the State does not seem to respect the \"property\" of the producers of commodities sufficiently.",
+    "summary": "Uncovers the petty-bourgeois class character behind Stirner's hatred of both the state and communism.",
+    "explanation": "Stirner attacks communism for supposedly turning everyone into beggars and insists that \"the Egoist behaves like an owner of property.\" Plekhanov points out that Stirner, who translated bourgeois economists J.B. Say and Adam Smith, voices the revolt of the small commodity producer against taxes, state regulation, and collective ownership.",
+    "context": "Stirner translated Jean-Baptiste Say's Traite d'Economie Politique Pratique (1845-1846) and Adam Smith's Wealth of Nations into German.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "crit-proudhon-phil-4-1",
+    "targetText": "Consequently, value appears successively under three aspects: useful value, exchangeable value, and synthetic, or social, value, which is true value. The first term gives birth to the second in contradiction to it, and the two together, absorbing each other in reciprocal penetration, produce the third",
+    "summary": "Proudhon forces economic categories into a mechanical thesis-antithesis-synthesis triad where concepts supposedly give birth to one another.",
+    "context": "In The Poverty of Philosophy (1847), Marx showed that Proudhon borrows Hegel's triadic jargon without Hegel's real content, turning historical modes of production into an imaginary logical progression where categories self-generate in the mind.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-2",
+    "targetText": "Division of labor, then, is the first phase of economic evolution as well as of intellectual development: our point of departure is true as regards both man and things, and the progress of our exposition is in no wise arbitrary.",
+    "summary": "Proudhon claims the division of labor is the primary historical and logical starting point from which subsequent economic phenomena evolve.",
+    "context": "Marx refuted this historical inversion in The Poverty of Philosophy. The modern workshop division of labor did not precede machinery, credit, or the world market as an abstract \"first phase\"; rather, capitalist manufacture presupposed accumulated merchant capital, colonial trade, and a dispossessed proletariat.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-3",
+    "targetText": "Division, in the absence of which there is no progress, no wealth, no equality, subordinates the workingman, and renders intelligence useless, wealth harmful, and equality impossible.",
+    "summary": "Proudhon frames the division of labor as an abstract law with a good side (wealth) and a bad side (subordination of the worker).",
+    "context": "In Capital (Vol. 1, Ch. 14), Marx distinguished between the general social division of labor and the capitalist division of labor inside the factory. It is not \"division\" in the abstract that degrades the worker, but the capitalist ownership of the means of production that turns cooperative labor into an instrument of capital.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-4",
+    "targetText": "A reduction in the price of the day's work, then, is necessary: so that the laborer, after having been afflicted in mind by a degrading function, cannot fail to be struck also in his body by the meagreness of his reward.",
+    "summary": "Proudhon treats falling wages as a necessary verdict of \"universal conscience\" against simplified, repetitive tasks.",
+    "context": "Marx proved in Capital and Wage-Labor and Capital that wages fall under capitalist manufacture not because society judges simple tasks unworthy, but because deskilling reduces the cost of reproducing labor-power and allows capitalists to replace skilled artisans with cheaper, more easily exploited workers.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-5",
+    "targetText": "God save me from predictions! but, in spite of my desire for the amelioration of the lot of the working class, I declare that it is impossible for strikes followed by an increase of wages to end otherwise than in a general rise in prices: that is as certain as that two and two make four.",
+    "summary": "Proudhon repeats the bourgeois economists' claim that strikes and wage increases inevitably trigger a general rise in prices and harm workers.",
+    "context": "Marx demolished this anti-union dogma in The Poverty of Philosophy (Ch. 2, Section 5) and Value, Price and Profit. A general rise in wages reduces the rate of capitalist profit rather than raising the general price level, and strikes are indispensable for uniting workers into a class-conscious force against capital.",
+    "topics": [
+      "Class Struggle",
+      "Wage Labor",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-6",
+    "targetText": "pauperism is constitutional and chronic in society as long as the antagonism between labor and capital continues, and that this antagonism can end only by the absolute negation of political economy.",
+    "summary": "Proudhon recognizes that pauperism is tied to the antagonism of labor and capital, yet expects to end it by negating \"political economy\" rather than expropriating capital.",
+    "context": "Historical materialism shows that class antagonisms are not abolished by negating economic theories in books. Ending pauperism requires the proletariat to seize state power, abolish private property in the means of production, and build a planned socialist economy.",
+    "topics": [
+      "Reform and Revisionism",
+      "Class Struggle",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-7",
+    "targetText": "The misfortune of the proletariat, then, is wholly providential, and to undertake to extinguish it in the present state of political economy would be to produce a revolutionary whirlwind.",
+    "summary": "Proudhon declares proletarian misery \"providential\" and warns against revolutionary action to end it.",
+    "context": "This passage exposes the conservative core of petty-bourgeois anarchism. Fearing a \"revolutionary whirlwind\" of the working class, Proudhon counsels patience before \"providential\" laws rather than supporting the proletariat's organized struggle to overthrow capitalism.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-4-8",
+    "targetText": "one of the first reforms to be effected among the laboring classes will be the reduction of the wages of some at the same time that we raise those of others.",
+    "summary": "Proudhon advocates cutting the wages of better-paid workers (such as the Lyons porters) as a moralistic reform.",
+    "context": "Instead of uniting all sections of the proletariat against the capitalist class, Proudhon's petty-bourgeois egalitarianism seeks to level workers down. Marxism fights to raise the living standards of all workers by abolishing the wage system and capitalist profit altogether.",
+    "topics": [
+      "Wage Labor",
+      "Reform and Revisionism",
+      "Class Struggle"
+    ]
+  }
+]

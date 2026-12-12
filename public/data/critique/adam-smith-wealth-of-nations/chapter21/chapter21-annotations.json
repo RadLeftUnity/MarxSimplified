@@ -1,0 +1,56 @@
+[
+  {
+    "id": "crit-smith-21-1",
+    "targetText": "The towns were chiefly inhabited by tradesmen and mechanics, who seem in those days to have been of servile, or very nearly of servile condition.",
+    "summary": "Smith notes the servile origins of medieval townspeople but attributes their emancipation primarily to royal charters.",
+    "context": "Historical materialism shows that medieval burghers did not passively receive liberty from benevolent monarchs. They won municipal autonomy through organized communal uprisings, armed defense, and prolonged class struggle against feudal lords who sought to tax and subjugate urban trade.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-21-2",
+    "targetText": "Mutual interest, therefore, disposed them to support the king, and the king to support them against the lords. They were the enemies of his enemies, and it was his interest to render them as secure and independent of those enemies as he could.",
+    "summary": "Smith identifies the tactical alliance between medieval monarchs and urban burghers against the feudal nobility.",
+    "context": "Engels in The Origin of the Family, Private Property and the State explains how absolute monarchy arose by balancing the declining feudal aristocracy against the rising bourgeoisie. Once the bourgeoisie consolidated economic power, it turned against absolutism itself to establish its own class dictatorship.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-21-3",
+    "targetText": "Whatever stock, therefore, accumulated in the hands of the industrious part of the inhabitants of the country naturally took refuge in cities as the only sanctuaries in which it could be secure to the person that acquired it.",
+    "summary": "Smith describes medieval cities as sanctuaries where runaway serfs and small accumulations escaped feudal lords.",
+    "context": "In The German Ideology, Marx and Engels analyze how runaway serfs fleeing to the towns formed an unorganized rabble alongside guild masters. This urban concentration of propertyless labor laid the social foundation for later capitalist manufacturing and wage exploitation.",
+    "topics": [
+      "Historical Materialism",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-21-4",
+    "targetText": "They were the commissaries, if one may say so, of those armies; and the most destructive frenzy that ever befell the European nations was a source of opulence to those republics.",
+    "summary": "Smith observes that Italian maritime republics grew rich by provisioning the Crusades.",
+    "context": "In Capital Volume III, Marx demonstrates that merchant capital thrives on war, plunder, and unequal exchange between undeveloped societies long before industrial capitalism exists. The wealth of Venice and Genoa rested on commercial monopoly and military expansion, not peaceful market harmony.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-21-5",
+    "targetText": "At other times, manufactures for distant sale group up naturally, and as it were of their own accord, by the gradual refinement of those household and coarser manufactures which must at all times be carried on even in the poorest and rudest countries.",
+    "summary": "Smith portrays the growth of rural domestic industry into export manufacturing as a natural, harmonious refinement.",
+    "context": "Marx in Capital Volume I and Lenin in The Development of Capitalism in Russia show that the shift from petty household craft to manufacturing is driven by class differentiation among small producers and the subordination of impoverished artisans to merchant-capitalist putting-out systems.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  }
+]

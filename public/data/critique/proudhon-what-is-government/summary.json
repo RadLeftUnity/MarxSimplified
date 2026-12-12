@@ -1,0 +1,99 @@
+{
+  "id": "proudhon-what-is-government",
+  "title": "The Nature and Destination of Government",
+  "author": "Pierre-Joseph Proudhon",
+  "year": "1849",
+  "difficulty": "Medium",
+  "readingTime": "14 mins",
+  "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/subject/economics/proudhon/1849/government.htm",
+  "isCritique": true,
+  "ideology": "Anarchism",
+  "subject": "Anarchism",
+  "tags": [
+    "Critique",
+    "Anarchism"
+  ],
+  "context": "Written in 1849 as Chapter III of Confessions of a Revolutionary, this text by French mutualist theorist Pierre-Joseph Proudhon outlines his anti-statist philosophy following the 1848 French Revolution. It is included in the Critique archive to examine early anarchist theory alongside Marxist-Leninist refutations by Marx, Engels, and Lenin.",
+  "relatesToToday": "Demonstrates how anti-statist idealism and class-blind critiques of government persist in modern anarchism and libertarianism, obscuring the class character of the state and the necessity of organized working-class power.",
+  "keyTakeaways": [
+    "Proudhon treats the state as an abstract idea of authority rather than a product of irreconcilable class antagonisms.",
+    "By equating all forms of state power, Proudhon blurs the line between bourgeois dictatorship and proletarian political rule.",
+    "Despite anti-authoritarian rhetoric, Proudhon praises laissez-faire capitalist powers like 1849 Britain and the United States as the freest nations and urges gradualist obedience until institutions wither on their own."
+  ],
+  "suggestedReads": [
+    {
+      "title": "On Authority",
+      "author": "Friedrich Engels",
+      "bookId": "on-authority",
+      "chapterId": "on-authority",
+      "annotationId": "on-authority-ch1-ann-1",
+      "reason": "Directly refutes the anarchist demand for the immediate abolition of authority, demonstrating why modern industry and revolution require coordinated authority."
+    },
+    {
+      "title": "The State and Revolution (Class Society and the State)",
+      "author": "V.I. Lenin",
+      "bookId": "the-state-and-revolution",
+      "chapterId": "class-society-and-the-state",
+      "annotationId": "staterev-ch2-1",
+      "reason": "Explains the Marxist theory of the state as an organ of class rule and contrasts proletarian political power with anarchist anti-statism."
+    },
+    {
+      "title": "Anarchism or Socialism?",
+      "author": "Joseph Stalin",
+      "bookId": "anarchism-or-socialism",
+      "chapterId": "introduction",
+      "annotationId": "anarchism-socialism-ch1-ann-1",
+      "reason": "Contrasts Marxist dialectical materialism and proletarian socialism against individualist anarchism."
+    },
+    {
+      "title": "Socialism and Anarchism",
+      "author": "V.I. Lenin",
+      "bookId": "socialism-and-anarchism",
+      "chapterId": "socialism-and-anarchism",
+      "annotationId": "socialism-and-anarchism-ch1-ann-0",
+      "reason": "Analyzes the petty-bourgeois class roots of anarchism and why its rejection of political struggle leaves bourgeois power intact."
+    },
+    {
+      "title": "The Eighteenth Brumaire of Louis Bonaparte (Chapter VII)",
+      "author": "Karl Marx",
+      "bookId": "eighteenth-brumaire",
+      "chapterId": "chapter-vii",
+      "annotationId": "ann-eb-ch9-sack-of-potatoes",
+      "reason": "Provides the materialist class analysis of the 1848 French Revolution and Louis Bonaparte's rise that Proudhon misreads through idealism."
+    },
+    {
+      "title": "Letter to J.B. von Schweitzer (On Proudhon)",
+      "author": "Karl Marx",
+      "bookId": "on-proudhon",
+      "chapterId": "der-social-demokrat-no-16-february-1-1865",
+      "annotationId": "on-proudhon-2-1",
+      "reason": "Marx's retrospective critique of Proudhon's entire political trajectory, explaining his petty-bourgeois vacillation between radicalism and reaction."
+    },
+    {
+      "title": "Political Indifferentism",
+      "author": "Karl Marx",
+      "bookId": "political-indifferentism",
+      "chapterId": "political-indifferentism",
+      "annotationId": "pol-indiff-1-1",
+      "reason": "Refutes the Proudhonian and anarchist abstention from political struggle, showing why workers must contest state power."
+    },
+    {
+      "title": "Anarchism and Socialism (Chapter IV: Proudhon)",
+      "author": "Georgi Plekhanov",
+      "bookId": "plekhanov-anarchism-and-socialism",
+      "chapterId": "chapter-iv-proudhon",
+      "annotationId": "plekhanov-anarch-5-1",
+      "reason": "Traces Proudhon's idealist contradictions and shows why his anti-statism collapses into petty-bourgeois reformism."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "the-nature-and-destination-of-government",
+      "title": "The Nature and Destination of Government (1849)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

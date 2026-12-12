@@ -1,0 +1,57 @@
+[
+  {
+    "id": "crit-kropotkin-7-1",
+    "targetText": "True, during the Revolution the landlord cannot find bailiffs and\npolice-sergeants to throw the workman's rags and chattels into the\nstreet, but who knows what the new Government will do to-morrow? Who can say\nthat it will not call coercion to its aid again, and set the police pack upon\nthe tenant to hound him out of his hovels? Have we not seen the commune of\nParis proclaim the remission of rents due up to the first of April only![5] After that, rent had to be paid,\nthough Paris was in a state of chaos, and industry at a standstill; so that the\n\"federate\" who had taken arms to defend the independence of Paris\nhad absolutely nothing to depend upon : he and his family : but an\nallowance of fifteen pence a day!",
+    "summary": "Kropotkin treats any revolutionary government as inherently hostile to tenants, citing the Paris Commune's limited rent decree as proof that state authority inevitably sides with landlords.",
+    "context": "In The Civil War in France (1871) and The State and Revolution (1917), Marx and Lenin drew the opposite lesson from the Paris Commune. The Commune's errors stemmed not from exercising state power, but from failing to smash the bourgeois financial apparatus decisively, including leaving the Bank of France untouched and hesitating to centralize armed defense. A workers' state is the instrument by which the proletariat enforces rent abolition and expropriation against bourgeois resistance.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-7-2",
+    "targetText": "Of course, the good folk in new uniforms, seated in the official arm-chairs\nof the Hôtel de Ville, will be sure to busy themselves in heaping up\nobstacles. They will talk of giving compensation to the landlords, of preparing\nstatistics, and drawing up long reports. Yes, they would be capable of drawing\nup reports long enough to outlast the hopes of the people, who, after waiting\nand starving in enforced idleness, and seeing nothing come of all these\nofficial researches, would lose heart and faith in the Revolution and abandon\nthe field to the reactionaries. The new bureaucracy would end by making\nexpropriation hateful in the eyes of all.",
+    "summary": "Kropotkin conflates bourgeois parliamentary reformism (paying compensation to landlords) with the necessity of systematic socialist planning and statistical accounting.",
+    "context": "Lenin emphasized in The State and Revolution and Can the Bolsheviks Retain State Power? (1917) that socialism is impossible without rigorous accounting and control over production and distribution. While a proletarian state immediately confiscates bourgeois housing without compensation, compiling accurate housing statistics is essential to match families with available space, repair damaged buildings, and prevent chaotic hoarding.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-7-3",
+    "targetText": "Freely communicating with each other, these volunteers would soon have their\nstatistics complete. False statistics can be manufactured in board rooms and\noffices, but true and exact statistics must begin with the individual and mount\nup from the simple to the complex.\n\nThen, without waiting for anyone's leave, those citizens will probably\ngo and find their comrades who were living in miserable garrets and hovels and\nwill say to them simply: \"It is a real Revolution this time, comrades,\nand no mistake about it. Come to such a place this evening; all the\nneighbourhood will be there; we are going to redistribute the dwelling-houses.\nIf you are tired of your slum-garret, come and choose one of the flats of five\nrooms that are to be disposed of, and when you have once moved in you shall\nstay, never fear. The people are up in arms, and he who would venture to evict\nyou will have to answer to them.\"",
+    "summary": "Kropotkin imagines that uncoordinated street-level volunteers can compile city-wide statistics and redistribute housing fairly without binding rules or central coordination.",
+    "context": "Engels demonstrated in On Authority (1872) that large-scale urban organization cannot rely on purely voluntary, localized impulses. Without a centralized workers' council and enforceable housing standards, richer districts could hoard spacious dwellings while working-class districts remain overcrowded, and no unified authority would exist to coordinate water, heating, sewage, or transport across neighborhoods.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-7-4",
+    "targetText": "When the masons, and carpenters, and all who are concerned in house\nbuilding, know that their daily bread is secured to them, they will ask nothing\nbetter than to work at their old trades a few hours a day. They will adapt the\nfine houses, which absorbed the time of a whole staff of servants, for giving\nshelter to several families, and in a few months homes will have sprung up,\ninfinitely healthier and more conveniently arranged than those of to-day.",
+    "summary": "Kropotkin assumes that once basic food is guaranteed, construction workers will spontaneously remodel cities and build superior homes in a few hours a day without material incentives or planned supply chains.",
+    "context": "In Critique of the Gotha Programme (1875), Marx warned that a society newly emerged from capitalism still carries the economic, moral, and intellectual birthmarks of the old order. Building mass socialist housing requires industrial production of steel, brick, timber, and glass, vocational training, and distribution according to labor performed during the lower phase of communism, not the wishful assumption that heavy construction becomes effortless leisure.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-7-5",
+    "targetText": "People\nwould shake down amicably into the available dwellings with the least possible\nfriction and disturbance. Have we not the example of the village communes\nredistributing fields and disturbing the owners of the allotments so little\nthat one can only praise the intelligence and good sense of the methods they\nemploy? Fewer fields change hands under the management of the Russian Commune\nthan where personal property holds sway, and is for ever carrying its quarrels\ninto courts of law. And are we to believe that the inhabitants of a great\nEuropean city would be less intelligent and less capable of organization than\nRussian or Hindoo peasants?",
+    "summary": "Kropotkin romanticizes the pre-capitalist Russian village commune (mir) as proof that modern industrial cities can redistribute housing amicably without legal or state institutions.",
+    "context": "Lenin's The Development of Capitalism in Russia (1899) and Stalin's Anarchism or Socialism? (1906) showed that idealizing the peasant commune ignores internal class differentiation and small-property conservatism. A modern metropolis of millions, embedded in an industrial division of labor and facing bourgeois counterrevolution, cannot be governed like a subsistence agrarian village.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  }
+]

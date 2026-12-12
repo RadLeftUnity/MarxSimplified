@@ -1,0 +1,53 @@
+[
+  {
+    "id": "crit-smith-1-1",
+    "targetText": "The annual labour of every nation is the fund which originally supplies it with all the necessaries and conveniences of life which it annually consumes",
+    "summary": "Smith locates the source of national wealth in annual human labor rather than in bullion or agricultural land alone.",
+    "context": "In Theories of Surplus Value, Marx praised this opening break with mercantilism and physiocracy as a major scientific step toward the labor theory of value. However, Smith speaks of an abstract nation rather than historically specific relations of production, treating wealth creation outside the class antagonism between capital and wage labor.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-1-2",
+    "targetText": "Among the savage nations of hunters and fishers, every individual who is able to work, is more or less employed in useful labour, and endeavours to provide, as well as he can, the necessaries and conveniences of life",
+    "summary": "Smith uses an idealized contrast between primitive hunter-gatherers and commercial society to portray capitalism as the pinnacle of human progress.",
+    "context": "Marx and Engels showed in The German Ideology and The Origin of the Family, Private Property and the State that bourgeois economists project ahistorical categories onto early communal societies. By presenting class society as the only escape from natural scarcity, Smith obscures how capitalist wealth was built through violent primitive accumulation and colonial plunder.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-smith-1-3",
+    "targetText": "though a great number of people do not labour at all, many of whom consume the produce of ten times, frequently of a hundred times more labour than the greater part of those who work",
+    "summary": "Smith openly acknowledges an idle owning class that consumes vastly more labor than the working majority, yet treats this as compatible with general prosperity.",
+    "context": "In Capital, Volume 1, Marx demonstrated that the idle consumption of landlords and capitalists is not a harmless feature of civilization but the direct result of surplus-value extraction. Even when real wages rise slightly, the rate of exploitation and the relative gap between the working class and the bourgeoisie deepen.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-1-4",
+    "targetText": "The number of useful and productive labourers, it will hereafter appear, is everywhere in proportion to the quantity of capital stock which is employed in setting them to work, and to the particular way in which it is so employed.",
+    "summary": "Smith presents capital stock as an independent force that sets productive workers into motion.",
+    "context": "In Wage Labour and Capital and Capital, Volume 1, Marx exposed this bourgeois inversion. Capital is not a timeless stock of tools that activates labor, but a social relation of production in which dead, accumulated surplus labor dominates living labor and commands it to produce more surplus value.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-1-5",
+    "targetText": "first introduced by the private interests and prejudices of particular orders of men, without any regard to, or foresight of, their consequences upon the general welfare of the society",
+    "summary": "Smith attributes historical economic policies to individual prejudices and narrow group interests rather than to the material laws of class rule.",
+    "context": "Historical materialism explains state economic policy not as a collection of accidental errors by shortsighted individuals, but as the organized expression of ruling-class interests within a given mode of production. Lenin emphasized in The State and Revolution that the state is an instrument of class domination, not a neutral arbiter of general welfare.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

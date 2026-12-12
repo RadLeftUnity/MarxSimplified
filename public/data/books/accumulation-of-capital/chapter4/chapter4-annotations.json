@@ -1,0 +1,38 @@
+[
+  {
+    "id": "accum-4-1",
+    "targetText": "What he forgot, however, or rather overlooked, is the fact that, apart from being able to create new value, labour can also transfer to the new commodities the old values incorporated in the means of production employed.",
+    "summary": "Marx solved Smith's paradox by showing that labour has a twofold character, transferring the already existing value of raw materials and machinery (c) while adding new value (v + s) to the product.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "accum-4-2",
+    "targetText": "Failure to differentiate between the two aspects of commodity-producing labour as concrete and useful labour on the one hand, and abstract and socially necessary labour on the other, indeed forms one of the most important characteristics of the theory of value as conceived not only by Smith but by all members of the classical school.",
+    "summary": "Because classical political economy treated commodity production as natural rather than historically specific, neither Smith nor Ricardo distinguished concrete labour from abstract value-creating labour.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "accum-4-3",
+    "targetText": "His narrow bourgeois approach overlooked completely the general relations between man and nature underneath the specific social relations between capital and wage labour. Here, it seems, is the real source of Adam Smith's strange dogma, that the total value of the annual social product can be resolved into v\u00a0+\u00a0s. He overlooked the fact that c as the first link in the formula c\u00a0+\u00a0v\u00a0+\u00a0s is the essential expression of the general social foundation of exploitation of wage labour by capital.",
+    "summary": "By focusing solely on the capitalist-worker relation (v + s), Smith missed that constant capital (c) represents the universal material continuity between past and present human labour across production periods.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "accum-4-4",
+    "targetText": "The fallacy that whatever is capital for one person must be income for another, and vice versa, must be translated thus into the correct statement that what is circulation of capital for one person, may be simple commodity exchange for another, and vice versa.",
+    "summary": "Luxemburg clarifies Smith's confusion over capital and revenue by separating value relations from physical use-forms, noting that a worker's wage buys consumption goods while the capitalist's variable capital remains in production.",
+    "topics": [
+      "Political Economy"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch24-1",
+    "targetText": "If corn is lowered in\nprice by an alteration in its labour price, not only will the\nrate of the profits of stock be altered, but the condition of the\ncapitalist will be improved.",
+    "explanation": "Ricardo contrasts a real fall in the labor value of corn due to agricultural productivity with an artificial fall caused by state bounties. Marx builds on this insight in Capital Vol. I through the concept of relative surplus value, showing that cheapening wage goods by raising productivity increases surplus value without cutting the worker's physical consumption.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch24-2",
+    "targetText": "A bounty on the production of corn then, would produce no\nreal effect on the annual produce of the land and labour of the\ncountry, although it would make corn relatively cheap, and\nmanufactures relatively dear.",
+    "explanation": "Ricardo treats state subsidies as sterile redistributions that merely distort natural prices. In Capital Vol. I and Vol. III, Marx demonstrates that state bounties, tariffs, and subsidies are active instruments of bourgeois class policy used to accelerate capital accumulation in favored sectors at the expense of working-class taxpayers.",
+    "topics": ["The State and Dictatorship of the Proletariat", "Political Economy"]
+  }
+]

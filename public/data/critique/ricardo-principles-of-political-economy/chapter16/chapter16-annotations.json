@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch16-1",
+    "targetText": "Whatever\nraises the wages of labour, lowers the profits of stock;\ntherefore every tax on any commodity consumed by the labourer,\nhas a tendency to lower the rate of profits.",
+    "explanation": "Ricardo traces how indirect taxes on working-class necessities push up money wages and squeeze capitalist profits. While this exposes the economic basis of bourgeois opposition to food tariffs, Marx showed in Capital Vol. I that capitalists routinely offset such pressures by lengthening the working day, intensifying labor, or depressing real wages below the value of labor-power.",
+    "topics": ["Political Economy", "Wage Labor", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch16-2",
+    "targetText": "We\nshewed that two manufacturers might employ precisely the same\namount of capital, and might derive from it precisely the same\namount of profits, but that they would sell their commodities for\nvery different sums of money, according as the capitals they\nemployed were rapidly, or slowly, consumed and reproduced.",
+    "explanation": "Ricardo recognizes that equal capitals with different ratios of fixed to circulating capital must sell at different prices to yield the same rate of profit. As Marx explains in Capital Vol. III, this proves that market prices gravitate around prices of production rather than individual labor values, a distinction Ricardo never fully worked out.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  }
+]

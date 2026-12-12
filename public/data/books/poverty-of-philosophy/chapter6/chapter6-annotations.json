@@ -1,0 +1,83 @@
+[
+  {
+    "id": "pop-6-1",
+    "targetText": "By now considering gold and silver as an application of\n \"value constituted\" by labour time, nothing is easier than to prove that\nall commodities whose value is constituted by labour time will always be\nexchangeable, will be money.",
+    "summary": "Marx exposes Proudhon's circular reasoning for turning every commodity into money.",
+    "explanation": "Proudhon wants all goods valued by labor time to become immediately exchangeable like money. To prove this is possible, he points to gold and silver as examples of \"constituted value,\" smuggling in their special social role as universal money to justify his labor-money scheme.",
+    "topics": [
+      "Political Economy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-6-2",
+    "targetText": "Money is not a thing, it\nis a social relation. Why is the money relation a production relation like\nany other economic relation, such as the division of labour, etc.?",
+    "summary": "Money is a historical social relation rooted in a specific mode of production.",
+    "explanation": "Proudhon treats money as an isolated puzzle detached from the rest of the economy. Marx insists that money arises necessarily out of private commodity production and exchange, standing alongside the division of labor as part of a connected web of production relations.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-6-3",
+    "targetText": "Legislation, whether\npolitical or civil, never does more than proclaim, express in words, the\nwill of economic relations.",
+    "summary": "State laws reflect underlying economic conditions rather than creating them by sovereign whim.",
+    "explanation": "Proudhon claims that money was born from \"sovereign consecration\" when kings stamped gold and silver. Marx flips this idealist view on its head, showing that monarchs did not dictate economic laws to gold and silver, but were forced by existing commerce to stamp and standardize them.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-6-4",
+    "targetText": "Gold and silver are acceptable by law\nonly because they are acceptable in practice; and they are acceptable in\npractice because the present organization of production needs a universal\nmedium of exchange. Law is only the official recognition of fact.",
+    "summary": "Legal tender laws merely ratify the economic reality that commodity exchange requires a universal equivalent.",
+    "explanation": "Using the historical example of King Philip I debasing French coinage, Marx shows that when a ruler changes the name or alloy of a coin, commerce ignores the decree and prices adjust to the real metallic content. Commerce proves stronger than the sovereign.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-6-5",
+    "targetText": "precisely gold and silver, as money, are of all commodities the\nonly ones not determined by their cost of production; and this is so true\nthat in circulation they can be replaced by paper.",
+    "summary": "Proudhon's chosen proof of labor-time value actually obeys the opposite law in domestic circulation.",
+    "explanation": "Citing Ricardo, Marx notes that within domestic circulation, the purchasing power of currency depends on the quantity of money in circulation relative to trade needs, which is why paper notes with almost no production cost can circulate at face value. Only in international trade do gold and silver act as ordinary commodities valued by labor time.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-6-6",
+    "targetText": "To prove that all labour must leave a surplus, M. Proudhon personifies society;\nhe turns it into a person, Society : a society which is not by any means\na society of persons, since it has its law apart",
+    "summary": "Marx criticizes Proudhon's mystical personification of \"Society\" as an abstract entity above real people.",
+    "explanation": "To explain why cooperative labor produces more than isolated labor, Proudhon invents a metaphysical collective being with its own mysterious laws. Marx notes that classical economists had already explained the productivity of combined labor without any mysticism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-6-7",
+    "targetText": "Society, then, makes a profit,\nnot by obtaining more exchange values, but by obtaining more commodities\nfor the same value. As for the inventor, competition makes his profit fall\nsuccessively to the general level of profits.",
+    "summary": "Technological progress lowers the exchange value of each unit while increasing the mass of useful goods.",
+    "explanation": "Marx corrects Proudhon's muddled railway arithmetic, where Proudhon confused speed percentages with capital and forgot to divide by 100. Economists like Ricardo and Lauderdale had already shown that machinery reduces labor per unit, cheapening commodities until competition brings the innovator's profit back to the average rate.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "pop-6-8",
+    "targetText": "Wipe out these relations\nand you annihilate all society, and your Prometheus is nothing but a ghost\nwithout arms or legs; that is, without automatic workshops, without division\nof labour : in a word, without everything that you gave him to start with\nin order to make him obtain this surplus labour.",
+    "summary": "Productivity gains under capitalism cannot be separated from the class antagonisms that produced them.",
+    "explanation": "Proudhon asks why workers in 1840 were not 27 times richer than in 1770 given a 2,700 percent rise in productivity. Marx explains that this leap in productive power was built precisely on private capital accumulation, wage labor, competition, and colonial devastation, and that only ending class society can turn that productivity into general well-being.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Capitalist Exploitation"
+    ]
+  }
+]

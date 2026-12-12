@@ -1,0 +1,53 @@
+[
+  {
+    "id": "crit-smith-3-1",
+    "targetText": "It is the necessary, though very slow and gradual consequence of a certain propensity in human nature which has in view no such extensive utility; the propensity to truck, barter, and exchange one thing for another.",
+    "summary": "Smith explains the division of labor as the product of a timeless, innate human instinct to trade and barter.",
+    "context": "In The Poverty of Philosophy and Capital, Volume 1, Marx dismantled this bourgeois Robinsonade. Human beings do not possess an eternal instinct to barter; commodity exchange emerged historically only when distinct communities or private owners produced surpluses for trade, driven by the development of the productive forces.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-3-2",
+    "targetText": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+    "summary": "Smith elevates bourgeois self-interest into the universal organizing principle of human cooperation.",
+    "context": "Marx and Engels noted in The Communist Manifesto that capitalism reduces all human bonds to naked self-interest and callous cash payment. Smith mistakes this historically specific behavior of commodity owners under capitalism for permanent human nature, ignoring collective labor and solidarity.",
+    "topics": [
+      "Idealism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-3-3",
+    "targetText": "In a tribe of hunters or shepherds a particular person makes bows and arrows, for example, with more readiness and dexterity than any other. He frequently exchanges them for cattle or for venison with his companions",
+    "summary": "Smith imagines early hunter and pastoral tribes operating as petty commodity producers exchanging goods for personal gain.",
+    "context": "In The Origin of the Family, Private Property and the State, Engels proved from anthropological and historical evidence that early clan societies practiced communal production and distribution without private market exchange. Smith retrofits bourgeois individualism onto pre-class societies.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-smith-3-4",
+    "targetText": "The difference between the most dissimilar characters, between a philosopher and a common street porter, for example, seems to arise not so much from nature as from habit, custom, and education.",
+    "summary": "Smith argues that intellectual and occupational differences between people result from social conditioning rather than innate nature.",
+    "context": "Marx praised this passage as a rare materialist insight against aristocratic theories of natural hierarchy. Yet Smith stops short of explaining how the separation between mental and manual labor is rooted in class exploitation and private property, attributing it instead to mere market specialization.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-3-5",
+    "targetText": "by the general disposition to truck, barter, and exchange, being brought, as it were, into a common stock, where every man may purchase whatever part of the produce of other men's talents he has occasion for.",
+    "summary": "Smith portrays market exchange as an open common stock where everyone freely purchases what they need.",
+    "context": "This ideological image conceals class monopoly over the means of production. In capitalist society, the worker who owns no capital cannot simply buy from a common stock of products without first selling their labor-power to a capitalist on unequal terms.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  }
+]

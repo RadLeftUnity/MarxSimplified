@@ -1,0 +1,32 @@
+[
+  {
+    "id": "crit-smith-33-1",
+    "targetText": "The two following accounts are subjoined in order to illustrate and confirm what is said in the fifth chapter of the fourth book, concerning the tonnage bounty to the white-herring fishery. The reader, I believe, may depend upon the accuracy of both accounts.",
+    "summary": "Smith introduces official customs tables on Scottish herring busses and salt duties to empirically verify his critique of fishery bounties.",
+    "context": "Smith's reliance on official parliamentary and customs accounts reflects the empirical rigor of classical political economy before its degeneration into pure apologetics. Marx similarly mined British Blue Books and factory inspector reports, though unlike Smith, Marx used state statistics to expose the exploitation of the proletariat and the laws of motion of capitalism rather than to advocate laissez-faire.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-33-2",
+    "targetText": "So that the bounty paid by Government in money for each barrel is\n £0 14 11 3/4",
+    "summary": "Smith's accounting shows the government paid nearly fifteen shillings in direct cash bounties per barrel of exported herring, rising above one pound seven shillings when salt duty exemptions are included.",
+    "context": "These figures demonstrate how early capitalist states functioned as direct fiscal transfer mechanisms for favored commercial enterprises. Far from capitalism emerging through pure market self-reliance, state subsidies, tax exemptions, and public treasury disbursements actively underwrote merchant shipping and export capital at the expense of ordinary taxpayers.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-33-3",
+    "targetText": "Though the loss of duties upon herrings exported cannot,\nperhaps properly be considered as bounty; that upon herrings\nentered for home consumption certainly may.",
+    "summary": "Smith distinguishes between export duty exemptions and subsidies on herrings entered for domestic consumption, treating the latter as an unambiguous public bounty.",
+    "context": "Smith evaluates state fiscal policy through the accounting lens of lost treasury revenue and market price distortion. Yet he overlooks the class distribution of taxation itself, where indirect excise duties on basic necessities like salt fell heavily on working-class households while tonnage bounties enriched vessel owners and merchants.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

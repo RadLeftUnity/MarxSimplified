@@ -1,0 +1,39 @@
+{
+  "id": "on-the-jewish-question",
+  "title": "On the Jewish Question",
+  "author": "Karl Marx",
+  "year": "1844",
+  "difficulty": "Medium",
+  "readingTime": "62 mins",
+  "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1844/jewish-question/",
+  "subject": "The State and Dictatorship of the Proletariat",
+  "tags": [
+    "Theory and Philosophy",
+    "The State and Dictatorship of the Proletariat",
+    "Historical Materialism"
+  ],
+  "context": "Written in 1843 and published in the Deutsch-Franzosische Jahrbucher in 1844, On the Jewish Question is Karl Marx's foundational critique of Bruno Bauer and bourgeois political emancipation, showing that liberal rights protect isolated egoism in civil society rather than achieving genuine human emancipation.",
+  "relatesToToday": "Directly refutes libertarian and laissez-faire claims (such as Ayn Rand's and Max Stirner's) that formal individual rights and market freedom constitute true human liberation.",
+  "keyTakeaways": [
+    "Political emancipation (formal legal equality and the secular bourgeois state) leaves economic inequality and class exploitation intact in civil society.",
+    "The bourgeois Rights of Man define liberty as the right of an isolated, self-interested property-owner separated from the community.",
+    "True human emancipation requires overcoming the split between political citizen and private economic egoist through socialized production."
+  ],
+  "chapters": [
+    {
+      "id": "part-1-political-emancipation",
+      "title": "Part I: Political Emancipation and Human Emancipation",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "part-2-civil-society-and-human-emancipation",
+      "title": "Part II: Civil Society and Human Emancipation",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "crit-smith-17-1",
+    "targetText": "The stock which is lent at interest is always considered as a capital by the lender. He expects that in due time it is to be restored to him, and that in the meantime the borrower is to pay him a certain annual rent for the use of it. The borrower may use it either as a capital, or as a stock reserved for immediate consumption. If he uses it as a capital, he employs it in the maintenance of productive labourers, who reproduce the value with a profit.",
+    "summary": "Smith distinguishes between loans used productively to employ wage workers and loans spent unproductively on immediate consumption.",
+    "context": "Smith recognizes that interest paid on productive loans must ultimately come out of the profit created by productive workers. In Capital, Volume III, Marx formalized this relation by showing that interest-bearing capital represents a secondary division of surplus value between the functioning capitalist (industrialist or merchant) and the money-capitalist, both of whom live off the unpaid labor of the proletariat.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-17-2",
+    "targetText": "As such capitals are commonly lent out and paid back in money, they constitute what is called the monied interest. It is distinct, not only from the landed, but from the trading and manufacturing interests, as in these last the owners themselves employ their own capitals.",
+    "summary": "Smith identifies the \"monied interest\" as a distinct rentier fraction of capital whose owners lend money rather than managing production.",
+    "context": "Writing in the era of pre-monopoly competitive capitalism, Smith viewed the \"monied interest\" as subordinate to industrial and commercial capital. In Imperialism, the Highest Stage of Capitalism, Lenin showed how this relationship reversed. As banking and industrial monopolies fused into finance capital, a parasitic financial oligarchy emerged that dominates production, exports capital to oppressed nations, and extracts tribute worldwide.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-17-3",
+    "targetText": "As capitals increase in any country, the profits which can be made by employing them necessarily diminish. It becomes gradually more and more difficult to find within the country a profitable method of employing any new capital.",
+    "summary": "Smith notes that growing capital accumulation makes profitable domestic investment increasingly scarce, driving down both profits and interest.",
+    "context": "Smith observes the symptom of capital overaccumulation without grasping its historical consequences. Because he explains falling profits through simple competition rather than the rising organic composition of capital, he misses how capital's inability to find profitable outlets at home drives monopoly combinations, imperial expansion, and destructive crises that periodically wipe out excess capital.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "crit-smith-17-4",
+    "targetText": "The ordinary market price of land, it is to be observed, depends everywhere upon the ordinary market rate of interest.",
+    "summary": "Smith explains that the market price of land moves inversely to the rate of interest, rising as interest rates decline.",
+    "context": "Marx analyzed this phenomenon in Capital, Volume III as the capitalization of ground rent, a prime example of fictitious capital. Land has no value in the labor-theory sense because it is not a product of human labor, yet private property gives it a market price equal to annual rent capitalized at the prevailing rate of interest, enabling speculative bubbles in real estate and land titles.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  }
+]

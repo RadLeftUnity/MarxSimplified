@@ -1,0 +1,96 @@
+[
+  {
+    "id": "pop-11-1",
+    "targetText": "The rise and fall of profits and wages expresses merely the proportion\nin which capitalists and workers share in the product of a day's work,\nwithout influencing in most instances the price of the product.",
+    "summary": "Higher wages do not cause general price inflation; they alter how the working day's product is divided between wages and profits.",
+    "explanation": "Proudhon argues that strikes raising wages must cause a general rise in prices and economic dearth. Marx refutes this classic anti-union myth by explaining that wages and profits are inverse shares of the same newly created value, and that a general wage rise actually squeezes profits and lowers prices in machine-heavy industries relative to labour-intensive ones.",
+    "context": "Marx later expanded this exact refutation of wage-push inflation arguments in Value, Price and Profit (1865).",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-11-2",
+    "targetText": "In England, strikes have regularly given rise to the invention\nand application of new machines. Machines were, it may be said, the weapon\nemployed by the capitalist to quell the revolt of specialized labour. The\nself-acting mule, the greatest invention of modern industry, put\nout of action the spinners who were in revolt.",
+    "summary": "Capitalists respond to strikes by deploying new machinery as a weapon to break skilled workers' resistance.",
+    "explanation": "Far from being neutral technical progress, automation under capitalism is directly shaped by class conflict. When skilled spinners organized and struck, employers adopted the self-acting mule to deskill their work and weaken their bargaining power.",
+    "context": "Marx highlights how working-class resistance drives capitalist technological development even as it forces workers to organize more broadly.",
+    "topics": [
+      "Class Struggle",
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "pop-11-3",
+    "targetText": "Every\ntime one of these meetings was held, the manufacturers' newspapers gave\na pompous and detailed account of the speeches made. It goes without saying\nthat it was the foremen who made these speeches. The London papers reproduced\nthem word for word. M. Proudhon has the misfortune to take foremen for\nordinary workers, and enjoins them not to cross the Channel.",
+    "summary": "Proudhon mistakes anti-union speeches by employer-backed foremen at rigged meetings for the voice of British workers.",
+    "explanation": "Proudhon praises an article quoting an alleged Bolton mill worker who opposed unions and bowed to supply and demand. Marx exposes the fraud: Bolton was a center of working-class radicalism, and manufacturers excluded real workers from those Anti-Corn Law meetings by issuing tickets to loyal foremen whose speeches the bourgeois press then publicized.",
+    "context": "Marx uses firsthand knowledge of English labour politics (informed by Engels) to demolish Proudhon's reliance on bourgeois journalism.",
+    "topics": [
+      "Class Struggle",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-11-4",
+    "targetText": "The more modern industry\nand competition develop, the more elements there are which call forth and\nstrengthen combination, and as soon as combination becomes an economic fact,\ndaily gaining in solidity, it is bound before long to become a legal fact.",
+    "summary": "Anti-union laws reflect immature capitalism; advanced industry inevitably compels legal recognition of workers' combinations.",
+    "explanation": "Proudhon claims strikes violate both the French Penal Code and the eternal laws of the economic system. Marx points to Britain's repeal of anti-combination laws in 1825, demonstrating that as large-scale industry grows, workers' unions become an undeniable economic reality that forces changes in bourgeois law.",
+    "context": "In France, the 1791 Le Chapelier law and Napoleon's Penal Code still banned unions when Marx wrote in 1847; trade unions were not legalized there until 1884.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "pop-11-5",
+    "targetText": "Economists and socialists [*1] are\nin agreement on one point: the condemnation of combination. Only\nthey have different motives for their act of condemnation.",
+    "summary": "Both bourgeois economists and utopian socialists oppose unions and strikes, though for opposite reasons.",
+    "explanation": "Marx shows that orthodox economists tell workers not to combine because it disrupts capital accumulation, while utopian socialists like the Fourierists and Owenites dismiss unions as futile and tell workers to avoid politics and wait for ideal communities. In contrast, real workers build combinations regardless of both manuals and utopias.",
+    "context": "Engels' footnote clarifies that 'socialists' here refers to the pre-Marxist utopian socialists of the 1840s.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "pop-11-6",
+    "targetText": "Thus combination\nalways has a double aim, that of stopping competition among the workers,\nso that they can carry on general competition with the capitalist. If the\nfirst aim of resistance was merely the maintenance of wages, combinations,\nat first isolated, constitute themselves into groups as the capitalists\nin their turn unite for the purpose of repression, and in the face of always\nunited capital, the maintenance of the association becomes more necessary\nto them than that of wages.",
+    "summary": "Trade unions begin by curbing competition among workers over wages and evolve into permanent organizations of class struggle.",
+    "explanation": "Large-scale industry gathers strangers in one workplace where competition divides them. By uniting to defend wages, workers discover that employers unite to crush them, making the preservation of their union and solidarity even more vital than any temporary wage gain.",
+    "context": "Marx points to England's National Association of United Trades and the Chartist movement as proof that economic combinations grow into political working-class parties.",
+    "topics": [
+      "Class Struggle",
+      "Wage Labor",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "pop-11-7",
+    "targetText": "Economic conditions had first transformed the mass of the people\nof the country into workers. The combination of capital has created for\nthis mass a common situation, common interests. This mass is thus already\na class as against capital, but not yet for itself. In the struggle, of\nwhich we have noted only a few phases, this mass becomes united, and constitutes\nitself as a class for itself. The interests it defends become class interests.\nBut the struggle of class against class is a political struggle.",
+    "summary": "Through organized struggle, the proletariat transforms from a class in itself into a conscious, political class for itself.",
+    "explanation": "This famous passage defines the formation of working-class consciousness. Capitalist production objectively groups workers together with shared interests as a class against capital (a class in itself), but only through strikes, unions, and collective battles do workers unite consciously to fight as an organized political force (a class for itself).",
+    "context": "This formulation became foundational for Marxist theory of class consciousness and working-class political organization.",
+    "topics": [
+      "Class Struggle",
+      "Revolutionary Strategy and Party",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-11-8",
+    "targetText": "The working class, in the course of its development, will substitute\nfor the old civil society an association which will exclude classes and\ntheir antagonism, and there will be no more political power properly so-called,\nsince political power is precisely the official expression of antagonism\nin civil society.",
+    "summary": "Working-class emancipation abolishes all class divisions and political state power through total social revolution.",
+    "explanation": "Rejecting the fear that proletarian victory merely creates a new ruling class, Marx explains that the working class is the greatest productive power and can only emancipate itself by abolishing all classes. Because political power exists to enforce class domination, a classless communist association eliminates political power as such, though reaching it requires a decisive revolutionary struggle.",
+    "context": "Marx closes the book with a quote from George Sand ('Combat or Death: bloody struggle or extinction'), directly anticipating the Communist Manifesto written later that year.",
+    "topics": [
+      "Revolution",
+      "Class Struggle",
+      "Revolutionary Strategy and Party"
+    ]
+  }
+]

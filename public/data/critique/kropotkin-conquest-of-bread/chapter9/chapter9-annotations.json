@@ -1,0 +1,57 @@
+[
+  {
+    "id": "crit-kropotkin-9-1",
+    "targetText": "The evil of the present system is therefore not that the\n\"surplus-value\" of production goes to the capitalist, as Rodbertus\nand Marx said, thus narrowing the Socialist conception and the general view of\nthe capitalist system; the surplus-value itself is but a consequence of deeper\ncauses. The evil lies in the possibility of a surplus-value existing,\ninstead of a simple surplus not consumed by each generation; for, that a\nsurplus-value should exist, means that men, women and children are compelled by\nhunger to sell their labour for a small part of what this labour produces, and\nstill more so, of what their labour is capable of producing",
+    "summary": "Kropotkin misrepresents Marx's theory of surplus-value by lumping Marx together with Rodbertus and claiming Marx treated surplus-value as a mere distribution problem rather than a class relation of production.",
+    "context": "In Capital, Volume I, Marx proved that surplus-value is not an accidental flaw in distribution, but the exact expression of capitalist class exploitation, rooted in the separation of workers from the means of production and the conversion of labor-power into a commodity. By blurring the scientific distinction between surplus-value (specific to capitalism) and social surplus product (necessary in any society for expanded reproduction and reserves), Kropotkin weakens the economic foundation for socialist planning.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-9-2",
+    "targetText": "This generalized aim cannot be the aim of a private owner; and this is why\nsociety as a whole, if it takes this view of production as its ideal, will be\ncompelled to expropriate all that enhances well-being while producing wealth.\nIt will have to take possession of land, factories, mines, means of\ncommunication, etc., and besides, it will have to study what products will\npromote general well-being, as well as the ways and means of an adequate\nproduction.",
+    "summary": "Kropotkin acknowledges that society as a whole must take possession of factories, mines, and transport and study how to organize production, yet refuses to recognize the need for a central planning organ or workers' state to carry this out.",
+    "context": "In Socialism Utopian and Scientific (1880), Engels explained that once socialized productive forces pass from capitalist hands to society, anarchy in social production must be replaced by systematic, conscious organization. Studying needs, allocating raw materials, and balancing output across mines, railways, and factories is precisely the function of a proletarian state planning apparatus, not a matter of uncoordinated local goodwill.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-9-3",
+    "targetText": "Thus it would suffice for a man to work under the same conditions for 30\nhours, say 6 half-days of five hours each, to have bread for a whole year;\nand to work 30 half-days to guarantee the same to a family of 5 people.\n\nWe shall also prove by results obtained nowadays, that if we took recourse\nto intensive agriculture, less than 6 half-days' work could procure\nbread, meat, vegetables, and even luxurious fruit for a whole family.",
+    "summary": "Kropotkin extrapolates peak output figures from mechanized American bonanza farms while omitting all the embodied labor required to build tractors, mills, railways, and fertilizers.",
+    "context": "Marx's reproduction schemas in Capital, Volume II demonstrate that consumer goods cannot be calculated without accounting for Department I, the production of means of production (machinery, steel, fuel, and infrastructure). Treating direct farm hours as the total social labor cost of food ignores both industrial inputs and the uneven development between town and countryside that socialist construction must actively overcome.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-9-4",
+    "targetText": "But with all this we have only required 60 half-days' work of 5 hours\neach to obtain the fruits of the earth, 40 for housing, and 50 for clothing,\nwhich only makes half a year's work, as the year consists of 300\nworking-days if we deduct holidays.\n\nThere remain still 150 half-days' work which could be made use of for\nother necessaries of life : wine, sugar, coffee, tea, furniture,\ntransport, etc., etc.",
+    "summary": "Kropotkin reduces the entire social reproduction budget to food, housing, and clothing, leaving no systematic accounting for capital depreciation, healthcare, education, scientific infrastructure, or revolutionary defense.",
+    "context": "In Critique of the Gotha Programme (1875), Marx specifically itemized the deductions that any socialist society must make from the total social product before distributing goods to individuals, including funds for replacing worn-out means of production, expanding output, insurance against disasters, general administration, schools, health services, and support for those unable to work. Skipping these deductions makes Kropotkin's five-hour calculation mathematically unrealistic.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-9-5",
+    "targetText": "Imagine a society, comprising a few million inhabitants,\nengaged in agriculture and a great variety of industries : Paris, for\nexample, with the Department of Seine-et-Oise. Suppose that in this society all\nchildren learn to work with their hands as well as with their brains. Admit\nthat all adults, save women, engaged in the education of their children, bind\nthemselves to work 5 hours a day from the age of twenty or twenty-two\nto forty-five or fifty, and that they follow occupations they have chosen\nthemselves in any one of those branches of human work which in this city are\nconsidered necessary.",
+    "summary": "Kropotkin envisions a regional commune binding all adults to five hours of self-chosen work, assuming both regional self-sufficiency and spontaneous alignment between personal preferences and vital social needs.",
+    "context": "First, a single region like Paris depends on coal, iron ore, cotton, and machinery from outside its borders, requiring national and international economic planning. Second, as Lenin noted in The State and Revolution, until the division between mental and manual labor is overcome through a long transition, society cannot rely on everyone casually picking only pleasant trades while leaving dangerous or tedious tasks unstaffed without planned incentives and labor discipline.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "Socialist Construction"
+    ]
+  }
+]

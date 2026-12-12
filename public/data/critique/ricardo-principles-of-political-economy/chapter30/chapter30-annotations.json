@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch30-1",
+    "targetText": "This is to suppose that the value of the\ntax would be accumulating at compound interest; not at the rate\nof 10 per cent per annum, but at an absolute rate of 10 per cent\nat every step of its progress.",
+    "explanation": "Ricardo clarifies that profit and interest accrue over annual turnover time rather than multiplying at every intermediate sale. In Capital Vol. II, Marx develops a far deeper analysis of capital's turnover time, showing how production and circulation periods affect the annual rate of surplus value and profit.",
+    "topics": ["Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch30-2",
+    "targetText": "In\nconsequence of such delay, he is obliged to charge for his\ncommodity an additional price, not only of £1,000, the amount of\nthe tax, but probably of £1,100, £100 being for interest on the\n£1,000 advanced.",
+    "explanation": "Ricardo treats the 10 percent interest charge as an unquestioned natural cost paid by the consumer. In Capital Vol. III, Marx explains that interest is merely a fraction of surplus value split between industrial and money capitalists, and that indirect taxes passed into retail prices ultimately reduce the real purchasing power of the working class.",
+    "topics": ["Capitalist Exploitation", "Political Economy"]
+  }
+]

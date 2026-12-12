@@ -1,0 +1,22 @@
+[
+  {
+    "id": "malthus-pop-ch1-1",
+    "targetText": "It is an obvious truth, which has been taken notice of by many writers, that population must always be kept down to the level of the means of subsistence; but no writer that the Author recollects has inquired particularly into the means by which this level is effected: and it is a view of these means which forms, to his mind, the strongest obstacle in the way to any very great future improvement of society.",
+    "explanation": "Malthus announces his central ideological maneuver right in the Preface by treating the relationship between human numbers and subsistence as an eternal natural barrier to social emancipation. In Capital, Volume I, Marx exposes this as a sleight of hand that erases historical modes of production and presents the capitalist law of relative surplus population, the reserve army of unemployed workers, as a timeless biological decree. By blaming scarcity on nature rather than private property, Malthus pre-emptively rules out revolutionary change.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch1-2",
+    "targetText": "The view which he has given of human life has a melancholy hue, but he feels conscious that he has drawn these dark tints from a conviction that they are really in the picture, and not from a jaundiced eye or an inherent spleen of disposition.",
+    "explanation": "Presenting himself as a reluctant realist rather than a partisan polemicist, Malthus disguises his defense of landlord rent and bourgeois accumulation as objective science. Rosa Luxemburg observes in The Accumulation of Capital that Malthusian political economy consistently dons a somber, moralizing mask to justify the misery of the working class and protect the unproductive consumption of the possessing classes from radical critique.",
+    "topics": [
+      "Idealism",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  }
+]

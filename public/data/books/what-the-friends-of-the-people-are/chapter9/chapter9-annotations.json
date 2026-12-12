@@ -1,0 +1,28 @@
+[
+  {
+    "id": "fotpa-9-1",
+    "targetText": "The annexed table contains the data for the 24 budgets referred to in the text.",
+    "summary": "Lenin anchors his polemic against Narodnik illusions in concrete empirical data from Zemstvo statistical returns, using household budgets to expose actual rural class relations.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "fotpa-9-2",
+    "targetText": "The bottom rows of figures in the columns “Sources of Income” and “Distribution of Expenditure” indicate the money part of income and expenditure.",
+    "summary": "Separating cash transactions from natural consumption reveals how deeply commodity exchange has penetrated peasant farming, refuting claims of a self-contained natural economy.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "fotpa-9-3",
+    "targetText": "The money part was calculated (the author does not show it separately) by deducting from gross income the amount consumed by the household itself.",
+    "summary": "Lenin's methodological recalculation uncovers what Narodnik averages concealed, showing that wealthy peasants produce commodities for the market while impoverished peasants sell their labour-power for cash.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  }
+]

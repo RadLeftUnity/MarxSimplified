@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pop-8-1",
+    "targetText": "The division of labour is, according to M. Proudhon, an eternal law, a simple,\nabstract category. Therefore the abstraction, the idea, the word must suffice\nfor him to explain the division of labour at different historical epochs.\nCastes, corporations, manufacture, large-scale industry, must be explained\nby the single word divide.",
+    "summary": "The division of labour cannot be deduced from an abstract word; it takes different forms based on historical conditions.",
+    "explanation": "Proudhon tries to derive all historical forms of work from the abstract concept of division. Marx counters that the separation of town and country, colonial expansion, and the size of the world market shaped the concrete division of labour in every era.",
+    "context": "Marx opens Chapter 8 by dismantling Proudhon's claim that the division of labour is the first abstract category in economic evolution.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-8-2",
+    "targetText": "Let us do him this justice: Lemontey wittily exposed the unpleasant consequences\nof the division of labour as it is constituted today, and M. Proudhon found\nnothing to add to it. But now that, through the fault of M. Proudhon, we\nhave been drawn into this question of priority, let us say again, in passing,\nthat long before M. Lemontey, and 17 years before Adam Smith, who was a\npupil of A. Ferguson, the last-named gave a clear exposition of the subject",
+    "summary": "Earlier thinkers like Adam Smith, Lemontey, and Adam Ferguson had already analyzed the stultifying effects of the division of labour.",
+    "explanation": "Proudhon boasts that no economist before him or J.B. Say understood how the division of labour simultaneously boosts productivity and degrades the worker. Marx points out that Smith, Lemontey, and especially Adam Ferguson in 1767 had already described how manufacturing turns workers into mechanical parts.",
+    "context": "Marx corrects Proudhon's sloppy reading of classical political economy before turning to Proudhon's philosophical errors.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "pop-8-3",
+    "targetText": "Machinery is no more an economic category than the bullock that\ndrags the plough. Machinery is merely a productive force. The modern workshop,\nwhich depends on the application of machinery, is a social production relation,\nan economic category.",
+    "summary": "Machinery is a material productive force, while the capitalist factory is a social relation of production.",
+    "explanation": "Proudhon treats machinery as the logical antithesis of the division of labour in his dialectical triad. Marx draws a sharp materialist distinction between physical tools of production and the social relations of ownership and authority under which those tools are operated.",
+    "context": "This distinction between productive forces and relations of production becomes a cornerstone of Marxist economic theory.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-8-4",
+    "targetText": "It can even be laid down as a general rule that the less authority\npresides over the division of labour inside society, the more the division\nof labour develops inside the workshop, and the more it is subjected there\nto the authority of a single person. Thus authority in the workshop and\nauthority in society, in relation to the division of labour, are in inverse\nratio to each other.",
+    "summary": "Capitalist society combines anarchy in the broader market with despotic employer authority inside the factory.",
+    "explanation": "While pre-capitalist societies regulated social production through fixed customs or guild rules, capitalism leaves the social division of labour to blind market competition. In contrast, inside the individual factory, the capitalist exercises absolute, planned authority over workers.",
+    "context": "Marx later develops this insight in Capital Volume I when contrasting the anarchy of the social division of labour with the despotism of the workshop.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "pop-8-5",
+    "targetText": "The growth of the market, the accumulation of capital, the modification\nin the social position of the classes, a large number of persons being\ndeprived of their sources of income, all these are historical preconditions\nfor the formation of manufacture. It was not, as M. Proudhon says, friendly\nagreements between equals that brought men into the workshop. It was not\neven in the bosom of the old guilds that manufacture was born. It was the\nmerchant that became head of the modern workshop, and not the old guildmaster.",
+    "summary": "The capitalist workshop was born from colonial plunder, merchant capital, and dispossessed peasants, not voluntary contracts among equals.",
+    "explanation": "Proudhon invents an imaginary story in which an entrepreneur proposes a division of labour to equals who gradually become wage earners. Marx grounds the rise of manufacture in real history: precious metals from the Americas, colonial markets, the breakup of feudal retinues, and the enclosure of peasant lands.",
+    "context": "Marx's historical sketch here anticipates his detailed account of primitive accumulation in Capital.",
+    "topics": [
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "pop-8-6",
+    "targetText": "For M. Proudhon the concentration of the instruments of labour\nis the negation of the division of labour. In reality, we find again the\nreverse. As the concentration of instruments develops, the division develops\nalso, and vice versa. This is why every big mechanical invention is followed\nby a greater division of labour, and each increase in the division of labour\ngives rise in turn to new mechanical inventions.",
+    "summary": "Machinery does not negate the division of labour; it concentrates instruments and expands the division of labour globally.",
+    "explanation": "Proudhon claims machines reunite divided tasks and restore the worker. Marx shows the opposite: steam power and machinery separated agriculture from manufacture, linked English spinners with Indian weavers, and turned local crafts into an international division of labour.",
+    "context": "Marx cites Charles Babbage to show that a machine is a unification of simplified instruments driven by a single motor, not a restoration of artisan skill.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-8-7",
+    "targetText": "The automatic workshop opened its career with acts which were\nanything but philanthropic. Children were kept at work at the whip's end;\nthey were made an object of traffic and contracts were undertaken with\nthe orphanages. All the laws on the apprenticeship of workers were repealed,\nbecause, to use M. Proudhon's phraseology, there was no further need for\nsynthetic workers. Finally, from 1825 onwards, almost all the new\ninventions were the result of collisions between the worker and the employer\nwho sought at all costs to depreciate the worker's specialized ability.\nAfter each new strike of any importance, there appeared a new machine.",
+    "summary": "Capitalists deployed machinery not for humanitarian progress, but to exploit child labour and break workers' strikes.",
+    "explanation": "Refuting Proudhon's claim of a philanthropic purpose behind machinery, Marx documents the brutal reality of the Industrial Revolution. Factory owners used orphan child labour, abolished apprenticeship protections, and commissioned new machines specifically to deskill rebellious artisans and defeat strikes.",
+    "context": "Marx quotes Andrew Ure, a frank apologist for the factory system, to show that manufacturers aimed to replace self-willed skilled workers with easily controlled machines and cheap labour.",
+    "topics": [
+      "Class Struggle",
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "pop-8-8",
+    "targetText": "To sum up, M. Proudhon has not gone further than the petty-bourgeois\nideal. And to realize this ideal, he can think of nothing better than to\ntake us back to the journeyman or, at most, to the master craftsman of\nthe Middle Ages.",
+    "summary": "Instead of harnessing modern industry for collective liberation, Proudhon retreats to the petty-bourgeois ideal of the medieval artisan.",
+    "explanation": "Marx notes that the automatic factory, despite its capitalist brutality, abolishes narrow craft specialization and creates the material basis for the all-sided development of human individuals. Unable to grasp this revolutionary potential, Proudhon proposes having every worker make all twelve parts of a pin, a nostalgic return to medieval guild labour.",
+    "context": "Concluding Chapter 8, Marx exposes the reactionary, backward-looking character of Proudhon's petty-bourgeois socialism.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Revolution"
+    ]
+  }
+]

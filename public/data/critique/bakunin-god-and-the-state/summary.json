@@ -1,0 +1,80 @@
+{
+  "id": "bakunin-god-and-the-state",
+  "title": "God and the State",
+  "author": "Mikhail Bakunin",
+  "year": "1871",
+  "difficulty": "Medium",
+  "readingTime": "2.3 hours",
+  "coverGradient": "linear-gradient(135deg, #3b2f2f 0%, #1f1717 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/archive/bakunin/works/godstate/index.htm",
+  "isCritique": true,
+  "ideology": "Anarchism",
+  "subject": "Anarchism",
+  "tags": [
+    "Critique",
+    "Anarchism"
+  ],
+  "context": "Written in 1871 and published posthumously in 1882, Mikhail Bakunin unfinished treatise attacks religion and state authority from an anarchist standpoint, framing human history as a struggle between natural rebellion and institutional authority.",
+  "relatesToToday": "Illustrates why anarchist critiques of religion and the state remain idealist, treating authority as an abstract moral evil rather than examining the material class relations that produce both state power and religious ideology.",
+  "keyTakeaways": [
+    "Bakunin treats the state and religion as primary sources of oppression in their own right rather than superstructures rooted in class-divided production.",
+    "He rejects all political authority and scientific expertise in social organization, confusing coercive class rule with necessary technical coordination.",
+    "Marx and Engels showed that abolishing the state without seizing and transforming class power leaves society defenseless against counterrevolution."
+  ],
+  "chapters": [
+    {
+      "id": "chapter-i",
+      "title": "Chapter I",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "chapter-ii",
+      "title": "Chapter II",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "chapter-iii",
+      "title": "Chapter III",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "chapter-iv",
+      "title": "Chapter IV",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    }
+  ],
+  "suggestedReads": [
+    {
+      "title": "Conspectus of Bakunin Statism and Anarchy",
+      "author": "Karl Marx",
+      "bookId": "conspectus-of-bakunin-statism-and-anarchy",
+      "chapterId": "conspectus-of-bakunin-statism-and-anarchy",
+      "annotationId": "conspectus-of-bakunin-statism-and-anarchy-ch1-ann-1",
+      "reason": "Marx direct marginal notes dismantling Bakunin theory of the state and his hostility toward organized working-class political power."
+    },
+    {
+      "title": "On Authority",
+      "author": "Friedrich Engels",
+      "bookId": "on-authority",
+      "chapterId": "on-authority",
+      "annotationId": "on-authority-ch1-ann-1",
+      "reason": "Answers anarchist anti-authoritarianism by showing that modern industry and revolution both require coordinated authority."
+    },
+    {
+      "title": "Socialism and Religion",
+      "author": "V.I. Lenin",
+      "bookId": "socialism-and-religion",
+      "chapterId": "socialism-and-religion",
+      "annotationId": "socialism-and-religion-ch1-ann-1",
+      "reason": "Presents the materialist approach to religion, rooting it in capitalist exploitation rather than abstract clerical conspiracy."
+    }
+  ]
+}

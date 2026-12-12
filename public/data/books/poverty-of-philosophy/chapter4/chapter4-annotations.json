@@ -1,0 +1,83 @@
+[
+  {
+    "id": "pop-4-1",
+    "targetText": "In presupposing these needs, M. Proudhon has\nthus presupposed exchange, exchange value, the very thing of which he purposes\nto \"note the genesis with more care than other economists.\"",
+    "summary": "Marx exposes the circular logic in Proudhon's account of how exchange value arises.",
+    "explanation": "Proudhon claims to derive exchange from an isolated individual who turns to \"collaborators in various functions.\" Marx points out that having collaborators with specialized functions already assumes a social division of labor and an established system of exchange.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-4-2",
+    "targetText": "There was a time, as in the Middle Ages, when only the superfluous,\nthe excess of production over consumption, was exchanged.",
+    "summary": "Exchange is not an eternal human instinct but a historical relation that developed in distinct stages.",
+    "explanation": "Against Proudhon's ahistorical fable of a lone individual inventing trade, Marx sketches the real history of commodity exchange. In feudal society, most production went directly to subsistence and only surpluses entered the market, whereas capitalism later drew all industrial production into commerce.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-4-3",
+    "targetText": "This is the time when the very things which till then had been communicated,\nbut never exchanged; given, but never sold; acquired, but never bought\n: virtue, love, conviction, knowledge, conscience, etc. : when everything,\nin short, passed into commerce.",
+    "summary": "Under mature capitalism, universal commodification turns even moral and intellectual qualities into marketable values.",
+    "explanation": "Marx highlights the third historical phase of exchange, where capitalist market relations penetrate every corner of human life. This passage anticipates the Communist Manifesto's critique of how bourgeois society reduces personal worth and human relations to cash exchange.",
+    "topics": [
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "pop-4-4",
+    "targetText": "Sismondi founded on the opposition between use value and exchange value\nhis principal doctrine, according to which diminution in revenue is proportional\nto the increase in production.",
+    "summary": "Classical economists had already analyzed the contradiction between use value and exchange value before Proudhon.",
+    "explanation": "Proudhon boasted that he was the first to uncover a \"profound mystery\" in the inverse relation between use value and exchange value. Marx cites Sismondi, Lauderdale, and Ricardo to show that bourgeois and petty-bourgeois economists had been debating this exact tension for decades.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "pop-4-5",
+    "targetText": "The moment he leaves out demand, he identifies exchange value\nwith scarcity and use value with abundance.",
+    "summary": "Proudhon manufactures a fake paradox by ignoring social demand.",
+    "explanation": "A unique item with no buyers has zero exchange value, while a product made by the millions can still be scarce if demand exceeds supply. By erasing demand, Proudhon turns concrete economic relations into empty verbal opposites.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-4-6",
+    "targetText": "Demand is at the same time a supply, supply is at the same time\na demand. Thus M. Proudhon's antithesis, in simply identifying supply and\ndemand, the one with utility, the other with estimation, is based only\non a futile abstraction.",
+    "summary": "Every market exchange involves both supply and demand on each side of the transaction.",
+    "explanation": "A buyer supplies money (which itself represents past labor and marketable value) while demanding a commodity, and a seller supplies a commodity while demanding money. Proudhon's attempt to split supply into pure \"utility\" and demand into pure \"estimation\" collapses under scrutiny.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-4-7",
+    "targetText": "The consumer is no freer than the producer. His judgment depends\non his means and his needs. Both of these are determined by his social\nposition, which itself depends on the whole social organisation.",
+    "summary": "Individual choices in the market are shaped by class position and the mode of production, not abstract free will.",
+    "explanation": "Proudhon blames \"free will\" for the clash between buyer and seller. Marx replies with a materialist analysis showing that a worker's purchases and a capitalist's luxuries are dictated by their class income and the existing organization of production.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-4-8",
+    "targetText": "At arranging for himself a means of introducing later on one of\nthe elements he had set aside, the cost of production, as the synthesis\nof use value and exchange value. And it is thus that in his eyes the cost\nof production constitutes synthetic value or constituted value.",
+    "summary": "Marx reveals the hidden trick behind Proudhon's pseudo-Hegelian dialectic.",
+    "explanation": "Proudhon artificially strips cost of production and competition out of supply and demand so that he can bring cost of production back in the next section as a miraculous \"synthesis.\" Marx exposes this as verbal sleight of hand rather than scientific economics.",
+    "topics": [
+      "Political Economy",
+      "Anarchism",
+      "Dialectics and Philosophy"
+    ]
+  }
+]

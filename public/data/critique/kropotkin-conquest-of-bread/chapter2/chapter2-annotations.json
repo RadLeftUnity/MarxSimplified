@@ -1,0 +1,68 @@
+[
+  {
+    "id": "crit-kropotkin-2-1",
+    "targetText": "And if in manufactures as in agriculture, and as indeed through our whole\nsocial system, the labour, the discoveries, and the inventions of our ancestors\nprofit chiefly the few, it is none the less certain that mankind in general,\naided by the creatures of steel and iron which it already possesses, could\nalready procure an existence of wealth and ease for every one of its\nmembers.",
+    "summary": "Kropotkin assumes late nineteenth-century productive capacity already suffices for immediate, effortless abundance for everyone once private ownership ends.",
+    "context": "In Critique of the Gotha Programme, Marx showed that post-capitalist society inherits uneven development, war devastation, and limited productive capacity in many sectors. A transitional socialist phase with planned industrialization and disciplined labor is necessary before society can reach the higher stage of communist abundance.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-2-2",
+    "targetText": "The Socialists have said it and repeated it unwearyingly. Daily they\nreiterate it, demonstrating it by arguments taken from all the sciences. It is\nbecause all that is necessary for production : the land, the mines, the\nhighways, machinery, food, shelter, education, knowledge : all have been\nseized by the few in the course of that long story of robbery, enforced\nmigration and wars, of ignorance and oppression, which has been the life of the\nhuman race before it had learned to subdue the forces of Nature. It is because,\ntaking advantage of alleged rights acquired in the past, these few appropriate\nto-day two-thirds of the products of human labour, and then squander them in\nthe most stupid and shameful way.",
+    "summary": "Kropotkin reduces capitalist exploitation to historical theft and squandering rather than analyzing the systematic mechanism of surplus-value.",
+    "context": "In Capital Volume 1, Marx demonstrated that capitalist exploitation operates through the law of value even when commodities exchange fairly. Because workers sell labor-power at its value while producing greater value during the working day, surplus-value arises from production relations themselves, not merely from past robbery or individual greed.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-2-3",
+    "targetText": "By what right then can any one whatever appropriate the least morsel of this\nimmense whole and say : This is mine, not yours?",
+    "summary": "Kropotkin poses the abolition of private property as a moral question of natural right rather than a historical task of class struggle.",
+    "context": "Marx and Engels argued in The Communist Manifesto that communism rests not on eternal principles of justice or natural right, but on the material contradiction between increasingly socialized production and private capitalist appropriation, which drives the working class to seize power.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-2-4",
+    "targetText": "We cry shame on the feudal baron who forbade the peasant to turn a clod of\nearth unless he surrendered to his lord a fourth of his crop. We called those\nthe barbarous times. But if the forms have changed, the relations have remained\nthe same, and the worker is forced, under the name of free contract, to accept\nfeudal obligations. For, turn where he will, he can find no better conditions.\nEverything has become private property, and he must accept, or die of\nhunger.",
+    "summary": "Kropotkin flattens distinct historical modes of production by claiming feudal and capitalist class relations are essentially the same.",
+    "context": "Historical materialism distinguishes feudalism, rooted in personal serfdom and direct coercion on the land, from capitalism, where legally free wage-laborers are separated from the means of production. Capitalism concentrates workers in large-scale industry, creating the collective proletariat capable of organizing a planned socialist economy.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-2-5",
+    "targetText": "A vast array of courts, judges, executioners, policemen, and gaolers is\nneeded to uphold these privileges; and this array gives rise in its turn to a\nwhole system of espionage, of false witness, of spies, of threats and\ncorruption.",
+    "summary": "Kropotkin condemns the repressive apparatus of the bourgeois state without recognizing the need for proletarian state power to defeat it.",
+    "context": "In The State and Revolution, Lenin emphasized that the bourgeois state cannot be wished away or dissolved by local declarations. The working class must smash the bourgeois courts, police, and army and replace them with its own organized state power to defend the revolution against capitalist counterattack.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-2-6",
+    "targetText": "Under pain of death, human societies are\nforced to return to first principles: the means of production being the\ncollective work of humanity, the product should be the collective property of\nthe race. Individual appropriation is neither just nor serviceable. All belongs\nto all. All things are for all men, since all men have need of them, since all\nmen have worked in the measure of their strength to produce them, and since it\nis not possible to evaluate every one's part in the production of the\nworld's wealth.",
+    "summary": "Kropotkin jumps from the social character of production to immediate unrestricted free distribution, rejecting all labor accounting.",
+    "context": "In Critique of the Gotha Programme, Marx explained that while individual contributions cannot be separated in pure physical terms, the lower phase of communist society must still regulate distribution according to labor performed after deducting funds for social accumulation and public needs. Immediate distribution according to need without sufficient abundance risks economic breakdown.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Political Economy"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "id": "proudhon-philosophy-of-poverty",
+  "title": "System of Economical Contradictions, or The Philosophy of Poverty",
+  "author": "Pierre-Joseph Proudhon",
+  "year": "1847",
+  "difficulty": "Hard",
+  "readingTime": "11.9 hours",
+  "coverGradient": "linear-gradient(135deg, #402a3c 0%, #221420 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/subject/economics/proudhon/philosophy/index.htm",
+  "isCritique": true,
+  "ideology": "Anarchism",
+  "subject": "Anarchism",
+  "tags": [
+    "Critique",
+    "Anarchism"
+  ],
+  "context": "Published in 1846-1847 as Systeme des contradictions economiques, ou Philosophie de la misere, this major work by Pierre-Joseph Proudhon attempts to apply pseudo-Hegelian dialectics to bourgeois political economy. Proudhon treats economic categories like value, division of labor, machinery, competition, monopoly, and property as eternal ideas with good and bad sides, provoking Karl Marx's famous 1847 refutation, The Poverty of Philosophy.",
+  "relatesToToday": "Shows how petty-bourgeois reformism tries to keep capitalist commodity production while eliminating its bad side (exploitation and crisis) through moral appeals, credit schemes, and abstract dialectics.",
+  "keyTakeaways": [
+    "Proudhon treats historical economic categories as eternal logical stages in a metaphysical sequence rather than expressions of real social relations of production.",
+    "He imagines capitalism can be cured by preserving the good side of competition, machinery, and value while legislating away their bad side.",
+    "His opposition to strikes and workers' combinations reveals the petty-bourgeois fear of organized proletarian class struggle."
+  ],
+  "suggestedReads": [
+    {
+      "title": "The Poverty of Philosophy (1885 Preface)",
+      "author": "Karl Marx",
+      "bookId": "poverty-of-philosophy",
+      "chapterId": "preface-to-the-first-german-edition",
+      "annotationId": "pop-2-1",
+      "reason": "Engels introduces Marx's 1847 refutation of Proudhon and dismantles the parallel illusions of Rodbertus and Proudhonian labor-money."
+    },
+    {
+      "title": "The Poverty of Philosophy: The Method",
+      "author": "Karl Marx",
+      "bookId": "poverty-of-philosophy",
+      "chapterId": "the-method",
+      "annotationId": "pop-7-1",
+      "reason": "Exposes how Proudhon turns Hegelian idealism upside down, treating real history as a movement of abstract economic categories."
+    },
+    {
+      "title": "The Poverty of Philosophy: Constituted Value",
+      "author": "Karl Marx",
+      "bookId": "poverty-of-philosophy",
+      "chapterId": "constituted-value-of-synthetic-value",
+      "annotationId": "pop-5-1",
+      "reason": "Refutes Proudhon's claim that labor-time can be directly constituted into fair exchange value inside a market economy."
+    },
+    {
+      "title": "The Poverty of Philosophy: Strikes and Combinations of Workers",
+      "author": "Karl Marx",
+      "bookId": "poverty-of-philosophy",
+      "chapterId": "strikes-and-combinations-of-workers",
+      "annotationId": "pop-11-1",
+      "reason": "Answers Proudhon's hostility toward trade unions and strikes, showing how worker combinations forge the proletariat into a class for itself."
+    },
+    {
+      "title": "Value, Price and Profit (Production and Wages)",
+      "author": "Karl Marx",
+      "bookId": "value-price-profit",
+      "chapterId": "production-and-wages",
+      "reason": "Explains clearly why wages, value, and surplus-value operate through production relations rather than Proudhon's adding-up of costs."
+    },
+    {
+      "title": "Letter to J.B. von Schweitzer (On Proudhon)",
+      "author": "Karl Marx",
+      "bookId": "on-proudhon",
+      "chapterId": "der-social-demokrat-no-16-february-1-1865",
+      "annotationId": "on-proudhon-2-1",
+      "reason": "Summarizes Marx's critique of The Philosophy of Poverty and explains why Proudhon's constituted value and credit reforms fail."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "chapter-i",
+      "title": "Chapter I",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "chapter-ii",
+      "title": "Chapter II",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "chapter-iii",
+      "title": "Chapter III",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "chapter-iv",
+      "title": "Chapter IV",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "chapter-v",
+      "title": "Chapter V",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "chapter-vi",
+      "title": "Chapter VI",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "chapter-vii",
+      "title": "Chapter VII",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "chapter-viii",
+      "title": "Chapter VIII",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    }
+  ]
+}

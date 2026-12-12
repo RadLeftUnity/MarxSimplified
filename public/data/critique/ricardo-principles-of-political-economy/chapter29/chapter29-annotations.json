@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch29-1",
+    "targetText": "Dr Smith's error throughout his\nwhole work, lies in supposing that the value of corn is constant;\nthat though the value of all other things may, the value of corn\nnever can be raised. Corn, according to him, is always of the\nsame value because it will always feed the same number of people.",
+    "explanation": "Ricardo exposes Smith's confusion between use value (feeding people) and exchange value (the labor time required to grow corn). In Capital Vol. I, Marx extends this critique by showing that all commodities have a dual nature, and that treating any physical use value as an eternal standard of value is a classic bourgeois fetish.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "ricardo-ppe-ch29-2",
+    "targetText": "All that I contend for is, that it is the natural price\nof commodities in the exporting country, which ultimately\nregulates the prices at which they shall be sold, if they are not\nthe objects of monopoly, in the importing country.",
+    "explanation": "Ricardo assumes international markets operate under free competition without monopoly barriers. In Imperialism, the Highest Stage of Capitalism, Lenin demonstrated that modern capitalism is dominated by international monopolies and finance capital, which systematically dictate prices above value across the world market.",
+    "topics": ["Imperialism and Colonialism", "Political Economy"]
+  }
+]

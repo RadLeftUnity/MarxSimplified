@@ -1,0 +1,81 @@
+{
+  "id": "junius-pamphlet",
+  "title": "The Junius Pamphlet",
+  "author": "Rosa Luxemburg",
+  "year": "1915",
+  "difficulty": "Medium",
+  "readingTime": "3.5 hours",
+  "coverGradient": "linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/luxemburg/1915/junius/index.htm",
+  "context": "Written in prison in 1915 under the pseudonym Junius and published in 1916, Rosa Luxemburg's The Junius Pamphlet indicts the German Social-Democratic Party for voting war credits in August 1914 and analyzes World War I as a predatory imperialist conflict.",
+  "relatesToToday": "Sharpens the Marxist warning of socialism or barbarism when reformist parties rally behind their own imperialist bourgeoisie during global war and crisis.",
+  "keyTakeaways": [
+    "August 4, 1914 marked the political bankruptcy of the Second International's opportunist leadership, which abandoned working-class internationalism.",
+    "World War I was driven by imperialist competition for colonies, markets, and spheres of influence rather than national self-defense.",
+    "Only revolutionary working-class internationalism can stop imperialist barbarism."
+  ],
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Chapter 1",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "chapter-2",
+      "title": "Chapter 2",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "chapter-3",
+      "title": "Chapter 3",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "chapter-4",
+      "title": "Chapter 4",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "chapter-5",
+      "title": "Chapter 5",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "chapter-6",
+      "title": "Chapter 6",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "chapter-7",
+      "title": "Chapter 7",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "chapter-8",
+      "title": "Chapter 8",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    }
+  ],
+  "subject": "Imperialism and Colonialism",
+  "tags": [
+    "Imperialism and Colonialism",
+    "Class Struggle",
+    "Reform and Revisionism"
+  ]
+}

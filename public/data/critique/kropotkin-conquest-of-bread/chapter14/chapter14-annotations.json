@@ -1,0 +1,68 @@
+[
+  {
+    "id": "crit-kropotkin-14-1",
+    "targetText": "In their plans for the reconstruction of society the collectivists commit,\nin our opinion, a twofold error. While speaking of abolishing capitalist rule,\nthey intend nevertheless to retain two institutions which are the very basis of\nthis rule : Representative Government and the Wages' System.",
+    "summary": "Kropotkin equates proletarian democratic representation and socialist labor accounting with bourgeois rule and capitalist wage slavery.",
+    "context": "In The Civil War in France and The State and Revolution, Marx and Lenin showed that the dictatorship of the proletariat smashes the bourgeois parliamentary machine and replaces it with recallable workers' delegates uniting legislative and executive functions. Similarly, socialist remuneration is not the capitalist wage system because labor power is no longer a commodity sold to private owners.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-14-2",
+    "targetText": "It is the same with the Wages' system; because, once the abolition of\nprivate property is proclaimed, and the possession in common of all means of\nproduction is introduced, : how can the wages' system be maintained\nin any form? This is, nevertheless, what collectivists are doing when they\nrecommend the use of the labour-cheques as a mode of remuneration for\nlabour accomplished for the great Collectivist employer : the State.",
+    "summary": "Kropotkin portrays the workers' state as a mere replacement employer and labor certificates as a continuation of wagedom.",
+    "context": "In Critique of the Gotha Programme, Marx explained that in the first phase of communist society, a producer receives back from society, after deductions for the common fund, an amount of consumption goods equivalent to the labor contributed. Because the means of production are socially owned, there is no capitalist class extracting surplus value, making Kropotkin's label of state wagedom theoretically false.",
+    "topics": [
+      "Political Economy",
+      "Socialist Construction",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-14-3",
+    "targetText": "Well, for us it is evident that a society cannot be based on two absolutely\nopposed principles, two principles that contradict one another continually. And\na nation or a commune which would have such an organization would be compelled\nto revert to private property in the instruments of production, or to transform\nitself into a communist society.",
+    "summary": "Kropotkin uses rigid formal logic to deny the dialectical necessity of a transitional socialist stage between capitalism and communism.",
+    "context": "Marxism-Leninism understands socialism as a historical transition containing both emerging communist elements (social ownership and planning) and surviving bourgeois remnants (equal right measured by labor contribution). Demanding an instant jump to pure communism ignores the material scarcity left by capitalism and risks economic chaos.",
+    "topics": [
+      "Historical Materialism",
+      "Socialist Construction",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-14-4",
+    "targetText": "We know the answer we shall get. They will speak of \"Scientific\nSocialism\"; they will quote bourgeois economists, and Marx too, to prove\nthat a scale of wages has its raison d'être, as \"the\nlabour force\" of the engineer will have cost more to society than the\n\"labour-force\" of the navvy. In fact : have not economists\ntried to prove to us that if an engineer is paid twenty times more than a navvy\nit is because the \"necessary\" outlay to make an engineer\nis greater than that necessary to make a navvy? And has not Marx asserted that\nthe same distinction is equally logical between two branches of manual labour?\nHe could not conclude otherwise, having taken up on his own account\nRicardo's theory of value, and upheld that goods are exchanged\nin proportion to the quantity of work socially necessary for their\nproduction.",
+    "summary": "Kropotkin misrepresents Marx's labor theory of value as a bourgeois justification for twenty-fold pay inequality.",
+    "context": "In Capital, Marx analyzed the value of labor power under capitalism to expose exploitation, not to prescribe capitalist pay scales for socialism. When Marx and Engels discussed skilled versus simple labor in Anti-Dühring, they noted that in a socialist society where society itself pays the cost of training, the individual has no private claim to a higher reward, though society must still account for the total labor time required to train specialists.",
+    "topics": [
+      "Political Economy",
+      "Anarchism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-14-5",
+    "targetText": "Or else, to take a better known example, when the Commune of 1871 decided to\npay members of the Commune Council 12s. 6d. a day, while the Federates on the\nramparts received only 1s. 3d., this decision was hailed as an act of superior\ndemocratic equality. In reality, the Commune only ratified the former\ninequality between functionary and soldier, Government and governed. Coming\nfrom an Opportunist Chamber of Deputies, such a decision would have appeared\nadmirable, but the Commune doomed her own revolutionary principles when she\nfailed to put them into practice.",
+    "summary": "Kropotkin dismisses the Paris Commune's historic cap on officials' salaries at workmen's wages because it did not achieve instant absolute equality.",
+    "context": "Marx in The Civil War in France and Lenin in The State and Revolution praised the Commune's decree limiting all state officials to workingmen's wages and making them recallable at any time as a decisive blow against bourgeois bureaucracy. Kropotkin's ultra-leftist dismissal of concrete proletarian gains reflects an all-or-nothing idealism.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Revolution",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-14-6",
+    "targetText": "It is utterly impossible to draw a distinction between the work of each of\nthose men. To measure the work by its results leads us to an absurdity; to\ndivide the total work, and to measure its fractions by the number of hours\nspent on the work also leads us to absurdity. One thing remains: to put the\nneeds above the works, and first of all to recognize the\nright to live, and later on the right to well-being for all those\nwho took their share in production.",
+    "summary": "Kropotkin argues that because social labor is interdependent, society cannot and should not measure individual labor time at all.",
+    "context": "The interdependence of modern industry makes socialized accounting more necessary, not impossible. As Lenin stressed in The State and Revolution, socialist planning relies on recording labor hours, material inputs, and output across entire enterprises to balance production and consumption, paving the way for the future communist principle of distribution according to need.",
+    "topics": [
+      "Planned Economy",
+      "Political Economy",
+      "Socialist Construction"
+    ]
+  }
+]

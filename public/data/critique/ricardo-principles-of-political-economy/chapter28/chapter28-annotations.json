@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch28-1",
+    "targetText": "Gold and silver, like all other commodities, are valuable\nonly in proportion to the quantity of labour necessary to produce\nthem, and bring them to market.",
+    "explanation": "Ricardo begins on the solid ground of the labor theory of value, explaining why gold exchanges at a higher ratio than silver. In Capital Vol. I, Chapter 3, Marx affirms that gold functions as the measure of value precisely because it is itself a product of human labor with an intrinsic value.",
+    "topics": ["Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch28-2",
+    "targetText": "Though it has no intrinsic value, yet, by limiting its quantity,\nits value in exchange is as great as an equal denomination of\ncoin, or of bullion in that coin.",
+    "explanation": "Ricardo shifts from the labor theory of value to the quantity theory of money, claiming that paper notes gain value merely from scarcity. Marx refutes this in Capital Vol. I, demonstrating that inconvertible state paper money only symbolizes gold, and depreciates when issued in excess of the gold quantity required by commodity circulation.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "ricardo-ppe-ch28-3",
+    "targetText": "Experience, however, shews, that neither a State nor a Bank\never have had the unrestricted power of issuing paper money,\nwithout abusing that power: in all States, therefore, the issue\nof paper money ought to be under some check and control; and none\nseems so proper for that purpose, as that of subjecting the\nissuers of paper money to the obligation of paying their notes,\neither in gold coin or bullion.",
+    "explanation": "Ricardo advocates convertibility into bullion to discipline central banks and prevent inflation. In Capital Vol. III, Marx shows that even under a strict gold standard, credit money expands wildly during speculative booms and collapses in financial panics when everyone scrambles for hard cash.",
+    "topics": ["Crises of Capitalism", "Political Economy"]
+  }
+]

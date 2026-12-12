@@ -1,0 +1,42 @@
+[
+  {
+    "id": "malthus-pop-ch6-1",
+    "targetText": "To remedy the frequent distresses of the common people, the poor laws of England have been instituted; but it is to be feared, that though they may have alleviated a little the intensity of individual misfortune, they have spread the general evil over a much larger surface.",
+    "explanation": "Malthus's assault on the Poor Laws represents a direct ideological offensive against even the most minimal concessions won by the English working class and rural poor. In Capital, Volume I, Marx explains that the bourgeoisie simultaneously relies on a reserve army of impoverished workers and resents the tax burden of keeping that reserve army alive during downturns. Malthus supplies the ruling class with a moralizing excuse to cut relief and intensify hunger.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch6-2",
+    "targetText": "The poor laws of England tend to depress the general condition of the poor in these two ways. Their first obvious tendency is to increase population without increasing the food for its support.",
+    "explanation": "This argument rests on the false assumption that wages and relief merely bid up a fixed stock of provisions, ignoring how capitalist production allocates land and labor for profit rather than human need. Rosa Luxemburg points out in The Accumulation of Capital that Malthus consistently conceals the real mechanics of capital accumulation, blaming workers' survival for shortages created by landlord rent, enclosure, and capitalist market anarchy.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch6-3",
+    "targetText": "Hard as it may appear in individual instances, dependent poverty ought to be held disgraceful. Such a stimulus seems to be absolutely necessary to promote the happiness of the great mass of mankind, and every general attempt to weaken this stimulus, however benevolent its apparent intention, will always defeat its own purpose.",
+    "explanation": "Stigmatizing poverty as a personal moral disgrace is an essential weapon of bourgeois ideology. When workers are taught that destitution is their own fault rather than the outcome of surplus value extraction, class solidarity is undermined and capitalists are absolved. Marx exposed this moralizing cruelty in Capital, showing that pauperism is the hospital of the active labor army and a necessary product of capitalist accumulation.",
+    "topics": [
+      "Idealism",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch6-4",
+    "targetText": "Were I to propose a palliative, and palliatives are all that the nature of the case will admit, it should be, in the first place, the total abolition of all the present parish-laws.",
+    "explanation": "Malthus's practical program is pure bourgeois reaction, demanding the dismantling of parish assistance and the confinement of destitute workers to punitive workhouses with hard fare. This line directly inspired the brutal New Poor Law of 1834, which Engels denounced in The Condition of the Working Class in England as an open declaration of war by the bourgeoisie against the proletariat. Far from freeing labor, it forced starving workers into factory discipline on any terms capital dictated.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat",
+      "Wage Labor"
+    ]
+  }
+]

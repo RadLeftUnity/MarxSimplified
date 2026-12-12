@@ -1,0 +1,56 @@
+[
+  {
+    "id": "crit-smith-28-1",
+    "targetText": "Bounties upon exportation are, in Great Britain, frequently\n petitioned for, and sometimes granted to the produce of\n particular branches of domestic industry. By means of them our\n merchants and manufacturers, it is pretended, will be enabled to\n sell their goods as cheap, or cheaper than their rivals in the\n foreign market. A greater quantity, it is said, will thus be\n exported, and the balance of trade consequently turned more in\n favour of our own country.",
+    "summary": "Smith introduces export bounties as mercantilist subsidies petitioned for by merchants and manufacturers to undercut foreign rivals and artificially tilt the balance of trade.",
+    "context": "Smith accurately identifies export bounties as class-driven state interventions rather than neutral national policies. In Marxist-Leninist theory, the bourgeois state is never an impartial arbiter above society, and its trade subsidies demonstrate how state power is used to guarantee profits for specific fractions of capital. While Smith attacks mercantilist protectionism in the name of free trade, both mercantilism and laissez-faire serve distinct stages of capitalist development rather than the interests of the working class.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-28-2",
+    "targetText": "The corn bounty, it is to be observed,\n as well as every other bounty upon exportation, imposes two\n different taxes upon the people; first, the tax which they are\n obliged to contribute in order to pay the bounty; and secondly,\n the tax which arises from the advanced price of the commodity in\n the home market, and which, as the whole body of the people are\n purchasers of corn, must, in this particular commodity, be paid\n by the whole body of the people.",
+    "summary": "Smith shows that the export bounty on corn imposes a double burden on the public through direct taxation to fund the subsidy and higher domestic bread prices.",
+    "context": "This passage reveals how fiscal policy under early capitalism functioned as regressive redistribution from the laboring masses to landed proprietors and corn merchants. Marx noted in Capital, Volume I that state taxation and the public debt were central levers of primitive accumulation, squeezing the peasantry and wage workers to concentrate money capital in the hands of the propertied classes.",
+    "topics": [
+      "Class Struggle",
+      "Capitalist Exploitation",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-28-3",
+    "targetText": "So very heavy a tax upon the first\n necessary of life must either reduce the subsistence of the\n labouring poor, or it must occasion some augmentation in their\n pecuniary wages proportionable to that in the pecuniary price of\n their subsistence. So far as it operates in the one way, it must\n reduce the ability of the labouring poor to educate and bring up\n their children, and must, so far, tend to restrain the\n population of the country. So far as it operates in the other,\n it must reduce the ability of the employers of the poor to\n employ so great a number as they otherwise might do, and must,\n so far, tend to restrain the industry of the country.",
+    "summary": "Smith argues that artificially raising the price of bread either depresses the living standards and reproduction of workers or forces employers to pay higher money wages.",
+    "context": "Smith here approaches the classical insight that wages are anchored to the cost of reproducing labor power, a concept Marx later refined scientifically in Wage-Labour and Capital and Capital, Volume I. However, Smith treats the conflict purely as a distortion caused by mercantilist corn laws, masking the fundamental antagonism between industrial capital and landed property over how surplus value is divided, as well as the fact that industrialists themselves sought cheap bread to keep variable capital low and surplus value high.",
+    "topics": [
+      "Wage Labor",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-28-4",
+    "targetText": "It regulates the money price of labour, which must always be\n such as to enable the labourer to purchase a quantity of corn\n sufficient to maintain him and his family either in the liberal,\n moderate, or scanty manner in which the advancing, stationary,\n or declining circumstances of the society oblige his employers\n to maintain him.",
+    "summary": "Smith asserts that the money price of corn regulates money wages because workers must be able to buy enough grain to survive and raise families.",
+    "context": "While Smith recognizes that wages are tied to subsistence, his formulation conflates the value of labor power with a crude corn-standard of prices and treats the worker's subsistence level as passively determined by whether society is advancing, stationary, or declining. Marx demonstrated in Value, Price and Profit that the actual level of wages and the division of the working day between necessary and surplus labor are determined by historical standards of living and the continuous class struggle between labor and capital.",
+    "topics": [
+      "Wage Labor",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-28-5",
+    "targetText": "But it is not the interest of merchants and\n manufacturers, the great inventors of all these expedients, that\n the home market should be overstocked with their goods, an event\n which a bounty upon production might sometimes occasion. A\n bounty upon exportation, by enabling them to send abroad the\n surplus part, and to keep up the price of what remains in the\n home market, effectually prevents this. Of all the expedients of\n the mercantile system, accordingly, it is the one of which they\n are the fondest.",
+    "summary": "Smith explains why capitalists prefer export bounties over production bounties, since dumping surplus goods abroad keeps domestic prices and profits artificially high.",
+    "context": "Smith's observation anticipates the chronic tendency of capitalist production toward overproduction relative to the restricted purchasing power of the working class. Because workers are paid less than the value they produce, domestic effective demand cannot absorb total output at profitable prices. Under monopoly capitalism and imperialism, as Lenin analyzed, this contradiction intensifies, driving capitalists to seek state-backed dumping, captive colonial markets, and capital export rather than meeting domestic human needs.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Imperialism and Colonialism"
+    ]
+  }
+]

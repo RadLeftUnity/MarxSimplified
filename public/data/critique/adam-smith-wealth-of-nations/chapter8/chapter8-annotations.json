@@ -1,0 +1,51 @@
+[
+  {
+    "id": "crit-smith-8-1",
+    "targetText": "When the price of any commodity is neither more nor less than what is sufficient to pay the rent of the land, the wages of the labour, and the profits of the stock employed in raising, preparing, and bringing it to market, according to their natural rates, the commodity is then sold for what may be called its natural price.",
+    "summary": "Smith defines natural price as the level covering the ordinary rates of rent, wages, and profit.",
+    "context": "In Capital, Volume 3, Marx transformed this confused notion into the scientific category of price of production, equal to cost-price plus average profit. By labeling capitalist revenues natural, Smith eternalizes bourgeois distribution relations as laws of nature rather than historical products of class exploitation.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-8-2",
+    "targetText": "It is different from the absolute demand. A very poor man may be said in some sense to have a demand for a coach and six; he might like to have it; but his demand is not an effectual demand, as the commodity can never be brought to market in order to satisfy it.",
+    "summary": "Smith separates effectual demand backed by money from the actual physical needs of poor people.",
+    "context": "Marx highlighted how this distinction unintentionally reveals the irrationality of the capitalist mode of production. Capitalism does not produce to satisfy human needs, or absolute demand, but only for profitable purchasing power, leaving millions hungry or unhoused while warehouses sit full.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-8-3",
+    "targetText": "The natural price, therefore, is, as it were, the central price, to which the prices of all commodities are continually gravitating.",
+    "summary": "Smith portrays market prices as constantly oscillating around a stable central equilibrium.",
+    "context": "While Marx recognized that market prices fluctuate around prices of production under the anarchy of capitalist production, he proved in Capital that this gravitation does not produce harmonious stability. Instead, disproportionality and overaccumulation resolve themselves violently through periodic economic crises.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-8-4",
+    "targetText": "The price of monopoly is upon every occasion the highest which can be got. The natural price, or the price of free competition, on the contrary, is the lowest which can be taken, not upon every occasion, indeed, but for any considerable time together.",
+    "summary": "Smith contrasts monopoly pricing as extortionate with free competition as a benign force lowering prices to their minimum.",
+    "context": "In Imperialism, the Highest Stage of Capitalism, Lenin proved that free competition is not an eternal safeguard against monopoly. Through concentration and centralization of capital, free competition inevitably grows into monopoly capitalism, rendering Smith's sharp separation historically obsolete.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-8-5",
+    "targetText": "The market price of any particular commodity, though it may continue long above, can seldom continue long below its natural price.",
+    "summary": "Smith assumes capital and labor can withdraw rapidly enough under perfect liberty to prevent prolonged gluts.",
+    "context": "Smith's assumption of frictionless mobility ignores the reality of fixed capital, specialized machinery, and workers' dependence on daily wages for survival. During capitalist overproduction crises, industries operate below cost or collapse, throwing masses of workers into unemployment while capital cannot smoothly reallocate.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  }
+]

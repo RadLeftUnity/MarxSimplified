@@ -1,0 +1,32 @@
+{
+  "id": "imperialism-and-socialism-in-italy",
+  "title": "Imperialism and Socialism in Italy",
+  "author": "V.I. Lenin",
+  "year": "1915",
+  "difficulty": "Medium",
+  "readingTime": "14 mins",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1915/aug/x03.htm",
+  "subject": "Imperialism and Colonialism",
+  "tags": [
+    "Imperialism and Colonialism",
+    "Class Struggle",
+    "Reform and Revisionism"
+  ],
+  "context": "Published in Kommunist No. 1-2 in August 1915 during World War I, this essay by V.I. Lenin examines how Italy transitioned from bourgeois-democratic national liberation under Garibaldi to imperialist plunder in Tripoli and the Balkans, exposing Italian social-chauvinism and Kautskyite opportunism.",
+  "relatesToToday": "Exposes how weaker or late-arriving capitalist powers wrap imperialist expansion in anti-plutocratic or national-liberation slogans, and why socialists must oppose their own bourgeoisie's wars rather than choosing a lesser imperialist camp.",
+  "keyTakeaways": [
+    "Imperialism and colonial plunder are not curable moral flaws of capitalism, but inevitable consequences of capitalist competition.",
+    "Bourgeois nationalists and social-chauvinists disguise imperialist wars for super-profits and colonies as wars of national defense or liberation.",
+    "Attempting a Kautskyite middle ground in an imperialist war covertly serves one's own bourgeoisie."
+  ],
+  "chapters": [
+    {
+      "id": "imperialism-and-socialism-in-italy",
+      "title": "Imperialism and Socialism in Italy (1915)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "crit-proudhon-phil-9-1",
+    "targetText": "Modern philosophers have erected against the Christian dogma a dogma no less obscure, : that of the depravity of society. Man is born good, cries Rousseau, in his peremptory style; but society : that is, the forms and institutions of society : depraves him.",
+    "summary": "Proudhon dismisses the view that social institutions shape and corrupt human behavior as an obscure dogma equivalent to original sin.",
+    "context": "By mocking the social origin of human behavior, Proudhon rejects historical materialism. In The German Ideology, Marx and Engels showed that human consciousness and morality are not fixed inborn traits, but are shaped by concrete material relations and class society.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-2",
+    "targetText": "that man does evil gratuitously and when not under compulsion, just as he honors himself by acts of heroism which justice does not exact",
+    "summary": "Proudhon asserts that human beings commit evil freely and gratuitously out of an innate moral contradiction rather than social compulsion.",
+    "context": "This ahistorical moralism replaces the scientific analysis of class society with metaphysical sin. Marxism demonstrates that egoism, crime, and oppression are rooted in historically specific conditions of scarcity, private property, and class antagonism.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-3",
+    "targetText": "The people are the first to accuse the poor of laziness; and there is nothing more common than to meet in the lower classes men who boast, as if it were a title of nobility, that they have never been in the hospital and in their greatest distress have never been recipients of public charity.",
+    "summary": "Proudhon echoes bourgeois moralizing by claiming that most poverty stems from laziness and cowardice rather than systemic economic causes.",
+    "context": "In Capital Volume 1, Marx refuted this bourgeois slander by proving that capitalist accumulation inevitably generates a relative surplus population, or industrial reserve army, condemning millions of willing workers to unemployment and pauperism regardless of personal diligence.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-4",
+    "targetText": "Social destiny, the solution of the human enigma, is found, then, in these words: EDUCATION, PROGRESS.",
+    "summary": "Proudhon summarizes the solution to human suffering and social contradiction as abstract education and progress.",
+    "context": "Marx's Theses on Feuerbach exposed the flaw in relying on abstract education to reform humanity. Circumstances make people just as people make circumstances; without revolutionary practice to overthrow capitalist property relations, bourgeois education merely reproduces class ideology.",
+    "topics": [
+      "Idealism",
+      "Reform and Revisionism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-5",
+    "targetText": "the contradictions of political economy may be solved; the essential contradiction of our being never will be.",
+    "summary": "Proudhon declares that while economic contradictions might be resolved, humanity's internal moral contradiction is permanent and unsolvable.",
+    "context": "This metaphysical dualism denies human historical development. Dialectical and historical materialism show that human nature is not an eternal split between angel and beast, but the ensemble of social relations, which changes as society advances to communism.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-6",
+    "targetText": "The hypothesis of God, far from being weakened, is strengthened and established by the very divergence and opposition of faiths.",
+    "summary": "Proudhon argues that the universal persistence and variety of religions strengthen the hypothesis that God exists.",
+    "context": "Marxism explains the persistence of religion materialistically, not as proof of divinity. As Marx wrote in his Critique of Hegel's Philosophy of Right, religion is the sigh of the oppressed creature in an inverted world; it will wither away only when class exploitation is abolished.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-7",
+    "targetText": "Pure rhetoric: society exists from the day that individuals, communicating by labor and speech, assume reciprocal obligations and give birth to laws and customs.",
+    "summary": "Proudhon treats society as a timeless abstraction founded on reciprocal obligations, dismissing socialist distinctions between existing class society and future association.",
+    "context": "In The Poverty of Philosophy, Marx showed that treating society as an unchanging abstraction erases the historical reality of modes of production. Slave, feudal, and capitalist societies are fundamentally distinct class structures, not variations of one eternal contract.",
+    "topics": [
+      "Historical Materialism",
+      "Anarchism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-9-8",
+    "targetText": "The true remedy for fanaticism, in our view, is not to identify humanity with God, which amounts to affirming, in social economy communism, in philosophy mysticism and the statu quo; it is to prove to humanity that God, in case there is a God, is its enemy.",
+    "summary": "Proudhon attacks communism as a humanist religion and proposes combating religious fanaticism by declaring God to be humanity's enemy.",
+    "context": "Proudhon's anti-theism remains trapped inside theological thinking, treating God as a rival adversary while slandering scientific communism as mysticism. Marxism-Leninism grounds atheism in materialist science and revolutionary class struggle rather than metaphysical combat with a phantom.",
+    "topics": [
+      "Idealism",
+      "Anarchism",
+      "Dialectics and Philosophy"
+    ]
+  }
+]

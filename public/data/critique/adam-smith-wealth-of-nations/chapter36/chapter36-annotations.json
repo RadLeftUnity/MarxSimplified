@@ -1,0 +1,56 @@
+[
+  {
+    "id": "crit-smith-36-1",
+    "targetText": "The want of parsimony in time of peace imposes the necessity of contracting debt in time of war. When war comes, there is no money in the treasury but what is necessary for carrying on the ordinary expense of the peace establishment.",
+    "summary": "Smith attributes modern public debt to the lack of peacetime fiscal parsimony by monarchs and republics, which leaves treasuries empty when wars erupt.",
+    "context": "Smith explains public debt through the moral psychology of parsimony versus courtly vanity. Historical materialism instead shows that public credit emerged alongside the capitalist world market and inter-state colonial wars. As Marx explained in Capital, Volume I, the national debt was not an accidental result of royal extravagance, but a deliberate financial mechanism through which the emerging bourgeoisie converted state war expenses into profitable interest-bearing capital.",
+    "topics": [
+      "Political Economy",
+      "Idealism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-36-2",
+    "targetText": "The same confidence which disposes great merchants and manufacturers, upon ordinary occasions, to trust their property to the protection of a particular government, disposes them, upon extraordinary occasions, to trust that government with the use of their property. By lending money to government, they do not even for a moment diminish their ability to carry on their trade and manufactures. On the contrary, they commonly augment it.",
+    "summary": "Smith explains that wealthy merchants eagerly lend to the state because government bonds are liquid, transferable, and sell at a profit, expanding rather than reducing their trading capital.",
+    "context": "This passage vividly illustrates what Marx called \"fictitious capital\" in Capital, Volume III. By turning state debt into tradable securities, public borrowing magically doubles capital in the eyes of the lender while the actual money loaned is blown away in gunpowder and military supplies. Far from creating real social wealth, public debt creates a class of rentier bondholders holding a permanent legal claim on future tax revenues extracted from labor.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-36-3",
+    "targetText": "The Bank of England, either by voluntarily discounting those bills at their current value, or by agreeing with government for certain considerations to circulate exchequer bills, that is, to receive them at par, paying the interest which happens to be due upon them, keeps up their value and facilitates their circulation, and thereby frequently enables government to contract a very large debt of this kind.",
+    "summary": "Smith notes how the Bank of England underwrote and circulated government exchequer bills, enabling the British state to accumulate massive unfunded debt.",
+    "context": "Smith documents the institutional fusion between central banking and the capitalist state. In Capital, Volume I, Marx emphasized that the Bank of England, founded by state creditors, turned the national debt into the most powerful lever of primitive accumulation, giving rise to the modern credit system, stockjobbing, and the international banking oligarchy.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-36-4",
+    "targetText": "The fund becoming in this manner altogether insufficient for paying both principal and interest of the money borrowed upon it, it became necessary to charge it with the interest only, or a perpetual annuity equal to the interest, and such unprovident anticipations necessarily gave birth to the more ruinous practice of perpetual funding.",
+    "summary": "Smith traces the shift from short-term tax anticipations to perpetual funding, in which taxes are permanently mortgaged solely to pay interest on the national debt.",
+    "context": "Perpetual funding institutionalizes a permanent tribute from the working population to financial bondholders. Because the principal is never retired, indirect taxes on everyday necessities become eternal fixtures of the fiscal state, transferring a growing share of surplus value from production and workers' wages to financial rentiers.",
+    "topics": [
+      "Class Struggle",
+      "Capitalist Exploitation",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-36-5",
+    "targetText": "The facility of borrowing delivers them from the embarrassment which this fear and inability would otherwise occasion. By means of borrowing they are enabled, with a very moderate increase of taxes, to raise, from year to year, money sufficient for carrying on the war, and by the practice of perpetually funding they are enabled, with the smallest possible increase of taxes, to raise annually the largest possible sum of money.",
+    "summary": "Smith shows that perpetual borrowing allows governments to wage wars without immediately provoking tax revolts, shielding urban elites who treat war as newspaper entertainment.",
+    "context": "Smith provides a sharp political insight into how war finance insulates the ruling class and metropolitan public from the immediate costs of imperialist and colonial wars. By deferring the bill onto future generations of taxpayers and workers through perpetual debt, the bourgeois state manufactures consent for militarism while enriching war contractors and bondholders.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  }
+]

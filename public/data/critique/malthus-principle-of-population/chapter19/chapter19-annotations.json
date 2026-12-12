@@ -1,0 +1,40 @@
+[
+  {
+    "id": "malthus-pop-ch19-1",
+    "targetText": "The first great awakeners of the mind seem to be the wants of the body.",
+    "explanation": "Malthus borrows a crude materialist observation about bodily needs only to twist it into a religious defense of artificial scarcity and hunger. Historical materialism recognizes that human labor develops consciousness by transforming nature collectively, whereas Malthus treats starvation as a divine cattle prod needed to keep workers from supposed laziness.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch19-2",
+    "targetText": "To furnish the most unremitted excitements of this kind, and to urge man to further the gracious designs of Providence by the full cultivation of the earth, it has been ordained that population should increase much faster than food.",
+    "explanation": "Claiming that God intentionally designed overpopulation and famine to stimulate human effort turns capitalist misery into divine providence. Marx and Engels consistently exposed this clerical apologetic as a cynical justification for ruling-class cruelty, reminding readers that Parson Malthus attributed the horrors of early capitalism to the wisdom of the Creator.",
+    "topics": [
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch19-3",
+    "targetText": "The middle regions of society seem to be best suited to intellectual improvement, but it is contrary to the analogy of all nature to expect that the whole of society can be a middle region.",
+    "explanation": "Using analogies of climate zones and oak trees, Malthus argues that society must permanently maintain a base of impoverished laborers so that a privileged stratum can enjoy intellectual refinement. Marxism-Leninism exposes this as pure class ideology, demonstrating that the division between mental and manual labor is a historical product of class exploitation that communism abolishes.",
+    "topics": [
+      "Class Struggle",
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch19-4",
+    "targetText": "If no man could hope to rise or fear to fall, in society, if industry did not bring with it its reward and idleness its punishment, the middle parts would not certainly be what they now are.",
+    "explanation": "Equating wealth with industry and poverty with idleness is the standard moral myth of the bourgeoisie. In Capital, Volume I, Marx demonstrates that under capitalism the hardest-working proletarians remain propertyless while idle landlords and shareholders accumulate vast fortunes through the unpaid labor of others.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  }
+]

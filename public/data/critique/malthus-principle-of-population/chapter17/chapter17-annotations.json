@@ -1,0 +1,31 @@
+[
+  {
+    "id": "malthus-pop-ch17-1",
+    "targetText": "The increasing wealth of the nation has had little or no tendency to better the condition of the labouring poor. They have not, I believe, a greater command of the necessaries and conveniences of life, and a much greater proportion of them than at the period of the Revolution is employed in manufactures and crowded together in close and unwholesome rooms.",
+    "explanation": "Malthus unwittingly confirms a core fact of capitalist development, namely that rapid growth in national bourgeois wealth goes hand in hand with the degradation of the working class. Yet where Marx in Capital, Volume I explains this through the general law of capitalist accumulation and the lengthening of surplus labor, Malthus blames the shift from agriculture to industry and pretends that industrial wages can never improve workers' lives.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch17-2",
+    "targetText": "The enclosure of commons and waste lands certainly tends to increase the food of the country, but it has been asserted with confidence that the enclosure of common fields has frequently had a contrary effect, and that large tracts of land which formerly produced great quantities of corn, by being converted into pasture both employ fewer hands and feed fewer mouths than before their enclosure.",
+    "explanation": "Even Malthus admits that the enclosure of common fields reduced rural employment and grain output by turning arable land into pasture for landlord profit. In Capital, Volume I, Marx shows that these enclosures were the violent engine of primitive accumulation, forcibly driving peasants off the land to create a propertyless proletariat rather than resulting from any natural excess of births.",
+    "topics": [
+      "Historical Materialism",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch17-3",
+    "targetText": "The great increase of the poor rates is, indeed, of itself a strong evidence that the poor have not a greater command of the necessaries and conveniences of life, and if to the consideration, that their condition in this respect is rather worse than better, be added the circumstance, that a much greater proportion of them is employed in large manufactories, unfavourable both to health and virtue, it must be acknowledged, that the increase of wealth of late years has had no tendency to increase the happiness of the labouring poor.",
+    "explanation": "While acknowledging the worsening plight of industrial workers, Malthus uses this observation to idealize landed agrarian hierarchy against rising industrial capital. Rosa Luxemburg notes in The Accumulation of Capital that Malthus speaks as an ideological champion of the landed aristocracy, criticizing manufacturing growth not to liberate workers but to defend landlord rent and traditional rural deference.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  }
+]

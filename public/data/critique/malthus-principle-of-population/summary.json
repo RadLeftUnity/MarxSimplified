@@ -1,0 +1,198 @@
+{
+  "id": "malthus-principle-of-population",
+  "title": "An Essay on the Principle of Population",
+  "author": "Thomas Malthus",
+  "year": "1798",
+  "difficulty": "Medium",
+  "readingTime": "5.5 hours",
+  "coverGradient": "linear-gradient(135deg, #402a3c 0%, #221420 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/subject/economics/malthus/index.htm",
+  "isCritique": true,
+  "ideology": "Bourgeois Political Economy",
+  "subject": "Bourgeois Political Economy",
+  "tags": [
+    "Critique",
+    "Bourgeois Political Economy"
+  ],
+  "context": "Published anonymously in 1798 by English cleric and economist Thomas Malthus, this work claims that population grows geometrically while food supply grows only arithmetically, blaming poverty on the biological reproduction of the working class rather than private property.",
+  "relatesToToday": "Malthusianism continues to reappear in modern eco-fascism, austerity politics, and overpopulation narratives that blame working people in the Global South for hunger and ecological crisis caused by imperialism.",
+  "keyTakeaways": [
+    "Malthus converts the capitalist law of relative surplus population into an eternal biological law of nature.",
+    "He uses supposed natural scarcity to justify abolishing poor relief and defending landlord and bourgeois wealth.",
+    "Marx proved in Capital that capitalism artificially creates a reserve army of unemployed workers regardless of absolute population size."
+  ],
+  "chapters": [
+    {
+      "id": "preface",
+      "title": "Preface",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "chapter-1",
+      "title": "Chapter 1.",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "chapter-2",
+      "title": "Chapter 2.",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "chapter-3",
+      "title": "Chapter 3.",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "chapter-4",
+      "title": "Chapter 4.",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "chapter-5",
+      "title": "Chapter 5.",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "chapter-6",
+      "title": "Chapter 6.",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "chapter-7",
+      "title": "Chapter 7.",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "chapter-8",
+      "title": "Chapter 8.",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "chapter-9",
+      "title": "Chapter 9.",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "chapter-10",
+      "title": "Chapter 10.",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    },
+    {
+      "id": "chapter-11",
+      "title": "Chapter 11.",
+      "textFile": "chapter12/chapter12.txt",
+      "annotationFile": "chapter12/chapter12-annotations.json",
+      "summaryFile": "chapter12/chapter12-summary.txt"
+    },
+    {
+      "id": "chapter-12",
+      "title": "Chapter 12.",
+      "textFile": "chapter13/chapter13.txt",
+      "annotationFile": "chapter13/chapter13-annotations.json",
+      "summaryFile": "chapter13/chapter13-summary.txt"
+    },
+    {
+      "id": "chapter-13",
+      "title": "Chapter 13.",
+      "textFile": "chapter14/chapter14.txt",
+      "annotationFile": "chapter14/chapter14-annotations.json",
+      "summaryFile": "chapter14/chapter14-summary.txt"
+    },
+    {
+      "id": "chapter-14",
+      "title": "Chapter 14.",
+      "textFile": "chapter15/chapter15.txt",
+      "annotationFile": "chapter15/chapter15-annotations.json",
+      "summaryFile": "chapter15/chapter15-summary.txt"
+    },
+    {
+      "id": "chapter-15",
+      "title": "Chapter 15.",
+      "textFile": "chapter16/chapter16.txt",
+      "annotationFile": "chapter16/chapter16-annotations.json",
+      "summaryFile": "chapter16/chapter16-summary.txt"
+    },
+    {
+      "id": "chapter-16",
+      "title": "Chapter 16.",
+      "textFile": "chapter17/chapter17.txt",
+      "annotationFile": "chapter17/chapter17-annotations.json",
+      "summaryFile": "chapter17/chapter17-summary.txt"
+    },
+    {
+      "id": "chapter-17",
+      "title": "Chapter 17.",
+      "textFile": "chapter18/chapter18.txt",
+      "annotationFile": "chapter18/chapter18-annotations.json",
+      "summaryFile": "chapter18/chapter18-summary.txt"
+    },
+    {
+      "id": "chapter-18",
+      "title": "Chapter 18.",
+      "textFile": "chapter19/chapter19.txt",
+      "annotationFile": "chapter19/chapter19-annotations.json",
+      "summaryFile": "chapter19/chapter19-summary.txt"
+    },
+    {
+      "id": "chapter-19",
+      "title": "Chapter 19.",
+      "textFile": "chapter20/chapter20.txt",
+      "annotationFile": "chapter20/chapter20-annotations.json",
+      "summaryFile": "chapter20/chapter20-summary.txt"
+    },
+    {
+      "id": "restricting-the-importation-of-foreign-corn",
+      "title": "Restricting the Importation of Foreign Corn",
+      "textFile": "chapter21/chapter21.txt",
+      "annotationFile": "chapter21/chapter21-annotations.json",
+      "summaryFile": "chapter21/chapter21-summary.txt"
+    }
+  ],
+  "suggestedReads": [
+    {
+      "title": "The Accumulation of Capital (Chapter 14 on Malthus)",
+      "author": "Rosa Luxemburg",
+      "bookId": "accumulation-of-capital",
+      "chapterId": "chapter-14-malthus",
+      "reason": "Critiques Malthus reactionary defense of unproductive landlord consumption and exposes the class purpose of his political economy."
+    },
+    {
+      "title": "Capital, Volume I (Commodities)",
+      "author": "Karl Marx",
+      "bookId": "das-kapital-vol-1",
+      "chapterId": "commodities",
+      "annotationId": "das-kapital-vol-1-commodities-ann-1",
+      "reason": "Lays the foundation for Marx demonstration that poverty and unemployment are products of capital accumulation rather than overpopulation."
+    },
+    {
+      "title": "Anti-Duhring",
+      "author": "Friedrich Engels",
+      "bookId": "anti-duhring",
+      "chapterId": "general",
+      "annotationId": "ad-4-1",
+      "reason": "Shows how scientific socialism dismantles pseudo-natural laws used to justify class inequality."
+    }
+  ]
+}

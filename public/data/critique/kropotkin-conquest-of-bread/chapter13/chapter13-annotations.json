@@ -1,0 +1,68 @@
+[
+  {
+    "id": "crit-kropotkin-13-1",
+    "targetText": "It is not for us to answer the objections raised by authoritarian Communism\n: we ourselves hold with them. Civilized nations have suffered too much\nin the long, hard struggle for the emancipation of the individual, to disown\ntheir past work and to tolerate a Government that would make itself felt in the\nsmallest details of a citizen's life, even if that Government had no\nother aim than the good of the community. Should an authoritarian Socialist\nsociety ever succeed in establishing itself, it could not last; general\ndiscontent would soon force it to break up, or to reorganize itself on\nprinciples of liberty.",
+    "summary": "Kropotkin echoes bourgeois anti-statist prejudices by equating proletarian state power with arbitrary tyranny over the individual.",
+    "context": "In The State and Revolution, Lenin refuted this anarchist confusion between the bourgeois state and the dictatorship of the proletariat. A workers' state is not an alien bureaucracy hovering above the masses, but the armed and organized working class itself, necessary to suppress capitalist counter-revolution and organize planned socialist construction until classes wither away.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-13-2",
+    "targetText": "It is of an Anarchist-Communist society we are about to speak, a society\nthat recognizes the absolute liberty of the individual, that does not admit of\nany authority, and makes use of no compulsion to drive men to work. Limiting\nour studies to the economic side of the question, let us see if such a society,\ncomposed of men as they are to-day, neither better nor worse, neither more nor\nless industrious, would have a chance of successful development.",
+    "summary": "Kropotkin assumes that people shaped by capitalist society can immediately sustain a complex economy without any organized authority or social discipline.",
+    "context": "Historical materialism teaches that human consciousness and work habits are shaped by material conditions. As Marx noted in Critique of the Gotha Programme and Lenin emphasized in The Immediate Tasks of the Soviet Government, workers emerging from capitalism still bear its birthmarks, making strict accounting, control, and labor discipline indispensable during the socialist transition.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-13-3",
+    "targetText": "Those who have seriously studied the question do not deny any of the\nadvantages of Communism, on condition, be it well understood, that Communism be\nperfectly free, that is to say, Anarchist. They recognize that work paid with\nmoney, even disguised under the name of \"labour cheques,\" to\nWorkers' associations governed by the State, would keep up the\ncharacteristics of wagedom and would retain its disadvantages.",
+    "summary": "Kropotkin conflates socialist labor accounting with capitalist wage labor, claiming that labor certificates preserve exploitation.",
+    "context": "Marx demonstrated in Critique of the Gotha Programme that under socialism, labor certificates are not money or capital because they cannot circulate as means of exploitation and no capitalist extracts surplus value. Distribution proportional to labor performed is a necessary transitional mechanism before society reaches the higher phase of full communist abundance.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-13-4",
+    "targetText": "Wagedom was not instituted to remove the disadvantages of\nCommunism; its origin, like that of the State and private ownership, is to be\nfound elsewhere. It is born of slavery and serfdom imposed by force, and only\nwears a more modern garb. Thus the argument in favour of wagedom is as\nvalueless as those by which they seek to apologize for private property and the\nState.",
+    "summary": "Kropotkin collapses distinct historical modes of production, reducing wage labor, serfdom, and slavery to an ahistorical category of force.",
+    "context": "In Capital, Marx showed that wage labor is not simply coerced labor in general, but a specific historical relation arising when workers are freed from feudal bondage yet dispossessed of the means of production. Treating all remuneration or social accounting as identical to slavery obscures the qualitative leap achieved when the proletariat expropriates capital.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-13-5",
+    "targetText": "Let us take a group of volunteers, combining for some particular enterprise.\nHaving its success at heart, they all work with a will, save one of the\nassociates, who is frequently absent from his post. Must they on his account\ndissolve the group, elect a president to impose fines, and work out a code of\npenalties? It is evident that neither the one nor the other will be done, but\nthat some day the comrade who imperils their enterprise will be told:\n\"Friend, we should like to work with you; but as you are often absent\nfrom your post, and you do your work negligently, we must part. Go and find\nother comrades who will put up with your indifference!\"",
+    "summary": "Kropotkin proposes informal expulsion from small voluntary clubs as a substitute for democratically enforced labor discipline.",
+    "context": "This petty-bourgeois model of small voluntary associations breaks down in interconnected large-scale industry, railways, and power grids, where undisciplined work endangers the entire working class. Moreover, telling an idler to simply move to another group while still guaranteeing free consumption does not solve the problem of parasitism, which Lenin identified as a major danger to early socialist construction.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-13-6",
+    "targetText": "Somebody has said that dust is matter in the wrong place. The same\ndefinition applies to nine-tenths of those called lazy. They are people gone\nastray in a direction that does not answer to their temperament nor to their\ncapacities.",
+    "summary": "Kropotkin reduces resistance to social labor to individual temperament and vocational mismatch rather than class habits and material conditions.",
+    "context": "While socialist education and polytechnic training do unlock human potential, Marxism-Leninism recognizes that bourgeois and petty-bourgeois habits of avoiding manual labor are rooted in class society. Overcoming them requires both cultural revolution and the firm social principle that those who do not work shall not eat.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Socialist Construction"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "accum-3-1",
+    "targetText": "These commonplaces prove that reproduction of the social capital as a whole is not the same as the reproduction of the individual capitalist raised to the nth degree. They show that the reproductive activities of individual capitalists ceaselessly cut across one another and to a greater or smaller degree may cancel each other out.",
+    "summary": "Total social capital cannot be understood by simply multiplying the experience of one firm, because individual capitalists expand at each other's expense through competition and bankruptcy.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "accum-3-2",
+    "targetText": "At the dawn of economic theory and bourgeois economics, Quesnay, the father of the Physiocrats, approached the problem with classical fearlessness and simplicity and took it for granted that total capital exists as a real and active entity. In his famous Tableau Économique, so intricate that no one before Marx could understand it, Quesnay demonstrated the phases of the reproduction of aggregate capital with a few figures, at the same time taking into account that it must also be considered from the aspect of commodity exchange, that is as a process of circulation.(1)",
+    "summary": "Luxemburg credits Quesnay's Tableau Economique as a brilliant early attempt to model aggregate social reproduction and circulation between classes, even though its Physiocratic premise wrongly restricted surplus creation to agriculture.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "accum-3-3",
+    "targetText": "According to Smith, v\u00a0+\u00a0s is the formula expressing the value of the capitalist product as a whole.",
+    "summary": "Smith's famous dogma claimed that every commodity's price ultimately resolves into wages, profit, and rent, which erased constant capital from the annual social product and made social reproduction theoretically inexplicable.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "accum-3-4",
+    "targetText": "The absurdity, however, that income should completely absorb the total value of annual production which is thus consumed completely, assumes in Say's treatment the character of an absolutely valid dogma. If society annually consumes its own total product completely, social reproduction without any means of production whatever must become an annual repetition of the Miracle of the Creation.",
+    "summary": "Jean-Baptiste Say turned Smith's unresolved contradiction into a vulgar dogma by asserting that total social revenue equals gross output, implying that society consumes everything each year without replacing means of production.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  }
+]

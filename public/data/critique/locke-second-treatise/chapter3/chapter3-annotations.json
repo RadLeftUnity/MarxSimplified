@@ -1,0 +1,42 @@
+[
+  {
+    "id": "locke-st-ch3-1",
+    "targetText": "Sec.4. TO understand\npolitical power right, and derive it from its original, we must consider, what\nstate all men are naturally in, and that is, a state of perfect freedom to\norder their actions, and dispose of their possessions and persons, as they\nthink fit, within the bounds of the law of nature, without asking leave, or\ndepending upon the will of any other man.",
+    "explanation": "Locke begins his political theory with isolated, autonomous individuals already disposing of their possessions and persons in a mythical state of nature. As Marx shows in On the Jewish Question, this abstract egoistic individual is not a natural starting point of human history, but the ideological reflection of bourgeois civil society, where commodity owners meet as legally independent proprietors. Engels likewise proves in The Origin of the Family, Private Property and the State that early human societies were organized through kinship and communal production rather than atomized private proprietors.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "locke-st-ch3-2",
+    "targetText": "The state of nature has a law of nature to govern\nit, which obliges every one: and reason, which is that law, teaches all\nmankind, who will but consult it, that being all equal and independent, no one\nought to harm another in his life, health, liberty, or possessions",
+    "explanation": "By equating universal reason with a natural law that forbids harming another person's possessions, Locke elevates private property into a timeless moral absolute prior to any society. Historical materialism demonstrates that property relations are not eternal dictates of reason, but historically specific social relations that change with the development of the productive forces. Treating bourgeois property rights as natural law turns any challenge to capitalist ownership into an offense against human reason itself.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "locke-st-ch3-3",
+    "targetText": "Those who have the supreme power of\nmaking laws in England, France or Holland, are to an Indian, but like the rest\nof the world, men without authority: and therefore, if by the law of nature\nevery man hath not a power to punish offences against it, as he soberly judges\nthe case to require, I see not how the magistrates of any community can punish\nan alien of another country; since, in reference to him, they can have no more\npower than what every man naturally may have over another.",
+    "explanation": "Locke invokes Indigenous peoples in America to argue that every individual has a natural right to punish perceived violations of the law of nature across borders. This seemingly universalist argument provides a convenient juridical pretext for European colonial powers to judge, punish, and dispossess Indigenous populations in the name of enforcing natural law. In practice, English, French, and Dutch magistrates did not treat Indigenous peoples as equals in a state of nature, but subjected them to violent colonial conquest and primitive accumulation.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "locke-st-ch3-4",
+    "targetText": "I easily grant, that civil government is the\nproper remedy for the inconveniencies of the state of nature, which must\ncertainly be great, where men may be judges in their own case, since it is easy\nto be imagined, that he who was so unjust as to do his brother an injury, will\nscarce be so just as to condemn himself for it:",
+    "explanation": "Locke presents civil government as a neutral umpire created to cure the inconveniences of individuals judging their own disputes. Lenin refutes this liberal myth in The State and Revolution, showing that the state never stands above society as an impartial arbiter, but arises precisely because class antagonisms cannot be reconciled. Far from eliminating partiality, the bourgeois state institutionalizes the partiality of the ruling class through laws, courts, and police dedicated to protecting capital.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Idealism"
+    ]
+  }
+]

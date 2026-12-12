@@ -1,0 +1,44 @@
+[
+  {
+    "id": "crit-smith-12-1",
+    "targetText": "In adjusting the terms of the lease, the landlord endeavours to leave him no greater share of the produce than what is sufficient to keep up the stock from which he furnishes the seed, pays the labour, and purchases and maintains the cattle and other instruments of husbandry, together with the ordinary profits of farming stock in the neighbourhood.",
+    "summary": "Smith explains that landlords set rent to capture all surplus produce above the tenant farmer's capital costs and average profit.",
+    "context": "Smith accurately describes the three-class structure of capitalist agriculture, consisting of landlords, capitalist tenant farmers, and agricultural wage laborers. Yet by focusing on the bargaining between landlord and tenant, he obscures the foundational exploitation of the agricultural proletariat, whose unpaid surplus labor is the real source of both the farmer's profit and the landlord's rent.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-12-2",
+    "targetText": "The landlord demands a rent even for unimproved land, and the supposed interest or profit upon the expense of improvement is generally an addition to this original rent. Those improvements, besides, are not always made by the stock of the landlord, but sometimes by that of the tenant. When the lease comes to be renewed, however, the landlord commonly demands the same augmentation of rent as if they had been all made by his own.",
+    "summary": "Smith shows that landlords charge rent on unimproved nature and confiscate the value of improvements financed by tenant farmers upon lease renewal.",
+    "context": "Marx praised this passage in Theories of Surplus Value for stripping away the ideological myth that rent is merely a fair return on the landlord's capital. Private monopoly over land allows the parasitic landlord class to appropriate both the natural fertility of the earth and the embodied labor of tenants and farmworkers, illustrating why land nationalization is a central demand of revolutionary agrarian programs.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-12-3",
+    "targetText": "The rent of the land, therefore, considered as the price paid for the use of the land, is naturally a monopoly price. It is not at all proportioned to what the landlord may have laid out upon the improvement of the land, or to what he can afford to take; but to what the farmer can afford to give.",
+    "summary": "Smith characterizes land rent as a natural monopoly price determined by the maximum the farmer can pay rather than the landlord's costs.",
+    "context": "While Smith rightly identifies private landownership as a monopoly, Marx refined this in Capital, Volume III by distinguishing differential rent (arising from differences in soil fertility and location) from absolute rent (arising because landed property blocks capital from entering agriculture unless prices rise above prices of production to yield a surplus). Calling rent simply a \"monopoly price\" leaves the underlying law of value unexplained.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-12-4",
+    "targetText": "Rent, it is to be observed, therefore, enters into the composition of the price of commodities in a different way from wages and profit. High or low wages and profit are the causes of high or low price; high or low rent is the effect of it.",
+    "summary": "Smith argues that wages and profit determine commodity prices, whereas rent is merely a residual effect of high or low prices.",
+    "context": "Here Smith contradicts his own labor theory of value by slipping into a cost-of-production theory where wages and profits \"cause\" prices. As Marx demonstrated, commodity values are determined by socially necessary labor time, not by adding up wages and profits. Furthermore, absolute ground rent can itself force agricultural prices above their prices of production because landlords refuse to let even the worst land be cultivated rent-free.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "locke-st-ch6-1",
+    "targetText": "Though the earth, and all inferior creatures, be common to all men,\nyet every man has a property in his own person: this no body has any right to\nbut himself. The labour of his body, and the work of his hands, we may say, are\nproperly his. Whatsoever then he removes out of the state that nature hath\nprovided, and left it in, he hath mixed his labour with, and joined to it\nsomething that is his own, and thereby makes it his property.",
+    "explanation": "Locke derives private property from an isolated individual mixing personal labor with nature, treating self-ownership as the timeless root of all ownership. As Marx demonstrates in On the Jewish Question and Capital, this Robinson Crusoe narrative naturalizes bourgeois commodity ownership while erasing the social nature of human production. In reality, capitalist property does not arise from personal labor on virgin nature, but from the historical separation of producers from the means of production.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "locke-st-ch6-2",
+    "targetText": "Thus the grass my horse has bit; the turfs my\nservant has cut; and the ore I have digged in any place, where I have a right\nto them in common with others, become my property, without the assignation or\nconsent of any body. The labour that was mine, removing them out of that common\nstate they were in, hath fixed my property in them.",
+    "explanation": "Locke quietly slips the labor of a servant into the master's own property, treating the servant's turf-cutting as equivalent to the biting of the master's horse. This passage reveals the class core of Lockean liberalism, where the wage-worker's labor power is alienated to the employer so that the product belongs entirely to the owner of capital. Marx exposes this legal sleight of hand as the very mechanism of capitalist exploitation, where the appropriation of unpaid surplus labor is disguised as the owner's own labor.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "locke-st-ch6-3",
+    "targetText": "I have here rated the improved land very\nlow, in making its product but as ten to one, when it is much nearer an hundred\nto one: for I ask, whether in the wild woods and uncultivated waste of America,\nleft to nature, without any improvement, tillage or husbandry, a thousand acres\nyield the needy and wretched inhabitants as many conveniencies of life, as ten\nacres of equally fertile land do in Devonshire, where they are well cultivated?",
+    "explanation": "By dismissing Indigenous North American lands as uncultivated waste and comparing them unfavorably to enclosed English estates in Devonshire, Locke constructs an ideological justification for settler colonialism. Because Indigenous communities did not practice European commercial agriculture or private enclosure, Locke treats their territories as open for appropriation by English colonists. Historical materialism shows that this doctrine served the violent primitive accumulation of land across the Americas.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "locke-st-ch6-4",
+    "targetText": "But since gold and silver, being little useful to the life of man\nin proportion to food, raiment, and carriage, has its value only from the\nconsent of men, whereof labour yet makes, in great part, the measure, it is\nplain, that men have agreed to a disproportionate and unequal possession of the\nearth, they having, by a tacit and voluntary consent, found out, a way how a\nman may fairly possess more land than he himself can use the product of, by\nreceiving in exchange for the overplus gold and silver, which may be hoarded up\nwithout injury to any one; these metals not spoiling or decaying in the hands\nof the possessor.",
+    "explanation": "Having first limited property to what a person can use without spoilage, Locke introduces money to abolish that limit and bless vast inequality as a result of tacit universal consent. In truth, the concentration of land and wealth in the hands of a few did not occur through peaceful agreement over gold and silver, but through enclosures, conquest, and class struggle. Marx and Engels demonstrate that money and capital are social relations of power that enable the propertied minority to monopolize the earth and compel the dispossessed to sell their labor.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  }
+]

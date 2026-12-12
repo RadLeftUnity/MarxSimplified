@@ -1,0 +1,89 @@
+{
+  "id": "mussolini-doctrine-of-fascism",
+  "title": "The Doctrine of Fascism",
+  "author": "Benito Mussolini",
+  "year": "1932",
+  "difficulty": "Medium",
+  "readingTime": "33 mins",
+  "coverGradient": "linear-gradient(135deg, #3b2f2f 0%, #1f1717 100%)",
+  "marxistsOrgUrl": "https://www.sjsu.edu/faculty/wooda/2B-HUM/Readings/The-Doctrine-of-Fascism.pdf",
+  "isCritique": true,
+  "ideology": "Fascism",
+  "subject": "Fascism",
+  "tags": [
+    "Critique",
+    "Fascism"
+  ],
+  "context": "Published in 1932 in the Enciclopedia Italiana (with Part I drafted by idealist philosopher Giovanni Gentile and Part II by Benito Mussolini), The Doctrine of Fascism is the official ideological manifesto of Italian Fascism. Studied in the Critique archive from a Marxist-Leninist standpoint, it exposes how monopoly capitalism in crisis deploys state-worship, mysticism, corporatism, and imperialist war to crush independent working-class organization.",
+  "relatesToToday": "Clarifies the difference between genuine working-class socialism and fascist state-corporatism, helping readers recognize how far-right movements mask capitalist class rule behind anti-liberal, nationalist, and third-positionist rhetoric.",
+  "keyTakeaways": [
+    "Fascism explicitly attacks historical materialism and class struggle, replacing real economic contradictions with mystical state-worship and spiritualism.",
+    "Behind the slogan 'Everything in the State, nothing outside the State,' Italian corporatism preserved private capitalist ownership while outlawing strikes and independent trade unions.",
+    "Mussolini's rejection of perpetual peace and praise of war as the highest human tension reflects the imperialist drive of monopoly capital for colonies and redivision of markets."
+  ],
+  "suggestedReads": [
+    {
+      "title": "Fascism (August 1923 Report)",
+      "author": "Clara Zetkin",
+      "bookId": "the-struggle-against-fascism",
+      "chapterId": "fascism-august-1923",
+      "annotationId": "zetkin-fascism-ch1-ann-1",
+      "reason": "Classic Communist International analysis explaining how fascism mobilizes a petty-bourgeois mass base to rescue capitalism and smash the proletariat."
+    },
+    {
+      "title": "Crisis of Capitalist Culture (Fascist Ideology)",
+      "author": "Nikolai Bukharin",
+      "bookId": "crisis-of-capitalist-culture",
+      "chapterId": "ii-the-crisis-and-fascist-ideology",
+      "reason": "Dissects the philosophical irrationalism, anti-materialism, and state-mysticism that characterize fascist ideology during capitalist crisis."
+    },
+    {
+      "title": "Fascism: What It Is and How to Fight It (How Mussolini Triumphed)",
+      "author": "Leon Trotsky",
+      "bookId": "fascism-what-it-is-and-how-to-fight-it",
+      "chapterId": "how-mussolini-triumphed",
+      "annotationId": "trotsky-fascism-ch3-ann-1",
+      "reason": "Examines the concrete historical rise of Italian Fascism and why the bourgeoisie turned to Mussolini's terror against workers' organizations."
+    },
+    {
+      "title": "The State and Revolution (Class Society and the State)",
+      "author": "V.I. Lenin",
+      "bookId": "the-state-and-revolution",
+      "chapterId": "class-society-and-the-state",
+      "annotationId": "staterev-ch2-1",
+      "reason": "Refutes the fascist myth of a class-neutral total state standing above society, showing the state is always an instrument of class domination."
+    },
+    {
+      "title": "Report on Fascism (ECCI, June 1923)",
+      "author": "Clara Zetkin",
+      "bookId": "zetkin-ecci-fascism-1923",
+      "chapterId": "ecci-report-on-fascism-1923",
+      "annotationId": "zetkin-ecci-1-1",
+      "reason": "Delivers the Comintern's full empirical refutation of Mussolini's 1922-1923 regime, documenting how Fascism slashed wages, banned unions, and served heavy industrialists."
+    },
+    {
+      "title": "Imperialism and Socialism in Italy (1915)",
+      "author": "V.I. Lenin",
+      "bookId": "imperialism-and-socialism-in-italy",
+      "chapterId": "imperialism-and-socialism-in-italy",
+      "annotationId": "lenin-italy-1-1",
+      "reason": "Traces the pre-fascist rise of Italian nationalist demagogy ('poor people's imperialism') and shows how late-arriving capitalist powers cloak colonial plunder in anti-plutocratic rhetoric."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "fundamental-ideas",
+      "title": "Part I: Fundamental Ideas",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "political-and-social-doctrine",
+      "title": "Part II: Political and Social Doctrine",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    }
+  ]
+}

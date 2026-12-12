@@ -1,0 +1,26 @@
+{
+  "id": "anarchism-and-socialism-1901",
+  "title": "Anarchism and Socialism (1901)",
+  "author": "V.I. Lenin",
+  "year": "1901",
+  "difficulty": "Medium",
+  "readingTime": "3 mins",
+  "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/lenin/works/1901/dec/31.htm",
+  "context": "Drafted by V.I. Lenin in 1901 as a concise set of theoretical theses and first published in 1936, this work summarizes the fundamental philosophical, economic, and political divide between scientific socialism and anarchism.",
+  "relatesToToday": "Clarifies why moralistic denunciations of inequality and anti-political abstentionism fail to challenge capitalism, demonstrating that working-class emancipation requires collective organization, political struggle, and socialized production.",
+  "keyTakeaways": [
+    "Anarchism offers moral platitudes against exploitation without explaining its root in private property and commodity production.",
+    "Anarchist ideology rests on bourgeois individualism in reverse, reflecting the despair of displaced intellectuals rather than the collective discipline of industrial workers.",
+    "By rejecting political struggle and party organization, anarchism fragments the labor movement and leaves workers subordinated to bourgeois politics."
+  ],
+  "chapters": [
+    {
+      "id": "anarchism-and-socialism-1901",
+      "title": "Anarchism and Socialism (1901)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

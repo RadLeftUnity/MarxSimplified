@@ -1,0 +1,68 @@
+[
+  {
+    "id": "crit-kropotkin-5-1",
+    "targetText": "\"So far, so good,\" say our critics, \"but you will have\nRothschilds coming in from the outside. How are you to prevent a person from\namassing millions in China, and then settling amongst you? How are you going to\nprevent such a one from surrounding himself with lackeys and wage-slaves\n: from exploiting them and enriching himself at their expense?\n\n\"You cannot bring about a revolution all over the world at the same\ntime. Well, then : are you going to establish custom-houses on your\nfrontiers to search all who enter your country and confiscate the money they\nbring with them? : Anarchist policemen firing on travellers would be a\nfine spectacle!\"",
+    "summary": "Kropotkin mocks concerns about uneven revolution and foreign capital infiltration by ridiculing border controls and customs enforcement.",
+    "context": "Historical experience in the Soviet Union, China, and Cuba proved that revolution does not erupt everywhere simultaneously. Encircled socialist states faced economic blockades, espionage, and armed intervention, demonstrating why Lenin insisted on a proletarian state, border security, and a state monopoly of foreign trade to protect socialist construction.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-5-2",
+    "targetText": "This is the secret of wealth: find the starving and destitute, pay them half\na crown, and make them produce five shillings worth in the day, amass a fortune\nby these means, and then increase it by some lucky speculation, made with the\nhelp of the State.",
+    "summary": "Kropotkin simplifies capitalist profit to underpaying desperate workers and profiting from state-backed speculation.",
+    "context": "In Capital Volume 1, Marx uncovered the scientific mechanism of surplus-value. Workers sell their labor-power at its value, which is determined by the labor-time needed for their subsistence, yet perform surplus labor beyond that value during the working day. Exploitation is rooted in the wage-labor relation itself, not merely in cheating or speculation.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-5-3",
+    "targetText": "Everywhere you will find that the wealth of the\nwealthy springs from the poverty of the poor. This is why an anarchist society\nneed not fear the advent of a Rothschild who would settle in its midst. If\nevery member of the community knows that after a few hours of productive toil\nhe will have a right to all the pleasures that civilization procures, and to\nthose deeper sources of enjoyment which art and science offer to all who seek\nthem, he will not sell his strength for a starvation wage. No one will\nvolunteer to work for the enrichment of your Rothschild.",
+    "summary": "Kropotkin assumes that local abundance alone immunizes a stateless commune against capitalist restoration or external financial penetration.",
+    "context": "Without a workers' state and planned economy, uneven productivity, war damage, and remaining small-scale commodity production create shortages that allow black markets and private capital to re-emerge. Suppressing capitalist restoration requires state control over banking, credit, and wholesale distribution.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-5-4",
+    "targetText": "Now, what we fear with regard to Expropriation is exactly the contrary. We\nare afraid of not going far enough, of carrying out Expropriation on too small\na scale to be lasting. We would not have the revolutionary impulse arrested in\nmid-career, to exhaust itself in half measures, which would content no one, and\nwhile producing a tremendous confusion in society, and stopping its customary\nactivities, would have no vital power : would merely spread general\ndiscontent and inevitably prepare the way for the triumph of reaction.",
+    "summary": "Kropotkin warns against partial expropriation, yet his anti-state framework lacks the organizational means to carry out comprehensive expropriation.",
+    "context": "While half-measures do invite counterrevolution, total expropriation of interconnected banks, railways, mines, and factories cannot succeed through uncoordinated local seizures. As Lenin argued in The State and Revolution, only a centralized proletarian state can expropriate the bourgeoisie systematically while keeping production running.",
+    "topics": [
+      "Anarchism",
+      "Revolution",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-5-5",
+    "targetText": "If a great town, Paris for example, were to confine itself to taking\npossession of the dwelling houses of the factories, it would be forced also to\ndeny the right of the bankers to levy upon the Commune a tax amounting to\n2,000,000 pounds, in the form of interest for former loans. The great city\nwould be obliged to put itself in touch with the rural districts, and its\ninfluence would inevitably urge the peasants to free themselves from the\nlandowner. It would be necessary to communalize the railways, that the citizens\nmight get food and work, and lastly, to prevent the waste of supplies; and to\nguard against the trusts of corn-speculators, like those to whom the Paris\nCommune of 1793 fell a prey, it would have to place in the hands of the City\nthe work of stocking its warehouses with commodities, and apportioning the\nproduce.",
+    "summary": "Kropotkin's own list of urgent revolutionary tasks contradicts his rejection of centralized state authority.",
+    "context": "Repudiating bank debts, managing national railways, organizing urban-rural exchange, and suppressing grain speculators are inherently centralized state and planning functions. Renaming this authority the City rather than a workers' state obscures the need for unified proletarian power and democratic centralism, as Engels noted in On Authority.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Planned Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-5-6",
+    "targetText": "Some Socialists still seek, however, to establish a distinction. \"Of\ncourse,\" they say, \"the soil, the mines, the mills, and\nmanufacturers must be expropriated, these are the instruments of production,\nand it is right we should consider them public property. But articles of\nconsumption : food, clothes, and dwellings : should remain private\nproperty.\"",
+    "summary": "Kropotkin misrepresents Marxist socialism by suggesting it leaves housing and basic distribution in private capitalist hands.",
+    "context": "In The Communist Manifesto, Marx and Engels clarified that communism abolishes bourgeois private property in the means of production, landlords' estates, and speculative housing, not personal articles of consumption acquired by one's own labor. Socialism socializes wholesale distribution and housing stock while planning consumer supply.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Political Economy"
+    ]
+  }
+]

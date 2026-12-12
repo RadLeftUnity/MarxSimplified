@@ -1,0 +1,55 @@
+[
+  {
+    "id": "crit-smith-14-1",
+    "targetText": "When the stock which a man possesses is no more than sufficient to maintain him for a few days or a few weeks, he seldom thinks of deriving any revenue from it. He consumes it as sparingly as he can, and endeavours by his labour to acquire something which may supply its place before it be consumed altogether. His revenue is, in this case, derived from his labour only. This is the state of the greater part of the labouring poor in all countries.",
+    "summary": "Smith observes that most workers possess only enough subsistence for a few days or weeks and must continually sell their labor to survive.",
+    "context": "Smith candidly describes the proletarian condition without recognizing it as the structural foundation of capitalism. In Wage-Labour and Capital, Marx showed that the worker's inability to live for more than a few days without selling labor power is not an accidental lack of \"stock,\" but the necessary result of separating producers from the means of production so that capital can command their unpaid surplus labor.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-14-2",
+    "targetText": "His capital is continually going from him in one shape, and returning to him in another, and it is only by means of such circulation, or successive exchanges, that it can yield him any profit. Such capitals, therefore, may very properly be called circulating capitals.",
+    "summary": "Smith defines circulating capital as capital that yields profit only by constantly changing hands and forms through exchange.",
+    "context": "In Capital, Volume II, Marx critiqued Smith for confusing circulation capital (money and commodities in the sphere of exchange) with circulating productive capital (raw materials, auxiliary materials, and variable capital consumed in a single production cycle). Moreover, profit is not created by \"changing shapes\" in exchange; it is created in production through the exploitation of living labor and merely realized in circulation.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-14-3",
+    "targetText": "Secondly, it may be employed in the improvement of land, in the purchase of useful machines and instruments of trade, or in suchlike things as yield a revenue or profit without changing masters, or circulating any further. Such capitals, therefore, may very properly be called fixed capitals.",
+    "summary": "Smith defines fixed capital as machinery, land improvements, and instruments that generate profit while remaining in the owner's possession.",
+    "context": "Marx pointed out in Capital, Volume II that fixed capital does in fact circulate, not physically, but in value, transferring its value piecemeal into commodities over multiple production cycles as it wears out. More importantly, machines and tools do not \"yield a profit\" on their own; as constant capital, they only preserve and transfer their existing value when set in motion by living wage labor.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-14-4",
+    "targetText": "Fourthly, of the acquired and useful abilities of all the inhabitants or members of the society. The acquisition of such talents, by the maintenance of the acquirer during his education, study, or apprenticeship, always costs a real expense, which is a capital fixed and realized, as it were, in his person.",
+    "summary": "Smith classifies the acquired skills and education of workers as a form of \"fixed capital\" embodied in their persons.",
+    "context": "Treating human skills as \"fixed capital\" is an early ancestor of modern bourgeois \"human capital\" theory. A worker's skill cannot be sold as an independent asset without the worker selling their living labor power to a capitalist; it yields no profit to the worker, only higher or lower wages reflecting the cost of reproducing skilled labor power. Calling skills \"capital\" blurs the fundamental class line between exploiters and exploited.",
+    "topics": [
+      "Wage Labor",
+      "Idealism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-14-5",
+    "targetText": "No fixed capital can yield any revenue but by means of a circulating capital. The most useful machines and instruments of trade will produce nothing without the circulating capital which affords the materials they are employed upon, and the maintenance of the workmen who employ them.",
+    "summary": "Smith notes that machinery produces nothing unless combined with circulating capital providing raw materials and worker maintenance.",
+    "context": "Here Smith approaches an essential truth, yet stops short because his category of \"circulating capital\" lumps raw materials together with workers' wages. Marx's division into constant capital (machinery plus raw materials) and variable capital (labor power) resolved this confusion, proving that while machines and materials are both dead labor, only living labor power creates new value and surplus value.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  }
+]

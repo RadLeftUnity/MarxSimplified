@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch17-1",
+    "targetText": "TAXES on wages will raise wages, and therefore will diminish the\nrate of the profits of stock.",
+    "explanation": "Ricardo assumes wages sit at a rigid physiological minimum so any tax on wages must immediately raise nominal wages at the expense of profits. Marx exposes this illusion in Capital Vol. I, demonstrating that the value of labor-power is elastic and shaped by class struggle, so payroll and income taxes on workers frequently reduce their actual living standards.",
+    "topics": ["Wage Labor", "Class Struggle", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch17-2",
+    "targetText": "A tax on wages is wholly a tax on\nprofits, a tax on necessaries is partly a tax on profits, and\npartly a tax on rich consumers.",
+    "explanation": "By treating wages as an untaxable subsistence floor, Ricardo portrays the capitalist class as the sole bearer of state burdens. In reality, as Marx and Engels showed in their critiques of bourgeois fiscal policy, indirect taxes on consumption and direct deductions from wages systematically transfer value from the proletariat to the bourgeois state.",
+    "topics": ["The State and Dictatorship of the Proletariat", "Wage Labor", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch17-3",
+    "targetText": "so with labour, when wages are\ntaxed, its price rises, because if it did not, the requisite\npopulation would not be kept up.",
+    "explanation": "Ricardo again relies on Malthusian population mechanics to explain wage adjustments, treating workers like livestock whose numbers shrink or grow with feed prices. In Capital Vol. I, Marx replaces this naturalism with the law of capitalist accumulation, showing that unemployment and wage discipline are produced by capital's changing organic composition.",
+    "topics": ["Wage Labor", "Historical Materialism"]
+  }
+]

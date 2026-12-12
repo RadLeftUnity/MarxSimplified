@@ -1,0 +1,30 @@
+[
+  {
+    "id": "malthus-pop-ch5-1",
+    "targetText": "The reason that the greater part of Europe is more populous now than it was in former times, is that the industry of the inhabitants has made these countries produce a greater quantity of human subsistence.",
+    "explanation": "Here Malthus briefly touches a material truth, namely that human labor and rising productivity expand subsistence, yet he immediately subordinates this fact to his static population dogma. In Capital, Volume I, Marx shows that the development of social productive forces under capitalism transforms agriculture and industry at an unprecedented pace, proving that scarcity is governed by capitalist property relations and profit motives rather than natural limits.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch5-2",
+    "targetText": "A man of liberal education, but with an income only just sufficient to enable him to associate in the rank of gentlemen, must feel absolutely certain that if he marries and has a family he shall be obliged, if he mixes at all in society, to rank himself with moderate farmers and the lower class of tradesmen.",
+    "explanation": "Malthus's discussion of the preventive check betrays the petty bourgeois and gentry class anxieties of eighteenth-century England. Marriage and family life are openly subordinated to preserving social rank and unearned income, illustrating how bourgeois society reduces intimate human relations to property calculations. Marx and Engels later dissected this exact hypocrisy in the Communist Manifesto, showing that bourgeois marriage is fundamentally a property relation.",
+    "topics": [
+      "Class Struggle",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch5-3",
+    "targetText": "The love of independence is a sentiment that surely none would wish to be erased from the breast of man, though the parish law of England, it must be confessed, is a system of all others the most calculated gradually to weaken this sentiment, and in the end may eradicate it completely.",
+    "explanation": "By equating the abolition of parish relief with the defense of working-class independence, Malthus performs a classic bourgeois inversion. Under capitalism, as Marx explains in Capital, the worker is stripped of the means of production and forced to sell labor power to survive, so hunger becomes the chief whip of labor discipline. Attacking poor relief in the name of independence simply leaves the propertyless proletariat wholly at the mercy of capitalist wage exploitation.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

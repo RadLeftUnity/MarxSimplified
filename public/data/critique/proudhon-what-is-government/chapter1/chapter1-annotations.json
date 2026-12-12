@@ -1,0 +1,197 @@
+[
+  {
+    "id": "crit-proudhon-1-1",
+    "targetText": "All men are equal and free: society, by nature and destination, is thus autonomous, one might say, ungovernable. If the sphere of activity of each citizen is determined by the natural division of labor and the choice one makes of a profession, social functions are combined so as to produce an effect of harmony, and the order results from the free action of all; there is no government.",
+    "summary": "Proudhon opens with an ahistorical idealist premise, claiming human society possesses a natural harmony and natural division of labor independent of historical modes of production.",
+    "context": "In The Poverty of Philosophy (1847), Marx refuted Proudhon for treating economic categories like the division of labor as eternal natural laws rather than historically specific class relations. Under capitalism, choosing a profession is constrained by class ownership of the means of production, and the division of labor generates exploitation and crisis rather than spontaneous harmony.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-2",
+    "targetText": "Whosoever lays a hand on me in order to govern me is a usurper and a tyrant; I declare him my enemy.",
+    "summary": "This famous individualist slogan treats all social regulation and collective authority as personal tyranny, framing politics as a clash between an isolated sovereign individual and abstract power.",
+    "context": "Stalin's Anarchism or Socialism? (1906) and Engels's On Authority (1872) highlight that anarchism starts from the isolated individual rather than the collective working class. While Marxism seeks to emancipate the individual through collective social ownership, individualist anti-authoritarianism leaves workers atomized against organized capital.",
+    "topics": [
+      "Anarchism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-3",
+    "targetText": "Equality happens to us by a succession of tyrannies and governments, in which Freedom is continually in a struggle with absolutism, like Israel with Jehovah. Equality is thus born, for us, continually out of inequality. Freedom's father is Government.",
+    "summary": "Proudhon frames human history as a theological and metaphysical duel between abstract principles (Freedom versus Absolutism, Providence versus Equality) rather than material class struggle.",
+    "context": "Marx and Engels demonstrated in The German Ideology that equality and freedom are not timeless ideas wrestling in the sky. Every concrete demand for equality reflects specific class interests, such as the bourgeoisie demanding legal equality to abolish feudal privileges while preserving wage exploitation.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-4",
+    "targetText": "The language we used was quite different: \"Let us constitute among ourselves an authority that will watch over and govern us, Constituamus super nos regem! It is in this way that our peasants heard it, on December 10, 1848, when they gave their votes to Louis Bonaparte.",
+    "summary": "Proudhon explains both early states and the 1848 election of Louis Bonaparte as products of psychological gullibility and a desire for a king, overlooking the material class forces behind Bonapartism.",
+    "context": "In The Eighteenth Brumaire of Louis Bonaparte (1852), Marx gave the materialist explanation that Proudhon missed. French small-holding peasants were isolated on tiny plots and crushed by mortgage debt and taxes; unable to organize as a class, they looked to Bonaparte to protect their small property against urban capitalists and workers alike.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-5",
+    "targetText": "Authority, then, behold that which was the first social idea of human kind. And the second was to work immediately for the abolition of authority, each person wanting to make it an instrument to his or her own freedom against the freedom of others: such is the work and the destiny of Factions.",
+    "summary": "Proudhon imagines that authority began as a universal idea in early human thought, followed by competing factions trying to seize it.",
+    "context": "Engels proved in The Origin of the Family, Private Property and the State (1884) that early human societies lived for millennia without a state, standing army, or police. The state arose only when agricultural surplus and private property split society into exploiting and exploited classes that could no longer govern themselves through common custom.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-6",
+    "targetText": "Authority, Government, Power, State, : these words all designate the same thing; : each sees in them the means to oppress and exploit his fellows. Absolutists, doctrinaires, demagogues and socialists, all incessantly turn their regard to authority, as if towards their shared magnetic pole.",
+    "summary": "Proudhon collapses all forms of authority, government, and state power into one undifferentiated evil, lumping absolutist monarchs and bourgeois doctrinaires together with socialists.",
+    "context": "In The State and Revolution (1917), Lenin identified this refusal to ask which class holds state power as the central theoretical error of anarchism. A bourgeois state defends minority capitalist property, whereas a workers' state (the dictatorship of the proletariat) is the organized majority suppressing capitalist counterrevolution and building socialism.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-7",
+    "targetText": "From this comes the aphorism of the radical faction, which the doctrinaires and absolutists assuredly would not disavow: The social revolution is the goal; the political revolution (that is to say, the change of authority) is the means. This means: \"Give us the right of life and death over your persons and your belongings, and we will make you free!.\"..For more than six thousand years the kings and priests have been repeating that line!",
+    "summary": "Proudhon mocks the Marxist and revolutionary principle that political power is a necessary means to achieve social emancipation, equating revolutionary state power with the rule of kings and priests.",
+    "context": "History repeatedly disproved Proudhon's dismissal of political power. When the Paris Commune of 1871 hesitated to centralize authority and seize the Bank of France, the French bourgeoisie used its own centralized state and army to slaughter tens of thousands of workers, as Marx analyzed in The Civil War in France.",
+    "topics": [
+      "Anarchism",
+      "Revolution",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-8",
+    "targetText": "In consequence, it must not be placed on, but under society; and, turning the aphorism of the radicals on its head, it concludes: The political revolution, the abolition of authority among men, is the goal, the social revolution is the means.",
+    "summary": "Proudhon inverts the relationship between political and social revolution, treating the immediate abolition of all authority as the goal rather than the historical consequence of abolishing classes.",
+    "context": "Marx and Engels explained in The Communist Manifesto and Critique of the Gotha Programme that the proletariat must first conquer political supremacy to expropriate capital and reorganize production. Only after class antagonisms disappear does public power lose its political character and wither away.",
+    "topics": [
+      "Anarchism",
+      "Revolution",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-9",
+    "targetText": "No more factions;\n\nNo more authority;\n\nAbsolute freedom for man and citizen.",
+    "summary": "Proudhon's three-line creed demands the total elimination of political parties, organized authority, and any constraint on individual liberty.",
+    "context": "Engels answered this exact demand in On Authority (1872), noting that modern industry, railways, ships, and revolution itself cannot function without coordination and binding decisions. A revolution is the most authoritarian act possible, where one class imposes its will on another by force of arms.",
+    "topics": [
+      "Anarchism",
+      "Revolutionary Strategy and Party"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-10",
+    "targetText": "But, the revolution from above is inevitably : I will say the reason why later : a revolution by the capricious pleasure [bon plaisir] of the prince, by the arbitrariness of a minister, by the tentative groping [tâtonnements] of an assembly, by the violence of a club; it is revolution by dictatorship and despotism.",
+    "summary": "Responding to journalist Emile de Girardin, Proudhon equates organized revolutionary assemblies, political clubs, and centralized leadership with royal whim and dictatorship.",
+    "context": "In What Is To Be Done? (1902) and Left-Wing Communism (1920), Lenin demonstrated that spontaneous, uncoordinated uprisings without a disciplined party and revolutionary state apparatus are easily crushed by the centralized military and police forces of the bourgeoisie.",
+    "topics": [
+      "Anarchism",
+      "Revolutionary Strategy and Party",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-11",
+    "targetText": "One of the men who revolutionized the most, and who governed the least was Saint Louis. France, at the time of Saint Louis, made herself what she is; like a grapevine grows its buds, she produced her lords and her vassals: When the king published his famous rules, he was nothing but the recorder of the public wills.",
+    "summary": "Proudhon bizarrely romanticizes medieval King Louis IX (Saint Louis) and feudal lord-and-vassal hierarchy as organic self-development from below because the medieval crown was less centralized.",
+    "context": "This passage exposes the reactionary side of class-blind anti-statism. Treating weak central authority under feudalism as freer than a modern centralized republic ignores the brutal serfdom, church coercion, and local noble tyranny endured by the medieval peasantry.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-12",
+    "targetText": "Saint-Simon, Fourier, Owen, Cabet, Louis Blanc, all partisans of the organization of work by the State, by capital, by any authority, call for, like my Mr. de Girardin, the revolution from above. Instead of teaching the people how to organize themselves, to appeal to their experience and their reason, they demand power from them. In what way do they differ from the despots?",
+    "summary": "Proudhon lumps utopian socialists (Saint-Simon, Fourier, Owen, Cabet) and state-reformist Louis Blanc together with despots simply because they envision organized economic coordination.",
+    "context": "Engels's Socialism: Utopian and Scientific distinguishes utopian socialists accurately from scientific socialism. Their flaw was not wanting planned social production, but appealing to enlightened rulers and philanthropists instead of recognizing the proletariat as the revolutionary class capable of seizing power.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-13",
+    "targetText": "All revolutions from the coronation of the first king to the Declaration of the Rights of Man, were accomplished by the spontaneity of the people. Governments have always impeded [empêché], always suppressed [comprimé], always struck with force [frappé], never have they revolutionized anything.",
+    "summary": "Proudhon claims that every revolution in history succeeded purely through popular spontaneity and that governments never played a revolutionary role.",
+    "context": "Historical materialism recognizes that rising classes have repeatedly used newly won state power to dismantle old modes of production. The English Parliament under Cromwell, the French Jacobin state of 1793, and the Soviet state after 1917 all used organized state power to abolish feudal or capitalist property relations.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-14",
+    "targetText": "The facts come to confirm the theory here. The nations which are most free are those where the power has the least initiative, where its role is the most restrained: let us cite only the United States of America, Switzerland, England, Holland.",
+    "summary": "Proudhon praises the United States, Switzerland, England, and Holland in 1849 as the freest nations on earth because their governments exercised less direct economic control.",
+    "context": "In 1849, the United States legally enforced chattel slavery across half the country, while Britain and Holland ruled vast colonial empires and subjected industrial workers to brutal child labor and starvation wages. Equating minimal state regulation with freedom reveals how closely Proudhonian anarchism aligns with laissez-faire bourgeois liberalism.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-15",
+    "targetText": "The radicals have not changed the principles for having changed the formula: Everything for the people, but everything by the state.\n\nIt's always the same governmentalism, the same communism.",
+    "summary": "Proudhon equates communism with bourgeois radicalism and state paternalism, treating collective planning as identical to bureaucratic tyranny.",
+    "context": "Marxism draws a sharp line between bourgeois state intervention (which rescues and manages capitalism) and socialism, where workers take collective control of industry to eliminate private profit, wage exploitation, and ultimately class society itself.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-16",
+    "targetText": "The exploitation of man by man, someone said, is theft. Well, then! The government of man by man is servitude. And all positive religion, finding its end point in the dogma of papal infallibility, is nothing other than the worship of man by man : idolatry.",
+    "summary": "Proudhon reduces capitalist exploitation to moral theft and equates all political governance with slavery and religious idolatry.",
+    "context": "In Capital and Value, Price and Profit, Marx showed that capitalist exploitation is not theft or a violation of market fairness, but follows the capitalist law of value itself, since workers sell their labor-power at its value while producing greater surplus-value. Moral slogans like property is theft cannot explain or abolish capital.",
+    "topics": [
+      "Anarchism",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-17",
+    "targetText": "These religious, political, and judiciary institutions, of which we are so proud, we must respect and obey until, by the progress of time, they wither and fall, like fruit falls during its season.",
+    "summary": "Despite his sweeping condemnation of every state and church, Proudhon explicitly instructs readers to respect and obey existing institutions until they decay naturally over time.",
+    "context": "Lenin pointed out in Anarchism and Socialism (1901) and The State and Revolution that petty-bourgeois anarchism often pairs ultra-radical anti-state rhetoric with practical passivity and reformist submission to the bourgeois order, rejecting disciplined revolutionary struggle.",
+    "topics": [
+      "Anarchism",
+      "Reform and Revisionism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-proudhon-1-18",
+    "targetText": "Before reason, governments and factions are naught but the staging of the fundamental concepts of society, a realization of abstractions, a metaphysical pantomime whose meaning is FREEDOM.",
+    "summary": "Proudhon closes by describing governments and political conflicts as a theatrical staging of abstract philosophical concepts rather than struggles over material production and class rule.",
+    "context": "Marx critiqued this exact idealist method in The Poverty of Philosophy, showing that Proudhon turns real history upside down by treating concrete economic struggles and state violence as mere shadows of abstract categories moving inside the philosopher's mind.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  }
+]

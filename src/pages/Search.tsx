@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { Search as SearchIcon, X, Filter, BookOpen, Sparkles, FileText, ArrowRight, Loader2, Tag, ArrowLeft } from 'lucide-react';
+import { Search as SearchIcon, X, Filter, BookOpen, Sparkles, FileText, ArrowRight, Loader2, Tag, ArrowLeft, Scale } from 'lucide-react';
 import type { Book } from '../components/BookCard';
-import { fetchSearchIndex, type SearchIndexData, type IndexedChapter } from '../utils/dataCache';
+import { fetchSearchIndex, fetchCritiqueSearchIndex, type SearchIndexData, type IndexedChapter } from '../utils/dataCache';
 import { FormattedText } from '../components/FormattedText';
 
 // Parse a query string that may contain pipe-separated OR variants
@@ -28,13 +28,15 @@ export interface SearchResultItem {
   explanation?: string;
   context?: string;
   topics?: string[];
+  isCritique?: boolean;
 }
 
 interface SearchProps {
   initialQuery?: string;
   initialTypeFilter?: 'all' | 'fulltext' | 'annotation' | 'summary';
   books: Book[];
-  onSelectMatch: (bookId: string, chapterId: string, annotationId?: string, searchText?: string) => void;
+  critiqueBooks?: Book[];
+  onSelectMatch: (bookId: string, chapterId: string, annotationId?: string, searchText?: string, isCritique?: boolean) => void;
   onBack: () => void;
 }
 
@@ -90,12 +92,15 @@ export const Search: React.FC<SearchProps> = ({
   initialQuery = '',
   initialTypeFilter = 'all',
   books,
+  critiqueBooks = [],
   onSelectMatch,
   onBack,
 }) => {
   const [inputValue, setInputValue] = useState<string>(initialQuery);
   const [activeQuery, setActiveQuery] = useState<string>(initialQuery);
   const [searchIndex, setSearchIndex] = useState<SearchIndexData | null>(null);
+  const [critiqueIndex, setCritiqueIndex] = useState<SearchIndexData | null>(null);
+  const [includeCritique, setIncludeCritique] = useState<boolean>(false);
   const [loadingIndex, setLoadingIndex] = useState<boolean>(true);
   const [errorIndex, setErrorIndex] = useState<string | null>(null);
 
@@ -140,6 +145,14 @@ export const Search: React.FC<SearchProps> = ({
     loadIndex();
   }, []);
 
+  // Lazy-load critique search index only when the user opts in
+  useEffect(() => {
+    if (!includeCritique || critiqueIndex) return;
+    fetchCritiqueSearchIndex()
+      .then((data) => setCritiqueIndex(data))
+      .catch((err) => console.warn('Could not load critique search index:', err));
+  }, [includeCritique, critiqueIndex]);
+
   // Compute search results based on activeQuery (supports pipe-separated OR variants)
   const results = useMemo(() => {
     if (!searchIndex || !activeQuery.trim() || activeQuery.trim().length < 2) {
@@ -149,7 +162,12 @@ export const Search: React.FC<SearchProps> = ({
     const variants = parseQueryVariants(activeQuery);
     const rawResults: SearchResultItem[] = [];
 
-    searchIndex.chapters.forEach((ch: IndexedChapter) => {
+    const chaptersToSearch: Array<IndexedChapter & { isCritique?: boolean }> = [
+      ...searchIndex.chapters,
+      ...(includeCritique && critiqueIndex ? critiqueIndex.chapters : []),
+    ];
+
+    chaptersToSearch.forEach((ch) => {
       // Apply book filter
       if (selectedBookFilter !== 'all' && ch.bookId !== selectedBookFilter) {
         return;
@@ -184,6 +202,7 @@ export const Search: React.FC<SearchProps> = ({
               explanation: explStr,
               context: contextStr,
               topics: ann.topics,
+              isCritique: Boolean(ch.isCritique),
             });
           }
         });
@@ -201,6 +220,7 @@ export const Search: React.FC<SearchProps> = ({
             chapterTitle: ch.chapterTitle,
             type: 'summary',
             matchText: ch.summaryText,
+            isCritique: Boolean(ch.isCritique),
           });
         }
       }
@@ -218,6 +238,7 @@ export const Search: React.FC<SearchProps> = ({
               chapterTitle: ch.chapterTitle,
               type: 'fulltext',
               matchText: p,
+              isCritique: Boolean(ch.isCritique),
             });
           }
         });
@@ -225,7 +246,7 @@ export const Search: React.FC<SearchProps> = ({
     });
 
     return rawResults;
-  }, [searchIndex, activeQuery, selectedBookFilter, selectedTypeFilter]);
+  }, [searchIndex, critiqueIndex, includeCritique, activeQuery, selectedBookFilter, selectedTypeFilter]);
 
   // Derived: whether the active query has multiple pipe-separated variants
   const queryVariants = useMemo(() => parseQueryVariants(activeQuery), [activeQuery]);
@@ -318,12 +339,20 @@ export const Search: React.FC<SearchProps> = ({
               onChange={(e) => setSelectedBookFilter(e.target.value)}
               id="search-book-filter"
             >
-              <option value="all">All Catalog Books ({books.length})</option>
+              <option value="all">
+                All Catalog Books ({books.length + (includeCritique ? critiqueBooks.length : 0)})
+              </option>
               {books.map((b) => (
                 <option key={b.id} value={b.id}>
                   {b.title}
                 </option>
               ))}
+              {includeCritique &&
+                critiqueBooks.map((b) => (
+                  <option key={`critique-${b.id}`} value={b.id}>
+                    [Critique] {b.title}
+                  </option>
+                ))}
             </select>
           </div>
 
@@ -342,6 +371,22 @@ export const Search: React.FC<SearchProps> = ({
               <option value="summary">Chapter Overviews</option>
             </select>
           </div>
+
+          <label
+            className="filter-group"
+            htmlFor="search-include-critique"
+            style={{ cursor: 'pointer', userSelect: 'none' }}
+          >
+            <input
+              type="checkbox"
+              id="search-include-critique"
+              checked={includeCritique}
+              onChange={(e) => setIncludeCritique(e.target.checked)}
+              style={{ accentColor: 'var(--accent-gold)', width: '16px', height: '16px', cursor: 'pointer' }}
+            />
+            <Scale className="filter-icon" />
+            <span className="filter-label">Include Critique Works</span>
+          </label>
         </div>
       </section>
 
@@ -400,15 +445,27 @@ export const Search: React.FC<SearchProps> = ({
               <div
                 key={item.id}
                 className="search-result-card glass-panel card-hover-effect"
-                onClick={() => onSelectMatch(item.bookId, item.chapterId, item.annotationId, item.matchText)}
+                onClick={() => onSelectMatch(item.bookId, item.chapterId, item.annotationId, item.matchText, item.isCritique)}
               >
                 <div className="result-card-header">
                   <div className="result-book-meta">
                     <span className="result-type-badge">
-                      {item.type === 'annotation' && <Sparkles className="badge-icon text-gold" />}
-                      {item.type === 'fulltext' && <BookOpen className="badge-icon" />}
-                      {item.type === 'summary' && <FileText className="badge-icon text-amber" />}
-                      {item.type === 'annotation' ? 'Simplified Concept' : item.type === 'summary' ? 'Chapter Overview' : 'Book Passage'}
+                      {item.isCritique ? (
+                        <Scale className="badge-icon text-gold" />
+                      ) : (
+                        <>
+                          {item.type === 'annotation' && <Sparkles className="badge-icon text-gold" />}
+                          {item.type === 'fulltext' && <BookOpen className="badge-icon" />}
+                          {item.type === 'summary' && <FileText className="badge-icon text-amber" />}
+                        </>
+                      )}
+                      {item.isCritique
+                        ? 'Critique Reference'
+                        : item.type === 'annotation'
+                          ? 'Simplified Concept'
+                          : item.type === 'summary'
+                            ? 'Chapter Overview'
+                            : 'Book Passage'}
                     </span>
                     <span className="result-book-title">{item.bookTitle}</span>
                     <span className="result-chapter-title">Ch: {item.chapterTitle}</span>

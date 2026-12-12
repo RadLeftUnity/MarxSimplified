@@ -939,6 +939,24 @@ body {
   font-weight: 500;
 }
 
+.summary-book-author-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(212, 175, 55, 0.45);
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.summary-book-author-link:hover {
+  color: #f3d06b;
+  text-decoration-color: currentColor;
+}
+
 .summary-content-grid {
   display: grid;
   grid-template-columns: 1.6fr 1fr;

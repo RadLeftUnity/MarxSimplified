@@ -1,0 +1,52 @@
+[
+  {
+    "id": "crit-smith-2-1",
+    "targetText": "The greatest improvement in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is anywhere directed, or applied, seem to have been the effects of the division of labour.",
+    "summary": "Smith treats the division of labor as a single, uniform principle driving all productivity gains across society and inside workshops.",
+    "context": "In Capital, Volume 1, Marx distinguished between the social division of labor, mediated through commodity exchange among independent producers, and the division of labor in manufacture, organized under the despotic authority of the capitalist. By blurring this line, Smith naturalizes capitalist factory command as a mere extension of social cooperation.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-2-2",
+    "targetText": "the important business of making a pin is, in this manner, divided into about eighteen distinct operations, which, in some manufactories, are all performed by distinct hands",
+    "summary": "Smith uses the eighteen-step pin manufactory to demonstrate how collective specialization multiplies daily output.",
+    "context": "Marx analyzed Smith's pin factory in Capital, Volume 1 to show that cooperation and manufacture create a new social productive power. Under capitalism, however, this collective power appears as the productive power of capital itself, allowing the owner to extract far more surplus value while paying workers only for their individual labor-power.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-2-3",
+    "targetText": "the division of labour, by reducing every man's business to some one simple operation, and by making this operation the sole employment of his life, necessarily increased very much dexterity of the workman.",
+    "summary": "Smith praises the lifelong confinement of a worker to one repetitive task because it raises output and manual speed.",
+    "context": "In Capital, Volume 1 and the Economic and Philosophic Manuscripts of 1844, Marx exposed the human cost of this detail labor. Capitalist manufacture mutilates the worker, converting them into a crippled monstrosity by suppressing a world of productive impulses and concentrating all intellectual power in capital.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-2-4",
+    "targetText": "It is the great multiplication of the productions of all the different arts, in consequence of the division of labour, which occasions, in a well-governed society, that universal opulence which extends itself to the lowest ranks of the people.",
+    "summary": "Smith claims that rising industrial output automatically generates universal prosperity reaching down to the poorest workers.",
+    "context": "This apologetic claim confuses the growth of total material wealth with the class distribution of that wealth. Marx showed in Capital, Volume 1 that capitalist accumulation concentrates wealth at one pole and misery, overwork, and insecurity at the other, regardless of whether a worker's consumption basket is slightly larger than a medieval serf's.",
+    "topics": [
+      "Class Struggle",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-2-5",
+    "targetText": "the accommodation of a European prince does not always so much exceed that of an industrious and frugal peasant as the accommodation of the latter exceeds that of many an African king, the absolute master of the lives and liberties of ten thousand naked savages.",
+    "summary": "Smith invokes Eurocentric depictions of Africa to argue that European laborers enjoy superior material comfort.",
+    "context": "Smith's comparison obscures both the brutal poverty of dispossessed European workers and the historical reality of European colonialism. As Marx documented in his chapters on primitive accumulation in Capital, Volume 1, the wealth of European commercial nations was directly nourished by the transatlantic slave trade, colonial extraction, and the devastation of Africa and Asia.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  }
+]

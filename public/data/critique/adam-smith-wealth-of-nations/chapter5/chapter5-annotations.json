@@ -1,0 +1,52 @@
+[
+  {
+    "id": "crit-smith-5-1",
+    "targetText": "Every man thus lives by exchanging, or becomes in some measure a merchant, and the society itself grows to be what is properly a commercial society.",
+    "summary": "Smith characterizes all members of capitalist society as merchants living by commodity exchange.",
+    "context": "In Capital, Volume 1, Marx exposed the class apologetics behind this formula. While workers must sell their labor-power for wages to buy subsistence, they are not equal merchants trading accumulated products; they are propertyless proletarians separated from the means of production and exploited by capitalists.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-5-2",
+    "targetText": "every prudent man in every period of society, after the first establishment of the division of labour, must naturally have endeavoured to manage his affairs in such a manner as to have at alltimes by him, besides the peculiar produce of his own industry, a certain quantity of some one commodity or other, such as he imagined few people would be likely to refuse in exchange for the produce of their industry.",
+    "summary": "Smith attributes the emergence of money to deliberate, prudent foresight by individual exchangers seeking to avoid barter inconveniences.",
+    "context": "Marx's value-form analysis in Capital, Volume 1 proves that money is not a conscious invention or convenience devised by clever individuals. Rather, money arises spontaneously and objectively as the universal equivalent out of the historical expansion of commodity exchange and its internal contradiction between use-value and value.",
+    "topics": [
+      "Political Economy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-smith-5-3",
+    "targetText": "Metals can not only be kept with as little loss as any other commodity, scarce anything being less perishable than they are, but they can likewise, without any loss, be divided into any number of parts, as by fusion those parts can easily be reunited again",
+    "summary": "Smith explains the dominance of metallic money through its physical durability and divisibility.",
+    "context": "While Marx agreed that the physical properties of gold and silver suit them to function as money, he emphasized in A Contribution to the Critique of Political Economy that money is fundamentally a social relation. Smith treats money primarily as a technical instrument of circulation, overlooking commodity fetishism and how money becomes capital.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-5-4",
+    "targetText": "the avarice and injustice of princes and sovereign states, abusing the confidence of their subjects, have by degrees diminished the real quantity of metal, which had been originally contained in their coins.",
+    "summary": "Smith reduces historical currency debasement to the moral failings and greed of rulers.",
+    "context": "Moralizing about the avarice of princes obscures the material forces behind state monetary policy. Marx showed that debasement and public debt reflected fiscal crises of feudal and early modern states, class struggles between debtors and creditors, and the state's active role in primitive accumulation.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-5-5",
+    "targetText": "The word value, it is to be observed, has two different meanings, and sometimes expresses the utility of some particular object, and sometimes the power of purchasing other goods which the possession of that object conveys. The one may be called `value in use'; the other, `value in exchange.'",
+    "summary": "Smith distinguishes use-value from exchange-value, illustrating the paradox through water and diamonds.",
+    "context": "In Capital, Volume 1, Marx built upon this classical distinction while resolving its contradiction. Smith fails to connect the two sides of the commodity to the dual character of the labor embodied in it, where concrete useful labor creates use-value and abstract human labor creates exchange-value.",
+    "topics": [
+      "Political Economy"
+    ]
+  }
+]

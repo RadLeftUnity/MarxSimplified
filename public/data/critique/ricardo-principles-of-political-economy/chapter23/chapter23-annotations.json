@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch23-1",
+    "targetText": "A BOUNTY on the exportation of corn tends to lower its price to\nthe foreign consumer, but it has no permanent effect on its price\nin the home market.",
+    "explanation": "Ricardo uses his labor theory of value to refute Adam Smith's claim that export bounties permanently raise domestic corn prices, arguing that capital flows will restore natural price. In doing so, he champions free trade on behalf of industrial capitalists who sought cheap imported grain to keep money wages low and profits high.",
+    "topics": ["Political Economy", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch23-2",
+    "targetText": "If, however, I have succeeded in shewing that it is not the\nrise in the money wages of labour which raises the price of\ncommodities, but that such rise always affects profits, it will\nfollow that the prices of commodities would not rise in\nconsequence of a bounty.",
+    "explanation": "Ricardo rightly rejects the cost-of-production fallacy that higher wages automatically push up all prices, reaffirming that wages and profits vary inversely within a given value. Yet as Marx notes in Capital Vol. III, Ricardo still fails to distinguish value from price of production when tracing how wage changes affect industries with different capital compositions.",
+    "topics": ["Political Economy", "Wage Labor"]
+  }
+]

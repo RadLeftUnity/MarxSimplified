@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch20-1",
+    "targetText": "A GREAT manufacturing country is peculiarly exposed to temporary\nreverses and contingencies, produced by the removal of capital\nfrom one employment to another.",
+    "explanation": "Ricardo attributes industrial distress to external disruptions such as war or shifting fashion, treating capitalism's normal state as smooth equilibrium. In Capital Vol. I and Vol. III, Marx demonstrates that the contradiction between socialized production and private appropriation inevitably generates cyclical overproduction crises from within the system itself.",
+    "topics": ["Crises of Capitalism", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch20-2",
+    "targetText": "It is often impossible to divert the machinery\nwhich may have been erected for one manufacture, to the purposes\nof another; but the clothing, the food, and the lodging of the\nlabourer in one employment may be devoted to the support of the\nlabourer in another; or the same labourer may receive the same\nfood, clothing and lodging, whilst his employment is changed.",
+    "explanation": "Ricardo casually assumes that displaced workers can seamlessly shift between industries while keeping their wages and livelihoods intact. Marx exposes the cruelty of this abstraction in Capital Vol. I, documenting how industrial transitions cast specialized workers into prolonged destitution and swell the reserve army of labor.",
+    "topics": ["Wage Labor", "Crises of Capitalism", "Class Struggle"]
+  }
+]

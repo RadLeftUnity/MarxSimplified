@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pop-3-1",
+    "targetText": "the name wrongly\nwritten Hopkins in the French text (on page 45) has been replaced by the\ncorrect name Hodgskin and that in the same place the date of the work of\nWilliam Thompson has been corrected to 1824.",
+    "summary": "Engels corrects two historical citations of early English Ricardian socialists.",
+    "explanation": "Thomas Hodgskin (1787 to 1869) and William Thompson (1775 to 1833) were key figures in the English socialist critique of capitalism based on Ricardo's labor theory of value. Correcting these details ensured accurate historical credit for Marx's sources.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-3-2",
+    "targetText": "It is to be hoped that this\nwill appease the bibiliographical conscience of Professor Anton Menger.",
+    "summary": "Engels responds with dry irony to academic pedantry from Anton Menger.",
+    "explanation": "Anton Menger was a Viennese jurist and professor who had tried to portray Marx as indebted to earlier English and French socialists without proper acknowledgment. Engels's remark dismisses Menger's nitpicking over minor citation errors in the 1847 French edition.",
+    "topics": [
+      "Theory and Philosophy",
+      "Political Economy"
+    ]
+  }
+]

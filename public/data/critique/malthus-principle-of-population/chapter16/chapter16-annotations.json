@@ -1,0 +1,42 @@
+[
+  {
+    "id": "malthus-pop-ch16-1",
+    "targetText": "It is to the established administration of property and to the apparently narrow principle of self-love that we are indebted for all the noblest exertions of human genius, all the finer and more delicate emotions of the soul, for everything, indeed, that distinguishes the civilized from the savage state; and no sufficient change has as yet taken place in the nature of civilized man to enable us to say that he either is, or ever will be, in a state when he may safely throw down the ladder by which he has risen to this eminence.",
+    "explanation": "Crediting private property and bourgeois egoism with every achievement of civilization is classic class apologetics. Historical materialism shows that civilization was built by the collective labor of the exploited masses, while private property concentrated culture and leisure in the hands of a parasitic minority. Far from being an eternal ladder, capitalist property has become a fetter on human development.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch16-2",
+    "targetText": "It should be observed that the principal argument of this Essay only goes to prove the necessity of a class of proprietors, and a class of labourers, but by no means infers that the present great inequality of property is either necessary or useful to society.",
+    "explanation": "Malthus pretends to distance himself from extreme inequality while defending the fundamental class divide between proprietors who own the means of production and laborers who own nothing. As Marx demonstrates in Capital, Volume I, once society is split into capitalists and wage laborers, the extraction of surplus value and the concentration of wealth in fewer hands follow necessarily from the laws of accumulation itself.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch16-3",
+    "targetText": "In the present state of things, and particularly when labour is in request, the man who does a day's work for me confers full as great an obligation upon me as I do upon him. I possess what he wants, he possesses what I want. We make an amicable exchange.",
+    "explanation": "Presenting the wage contract as an amicable exchange of equivalents is the foundational illusion of bourgeois political economy. In Capital, Volume I, Marx exposes what happens behind this facade of free exchange, showing that the worker sells labor power at its value while the capitalist extracts surplus labor throughout the working day, appropriating unpaid value while the worker leaves the factory as propertyless as before.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch16-4",
+    "targetText": "Those that had large families would naturally be desirous of exchanging two hours more of their labour for an ampler quantity of subsistence. How are they to be prevented from making this exchange? it would be a violation of the first and most sacred property that a man possesses to attempt, by positive institutions, to interfere with his command over his own labour.",
+    "explanation": "Malthus invokes the sacred freedom of the worker to oppose any statutory limit on the working day, anticipating later bourgeois opposition to the Ten Hours Act. In Capital, Volume I, Marx shows that this celebrated freedom of contract simply means the desperate worker is free to be worked to exhaustion by capital, and that only collective working-class struggle can win legal limits on exploitation.",
+    "topics": [
+      "Wage Labor",
+      "Class Struggle",
+      "Capitalist Exploitation"
+    ]
+  }
+]
