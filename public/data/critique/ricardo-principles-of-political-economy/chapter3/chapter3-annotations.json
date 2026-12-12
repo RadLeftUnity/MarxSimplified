@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch3-1",
+    "targetText": "Rent is that portion of the produce of the earth, which is\npaid to the landlord for the use of the original and\nindestructible powers of the soil.",
+    "explanation": "Ricardo treats rent as a payment for natural fertility, obscuring the fact that ground rent is a social relation rooted in the private monopoly of land. In Capital Vol. III, Marx demonstrates that rent is a portion of surplus value created by agricultural wage laborers, which the capitalist farmer surrenders to the landowner simply for permission to apply capital to the soil.",
+    "topics": ["Political Economy", "Capitalist Exploitation", "Historical Materialism"]
+  },
+  {
+    "id": "ricardo-ppe-ch3-2",
+    "targetText": "The value of corn is regulated by the quantity of labour bestowed\non its production on that quality of land, or with that portion\nof capital, which pays no rent. Corn is not high because a rent\nis paid, but a rent is paid because corn is high; and it has been\njustly observed, that no reduction would take place in the price\nof corn, although landlords should forego the whole of their\nrent.",
+    "explanation": "Ricardo's formulation of differential rent was a powerful ideological weapon of the rising industrial bourgeoisie against the landed aristocracy, showing that landlords contribute nothing to production. However, Marx proved in Capital Vol. III that even the worst cultivated land can yield an absolute rent because landed property blocks the free flow of capital and keeps agricultural prices above prices of production when agriculture has a lower organic composition of capital.",
+    "topics": ["Political Economy", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch3-3",
+    "targetText": "If, then, good land existed in a quantity much more abundant\nthan the production of food for an increasing population\nrequired, or if capital could be indefinitely employed without a\ndiminished return on the old land, there could be no rise of\nrent; for rent invariably proceeds from the employment of an\nadditional quantity of labour with a proportionally less return.",
+    "explanation": "Ricardo uncritically adopts the bourgeois dogma of diminishing returns in agriculture, blaming nature's supposed niggardliness for rising food costs and falling profits. Marx and Lenin later refuted this naturalistic pessimism by showing that capitalist private property, rather than any absolute natural limit, restricts agricultural technique and soil improvement.",
+    "topics": ["Political Economy", "Historical Materialism"]
+  }
+]

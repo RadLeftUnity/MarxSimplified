@@ -13,6 +13,7 @@ import {
   GraduationCap,
   Menu,
   X,
+  Scale,
 } from 'lucide-react';
 import { LanguageSelector } from './LanguageSelector';
 
@@ -20,6 +21,7 @@ export type Theme = 'dark' | 'sepia' | 'high-contrast' | 'gray' | 'light';
 
 interface NavbarProps {
   onGoHome: () => void;
+  onGoToCritique?: () => void;
   currentPage: string;
   onGoToGlossary: () => void;
   onGoToTopics?: () => void;
@@ -35,6 +37,7 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   onGoHome,
+  onGoToCritique,
   currentPage,
   onGoToGlossary,
   onGoToTopics,
@@ -86,6 +89,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         >
           <BookOpen className="btn-small-icon text-gold" />
           <span>Library</span>
+        </button>
+        <button
+          onClick={onGoToCritique}
+          className={`nav-btn ${currentPage === 'critique' ? 'nav-btn-active' : ''}`}
+          id="nav-btn-critique"
+          title="Marxist-Leninist critique of non-Marxist, anarchist, and revisionist texts"
+        >
+          <Scale className="btn-small-icon text-gold" />
+          <span>Critique</span>
         </button>
         <button
           onClick={onGoToLearn}
@@ -242,6 +254,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <BookOpen className="btn-small-icon text-gold" />
               <span>Library</span>
+            </button>
+            <button
+              onClick={() => handleMobileNav(onGoToCritique)}
+              className={`mobile-drawer-link ${currentPage === 'critique' ? 'active' : ''}`}
+            >
+              <Scale className="btn-small-icon text-gold" />
+              <span>Critique</span>
             </button>
             <button
               onClick={() => handleMobileNav(onGoToLearn)}

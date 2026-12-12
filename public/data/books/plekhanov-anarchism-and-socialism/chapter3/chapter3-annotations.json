@@ -1,0 +1,69 @@
+[
+  {
+    "id": "plekhanov-anarch-3-1",
+    "targetText": "German Idealism conceived history as a process subject to law, and sought the motive-power of the historical movement outside the nature of man. This was a great step towards the truth. But the Idealists saw this motive-power in the absolute idea, in the \"Weltgeist;\" and as their absolute idea was only an abstraction of \"our process of thinking,\" in their philosophical speculation upon history, they reintroduced the old love of the Materialist philosophers : human nature : but dressed in robes worthy of the respectable and austere society of German thinkers.",
+    "summary": "Credits German Idealism for viewing history as law-governed while exposing its relapse into abstract human thought.",
+    "explanation": "Plekhanov acknowledges that Schelling and Hegel advanced beyond mechanical Enlightenment views by treating history as a lawful, developmental process. However, because Hegel placed the Weltgeist or Absolute Idea at the center, he merely disguised human consciousness as a cosmic force rather than uncovering the real material engine of history.",
+    "context": "Marx and Engels inherited Hegel's dialectical method while inverting its idealist foundation into dialectical materialism.",
+    "topics": [
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-3-2",
+    "targetText": "The mode of production of material life determines the social, political, and intellectual processes of life. It is not the consciousness of mankind that determines their being, but, on the contrary, their social being that determines their consciousness.",
+    "summary": "Quotes Marx's foundational formulation of historical materialism from the 1859 Preface.",
+    "explanation": "This passage states the core materialist inversion of idealism. Legal systems, state forms, and moral ideas do not float above society or spring from eternal human nature; they arise from the economic structure formed by relations of production and the level of material productive forces.",
+    "context": "Taken from Karl Marx's Preface to A Contribution to the Critique of Political Economy (1859), the classic summary of historical materialism.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-3-3",
+    "targetText": "The revolution made by Marx in social science may be compared with that made by Kopernicus in astronomy. In fact, before Kopernicus, it was believed that the earth remained stationary, while the sun turned round it. The Polish genius demonstrated that what occurred was the exact contrary. And so, up to the time of Marx, the point of view taken by social science, was that of \"human nature;\" and it was from this point of view that men attempted to explain the historical movement of humanity. To this the point of view of the German genius is diametrically opposed. While man, in order to maintain his existence, acts upon nature outside himself, he alters his own nature.",
+    "summary": "Compares Marx's discovery to the Copernican revolution because it shows history shapes human nature rather than human nature driving history.",
+    "explanation": "By transforming external nature through labor and tools, human beings enter specific social relations of production. Those relations in turn mold their habits, desires, and ways of thinking. Historical materialism therefore dissolves the static concept of human nature that paralyzed both Utopians and bourgeois theorists.",
+    "context": "Plekhanov popularized this Copernican analogy across the Russian and European Marxist movements in the 1890s.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-3-4",
+    "targetText": "The great revolutionary party of our day, the International Social-Democracy, is based not upon some \"new conception\" of human nature, nor upon any abstract principle, but upon a scientifically demonstrable economic necessity. And herein lies the real strength of this party, making it as invincible as the economic necessity itself.",
+    "summary": "Grounds the strength of the socialist movement in objective economic necessity rather than abstract moral ideals.",
+    "explanation": "Scientific socialism does not ask whether capitalism violates an eternal moral code. It demonstrates that modern productive forces have outgrown private bourgeois property relations, creating periodic crises and forging the proletariat as the class compelled to socialize production.",
+    "context": "In the 1890s, International Social-Democracy referred to the Marxist parties united in the Second International before its 1914 collapse into social-chauvinism.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-3-5",
+    "targetText": "Between the proletariat and the bourgeoisie a struggle, an implacable war, a war to the knife, is as inevitable as was, in its way, the struggle between the bourgeoisie and the privileged estates. But every class war is a political war. In order to do away with feudal society the bourgeoisie had to seize upon political power. In order to do away with capitalist society the proletariat must do the same. Its political task is therefore traced out for it beforehand by the force of events themselves, and not by any abstract consideration.",
+    "summary": "Establishes that every class struggle is a political struggle requiring the proletariat to conquer state power.",
+    "explanation": "Here Plekhanov directly prepares his refutation of anarchism. Because property relations are defended by the state, the working class cannot abolish capitalism without organizing politically to seize state power. Political abstentionism is not neutrality; it is surrender to bourgeois state rule.",
+    "context": "This principle, drawn from the Communist Manifesto, formed the central dividing line between Marxists and Bakuninists in the First International and later in the Second International.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "plekhanov-anarch-3-6",
+    "targetText": "The structure of society depends upon the conditions of its productive forces. What these conditions will be when the proletariat is in power we do not know. We now know but one thing : that the productive forces already at the disposal of civilized humanity imperatively demand the socialization and systematized organization of the means of production.",
+    "summary": "Rejects Utopian blueprint-making while identifying socialization of production as the immediate historical task.",
+    "explanation": "Unlike Utopians who drafted detailed schemes for future communes, Marxists recognize that future social forms will develop on the basis of actual productive forces once the proletariat holds power. What scientific analysis proves today is the necessity of replacing capitalist anarchy with socialized, planned production.",
+    "context": "Marx famously refused to write recipes for the cook-shops of the future, focusing instead on the laws of motion of capitalist society.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution"
+    ]
+  }
+]

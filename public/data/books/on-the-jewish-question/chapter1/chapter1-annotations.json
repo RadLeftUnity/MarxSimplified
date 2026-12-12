@@ -1,0 +1,226 @@
+[
+  {
+    "id": "jq-1-1",
+    "targetText": "we find that his error lies in the fact that\nhe subjects to criticism only the \"Christian state,\" not the \"state\nas such,\" that he does not investigate the relation of political emancipation\nto human emancipation and, therefore, puts forward conditions which\ncan be explained only by uncritical confusion of political emancipation\nwith general human emancipation.",
+    "summary": "Bauer critiques only the confessional state while failing to examine the limits of the modern secular state and political emancipation itself.",
+    "explanation": "Marx identifies the central flaw in Young Hegelian idealism. By demanding that individuals renounce religion in order to receive civil rights, Bauer confuses bourgeois legal equality with total human liberation and leaves the secular capitalist state unexamined.",
+    "context": "Written in autumn 1843 as a reply to Bruno Bauer's essays on Jewish civic equality in Prussia and France.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "jq-1-2",
+    "targetText": "We no longer regard religion as the cause,\nbut only as the manifestation of secular narrowness. Therefore, we explain\nthe religious limitations of the free citizen by their secular limitations.\nWe do not assert that they must overcome their religious narrowness in\norder to get rid of their secular restrictions, we assert that they will\novercome their religious narrowness once they get rid of their secular\nrestrictions.",
+    "summary": "Marx reverses Bauer's idealism, treating religion as an effect of material social alienation rather than its primary cause.",
+    "explanation": "Citing the intense religiosity of the secular United States, Marx demonstrates that disestablishing state churches does not end religious consciousness. Only by transforming the alienated, competitive material conditions of everyday life will people outgrow the need for religious consolation.",
+    "context": "Marks a decisive step in Marx's transition from Feuerbachian critique of religion toward historical materialism.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "jq-1-3",
+    "targetText": "The limits of political emancipation are evident at once from\nthe fact that the state can free itself from a restriction without man\nbeing really free from this restriction, that the state can be a free\nstate [pun on word Freistaat, which also means republic] without\nman being a free man.",
+    "summary": "A secular republic can declare formal freedom from religion or privilege while leaving real people unfree in daily economic life.",
+    "explanation": "Marx points out that political emancipation operates through an intermediary, the state. Just as the state can abolish an official church while citizens remain religious, it can proclaim legal equality while real material inequalities govern society.",
+    "context": "Marx plays on the German word Freistaat (free state or republic) to highlight the gap between constitutional form and social reality.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "jq-1-4",
+    "targetText": "Nevertheless, the political annulment of private property not\nonly fails to abolish private property but even presupposes it. The state\nabolishes, in its own way, distinctions of birth, social rank, education,\noccupation, when it declares that birth, social rank, education, occupation,\nare non-political distinctions, when it proclaims, without regard to these\ndistinction, that every member of the nation is an equal participant\nin national sovereignty, when it treats all elements of the real life of\nthe nation from the standpoint of the state. Nevertheless, the state allows\nprivate property, education, occupation, to act in their\nway : i.e., as private property, as education, as occupation, and\nto exert the influence of their special nature.",
+    "summary": "Abolishing property qualifications for voting declares property non-political while allowing class power to rule unchecked in civil society.",
+    "explanation": "Marx explains how bourgeois democracy separates formal political equality from real economic power. By treating wealth, rank, and occupation as private matters outside politics, the state actually shields private property and lets class domination operate freely.",
+    "context": "Draws on Thomas Hamilton's observations of universal white male suffrage in Jacksonian America.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "jq-1-5",
+    "targetText": "Where the political state has attained\nits true development, man : not only in thought, in consciousness, but\nin reality, in life : leads a twofold life, a heavenly and an earthly\nlife: life in the political community, in which he considers himself a\ncommunal being, and life in civil society, in which he acts as a private\nindividual, regards other men as a means, degrades himself into a means,\nand becomes the plaything of alien powers.",
+    "summary": "Under bourgeois democracy, individuals lead a split existence as abstract communal citizens in politics and egoistic competitors in economic life.",
+    "explanation": "Marx compares the modern political state to heaven and civil society to earth. In the voting booth, the worker is told they are an equal sovereign citizen, while in the marketplace and workplace they are treated as a commodity and ruled by market forces.",
+    "context": "Builds on Marx's 1843 Critique of Hegel's Philosophy of Right to analyze the split between state and civil society.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "jq-1-6",
+    "targetText": "Political emancipation is, of course, a big step forward. True,\nit is not the final form of human emancipation in general, but it is the\nfinal form of human emancipation within the hitherto existing world order.",
+    "summary": "Bourgeois political emancipation is a genuine historical advance over feudalism, even though it falls short of full human liberation.",
+    "explanation": "Marx avoids ultra-left dismissal of democratic rights. Overthrowing feudal estates, guilds, and religious monopolies represents major progress within class society, yet it marks the outer boundary of what capitalism can achieve.",
+    "context": "Clarifies why Marxists defend democratic rights against feudal absolutism while fighting to surpass bourgeois democracy through socialism.",
+    "topics": [
+      "Historical Materialism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "jq-1-7",
+    "targetText": "Above all, we note the fact that the so-called rights of man,\nthe droits de l'homme as distinct from the droits du citoyen, are nothing\nbut the rights of a member of civil society : i.e., the rights\nof egoistic man, of man separated from other men and from the community.",
+    "summary": "The bourgeois Rights of Man protect the isolated, self-interested property owner rather than genuine social community.",
+    "explanation": "Examining the French Declarations of 1791, 1793, and 1795, Marx shows that 'human rights' in liberal constitutions are modeled on the bourgeois individual competing in the market. Far from uniting humanity, they codify mutual separation.",
+    "context": "Critiques the foundational liberal rights documents of the French and American revolutions.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "jq-1-8",
+    "targetText": "The right of man to private property is, therefore, the right to enjoy\none's property and to dispose of it at one's discretion \n(à son gré), without\nregard to other men, independently of society, the right of self-interest.\nThis individual liberty and its application form the basis of civil society.\nIt makes every man see in other men not the realization of his own freedom,\nbut the barrier to it.",
+    "summary": "Bourgeois liberty rests on the right of private property, turning other human beings into obstacles to individual freedom.",
+    "explanation": "Marx dissects the liberal definition of liberty as doing whatever does not harm others, likening it to boundary posts between neighboring fields. Under private property, freedom becomes atomized self-interest rather than collective flourishing.",
+    "context": "Cites Article 16 of the French Constitution of 1793 defining property rights.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "jq-1-9",
+    "targetText": "Only when the real, individual man re-absorbs in himself the abstract\ncitizen, and as an individual human being has become a species-being in\nhis everyday life, in his particular work, and in his particular situation,\nonly when man has recognized and organized his \"own powers\" as social\npowers, and, consequently, no longer separates social power from himself\nin the shape of political power, only then will human emancipation\nhave been accomplished.",
+    "summary": "True human emancipation requires overcoming the split between citizen and worker by organizing social life collectively.",
+    "explanation": "In this culminating passage, Marx defines human emancipation in communist terms. Rather than alienating collective power into a separate state apparatus above society while leaving economic life to private egoism, people must organize their labor and social powers cooperatively.",
+    "context": "Foreshadows the mature Marxist program of abolishing the bourgeois state and socializing production.",
+    "topics": [
+      "Revolution",
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "jq-1-10",
+    "targetText": "The most rigid form of the opposition between the Jew and the\nChristian is the religious opposition. How is an opposition resolved?\nBy making it impossible. How is religious opposition made impossible? By\nabolishing religion. As soon as Jew and Christian recognize that\ntheir respective religions are no more than different stages in the\ndevelopment of the human mind, different snake skins cast off by history,\nand that man is the snake who sloughed them, the relation of Jew and Christian\nis no longer religious but is only a critical, scientific, and human\nrelation. Science, then, constitutes their unity.",
+    "summary": "Bauer frames religious conflict as an intellectual error that can be dissolved simply through critical philosophy and science.",
+    "explanation": "Reflecting Young Hegelian idealism, Bauer treats religious divisions as illusions of consciousness rather than expressions of real social relations. He assumes that once believers recognize religion as an outdated stage of human thought, social antagonism will vanish without changing material life.",
+    "context": "Summarizes Bruno Bauer's 1843 argument in The Jewish Question, which Marx will critique throughout the essay.",
+    "topics": [
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "jq-1-11",
+    "targetText": "The Jewish question acquires a different form depending on the\nstate in which the Jew lives. In Germany, where there is no political state,\nno state as such, the Jewish question is a purely theological one.\nThe Jew finds himself in religious opposition to the state, which\nrecognizes Christianity as its basis. This state is a theologian ex\nprofesso. Criticism here is criticism of theology, a double-edged criticism\n: criticism of Christian theology and of Jewish theology. Hence, we continue\nto operate in the sphere of theology, however much we may operate critically\nwithin it.",
+    "summary": "In semi-feudal Germany, the absence of a modern secular state traps both defenders and critics of the regime inside theological debate.",
+    "explanation": "Marx shows that because Prussia officially grounds its authority in Christianity, Bauer's critique of religion remains bound to the very theological framework it opposes. Only by comparing Germany with constitutional France and the secular United States can the real nature of the modern state be exposed.",
+    "context": "Contrasts backward German absolutism with more developed bourgeois states in Western Europe and North America.",
+    "topics": [
+      "Idealism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "jq-1-12",
+    "targetText": "Nevertheless, North America is pre-eminently the country of religiosity,\nas Beaumont, Tocqueville, and the Englishman Hamilton unanimously assure\nus. The North American states, however, serve us only as an example. The\nquestion is: What is the relation of complete political emancipation to\nreligion? If we find that even in the country of complete political emancipation,\nreligion not only exists, but displays a fresh and vigorous vitality, that\nis proof that the existence of religion is not in contradiction to the\nperfection of the state. Since, however, the existence of religion is the\nexistence of defect, the source of this defect can only be sought in the\nnature of the state itself.",
+    "summary": "The thriving religiosity of the secular United States proves that separating church and state does not abolish religion.",
+    "explanation": "Marx uses the United States as a decisive empirical refutation of Bauer. Because several American states had already achieved full political emancipation without an established church yet remained intensely religious, religion must stem from the alienated conditions of bourgeois society itself rather than from state privilege.",
+    "context": "Draws on contemporary accounts by Gustave de Beaumont, Alexis de Tocqueville, and Thomas Hamilton.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "jq-1-13",
+    "targetText": "Religion is precisely the recognition of man in a roundabout way, through\nan intermediary. The state is the intermediary between man and man's freedom.\nJust as Christ is the intermediary to whom man transfers the burden of\nall his divinity, all his religious constraint, so the state is the intermediary\nto whom man transfers all his non-divinity and all his human unconstraint.",
+    "summary": "Just as religion alienates human essence into a divine savior, political emancipation alienates collective freedom into the state.",
+    "explanation": "Adapting Ludwig Feuerbach's critique of religious alienation to politics, Marx argues that even an atheist state reproduces a religious structure. Citizens project their shared humanity onto an external political apparatus instead of exercising collective control directly in their daily lives.",
+    "context": "Applies Feuerbach's concept of alienation as an intermediary to the bourgeois republic.",
+    "topics": [
+      "Theory and Philosophy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "jq-1-14",
+    "targetText": "This conflict reduces itself to the secular division between the\npolitical state and civil society. For man as a bourgeois\n[i.e., as a member of civil society,\n \"bourgeois society\" in German], \"life in the\nstate\" is \"only a semblance or a temporary exception to the essential and\nthe rule.\" Of course, the bourgeois, like the Jew, remains only sophistically\nin the sphere of political life, just as the citoyen \n['citizen' in French, i.e., the participant in political life] only sophistically\nremains a Jew or a bourgeois. But, this sophistry is not personal. It is\nthe sophistry of the political state itself. The difference between the\nmerchant and the citizen [Staatsbürger], between the day-laborer and the citizen, between\nthe landowner and the citizen, between the merchant and the citizen, between\nthe living individual and the citizen. The contradiction\nin which the religious man finds himself with the political man is the\nsame contradiction in which the bourgeois finds himself with the citoyen,\nand the member of civil society with his political lion's skin.",
+    "summary": "The split between religious believer and citizen mirrors the deeper class division between the private bourgeois and the public citoyen.",
+    "explanation": "Marx argues that hypocrisy is built into the structure of the bourgeois state, not merely the minds of religious believers. Every member of capitalist society is forced to wear a public cloak of equal citizenship while living in civil society as a merchant, landowner, or day-laborer.",
+    "context": "Uses the French distinction between bourgeois (private market actor) and citoyen (political citizen) to expose structural alienation.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "jq-1-15",
+    "targetText": "On\nthe contrary, the perfect Christian state is the atheistic state,\nthe democratic state, the state which relegates religion to a place\namong the other elements of civil society. The state which is still theological,\nwhich still officially professes Christianity as its creed, which still\ndoes not dare to proclaim itself as a state, has, in its reality\nas a state, not yet succeeded in expressing the human basis : of which\nChristianity is the high-flown expression : in a secular, human form.",
+    "summary": "The secular democratic republic realizes the underlying individualism of Christianity more completely than any confessional monarchy.",
+    "explanation": "Marx turns Bauer's argument upside down. A state that enforces an official creed is politically immature and hypocritical, whereas a secular democracy treats every individual as formally sovereign while leaving real people atomized and alienated in civil society.",
+    "context": "Explains why modern secular democracy is the most developed political form of bourgeois society.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "jq-1-16",
+    "targetText": "Article 6. \"Liberty is the power which man has to do everything\nthat does not harm the rights of others,\" or, according to the Declaration\nof the Rights of Man of 1791: \"Liberty consists in being able to do everything\nwhich does not harm others.\" \n\nLiberty, therefore, is the right to do everything that harms no\none else. The limits within which anyone can act without harming\nsomeone else are defined by law, just as the boundary between two fields\nis determined by a boundary post. It is a question of the liberty of man\nas an isolated monad, withdrawn into himself.",
+    "summary": "The French revolutionary declarations define liberty negatively as mutual non-interference among isolated individuals.",
+    "explanation": "Analyzing the 1791 and 1793 Declarations of the Rights of Man, Marx shows that bourgeois liberty treats human beings as solitary monads separated by legal boundary posts. Freedom is framed not around collective association and shared flourishing, but around protecting private spheres from one another.",
+    "context": "Quotes Article 6 of the French Constitution of 1793 and the 1791 Declaration of the Rights of Man and of the Citizen.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "jq-1-17",
+    "targetText": "Security is the highest social concept of civil society, the concept of\npolice, expressing the fact that the whole of society exists only\nin order to guarantee to each of its members the preservation of his person,\nhis rights, and his property. It is in this sense that Hegel calls civil\nsociety \"the state of need and reason.\"\n\nThe concept of security does not raise civil society above its\negoism. On the contrary, security is the insurance of egoism.",
+    "summary": "Equality in the French declarations means equal status as isolated property owners, while security reduces society to a police guarantee of private egoism.",
+    "explanation": "After noting that non-political equality simply grants every person the same monadic independence, Marx examines security under Article 8 of the 1793 Constitution. Society is subordinated to policing and insuring private property and self-interest, confirming that bourgeois rights protect egoism rather than overcoming it.",
+    "context": "Critiques the concepts of equality (1795 Constitution, Article 3) and security (1793 Constitution, Article 8) alongside Hegel's view of civil society.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "jq-1-18",
+    "targetText": "This fact becomes still more puzzling when we see that the political\nemancipators go so far as to reduce citizenship, and the political community,\nto a mere means for maintaining these so-called rights of man, that, therefore,\nthe citoyen is declared to be the servant of egotistic homme, that the sphere\nin which man acts as a communal being is degraded to a level below the\nsphere in which he acts as a partial being, and that, finally, it is not\nman as citoyen, but man as private individual [bourgeois] who is considered\nto be the essential and true man.",
+    "summary": "Bourgeois revolutions subordinate public citizenship to private self-interest, treating the market actor as the true human being.",
+    "explanation": "Even at the height of the French Revolution, when Jacobin practice demanded heroic sacrifice and suspended individual rights during crisis, constitutional theory still declared that government exists solely to preserve the private rights of civil society. Public life was thus treated as a mere instrument for private property.",
+    "context": "Highlights the contradiction between revolutionary Jacobin mobilization and the liberal individualism codified in the 1791 and 1793 constitutions.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "jq-1-19",
+    "targetText": "Hence, man was not freed from religion, he received religious\nfreedom. He was not freed from property, he received freedom to own property.\nHe was not freed from the egoism of business, he received freedom to engage\nin business.",
+    "summary": "The bourgeois revolution liberated private property and commerce from feudal restrictions rather than liberating humanity from their rule.",
+    "explanation": "Marx resolves the paradox of revolutionary constitutionalism by tracing it to the overthrow of feudalism. Feudal guilds, estates, and monopolies had tied economic life directly to political rank; smashing them freed civil society to pursue private accumulation without political interference.",
+    "context": "Distinguishes formal bourgeois freedoms from genuine emancipation from religion, private property, and market competition.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "jq-1-20",
+    "targetText": "Therefore, Rousseau correctly described the abstract idea of political\nman as follows:\n\n\"Whoever dares undertake to establish a people's institutions must\nfeel himself capable of changing, as it were, human nature, of transforming\neach individual, who by himself is a complete and solitary whole, into\na part of a larger whole, from which, in a sense, the individual receives\nhis life and his being, of substituting a limited and mental existence\nfor the physical and independent existence. He has to take from man his\nown powers, and give him in exchange alien powers which he cannot employ\nwithout the help of other men.\"",
+    "summary": "Rousseau's Social Contract inadvertently captures how political emancipation strips individuals of their real powers and hands them to an alien state.",
+    "explanation": "By quoting Rousseau on the legislator who transforms solitary individuals into abstract citizens, Marx sets up his final contrast between political and human emancipation. Whereas the bourgeois state takes away people's own powers and returns them as alien political authority, human emancipation restores social power directly to associated individuals.",
+    "context": "Cites Book II, Chapter 7 of Jean-Jacques Rousseau's The Social Contract (1762) immediately before Marx's concluding definition of human emancipation.",
+    "topics": [
+      "Theory and Philosophy",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  }
+]

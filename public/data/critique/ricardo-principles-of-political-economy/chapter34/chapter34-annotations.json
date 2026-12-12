@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch34-1",
+    "targetText": "The\nlabour of nature is paid, not because she does much, but because\nshe does little. In proportion as she becomes niggardly in her\ngifts, she exacts a greater price for her work. Where she is\nmunificently beneficient, she always works gratis.",
+    "explanation": "Ricardo rightly mocks Adam Smith's Physiocratic claim that nature creates exchange value in agriculture, noting that free natural forces such as wind and water add no value. In Capital Vol. I, Marx clarifies this completely by showing that while nature and labor together produce material use values, only socially necessary abstract human labor creates exchange value.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "ricardo-ppe-ch34-2",
+    "targetText": "With every difficulty of providing for the maintenance of men,\nlabour necessarily rises, and with every rise in the price of\nlabour, new temptations are offered to the use of machinery.",
+    "explanation": "Ricardo observes that rising wage costs incentivize capitalists to adopt labor-saving machinery. In Capital Vol. I, Marx deepens this insight by showing that capitalists introduce machinery not merely when wages rise, but whenever the machine costs less than the paid portion of the labor it replaces, driving relentless mechanization and class polarization.",
+    "topics": ["Wage Labor", "Capitalist Exploitation", "Political Economy"]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch4-1",
+    "targetText": "Mines, as well as land, generally pay a rent to their owner;\nand this rent, as well as the rent of land, is the effect, and\nnever the cause of the high value of their produce.",
+    "explanation": "Ricardo rightly insists that mineral prices are governed by labor time rather than arbitrarily set by mine owners, yet he ignores absolute rent. As Marx explains in Capital Vol. III, no landowner allows a capitalist to extract coal or gold from even the poorest mine free of charge; private monopoly over natural resources extracts a tribute out of total surplus value.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch4-2",
+    "targetText": "If equal quantities of labour, with equal quantities of\nfixed capital, could at all times obtain, from that mine which\npaid no rent, equal quantities of gold, gold would be as nearly\nan invariable measure of value, as we could in the nature of\nthings possess.",
+    "explanation": "Ricardo searches for an invariable measure of value in a specific physical commodity such as gold, failing to grasp that value is a social relation rather than an intrinsic natural property of metal. In Capital Vol. I, Marx demonstrates that money serves as the universal equivalent precisely because its own value fluctuates with the socially necessary labor time required to produce gold.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  }
+]

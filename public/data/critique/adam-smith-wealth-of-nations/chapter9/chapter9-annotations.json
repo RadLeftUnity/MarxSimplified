@@ -1,0 +1,64 @@
+[
+  {
+    "id": "crit-smith-9-1",
+    "targetText": "In that original state of things, which precedes both the appropriation of land and the accumulation of stock, the whole produce of labour belongs to the labourer. He has neither landlord nor master to share with him.",
+    "summary": "Smith admits that only before private landownership and capital accumulation did workers receive the full product of their labor.",
+    "context": "By contrasting this original state with commercial society, Smith implicitly confirms that landlord rent and capitalist profit are deductions from value created by the working class. Marx developed this scientifically in Capital, Volume 1, showing how surplus value arises from unpaid labor time inside the capitalist production process.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-9-2",
+    "targetText": "What are the common wages of labour, depends everywhere upon the contract usually made between those two parties, whose interests are by no means the same. The workmen desire to get as much, the masters to give as little as possible.",
+    "summary": "Smith explicitly recognizes the antagonistic class struggle between workers and employers over the level of wages.",
+    "context": "Marx and Engels noted that classical political economy at its peak still spoke honestly about conflicting class interests before apologetic vulgar economics replaced it with claims of harmony. In Value, Price and Profit, Marx showed that the struggle over wages and the working day is an unavoidable front of class struggle under capitalism.",
+    "topics": [
+      "Class Struggle",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-9-3",
+    "targetText": "We have no acts of parliament against combining to lower the price of work; but many against combining to raise it. In all such disputes the masters can hold out much longer.",
+    "summary": "Smith exposes how the law and accumulated wealth give employers decisive power over striking or organizing workers.",
+    "context": "This passage illustrates the class nature of the capitalist state later theorized by Engels and Lenin. Parliament and the magistrates do not stand neutrally above society; they criminalize workers' combinations while protecting employers' tacit coalitions and property monopoly, forcing propertyless workers to submit to avoid starvation.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-9-4",
+    "targetText": "It is in this manner that the demand for men, like that for any other commodity, necessarily regulates the production of men; quickens it when it goes on too slowly, and stops it when it advances too fast.",
+    "summary": "Smith treats the reproduction of the working class as a mechanical market response to labor demand, akin to any commodity.",
+    "context": "In Capital, Volume 1, Marx refuted this proto-Malthusian population mechanism by discovering the law of the industrial reserve army. Capital does not passively wait for population growth or starvation to adjust labor supply; it continuously throws workers out of jobs through mechanization to keep a surplus population depressing wages.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-9-5",
+    "targetText": "It appears, accordingly, from the experience of all ages and nations, I believe, that the work done by freemen comes cheaper in the end than that performed by slaves.",
+    "summary": "Smith argues that free wage labor is more economical for employers than chattel slavery because workers manage their own subsistence.",
+    "context": "Smith's observation reveals the cold economic logic behind bourgeois emancipation. Under wage labor, the capitalist pays only for labor-power during working hours and shifts the burden of survival and unemployment onto the worker, making exploitation more flexible and profitable than direct ownership of slaves.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-9-6",
+    "targetText": "The increase in the wages of labour necessarily increases the price of many commodities, by increasing that part of it which resolves itself into wages, and so far tends to diminish their consumption both at home and abroad.",
+    "summary": "Smith repeats the adding-up fallacy by claiming that higher wages automatically drive up commodity prices.",
+    "context": "Marx directly refuted this argument in Value, Price and Profit. Because the value of a commodity is determined by the total socially necessary labor-time embodied in it, a general rise in wages does not raise prices; instead, it reduces the capitalist's share of the newly created value, lowering the rate of profit.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  }
+]

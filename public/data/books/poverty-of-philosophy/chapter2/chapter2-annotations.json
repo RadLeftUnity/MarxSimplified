@@ -1,0 +1,95 @@
+[
+  {
+    "id": "pop-2-1",
+    "targetText": "Proudhon's book\nproved that there was already an unbridgeable gulf between them. To ignore\nit was at that time impossible, and so Marx put on record the irreparable\nrupture in this reply of his.",
+    "summary": "Marx's 1847 book marked a decisive theoretical break between scientific socialism and petty-bourgeois anarchism.",
+    "explanation": "Marx and Proudhon had previously debated economics in Paris, but Proudhon's Philosophy of Poverty showed that their methods were incompatible. Marx wrote The Poverty of Philosophy to draw a clear line between historical materialism and Proudhon's idealist reformism.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-2-2",
+    "targetText": "Neither these charges, nor the above-mentioned work\nby Rodbertus ever came to Marx's sight; all he knew of Rodbertus was the\nthree Sociale Briefe and even these certainly not before 1858 or\n1859.",
+    "summary": "Engels refutes Karl Rodbertus's claim that Marx plagiarized him in Capital.",
+    "explanation": "Rodbertus accused Marx of stealing his ideas on surplus value, but Engels shows that Marx had never seen Rodbertus's 1842 book when writing his own foundational works. Both drew independently from Ricardo, though Marx went far beyond Ricardo's categories while Rodbertus remained trapped in them.",
+    "topics": [
+      "Political Economy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-2-3",
+    "targetText": "almost all the socialists in\nthat country have, at different periods, proposed the equalitarian\n(i.e. socialist) application of Ricardian theory.",
+    "summary": "English socialists had already turned Ricardo's labor theory of value against capitalism long before Proudhon or Rodbertus.",
+    "explanation": "Starting in the 1820s, writers such as Hodgskin, Thompson, Edmonds, and Bray argued that if labor creates all value, then workers should receive the full product of their labor. Engels cites this English tradition to disprove Rodbertus's claim of originality.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "pop-2-4",
+    "targetText": "Marx, therefore, never\nbased his communist demands upon this, but upon the inevitable collapse\nof the capitalist mode of production which is daily taking place before\nour eyes to an ever growing degree; he says only that surplus value consists\nof unpaid labour, which is a simple fact.",
+    "summary": "Marx grounds communism in material economic contradictions rather than moral outrage.",
+    "explanation": "Engels contrasts moralistic socialism, which condemns exploitation as unfair, with Marx's scientific socialism. While moral indignation can signal that an economic system has outlived its historical usefulness, Marx proves scientifically that surplus value is unpaid labor and that capitalism generates the material forces of its own destruction.",
+    "topics": [
+      "Historical Materialism",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-2-5",
+    "targetText": "the Ricardian law of value, as Ricardo\nhimself discovered, comes into contradiction here with the law of the equal\nrate of profit.",
+    "summary": "Engels highlights the classical contradiction between labor value and equal profit rates across industries.",
+    "explanation": "Different industries use different proportions of machinery and living labor, yet competition tends to equalize the rate of profit on total capital invested. Classical political economy could not reconcile this with the law of value, a puzzle Marx later solved in Capital through the concept of prices of production.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "pop-2-6",
+    "targetText": "the petty bourgeois especially, whose honest labour : even if it is only\nthat of his workmen and apprentices : is daily more and more depreciated\nin value by the competition of large-scale production and machinery, this\nsmall-scale producer especially must long for a society in which the exchange\nof products according to their labour value is at last a complete and invariable\ntruth.",
+    "summary": "The labor-money utopia reflects the class longing of small producers threatened by big capital.",
+    "explanation": "Small-scale producers want to keep private commodity exchange while abolishing the competitive market forces that ruin them. Engels shows that this dream tries to preserve one law of commodity production while eliminating the very conditions under which it operates.",
+    "topics": [
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-2-7",
+    "targetText": "Only through the fluctuations\nof competition, and consequently of commodity prices, does the law of value\nof commodity production assert itself and the determination of the value\nof the commodity by the socially necessary labour time become a reality.",
+    "summary": "Market price fluctuations are the mechanism through which socially necessary labor time asserts itself under capitalism.",
+    "explanation": "Because private producers work independently without a common plan, they only discover whether their labor was socially necessary when prices rise or fall in competition. Forbidding price fluctuations while keeping commodity production would blindfold producers and cause massive overproduction of unwanted goods.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "pop-2-8",
+    "targetText": "This present rate of surplus\nvalue Rodbertus takes to be 200 per cent, that is to say, for twelve hours\nof labour daily the worker is to receive a certificate not for twelve hours\nbut only for four, and the value produced in the remaining eight hours\nis to be divided between landowner and capitalist.",
+    "summary": "Engels exposes the reactionary core of Rodbertus's state-socialist scheme.",
+    "explanation": "Unlike Gray or Proudhon, who wanted workers to receive the full value of their labor, Rodbertus proposed keeping rent, profit, and wage exploitation intact by bureaucratic decree. Engels remarks that handing a worker a four-hour certificate for twelve hours of work would make exploitation so obvious that it would provoke open rebellion.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "pop-2-9",
+    "targetText": "It is hardly necessary to point out that the terminology used\nin this work does not entirely coincide with that in Capital. Thus\nthis work still speaks of labour as a commodity, of the purchase\nand sale of labour, instead of labour power.",
+    "summary": "Engels notes the terminological evolution from Marx's 1847 work to Capital.",
+    "explanation": "In 1847, Marx still used the classical phrase \"sale of labour.\" Later, in Capital, Marx distinguished between labor itself and labor-power (the worker's capacity to work), which explained how capitalists pay the full value of labor-power while still extracting surplus value.",
+    "topics": [
+      "Wage Labor",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  }
+]

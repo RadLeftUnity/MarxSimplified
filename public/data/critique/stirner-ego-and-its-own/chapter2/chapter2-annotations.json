@@ -1,0 +1,77 @@
+[
+  {
+    "id": "crit-stirner-2-1",
+    "targetText": "Man is to man the supreme being, says Feuerbach. Man has just been discovered, says Bruno Bauer. Let us take a more careful look at this supreme being and this new discovery.",
+    "summary": "Stirner frames his entire critique around an internal debate among Young Hegelians, specifically targeting Ludwig Feuerbach's humanism and Bruno Bauer's \"pure criticism.\"",
+    "context": "In The German Ideology, Marx and Engels note that Stirner remains trapped inside the Young Hegelian philosophical circle. While Feuerbach inverted Hegel by replacing God with abstract \"Man,\" Stirner simply inverts Feuerbach by replacing \"Man\" with the abstract \"Ego,\" never breaking with idealism to examine real material production and class struggle.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-stirner-2-2",
+    "targetText": "Victory or defeat : between the two alternatives the fate of the combat wavers. The victor becomes the lord, the vanquished one the subject: the former exercises supremacy and \"rights of supremacy,\" the latter fulfils in awe and deference the \"duties of a subject.\"",
+    "summary": "Stirner explains domination and subordination as the eternal outcome of personal willpower and combat between isolated individuals, starting in childhood.",
+    "context": "Historical materialism rejects this ahistorical \"will to power\" myth. As Engels demonstrated in The Origin of the Family, Private Property and the State (1884), lordship and subjection did not arise from timeless individual duels, but from the development of productive forces, surplus product, private property, and the division of society into antagonistic classes.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-stirner-2-3",
+    "targetText": "Mind is the name of the first self-discovery, the first undeification of the divine; that is, of the uncanny, the spooks, the \"powers above.\" Our fresh feeling of youth, this feeling of self, now defers to nothing; the world is discredited, for we are above it, we are mind.",
+    "summary": "Stirner equates the transition from childhood to youth with the philosophical discovery of \"mind\" or \"spirit\" standing above the material world.",
+    "context": "Marx and Engels point out in The German Ideology (\"Saint Max\") that Stirner's \"Human Life\" simply translates Hegel's Phenomenology of Spirit into a nursery tale about the Berlin petty bourgeoisie. Concrete social stages are reduced to shifting states of consciousness inside one imaginary individual's head.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-stirner-2-4",
+    "targetText": "Our course of action is determined by our thoughts (ideas, conceptions, faith) as it is in childhood by the commands of our parents.",
+    "summary": "Stirner asserts directly that human action in adulthood is governed by thoughts, ideas, and conceptions rather than material necessity.",
+    "context": "This statement is the textbook opposite of historical materialism. In the 1859 Preface to A Contribution to the Critique of Political Economy, Marx established that it is not human consciousness that determines social being, but social being that determines consciousness; people's ideas are shaped by their class position and material conditions of life.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-stirner-2-5",
+    "targetText": "The man is distinguished from the youth by the fact that he takes the world as it is, instead of everywhere fancying it amiss and wanting to improve it, model it after his ideal; in him the view that one must deal with the world according to his interest, not according to his ideals, becomes confirmed.",
+    "summary": "Stirner defines \"maturity\" as cynical accommodation to the existing world, dismissing revolutionary efforts to transform society as childish idealism.",
+    "context": "In The German Ideology, Marx and Engels expose how Stirner's \"mature egoist\" is in fact the classic German philistine who abandons youthful radicalism to accept bourgeois society \"as it is\" and look out for his own narrow pocketbook. Marxism, by contrast, grounds the transformation of the world in scientific analysis of class contradictions rather than utopian wishes.",
+    "topics": [
+      "Anarchism",
+      "Idealism",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-stirner-2-6",
+    "targetText": "The thoughts had become corporeal on their own account, were ghosts, such as God, Emperor, Pope, Fatherland, etc. If I destroy their corporeity, then I take them back into mine, and say: \"I alone am corporeal.\" And now I take the world as what it is to me, as mine, as my property [Eigentum]; I refer all to myself.",
+    "summary": "Stirner claims that institutions like the Emperor, Pope, and Fatherland are merely \"thoughts\" that became \"ghosts,\" and that the egoist conquers them by taking them back into himself.",
+    "context": "Marx and Engels ridiculed this illusion in The German Ideology. The Prussian state, the police, and capitalist property are not disembodied \"thoughts\" that vanish when you stop believing in them; they are armed material forces backed by armies, prisons, and economic monopoly. You cannot abolish the Emperor or capital merely by declaring the world \"your property\" in thought.",
+    "topics": [
+      "Idealism",
+      "The State and Dictatorship of the Proletariat",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-stirner-2-7",
+    "targetText": "the youth was idealistic, inspired by thoughts, until he worked his way up to where he became the man, the egoistic man, who deals with things and thoughts according to his heart's pleasure, and sets his personal interest above everything.",
+    "summary": "Stirner concludes his developmental triad by presenting the self-interested egoist as the pinnacle of human development.",
+    "context": "Stalin's Anarchism or Socialism? (1906) and Marx's Theses on Feuerbach (1845) show that the isolated, egoistic individual is not a timeless natural goal, but the ideological product of bourgeois civil society. Only by uniting as a class to socialize the means of production can working people achieve genuine free development rather than atomized competition.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  }
+]

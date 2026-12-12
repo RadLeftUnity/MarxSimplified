@@ -1,0 +1,55 @@
+[
+  {
+    "id": "crit-smith-18-1",
+    "targetText": "The persons whose capitals are employed in any of those four ways are themselves productive labourers. Their labour, when properly directed, fixes and realizes itself in the subject or vendible commodity upon which it is bestowed, and generally adds to its price the value at least of their own maintenance and consumption. The profits of the farmer, of the manufacturer, of the merchant, and retailer, are all drawn from the price of the goods which the two first produce, and the two last buy and sell.",
+    "summary": "Smith characterizes farmers, manufacturers, wholesale merchants, and retailers alike as productive laborers whose profits derive from commodity prices.",
+    "context": "Here Smith muddles both class boundaries and the labor theory of value. First, capitalists are not \"productive labourers\"; their profits come from appropriating the unpaid surplus labor of wage workers, not from their own supervisory toil. Second, as Marx proved in Capital, Volume II, pure commercial operations (buying and selling by merchants and retailers) belong to the sphere of circulation and add zero new value; commercial profit is simply a deduction from the surplus value created in production.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-18-2",
+    "targetText": "No equal capital puts into motion a greater quantity of productive labour than that of the farmer. Not only his labouring servants, but his labouring cattle, are productive labourers. In agriculture, too, nature labours along with man; and though her labour costs no expense, its produce has its value, as well as that of the most expensive workmen.",
+    "summary": "Smith claims agriculture is the most productive investment because nature and draft animals labor alongside humans to generate rent.",
+    "context": "Marx critiqued this passage as a relapse into physiocratic confusion between physical use-value and economic value. Nature and cattle contribute to the physical volume of crops, just as wind or steam power aid industry, but neither nature nor animals create exchange value or surplus value. Ground rent is not a gift of nature's fertility; it is a portion of surplus value produced by agricultural wage laborers and intercepted by landlords via land monopoly.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-18-3",
+    "targetText": "It has been the principal cause of the rapid progress of our American colonies towards wealth and greatness that almost their whole capitals have hitherto been employed in agriculture. They have no manufactures, those household and courser manufactures excepted which necessarily accompany the progress of agriculture, and which are the work of the women and children in every private family.",
+    "summary": "Smith argues that the American colonies prospered precisely by focusing on agriculture and leaving manufactures to Britain.",
+    "context": "Smith's argument rationalizes the colonial international division of labor in which colonies are confined to primary raw-material and agricultural exports while the imperial metropole monopolizes high-value manufacturing. Historically, British imperial policy actively suppressed colonial manufacturing through legal prohibitions, and later free-trade ideology served the exact same function of locking colonized and dependent nations into agrarian subordination.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-18-4",
+    "targetText": "The capital, therefore, employed in the home trade of any country will generally give encouragement and support to a greater quantity of productive labour in that country, and increase the value of its annual produce more than an equal capital employed in the foreign trade of consumption: and the capital employed in this latter trade has in both these respects a still greater advantage over an equal capital employed in the carrying trade.",
+    "summary": "Smith ranks home trade above foreign consumption trade and the carrying trade for supporting domestic productive labor.",
+    "context": "While Smith observes that domestic trade turns over faster and replaces two domestic capitals, he treats the rate of turnover and the creation of value as if commercial capital itself generates productive output. Under capitalist accumulation, capital does not stay in home trade out of national loyalty; falling domestic profit rates and saturated home markets inevitably push capital into foreign trade and imperial carrying networks.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "crit-smith-18-5",
+    "targetText": "The consideration of his own private profit is the sole motive which determines the owner of any capital to employ it either in agriculture, in manufactures, or in some particular branch of the wholesale or retail trade.",
+    "summary": "Smith states that private profit alone governs where capitalists allocate society's capital across different economic sectors.",
+    "context": "This candid admission exposes the central contradiction of capitalist production, which Engels highlighted in Socialism: Utopian and Scientific. Because investment is dictated solely by private profit rather than social need, social production remains anarchic, uneven, and crisis-prone. Only social ownership and planned socialist production can direct social labor toward human needs rather than private accumulation.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  }
+]

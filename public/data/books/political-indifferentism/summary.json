@@ -1,0 +1,26 @@
+{
+  "id": "political-indifferentism",
+  "title": "Political Indifferentism",
+  "author": "Karl Marx",
+  "year": "1873",
+  "difficulty": "Medium",
+  "readingTime": "11 mins",
+  "coverGradient": "linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1873/01/indifferentism.htm",
+  "context": "Written by Karl Marx in January 1873 for the Italian socialist almanac Almanacco Repubblicano, this polemic dismantles the anarchist and Proudhonist doctrine of abstaining from political parties, strikes, and state power in the name of abstract eternal principles.",
+  "relatesToToday": "Exposes why calls to boycott elections, unions, or daily economic struggles out of ideological purity disarm the working class and leave capitalist state power unchallenged.",
+  "keyTakeaways": [
+    "Workers must draw their weapons of struggle from existing capitalist society rather than waiting passively for a miraculous social liquidation.",
+    "Rejecting strikes, labor laws, and independent working-class parties in the name of pure anarchy objectively protects bourgeois rule and free-market exploitation.",
+    "Overthrowing capitalism requires replacing the dictatorship of the bourgeoisie with a revolutionary, transitional workers' state to crush capitalist resistance."
+  ],
+  "chapters": [
+    {
+      "id": "political-indifferentism",
+      "title": "Political Indifferentism",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "accumulation-of-capital",
+  "title": "The Accumulation of Capital",
+  "author": "Rosa Luxemburg",
+  "year": "1913",
+  "difficulty": "Hard",
+  "readingTime": "13.8 hours",
+  "coverGradient": "linear-gradient(135deg, #4a154b 0%, #200122 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/luxemburg/1913/accumulation-capital/index.htm",
+  "context": "Published in 1913, Rosa Luxemburg's The Accumulation of Capital examines Marx's reproduction schemes in Capital Volume 2 and argues that capitalism cannot realize surplus-value in a closed capitalist system, driving imperialist expansion into non-capitalist economies, colonial conquest, international loans, and militarism.",
+  "relatesToToday": "Illuminates how capitalist accumulation relies on militarism, sovereign debt, and dispossession of non-capitalist regions, while pairing with Bukharin's and Lenin's critiques of Luxemburg's underconsumptionist thesis.",
+  "keyTakeaways": [
+    "Critiques Adam Smith's dogma (omitting constant capital) and traces classical debates over crisis and reproduction from Sismondi to Rodbertus and Tugan-Baranovsky.",
+    "Analyzes how capitalist expansion destroys natural and peasant economies through colonial violence, protective tariffs, and international loans.",
+    "Demonstrates how militarism and arms spending function as a major field for capital accumulation."
+  ],
+  "chapters": [
+    {
+      "id": "preface",
+      "title": "Preface",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "chapter-1-the-object-of-our-investigation",
+      "title": "Chapter 1: The Object of Our Investigation",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "chapter-2-quesnay-s-and-adam-smith-8217-s-analyses-of-the-process-of-reproduction",
+      "title": "Chapter 2: Quesnay's and Adam Smith's Analyses of the Process of Reproduction",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "chapter-3-a-criticism-of-smith-8217-s-analysis",
+      "title": "Chapter 3: A Criticism of Smith's Analysis",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "chapter-4-marx-8217-s-scheme-of-simple-reproduction",
+      "title": "Chapter 4: Marx's Scheme of Simple Reproduction",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "chapter-5-the-circulation-of-money",
+      "title": "Chapter 5: The Circulation of Money",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "chapter-6-enlarged-reproduction",
+      "title": "Chapter 6: Enlarged Reproduction",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "chapter-7-analysis-of-marx-8217-s-diagram-of-enlarged-reproduction",
+      "title": "Chapter 7: Analysis of Marx's Diagram of Enlarged Reproduction",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "chapter-8-marx-8217-s-attempt-to-resolve-the-difficulty",
+      "title": "Chapter 8: Marx's Attempt To Resolve the Difficulty",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "chapter-9-the-difficulty-viewed-from-the-angle-of-the-process-of-circulation",
+      "title": "Chapter 9: The Difficulty Viewed From the Angle of the Process of Circulation",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "chapter-10-sismondi-8217-s-theory-of-reproduction",
+      "title": "Chapter 10. Sismondi's theory of Reproduction",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    },
+    {
+      "id": "chapter-11-macculloch-vs-sismondi",
+      "title": "Chapter 11: Macculloch vs. Sismondi",
+      "textFile": "chapter12/chapter12.txt",
+      "annotationFile": "chapter12/chapter12-annotations.json",
+      "summaryFile": "chapter12/chapter12-summary.txt"
+    },
+    {
+      "id": "chapter-12-ricardo-vs-sismondi",
+      "title": "Chapter 12: Ricardo vs. Sismondi",
+      "textFile": "chapter13/chapter13.txt",
+      "annotationFile": "chapter13/chapter13-annotations.json",
+      "summaryFile": "chapter13/chapter13-summary.txt"
+    },
+    {
+      "id": "chapter-13-say-vs-sismondi",
+      "title": "Chapter 13: Say vs. Sismondi",
+      "textFile": "chapter14/chapter14.txt",
+      "annotationFile": "chapter14/chapter14-annotations.json",
+      "summaryFile": "chapter14/chapter14-summary.txt"
+    },
+    {
+      "id": "chapter-14-malthus",
+      "title": "Chapter 14: Malthus",
+      "textFile": "chapter15/chapter15.txt",
+      "annotationFile": "chapter15/chapter15-annotations.json",
+      "summaryFile": "chapter15/chapter15-summary.txt"
+    },
+    {
+      "id": "chapter-15-vs-kirchmann-8217-s-theory-of-reproduction",
+      "title": "Chapter 15 vs. Kirchmann's theory of Reproduction",
+      "textFile": "chapter16/chapter16.txt",
+      "annotationFile": "chapter16/chapter16-annotations.json",
+      "summaryFile": "chapter16/chapter16-summary.txt"
+    },
+    {
+      "id": "chapter-16-rodbertus-8217-criticism-of-the-classical-school",
+      "title": "Chapter 16: Rodbertus' Criticism of the Classical School",
+      "textFile": "chapter17/chapter17.txt",
+      "annotationFile": "chapter17/chapter17-annotations.json",
+      "summaryFile": "chapter17/chapter17-summary.txt"
+    },
+    {
+      "id": "chapter-17-rodbertus-8217-analysis-of-reproduction",
+      "title": "Chapter 17: Rodbertus' Analysis of Reproduction",
+      "textFile": "chapter18/chapter18.txt",
+      "annotationFile": "chapter18/chapter18-annotations.json",
+      "summaryFile": "chapter18/chapter18-summary.txt"
+    },
+    {
+      "id": "chapter-18-a-new-version-of-the-problem",
+      "title": "Chapter 18: A New Version of the Problem",
+      "textFile": "chapter19/chapter19.txt",
+      "annotationFile": "chapter19/chapter19-annotations.json",
+      "summaryFile": "chapter19/chapter19-summary.txt"
+    },
+    {
+      "id": "chapter-19-vorontsov-and-his-8216-surplus-8217",
+      "title": "Chapter 19. Vorontsov and His 'surplus'",
+      "textFile": "chapter20/chapter20.txt",
+      "annotationFile": "chapter20/chapter20-annotations.json",
+      "summaryFile": "chapter20/chapter20-summary.txt"
+    },
+    {
+      "id": "chapter-20-nikolayon",
+      "title": "Chapter 20. Nikolayon",
+      "textFile": "chapter21/chapter21.txt",
+      "annotationFile": "chapter21/chapter21-annotations.json",
+      "summaryFile": "chapter21/chapter21-summary.txt"
+    },
+    {
+      "id": "chapter-21-struve-8217-s-8216-third-persons-8217-and-8216-three-world-empires-8217",
+      "title": "Chapter 21: Struve's 'Third Persons' and 'Three World Empires'",
+      "textFile": "chapter22/chapter22.txt",
+      "annotationFile": "chapter22/chapter22-annotations.json",
+      "summaryFile": "chapter22/chapter22-summary.txt"
+    },
+    {
+      "id": "chapter-22-bulgakov-and-his-completion-of-marx-8217-s-analysis",
+      "title": "Chapter 22: Bulgakov and His Completion of Marx's Analysis",
+      "textFile": "chapter23/chapter23.txt",
+      "annotationFile": "chapter23/chapter23-annotations.json",
+      "summaryFile": "chapter23/chapter23-summary.txt"
+    },
+    {
+      "id": "chapter-23-tugan-baranovski-and-his-8216-lack-of-proportion-8217",
+      "title": "Chapter 23: Tugan Baranovski and His 'Lack of Proportion'",
+      "textFile": "chapter24/chapter24.txt",
+      "annotationFile": "chapter24/chapter24-annotations.json",
+      "summaryFile": "chapter24/chapter24-summary.txt"
+    },
+    {
+      "id": "chapter-24-the-end-of-russian-8216-legalist-8217-marxism",
+      "title": "Chapter 24: The End of Russian 'Legalist' Marxism",
+      "textFile": "chapter25/chapter25.txt",
+      "annotationFile": "chapter25/chapter25-annotations.json",
+      "summaryFile": "chapter25/chapter25-summary.txt"
+    },
+    {
+      "id": "chapter-25-contradictions-within-the-diagram-of-enlarged-reproduction",
+      "title": "Chapter 25: Contradictions Within the Diagram of Enlarged Reproduction",
+      "textFile": "chapter26/chapter26.txt",
+      "annotationFile": "chapter26/chapter26-annotations.json",
+      "summaryFile": "chapter26/chapter26-summary.txt"
+    },
+    {
+      "id": "chapter-26-the-reproduction-of-capital-and-its-social-setting",
+      "title": "Chapter 26: The Reproduction of Capital and Its Social Setting",
+      "textFile": "chapter27/chapter27.txt",
+      "annotationFile": "chapter27/chapter27-annotations.json",
+      "summaryFile": "chapter27/chapter27-summary.txt"
+    },
+    {
+      "id": "chapter-27-the-struggle-against-natural-economy",
+      "title": "Chapter 27: The Struggle Against Natural Economy",
+      "textFile": "chapter28/chapter28.txt",
+      "annotationFile": "chapter28/chapter28-annotations.json",
+      "summaryFile": "chapter28/chapter28-summary.txt"
+    },
+    {
+      "id": "chapter-28-the-introduction-of-commodity-economy",
+      "title": "Chapter 28: The Introduction of Commodity Economy",
+      "textFile": "chapter29/chapter29.txt",
+      "annotationFile": "chapter29/chapter29-annotations.json",
+      "summaryFile": "chapter29/chapter29-summary.txt"
+    },
+    {
+      "id": "chapter-29-the-struggle-against-peasant-economy",
+      "title": "Chapter 29. the Struggle Against Peasant Economy",
+      "textFile": "chapter30/chapter30.txt",
+      "annotationFile": "chapter30/chapter30-annotations.json",
+      "summaryFile": "chapter30/chapter30-summary.txt"
+    },
+    {
+      "id": "chapter-30-international-loans",
+      "title": "Chapter 30. International Loans",
+      "textFile": "chapter31/chapter31.txt",
+      "annotationFile": "chapter31/chapter31-annotations.json",
+      "summaryFile": "chapter31/chapter31-summary.txt"
+    },
+    {
+      "id": "chapter-31-protective-tariffs-and-accumulation",
+      "title": "Chapter 31: Protective Tariffs and Accumulation",
+      "textFile": "chapter32/chapter32.txt",
+      "annotationFile": "chapter32/chapter32-annotations.json",
+      "summaryFile": "chapter32/chapter32-summary.txt"
+    },
+    {
+      "id": "chapter-32-militarism-as-a-province-of-accumulation",
+      "title": "Chapter 32: Militarism as a Province of Accumulation",
+      "textFile": "chapter33/chapter33.txt",
+      "annotationFile": "chapter33/chapter33-annotations.json",
+      "summaryFile": "chapter33/chapter33-summary.txt"
+    }
+  ],
+  "subject": "Imperialism and Colonialism",
+  "tags": [
+    "Imperialism and Colonialism",
+    "Political Economy",
+    "Crises of Capitalism"
+  ]
+}

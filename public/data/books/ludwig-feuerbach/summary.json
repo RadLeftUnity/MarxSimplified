@@ -1,0 +1,60 @@
+{
+  "id": "ludwig-feuerbach",
+  "title": "Ludwig Feuerbach and the End of Classical German Philosophy",
+  "author": "Friedrich Engels",
+  "year": "1886",
+  "difficulty": "Medium",
+  "readingTime": "1.5 hours",
+  "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1886/ludwig-feuerbach/index.htm",
+  "context": "Written in 1886 and published as a book in 1888, Friedrich Engels explains how Marxism emerged from the dissolution of classical German philosophy, distinguishing Hegel's dialectical method from his idealist system and Feuerbach's contemplative materialism from historical materialism.",
+  "relatesToToday": "Provides the clearest short introduction to the fundamental question of philosophy (materialism versus idealism) and why dialectical materialism remains indispensable for analyzing social change.",
+  "keyTakeaways": [
+    "The basic divide in philosophy is between materialism (matter is primary, consciousness is secondary) and idealism (mind or spirit is primary).",
+    "Hegel's revolutionary dialectical method (everything is in motion and contradiction) had to be rescued from his conservative idealist system.",
+    "Feuerbach restored materialism in nature but remained idealist in history, whereas Marx extended materialism to human society and historical practice."
+  ],
+  "chapters": [
+    {
+      "id": "foreword",
+      "title": "Foreword",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "part-1-hegel",
+      "title": "Part 1: Hegel",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "part-2-materialism",
+      "title": "Part 2: Materialism",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "part-3-feuerbach",
+      "title": "Part 3: Feuerbach",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "part-4-marx",
+      "title": "Part 4: Marx",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    }
+  ],
+  "subject": "Dialectics and Philosophy",
+  "tags": [
+    "Dialectics and Philosophy",
+    "Historical Materialism",
+    "Idealism"
+  ]
+}

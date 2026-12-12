@@ -1,0 +1,42 @@
+[
+  {
+    "id": "crit-smith-27-1",
+    "targetText": "They tend not to destroy, but to preserve what it is in most cases advantageous to preserve, the natural division and distribution of labour in the society.",
+    "summary": "Smith justifies export tax drawbacks on the grounds that they preserve a supposedly natural division of labor.",
+    "context": "Marxism rejects the idea that the capitalist division of labor is natural. The global specialization between industrial metropoles and raw-material colonies was forcibly constructed through state tariffs, naval supremacy, and colonial expropriation, not spontaneous natural equilibrium.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-27-2",
+    "targetText": "Before the revolt of our North American colonies, we had the monopoly of the tobacco of Maryland and Virginia. We imported about ninety-six thousand hogsheads, and the home consumption was not supposed to exceed fourteen thousand.",
+    "summary": "Smith casually cites Britain's colonial re-export monopoly over Maryland and Virginia tobacco as a routine customs example.",
+    "context": "By reducing colonial tobacco and West Indian sugar to customs accounting figures, Smith erases the enslaved African labor and stolen Indigenous land that generated these commodities. As Marx documented in Capital Volume I, colonial slave plantations were central engines of European primitive accumulation.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-27-3",
+    "targetText": "It is a necessary resource for those capitals which cannot find employment either in the agriculture or in the manufactures of the country, either in its home trade or in its foreign trade of consumption.",
+    "summary": "Smith recognizes that accumulated capital eventually outgrows domestic agriculture and manufacturing and must seek external outlets in the carrying trade.",
+    "context": "Here Smith touches upon a core contradiction of capitalism without theorizing it. In Capital Volume III and Lenin's Imperialism, Marx and Lenin show that the overaccumulation of capital relative to domestic profit opportunities drives capital export, imperialist expansion, and wars for global spheres of influence.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "crit-smith-27-4",
+    "targetText": "These reasons, however, will justify drawbacks only upon exporting goods to those countries which are altogether foreign and independent, not to those in which our merchants and manufacturers enjoy a monopoly.",
+    "summary": "Smith opposes export drawbacks to British colonies because domestic merchants already held a legal monopoly over colonial consumers.",
+    "context": "Smith's critique reveals how the capitalist state routinely uses tax rebates and customs laws to transfer public revenue directly to merchant monopolies, exposing the state's role as an instrument of ruling-class enrichment.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Imperialism and Colonialism"
+    ]
+  }
+]

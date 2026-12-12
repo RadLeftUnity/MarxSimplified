@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch11-1",
+    "targetText": "A tax on rent would affect rent only; it would fall wholly\non landlords, and could not be shifted to any class of consumers.",
+    "explanation": "Ricardo's proposal reflects the industrial bourgeoisie's desire to shift the fiscal burden of the state onto the unproductive landed aristocracy. While Marx and Engels later included the confiscation of ground rent in the Communist Manifesto as a transitional measure, they stressed that taxing rent alone leaves capitalist wage exploitation completely intact.",
+    "topics": ["Political Economy", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch11-2",
+    "targetText": "Whether distinguished or not, there is a real\ndifference between the nature of the compensations which the\nlandlord receives for these different objects; and it is quite\ncertain, that a tax on the real rent of land falls wholly on the\nlandlord, but that a tax on that remuneration which the landlord\nreceives for the use of his stock expended on the farm, falls, in\na progressive country, on the consumer of raw produce.",
+    "explanation": "Ricardo carefully separates pure ground rent from interest on capital invested in farm buildings and drainage. In Capital Vol. III, Marx points out that once fixed capital is sunk into the soil, it merges with the land itself and ultimately accrues to the landlord upon lease renewal, strengthening landed monopoly.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  }
+]

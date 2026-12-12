@@ -1,0 +1,89 @@
+[
+  {
+    "id": "pop-10-1",
+    "targetText": "In each historical epoch, property has developed\ndifferently and under a set of entirely different social relations. Thus\nto define bourgeois property is nothing else than to give an exposition\nof all the social relations of bourgeois production.\n\nTo try to give a definition of property as of an independent relation,\na category apart, an abstract and eternal idea, can be nothing but an illusion\nof metaphysics or jurisprudence.",
+    "summary": "Property is not an eternal, independent idea; defining bourgeois property means explaining all capitalist relations of production.",
+    "explanation": "Marx opens Chapter 10 by rejecting both legalistic and philosophical attempts to define property in the abstract. Because property relations change in every historical epoch, understanding capitalist property requires analyzing how labour, capital, wages, and rent interact within bourgeois society.",
+    "context": "Proudhon was famous for his slogan that property is theft, yet in System of Economic Contradictions he reduced property to mystical reflections on ground rent.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-10-2",
+    "targetText": "Rent, in the Ricardian sense, is property in land in its bourgeois\nstate; that is, feudal property which has become subject to the conditions\nof bourgeois production.",
+    "summary": "Capitalist ground rent is feudal landed property transformed and subordinated to bourgeois production.",
+    "explanation": "Stripping away Proudhon's allegorical claims that rent is an instrument of distributive justice, Marx summarizes David Ricardo's economic theory. Under capitalism, landownership loses its old feudal political character and becomes a purely monetary relation governed by market prices and profit rates.",
+    "context": "Marx distinguishes scientific political economy in Ricardo from Proudhon's moralizing mystification.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-10-3",
+    "targetText": "In manufacturing\nindustry, the price of the product obtained by the minimum of labour regulates\nthe price of all other commodities of the same kind, seeing that the cheapest\nand most productive instruments of production can be multiplied to infinity\nand that competition necessarily gives rise to a market price : that is,\na common price for all products of the same kind.\n\nIn agricultural industry, on the contrary, it is the price of\nthe product obtained by the greatest amount of labour which regulates the\nprice of all products of the same kind.",
+    "summary": "Because fertile land cannot be multiplied at will, the cost on the worst cultivated soil sets agricultural prices and creates differential rent.",
+    "explanation": "In manufacturing, new factories and machines can be replicated until the most efficient producer sets the market price. In agriculture, growing demand forces society to farm less fertile plots or invest capital with diminishing returns; because all grain sells at one market price set by the costliest plot, owners of fertile land pocket the difference as rent.",
+    "context": "Marx here explains the core mechanism of differential rent later elaborated in Capital Volume III.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-10-4",
+    "targetText": "Rent being\nthe excess not only over wages, but also over industrial profit, it cannot\nexist where the landowner's revenue is nothing but a mere levy on wages.\n\nThus, far from converting the exploiter of the land, the farmer,\ninto a simple labourer, and \"snatching from the cultivator the surplus\nof his product, which he cannot help regarding as his own,\" rent confronts\nthe landowner, not with the slave, the serf, the payer of tribute, the\nwage labourer, but with the industrial capitalist.",
+    "summary": "True capitalist ground rent presupposes a capitalist tenant farmer and an equalized rate of profit, not a peasant paying tribute.",
+    "explanation": "Proudhon mistakenly pictures the landowner extracting surplus directly from a small peasant labourer. Marx clarifies that Ricardian rent only exists when capital moves freely between industry and agriculture, where the farmer is an industrial capitalist employing wage workers and the landlord collects only the surplus above average profit.",
+    "context": "Marx cites Ireland as a counterexample where high land payments were simply deductions from impoverished peasants' subsistence wages rather than capitalist rent.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "pop-10-5",
+    "targetText": "Rent, instead of binding\nman to nature, has merely bound the exploitation of the land to competition.\nOnce established as rent, landed property itself is the result of competition,\nsince from that time onwards it depends on the market value of agricultural\nproduce. As rent, landed property is mobilized and becomes an article of\ncommerce.",
+    "summary": "Ground rent turns land into a commercial commodity and detaches landlords, capitalists, and workers alike from the soil.",
+    "explanation": "Proudhon claims rent was needed to bind humanity back to nature after credit led people into empty abstraction. Marx shows the exact opposite: rent subordinates agriculture to market competition, turning estates into money-making assets whose absentee owners care only about cash returns.",
+    "context": "Marx highlights how capitalism destroys patriarchal rural life and subjects the countryside to urban industrial laws.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-10-6",
+    "targetText": "Ricardo, after postulating bourgeois production as necessary for\ndetermining rent, applies the conception of rent, nevertheless, to the\nlanded property of all ages and all countries. This is an error common\nto all the economists, who represent the bourgeois relations of production\nas eternal categories.",
+    "summary": "Even Ricardo mistakenly projects capitalist ground rent backward onto all historical periods and societies.",
+    "explanation": "While defending Ricardo's economic logic against Proudhon's distortions, Marx points out Ricardo's own bourgeois blind spot. Ricardo assumes the specific conditions of 19th-century English capitalist farming are universal laws applicable to every era of human history.",
+    "context": "This brief critique marks the boundary between classical political economy and Marx's historical materialist critique.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-10-7",
+    "targetText": "Rent\nresults from the social relations in which the exploitation of the land\ntakes place. It cannot be a result of the more or less solid, more or less\ndurable nature of the soil. Rent is a product of society and not of the\nsoil.",
+    "summary": "Land is not eternal capital, and ground rent arises from social relations rather than the physical durability of the earth.",
+    "explanation": "Proudhon defines rent as interest on eternal land capital that supposedly grows forever while loan interest falls. Marx refutes this by showing that uncultivated land is not capital, agricultural improvements wear out like any fixed capital, and rent is determined by social market relations rather than geology.",
+    "context": "Marx distinguishes land as physical matter from land as capital, noting that even fertile Roman and Palestinian lands decayed when their social conditions changed.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-10-8",
+    "targetText": "Thus, these improvements, far from continually raising rent as\nM. Proudhon says, become on the contrary so many temporary obstacles preventing\nits rise.\n\nThe English landowners of the 17th century were so well aware\nof this truth, that they opposed the progress of agriculture for fear of\nseeing their incomes diminish.",
+    "summary": "Improvements in agricultural productivity temporarily lower ground rent by reducing the need to farm inferior soils.",
+    "explanation": "Contrary to Proudhon's claim that industrial progress endlessly raises rent, Marx explains that higher agricultural productivity lets society produce more food with less labour without resorting to poorer land. Because this narrows the cost gap between the best and worst soils in use, landlords historically feared agricultural improvements.",
+    "context": "Marx cites William Petty's 17th-century observations on English landlords resisting agricultural innovation.",
+    "topics": [
+      "Political Economy",
+      "Class Struggle"
+    ]
+  }
+]

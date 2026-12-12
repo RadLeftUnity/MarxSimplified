@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ricardo-ppe-ch2-1",
+    "targetText": "The value of a commodity, or the quantity of any other\ncommodity for which it will exchange, depends on the relative\nquantity of labour which is necessary for its production, and not\non the greater or less compensation which is paid for that\nlabour.",
+    "explanation": "This opening thesis is the high point of classical bourgeois political economy, refuting Adam Smith's confusion between labor embodied and labor commanded. Yet Ricardo never investigates the social form of labor that creates value, nor does he distinguish abstract labor from concrete labor as Marx does in Capital Vol. I, Chapter 1. Without that distinction, Ricardo cannot explain why labor takes the fetishized form of commodity value under capitalism.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "ricardo-ppe-ch2-2",
+    "targetText": "If this indeed were true, if the reward of the labourer were\nalways in proportion to what he produced, the quantity of labour\nbestowed on a commodity, and the quantity of labour which that\ncommodity would purchase, would be equal, and either might\naccurately measure the variations of other things: but they are\nnot equal; the first is under many circumstances an invariable\nstandard, indicating correctly the variations of other things;\nthe latter is subject to as many fluctuations as the commodities\ncompared with it.",
+    "explanation": "Ricardo sees clearly that the worker does not receive the full value of what he produces, yet he cannot explain how this inequality arises without violating the law of value. Because he confuses labor with labor-power, he treats the wage as the price of labor itself. In Capital Vol. I, Marx resolves this paradox by showing that the capitalist buys the worker's labor-power at its value, which is less than the new value that living labor creates during the working day.",
+    "topics": ["Capitalist Exploitation", "Wage Labor", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch2-3",
+    "targetText": "This difference in the degree of\ndurability of fixed capital, and this variety in the proportions\nin which the two sorts of capital may be combined, introduce\nanother cause, besides the greater or less quantity of labour\nnecessary to produce commodities, for the variations in their\nrelative value - this cause is the rise or fall in the value of\nlabour.",
+    "explanation": "Here Ricardo confronts the transformation problem, noting that equal capitals with different proportions of fixed and circulating capital cannot sell at their direct labor values while still yielding an average rate of profit. Because he identifies value directly with price of production, he treats this as an exception to the labor theory of value. In Capital Vol. III, Marx solves this by distinguishing constant from variable capital and showing how competition redistributes total surplus value to form prices of production.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch2-4",
+    "targetText": "In the early stages of society, the exchangeable value of\nthese commodities, or the rule which determines how much of one\nshall be given in exchange for another, depends almost\nexclusively on the comparative quantity of labour expended on\neach.",
+    "explanation": "Like Adam Smith, Ricardo projects capitalist exchange and commodity production backward into the earliest human societies, imagining hunters and fishers as calculating bourgeois proprietors. Marx's historical materialism in Capital Vol. I demonstrates that generalized commodity production and exchange value are historically specific to societies where private producers are separated and only later become universal under capitalism.",
+    "topics": ["Historical Materialism", "Political Economy"]
+  }
+]

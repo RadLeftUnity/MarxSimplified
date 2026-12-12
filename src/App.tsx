@@ -4,7 +4,7 @@ import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { Library } from './pages/Library';
 import { BookSummary } from './pages/BookSummary';
-import type { BookDetail } from './pages/BookSummary';
+import type { BookDetail, SuggestedReadItem } from './pages/BookSummary';
 import { Reader } from './pages/Reader';
 import { SimplifiedVersion } from './pages/SimplifiedVersion';
 import type { Book } from './components/BookCard';
@@ -15,6 +15,7 @@ import { Authors } from './pages/Authors';
 import { History } from './pages/History';
 import { FAQ } from './pages/FAQ';
 import { Citations } from './pages/Citations';
+import { Critique } from './pages/Critique';
 import { Learn, LEARN_WIDGETS } from './pages/Learn';
 import { AccessibilityPanel, DEFAULT_A11Y_SETTINGS } from './components/AccessibilityPanel';
 import type { AccessibilitySettings, ReaderFontSize, Theme } from './components/AccessibilityPanel';
@@ -29,10 +30,12 @@ export default function App() {
   const location = useLocation();
 
   const [books, setBooks] = useState<Book[]>([]);
+  const [critiqueBooks, setCritiqueBooks] = useState<Book[]>([]);
   const [topicCategories, setTopicCategories] = useState<string[]>([]);
   const [topicBookMap, setTopicBookMap] = useState<Record<string, Set<string>>>({});
   const [bookTopicsMap, setBookTopicsMap] = useState<Record<string, string[]>>({});
   const [selectedBookId, setSelectedBookId] = useState<string | null>(null);
+  const [selectedBookIsCritique, setSelectedBookIsCritique] = useState<boolean>(false);
   const [selectedBookDetail, setSelectedBookDetail] = useState<BookDetail | null>(null);
   const [selectedChapterId, setSelectedChapterId] = useState<string | null>(null);
   const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
@@ -141,12 +144,15 @@ export default function App() {
       setLoading(true);
       setError(null);
       try {
-        const [data, topicGroups] = await Promise.all([
+        const [data, topicGroups, critiqueData] = await Promise.all([
           fetchCachedJSON<{ books: Book[] }>('/data/manifest.json'),
           fetchCachedTopicIndex().catch((): TopicGroup[] => []),
+          fetchCachedJSON<{ books: Book[] }>('/data/critique-manifest.json').catch(() => ({ books: [] })),
         ]);
         setBooks(data.books);
         registerBooks(data.books);
+        const loadedCritiqueBooks = (critiqueData.books || []).map((b) => ({ ...b, isCritique: true }));
+        setCritiqueBooks(loadedCritiqueBooks);
 
         const nextTopicBookMap: Record<string, Set<string>> = {};
         const bookTopicCounts: Record<string, Record<string, number>> = {};
@@ -235,8 +241,10 @@ export default function App() {
           let urlBook = params.get('book');
           let urlChapter = params.get('chapter');
           let urlView = params.get('view');
-          if (!urlBook && pathname.startsWith('/books/') && pathname !== '/books') {
-            const parts = pathname.split('/books/')[1].split('/').filter(Boolean);
+          const isCritiqueRoute = pathname.startsWith('/critique/') && pathname !== '/critique';
+          if (!urlBook && ((pathname.startsWith('/books/') && pathname !== '/books') || isCritiqueRoute)) {
+            const prefix = isCritiqueRoute ? '/critique/' : '/books/';
+            const parts = pathname.split(prefix)[1].split('/').filter(Boolean);
             urlBook = parts[0];
             if (parts[1] === 'simplified') {
               urlView = 'simplified';
@@ -249,11 +257,23 @@ export default function App() {
             }
           }
 
-          if (urlBook && data.books.some((b: Book) => b.id === urlBook)) {
+          const matchedCritiqueBook = isCritiqueRoute
+            ? loadedCritiqueBooks.find((b: Book) => b.id === urlBook)
+            : undefined;
+          const matchedLibraryBook = !isCritiqueRoute
+            ? data.books.find((b: Book) => b.id === urlBook)
+            : undefined;
+          const matchedBook = matchedCritiqueBook || matchedLibraryBook;
+
+          if (urlBook && matchedBook) {
+            const isCrit = Boolean(matchedCritiqueBook);
+            setSelectedBookIsCritique(isCrit);
             setSelectedBookId(urlBook);
             try {
-              const summaryData = await fetchCachedJSON<BookDetail>(`/data/books/${urlBook}/summary.json`);
-              setSelectedBookDetail(summaryData);
+              const summaryData = await fetchCachedJSON<BookDetail>(
+                `${isCrit ? '/data/critique' : '/data/books'}/${urlBook}/summary.json`
+              );
+              setSelectedBookDetail({ ...summaryData, isCritique: isCrit });
 
               if (urlView === 'simplified') {
                 if (urlChapter && summaryData.chapters.some((c: any) => c.id === urlChapter)) {
@@ -308,6 +328,7 @@ export default function App() {
       const customEvent = e as CustomEvent<{ bookId?: string }>;
       const bookId = customEvent.detail?.bookId;
       if (bookId) {
+        setSelectedBookIsCritique(false);
         setSelectedBookId(bookId);
         setRootSubView('summary');
         navigate(`/books/${bookId}`);
@@ -325,22 +346,23 @@ export default function App() {
     };
   }, []);
 
-  // Update URL parameters when on book or library routes
+  // Update URL parameters when on book, library, or critique routes
   useEffect(() => {
     if (loading) return;
-    if (location.pathname === '/' || location.pathname.startsWith('/books')) {
+    if (location.pathname === '/' || location.pathname.startsWith('/books') || location.pathname.startsWith('/critique')) {
+      const routeBase = selectedBookIsCritique || location.pathname.startsWith('/critique') ? '/critique' : '/books';
       if (selectedBookId && rootSubView !== 'library') {
-        let cleanPath = `/books/${selectedBookId}`;
+        let cleanPath = `${routeBase}/${selectedBookId}`;
         if (rootSubView === 'simplified') {
           cleanPath = selectedChapterId
-            ? `/books/${selectedBookId}/simplified/${selectedChapterId}`
-            : `/books/${selectedBookId}/simplified`;
+            ? `${routeBase}/${selectedBookId}/simplified/${selectedChapterId}`
+            : `${routeBase}/${selectedBookId}/simplified`;
         } else if (rootSubView === 'reading' && selectedChapterId) {
           const parts = location.pathname.split('/').filter(Boolean);
-          const currentAnn = parts.length >= 4 && parts[0] === 'books' ? parts[3] : null;
+          const currentAnn = parts.length >= 4 && (parts[0] === 'books' || parts[0] === 'critique') ? parts[3] : null;
           cleanPath = currentAnn
-            ? `/books/${selectedBookId}/${selectedChapterId}/${currentAnn}`
-            : `/books/${selectedBookId}/${selectedChapterId}`;
+            ? `${routeBase}/${selectedBookId}/${selectedChapterId}/${currentAnn}`
+            : `${routeBase}/${selectedBookId}/${selectedChapterId}`;
         }
 
         const hashStr = window.location.hash;
@@ -351,11 +373,11 @@ export default function App() {
         if (`${location.pathname}${window.location.search}${location.hash}` !== newUrl) {
           window.history.replaceState(null, '', newUrl);
         }
-      } else if (rootSubView === 'library' && location.pathname !== '/') {
+      } else if (rootSubView === 'library' && location.pathname !== '/' && !location.pathname.startsWith('/critique')) {
         window.history.replaceState(null, '', '/');
       }
     }
-  }, [location.pathname, location.hash, rootSubView, selectedBookId, selectedChapterId, loading]);
+  }, [location.pathname, location.hash, rootSubView, selectedBookId, selectedChapterId, selectedBookIsCritique, loading]);
 
   // Save progress helper
   const saveProgress = (newProgress: typeof progressMap) => {
@@ -373,8 +395,12 @@ export default function App() {
     const fetchBookDetail = async () => {
       setBookLoading(true);
       try {
-        const data = await fetchCachedJSON<BookDetail>(`/data/books/${selectedBookId}/summary.json`);
-        setSelectedBookDetail(data);
+        const isInLibrary = books.some((b) => b.id === selectedBookId);
+        const isInCritique = critiqueBooks.some((b) => b.id === selectedBookId);
+        const isCritique = isInCritique && !isInLibrary ? true : selectedBookIsCritique && !location.pathname.startsWith('/books');
+        const basePath = isCritique ? '/data/critique' : '/data/books';
+        const data = await fetchCachedJSON<BookDetail>(`${basePath}/${selectedBookId}/summary.json`);
+        setSelectedBookDetail({ ...data, isCritique });
       } catch (err: any) {
         console.error(err);
         alert(`Could not load book overview documents: ${err.message}`);
@@ -384,19 +410,59 @@ export default function App() {
     };
 
     fetchBookDetail();
-  }, [selectedBookId]);
+  }, [selectedBookId, selectedBookIsCritique, location.pathname, books, critiqueBooks]);
 
   const handleSelectBook = (id: string) => {
+    setSelectedBookIsCritique(false);
     setSelectedBookId(id);
     setRootSubView('summary');
     navigate(`/books/${id}`);
+  };
+
+  const handleSelectCritiqueBook = (id: string) => {
+    setSelectedBookIsCritique(true);
+    setSelectedBookId(id);
+    setRootSubView('summary');
+    navigate(`/critique/${id}`);
+  };
+
+  const handleSelectSuggestedRead = (item: SuggestedReadItem) => {
+    if (item.topicSlug) {
+      setSelectedBookIsCritique(false);
+      navigate(`/topics/${item.topicSlug}`);
+      return;
+    }
+    setSelectedBookIsCritique(false);
+    setSelectedBookId(item.bookId);
+    if (item.chapterId) {
+      setSelectedChapterId(item.chapterId);
+      setRootSubView('reading');
+      navigate(
+        item.annotationId
+          ? `/books/${item.bookId}/${item.chapterId}/${item.annotationId}`
+          : `/books/${item.bookId}/${item.chapterId}`
+      );
+    } else {
+      setSelectedChapterId(null);
+      setRootSubView('summary');
+      navigate(`/books/${item.bookId}`);
+    }
+  };
+
+  const handleGoToCritique = () => {
+    setSelectedBookId(null);
+    setSelectedChapterId(null);
+    setSelectedBookIsCritique(true);
+    setRootSubView('library');
+    navigate('/critique');
   };
 
   const handleStartReading = (chapterId: string) => {
     setSelectedChapterId(chapterId);
     setRootSubView('reading');
     if (selectedBookId) {
-      navigate(`/books/${selectedBookId}?chapter=${chapterId}`);
+      const routeBase = selectedBookIsCritique ? '/critique' : '/books';
+      navigate(`${routeBase}/${selectedBookId}?chapter=${chapterId}`);
     } else {
       navigate('/');
     }
@@ -414,7 +480,8 @@ export default function App() {
     }
     setRootSubView('simplified');
     if (selectedBookId) {
-      navigate(`/books/${selectedBookId}?view=simplified${chId ? `&chapter=${chId}` : ''}`);
+      const routeBase = selectedBookIsCritique ? '/critique' : '/books';
+      navigate(`${routeBase}/${selectedBookId}?view=simplified${chId ? `&chapter=${chId}` : ''}`);
     } else {
       navigate('/');
     }
@@ -425,7 +492,8 @@ export default function App() {
     setRootSubView('reading');
 
     if (selectedBookId) {
-      navigate(`/books/${selectedBookId}/${chapterId}/${annotationId}`);
+      const routeBase = selectedBookIsCritique ? '/critique' : '/books';
+      navigate(`${routeBase}/${selectedBookId}/${chapterId}/${annotationId}`);
     }
 
     if (selectedBookId && progressMap[selectedBookId] !== 'completed') {
@@ -546,15 +614,18 @@ export default function App() {
     bookId: string,
     chapterId: string,
     annotationId?: string,
-    searchText?: string
+    searchText?: string,
+    isCritique?: boolean
   ) => {
+    setSelectedBookIsCritique(Boolean(isCritique));
     setSelectedBookId(bookId);
     setSelectedChapterId(chapterId);
     setRootSubView('reading');
 
+    const routeBase = isCritique ? '/critique' : '/books';
     const basePath = annotationId
-      ? `/books/${bookId}/${chapterId}/${annotationId}`
-      : `/books/${bookId}/${chapterId}`;
+      ? `${routeBase}/${bookId}/${chapterId}/${annotationId}`
+      : `${routeBase}/${bookId}/${chapterId}`;
     const queryStr = searchText ? `?q=${encodeURIComponent(searchText)}` : '';
     navigate(`${basePath}${queryStr}`);
 
@@ -570,7 +641,9 @@ export default function App() {
 
   // Determine active page name for Navbar highlight
   const currentPageName =
-    location.pathname === '/authors'
+    location.pathname.startsWith('/critique')
+      ? 'critique'
+      : location.pathname === '/authors'
       ? 'authors'
       : location.pathname.startsWith('/topics')
       ? 'topics'
@@ -655,6 +728,7 @@ export default function App() {
       <DocumentHead title={headTitle} description={headDescription} image={headImage} />
       <Navbar
         onGoHome={handleGoHome}
+        onGoToCritique={handleGoToCritique}
         currentPage={currentPageName}
         onGoToGlossary={handleGoToGlossary}
         onGoToTopics={() => handleGoToTopics()}
@@ -700,6 +774,7 @@ export default function App() {
                     onBack={handleGoHome}
                     onStartReading={handleStartReading}
                     onStartSimplifiedReading={handleStartSimplifiedReading}
+                    onSelectAuthor={(authorId) => navigate(`/authors?author=${encodeURIComponent(authorId)}`)}
                   />
                 ) : rootSubView === 'reading' && selectedBookDetail && selectedChapterId ? (
                   <Reader
@@ -744,6 +819,7 @@ export default function App() {
                     onBack={handleGoHome}
                     onStartReading={handleStartReading}
                     onStartSimplifiedReading={handleStartSimplifiedReading}
+                    onSelectAuthor={(authorId) => navigate(`/authors?author=${encodeURIComponent(authorId)}`)}
                   />
                 ) : rootSubView === 'reading' && selectedBookDetail && selectedChapterId ? (
                   <Reader
@@ -774,6 +850,48 @@ export default function App() {
                     topicCategories={topicCategories}
                     topicBookMap={topicBookMap}
                     bookTopicsMap={bookTopicsMap}
+                  />
+                )
+              }
+            />
+
+            <Route
+              path="/critique/*"
+              element={
+                rootSubView === 'summary' && selectedBookDetail && selectedBookIsCritique ? (
+                  <BookSummary
+                    book={selectedBookDetail}
+                    onBack={handleGoToCritique}
+                    onStartReading={handleStartReading}
+                    onStartSimplifiedReading={handleStartSimplifiedReading}
+                    onSelectSuggestedRead={handleSelectSuggestedRead}
+                  />
+                ) : rootSubView === 'reading' && selectedBookDetail && selectedBookIsCritique && selectedChapterId ? (
+                  <Reader
+                    book={selectedBookDetail}
+                    chapterId={selectedChapterId}
+                    onBackToSummary={() => setRootSubView('summary')}
+                    onChapterChange={setSelectedChapterId}
+                    onMarkCompleted={handleMarkCompleted}
+                    isCompleted={progressMap[selectedBookId || ''] === 'completed'}
+                    onOpenA11y={() => setA11yOpen(true)}
+                    onSwitchToSimplified={() => setRootSubView('simplified')}
+                    onSelectTopicTag={handleGoToTopics}
+                  />
+                ) : rootSubView === 'simplified' && selectedBookDetail && selectedBookIsCritique ? (
+                  <SimplifiedVersion
+                    book={selectedBookDetail}
+                    initialChapterId={selectedChapterId}
+                    onBackToSummary={() => setRootSubView('summary')}
+                    onSelectAnnotationInText={handleSelectAnnotationInText}
+                    onSwitchToFullText={handleSwitchToFullText}
+                    onOpenA11y={() => setA11yOpen(true)}
+                  />
+                ) : (
+                  <Critique
+                    books={critiqueBooks}
+                    onSelectBook={handleSelectCritiqueBook}
+                    progressMap={progressMap}
                   />
                 )
               }
@@ -859,6 +977,7 @@ export default function App() {
               element={
                 <Search
                   books={books}
+                  critiqueBooks={critiqueBooks}
                   initialQuery={searchQuery}
                   initialTypeFilter={searchTypeFilter}
                   onSelectMatch={handleSelectMatchFromSearch}

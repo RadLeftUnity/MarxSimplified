@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch19-1",
+    "targetText": "The poor rate is a tax which partakes of the nature of all\nthese taxes, and under different circumstances falls on the\nconsumer of raw produce and goods, on the profits of stock, and\non the rent of land.",
+    "explanation": "Ricardo analyzes poor relief solely through the lens of tax incidence among propertied classes and consumers, never questioning why a growing proletariat requires parish relief in the wealthiest industrial nation. In Capital Vol. I, Marx shows that the enclosure of common lands and capitalist mechanization systematically generate a pauperized surplus population.",
+    "topics": ["Political Economy", "Class Struggle", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch19-2",
+    "targetText": "It is not the absolute, but the relative fall of\nprofits, which prevents capital from being employed in any\nparticular trade: it is the difference of profit which sends\ncapital from one employment to anothe",
+    "explanation": "Ricardo accurately captures how differential profit rates guide capital allocation between agriculture and industry. Yet in Capital Vol. III, Marx shows that this constant migration of capital presupposes the free mobility of labor and capital, a process that ruthlessly ruins small producers and throws workers into unemployment whenever profits shift.",
+    "topics": ["Political Economy", "Crises of Capitalism"]
+  }
+]

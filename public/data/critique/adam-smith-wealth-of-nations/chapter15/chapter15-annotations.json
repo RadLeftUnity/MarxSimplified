@@ -1,0 +1,53 @@
+[
+  {
+    "id": "crit-smith-15-1",
+    "targetText": "The gross revenue of all the inhabitants of a great country comprehends the whole annual produce of their land and labour; the net revenue, what remains free to them after deducting the expense of maintaining- first, their fixed, and, secondly, their circulating capital; or what, without encroaching upon their capital, they can place in their stock reserved for immediate consumption, or spend upon their subsistence, conveniencies, and amusements.",
+    "summary": "Smith distinguishes between society's gross annual produce and its net revenue after deducting the upkeep of fixed and circulating capital.",
+    "context": "In Capital, Volume II, Marx exposed the famous contradiction here known as \"Smith's Dogma.\" Smith claims every commodity's value resolves completely into wages, profit, and rent (revenues), yet simultaneously admits society must deduct the cost of maintaining fixed and circulating constant capital (machinery, raw materials, seed). Without accounting for constant capital (Department I), simple and expanded reproduction cannot be explained.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-15-2",
+    "targetText": "Money, therefore, the great wheel of circulation, the great instrument of commerce, like all other instruments of trade, though it makes a part and a very valuable part of the capital, makes no part of the revenue of the society to which it belongs; and though the metal pieces of which it is composed, in the course of their annual circulation, distribute to every man the revenue which properly belongs to him, they make themselves no part of that revenue.",
+    "summary": "Smith describes money as a mere instrument of circulation that distributes society's goods without itself forming part of social revenue.",
+    "context": "While Smith rightly refutes the mercantilist illusion that money is the sole form of wealth, he reduces money to a passive technical medium, overlooking its social role as the universal equivalent and incarnation of abstract labor. Under capitalism, money is not a neutral wheel; as Marx showed in Capital, Volume I, it is the necessary form of appearance of value and the starting and ending point of capital accumulation (M-C-M').",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-15-3",
+    "targetText": "The substitution of paper in the room of gold and silver money, replaces a very expensive instrument of commerce with one much less costly, and sometimes equally convenient. Circulation comes to be carried on by a new wheel, which it costs less both to erect and to maintain than the old one.",
+    "summary": "Smith praises bank notes for replacing costly gold and silver coin with an inexpensive paper medium of circulation.",
+    "context": "Smith captures the economizing function of credit money, which reduces the circulation costs of capitalist society. However, as Marx explained in Capital, Volume III, credit does not simply make circulation cheaper; it also accelerates overproduction, fuels speculative bubbles, and deepens commercial crashes when confidence evaporates and creditors suddenly demand hard cash.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-15-4",
+    "targetText": "The whole paper money of every kind which can easily circulate in any country never can exceed the value of the gold and silver, of which it supplies the place, or which (the commerce being supposed the same) would circulate there, if there was no paper money.",
+    "summary": "Smith states that the volume of circulating paper money is strictly bounded by the quantity of gold and silver it replaces.",
+    "context": "This insight anticipates Marx's law of paper currency circulation in A Contribution to the Critique of Political Economy. Convertible banknotes and state paper cannot arbitrarily multiply real wealth; if issued beyond the currency needs of commodity circulation, convertible notes flow back to banks for redemption, while inconvertible state paper simply depreciates in purchasing power, causing inflation that erodes workers' real wages.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-15-5",
+    "targetText": "The overtrading of some bold projectors in both parts of the United Kingdom was the original cause of this excessive circulation of paper money.",
+    "summary": "Smith blames excessive paper currency issuance and banking distress on the reckless \"overtrading of some bold projectors.\"",
+    "context": "Moralizing about \"bold projectors\" and \"imprudence\" is a hallmark of bourgeois political economy whenever it confronts financial instability. Marx and Engels showed that overtrading and credit crises are not moral failings of individual bankers, but systemic consequences of the anarchy of capitalist production and the drive of competing capitals to expand beyond the limits of effective demand.",
+    "topics": [
+      "Political Economy",
+      "Idealism",
+      "Class Struggle"
+    ]
+  }
+]

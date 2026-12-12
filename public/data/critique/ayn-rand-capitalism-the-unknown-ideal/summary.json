@@ -1,0 +1,75 @@
+{
+  "id": "ayn-rand-capitalism-the-unknown-ideal",
+  "title": "Capitalism: The Unknown Ideal (What Is Capitalism?)",
+  "author": "Ayn Rand",
+  "year": "1965",
+  "difficulty": "Medium",
+  "readingTime": "49 mins",
+  "coverGradient": "linear-gradient(135deg, #1b263b 0%, #0d1b2a 100%)",
+  "marxistsOrgUrl": "https://hobbs4.people.clemson.edu/Capitalism-The%20Unknown%20Ideal.pdf",
+  "isCritique": true,
+  "ideology": "Capitalist Ideology",
+  "subject": "Capitalist Ideology",
+  "tags": [
+    "Critique",
+    "Capitalist Ideology"
+  ],
+  "context": "Originally published in The Objectivist Newsletter in 1965 and republished as the opening essay of Capitalism: The Unknown Ideal (1966), this text by Ayn Rand defends idealized laissez-faire capitalism as a purely rational, voluntary system created by individual genius. It is studied in the Critique archive from a Marxist-Leninist perspective to examine bourgeois and libertarian apologetics against historical materialism and the labor theory of value.",
+  "relatesToToday": "Directly informs modern libertarian, neoliberal, and right-wing defenses of deregulated markets, showing how idealized free-market rhetoric erases wage compulsion, primitive accumulation, monopoly power, and state violence.",
+  "keyTakeaways": [
+    "Rand treats capitalism as an ahistorical moral ideal rather than a concrete mode of production built on enclosure, colonialism, and wage labor.",
+    "By attributing all wealth to isolated heroic minds, she erases the collective socialized labor of the working class.",
+    "Her defense of pure laissez-faire ignores how competitive capitalism inevitably concentrates into monopolies and imperialism."
+  ],
+  "suggestedReads": [
+    {
+      "title": "Wage Labour and Capital (Introduction by Engels)",
+      "author": "Karl Marx",
+      "bookId": "wage-labour",
+      "chapterId": "introduction-engels",
+      "annotationId": "wage-labour-ch1-ann-1",
+      "reason": "Explains the difference between labor and labor-power, refuting the claim that wage contracts are free, equal exchanges without exploitation."
+    },
+    {
+      "title": "Capital: Volume 1 (Commodities)",
+      "author": "Karl Marx",
+      "bookId": "das-kapital-vol-1",
+      "chapterId": "commodities",
+      "annotationId": "das-kapital-vol-1-commodities-ann-1",
+      "reason": "Establishes the objective labor theory of value against subjective market-preference theories like Rand's socially objective value."
+    },
+    {
+      "title": "Imperialism, the Highest Stage of Capitalism (Monopolies)",
+      "author": "V.I. Lenin",
+      "bookId": "imperialism",
+      "chapterId": "i-concentration-of-production-and-monopolies",
+      "annotationId": "imperialism-chapter4-1",
+      "reason": "Demonstrates why free-competition capitalism is not an uncorrupted ideal destroyed from outside, but inevitably generates monopoly and imperialism from within."
+    },
+    {
+      "title": "The State and Revolution (Class Society and the State)",
+      "author": "V.I. Lenin",
+      "bookId": "the-state-and-revolution",
+      "chapterId": "class-society-and-the-state",
+      "annotationId": "staterev-ch2-1",
+      "reason": "Refutes the myth of a neutral night-watchman state, showing that even laissez-faire states exist to enforce capitalist property rights against workers."
+    },
+    {
+      "title": "On the Jewish Question (Part I: Political Emancipation)",
+      "author": "Karl Marx",
+      "bookId": "on-the-jewish-question",
+      "chapterId": "part-1-political-emancipation",
+      "annotationId": "jq-1-1",
+      "reason": "Exposes how liberal individual rights reduce freedom to the isolated, egoistic property-owner in capitalist civil society."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "what-is-capitalism",
+      "title": "Chapter 1: What Is Capitalism? (1965)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

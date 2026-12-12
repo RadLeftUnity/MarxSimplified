@@ -1,0 +1,107 @@
+[
+  {
+    "id": "pop-5-1",
+    "targetText": "Finally, the constituted\nvalue of a product is purely and simply the value which is constituted\nby the labor time incorporated in it.",
+    "summary": "Marx strips away Proudhon's jargon to define \"constituted value\" in plain terms.",
+    "explanation": "Despite Proudhon's claim to have uncovered a revolutionary synthesis, his \"constituted value\" is simply the classical proposition that commodities exchange in proportion to the labor time required to make them.",
+    "topics": [
+      "Political Economy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-5-2",
+    "targetText": "Ricardo's\ntheory of values is the scientific interpretation of actual economic life;\nM. Proudhon's theory of values is the utopian interpretation of Ricardo's\ntheory.",
+    "summary": "Marx contrasts Ricardo's scientific analysis of capitalism with Proudhon's utopian moralizing.",
+    "explanation": "Ricardo derived the labor theory of value from real capitalist relations, including rent, profit, and wages. Proudhon tears the same formula out of its real context and imagines it can magically reorganize society into a harmonious paradise.",
+    "topics": [
+      "Political Economy",
+      "Anarchism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-5-3",
+    "targetText": "Thus relative value, measured by labor time, is inevitably the\nformula of the present enslavement of the worker, instead of being, as\nM. Proudhon would have it, the \"revolutionary theory\" of the emancipation\nof the proletariat.",
+    "summary": "Under capitalism, the law of value determines wages by the bare cost of reproducing the worker.",
+    "explanation": "If all commodities are valued by the labor time needed to produce them, then the worker's labor (later refined by Marx as labor-power) is likewise valued at the labor time needed to produce food, shelter, and clothing for survival. Far from guaranteeing equal pay for equal work, the law of value explains how workers are kept near the subsistence minimum.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-5-4",
+    "targetText": "Time is everything, man is nothing; he is, at the most,\ntime's carcase. Quality no longer matters. Quantity alone decides everything;\nhour for hour, day for day; but this equalizing of labor is not by any\nmeans the work of M. Proudhon's eternal justice; it is purely and simply\na fact of modern industry.",
+    "summary": "The reduction of skilled and varied work to uniform labor time is a brutal reality of mechanized factory production.",
+    "explanation": "Proudhon treats equalized labor hours as an ideal of \"eternal justice.\" Marx replies that modern machinery and the division of labor already strip away individual skill and reduce workers to interchangeable appendages of the clock.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-5-5",
+    "targetText": "He confounds\nthe value of commodities measured by the quantity of labor embodied in\nthem with the value of commodities measured by \"the value of labor.\"",
+    "summary": "Marx identifies the core theoretical error in Proudhon's economics.",
+    "explanation": "Embodied labor time is the amount of labor required to produce a good, whereas \"the value of labor\" is the wage paid to the worker. Measuring commodity values by wages moves in a vicious circle because wages themselves fluctuate and need to be explained, and a worker's wages never equal the full value the worker produces.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "pop-5-6",
+    "targetText": "The very moment civilization begins, production begins to be founded on\nthe antagonism of orders, estates, classes, and finally on the antagonism\nof accumulated labor and actual labor. No antagonism, no progress.",
+    "summary": "Class struggle and social antagonism have been the driving engine of historical development.",
+    "explanation": "Proudhon imagines human history as a peaceful progression where society first satisfies basic needs and then uses spare time for higher luxuries. Marx counters that throughout class society, surplus production and technological progress have always rested on the exploitation of one class by another.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-5-7",
+    "targetText": "In a future society, in which class antagonism will have ceased,\nin which there will no longer be any classes, use will no longer be determined\nby the minimum time of production; but the time of production devoted to\ndifferent articles will be determined by the degree of their social utility.",
+    "summary": "Under communism, production will be planned around human need rather than minimum cost and profit.",
+    "explanation": "In capitalist society, impoverished workers consume cheap staples like potatoes and spirits not because they are healthiest, but because they cost the least. Once class exploitation is abolished, society will allocate labor time rationally according to genuine social utility.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-5-8",
+    "targetText": "It is important to emphasize the point that what determines value is not\nthe time taken to produce a thing, but the minimum time it could possibly\nbe produced in, and the minimum is ascertained by competition.",
+    "summary": "Value is set by socially necessary minimum labor time, not by how long an individual producer happens to take.",
+    "explanation": "New machinery constantly lowers the labor time needed to make a product, forcing all producers to sell at the new, lower value or go bankrupt. Without competition to enforce this minimum, a slow producer could demand six times as much for the same item, turning Proudhon's \"law of proportion\" into total disproportion.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "pop-5-9",
+    "targetText": "Either you want the true proportions of past centuries with present-day\nmeans of production, in which case you are both reactionary and utopian.\n\nOr you want progress without anarchy: in which case, in order\nto preserve the productive forces, you must abandon individual exchange.",
+    "summary": "Society cannot keep private commodity exchange while eliminating capitalist crises and anarchy of production.",
+    "explanation": "Small-scale craft production could roughly match supply to local demand, but large-scale industry produces ahead of demand and relies on periodic crises to clear the market. To keep modern productive forces without anarchy and misery, society must replace individual exchange with collective production.",
+    "topics": [
+      "Historical Materialism",
+      "Crises of Capitalism",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-5-10",
+    "targetText": "In general, the form of exchange of products corresponds to the\nform of production. Change the latter, and the former will change in consequence.",
+    "summary": "Marx states a core principle of historical materialism against equal-exchange reformism.",
+    "explanation": "Critiquing the English socialist John Bray as well as Proudhon, Marx shows that you cannot equalize distribution by reforming exchange while leaving private production untouched. Individual exchange inevitably reflects and reproduces class antagonism.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  }
+]

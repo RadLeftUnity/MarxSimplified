@@ -1,0 +1,90 @@
+[
+  {
+    "id": "crit-proudhon-phil-6-1",
+    "targetText": "Thus the industrial movement faithfully reproduces the metaphysical movement; the history of social economy is to be found entire in the writings of the philosophers.",
+    "summary": "Proudhon claims that economic development is merely a reflection of philosophical ideas and that political economy mirrors the history of metaphysics.",
+    "context": "In The Poverty of Philosophy, Marx exposed this as pure Hegelian idealism turned upside down. Real material production and class relations do not copy philosophical categories; rather, philosophical and economic theories reflect the historical development of material productive forces and class struggles.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-2",
+    "targetText": "Is it not immediately and intuitively evident that COMPETITION DESTROYS COMPETITION? Is there a theorem in geometry more certain, more peremptory, than that?",
+    "summary": "Proudhon frames the self-negating tendency of competition as an abstract geometric theorem and logical contradiction rather than a historical process.",
+    "context": "Marx in Capital Volume 1 and Lenin in Imperialism, the Highest Stage of Capitalism demonstrated that competition turns into monopoly through concrete laws of capital accumulation, concentration, and centralization of production, not through a timeless logical paradox.",
+    "topics": [
+      "Political Economy",
+      "Dialectics and Philosophy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-3",
+    "targetText": "Competition, in a word, is liberty in division and in all the divided parts: beginning with the most comprehensive functions, it tends toward its realization even in the inferior operations of parcellaire labor.",
+    "summary": "Proudhon equates capitalist competition with worker liberty and sovereignty across every branch of the divided labor process.",
+    "context": "As Marx showed in The Poverty of Philosophy and Capital Volume 1, competition among propertyless wage workers does not grant them liberty or sovereignty. Instead, it pits workers against one another, drives wages toward the cost of subsistence, and intensifies capitalist exploitation.",
+    "topics": [
+      "Anarchism",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-4",
+    "targetText": "for the moment the question is the solution of the problem of competition, : that is, the reconciliation of the highest satisfaction of egoism with social necessities; spare us your moralities.",
+    "summary": "Proudhon defines the economic problem as reconciling private bourgeois egoism with social needs while dismissing communist appeals to solidarity.",
+    "context": "This reveals Proudhon's petty-bourgeois standpoint. Scientific socialism does not seek to harmonize private egoism with market society; it abolishes private ownership of the means of production so that production is organized collectively to satisfy human needs.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-5",
+    "targetText": "Competition is necessary to the constitution of value, : that is, to the very principle of distribution, and consequently to the advent of equality.",
+    "summary": "Proudhon argues that market competition is indispensable for establishing true value and achieving social equality.",
+    "context": "In The Poverty of Philosophy, Marx dismantled Proudhon's confusion over constituted value. Under capitalism, competition enforces the law of value only through periodic crises, bankruptcies, and growing inequality between capital and wage labor, never through equal distribution.",
+    "topics": [
+      "Political Economy",
+      "Anarchism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-6",
+    "targetText": "But, in order that competition may be universal, it is necessary to procure for all the means of competing; it is necessary to destroy or modify the predominance of capital over labor, to change the relations between employer and workman, to solve, in a word, the antinomy of division and that of machinery; it is necessary to ORGANIZE LABOR: can you give this solution?",
+    "summary": "Proudhon challenges bourgeois economists by demanding universal competition in which every worker possesses the means to compete.",
+    "context": "Equipping every individual to compete as a small proprietor is a classic petty-bourgeois utopia. Marx proved in Capital Volume 1 that large-scale industry and socialized production cannot be broken back into competing independent producers without turning back the clock of history.",
+    "topics": [
+      "Anarchism",
+      "Reform and Revisionism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-7",
+    "targetText": "M. Blanc is never tired of appealing to authority, and socialism loudly declares itself anarchistic; M. Blanc places power above society, and socialism tends to subordinate it to society; M. Blanc makes social life descend from above, and socialism maintains that it springs up and grows from below; M. Blanc runs after politics, and socialism is in quest of science.",
+    "summary": "Proudhon attacks Louis Blanc's proposal for state-funded social workshops, rejecting political action and state authority altogether in favor of anarchism.",
+    "context": "While Blanc's reformism mistakenly relied on the existing bourgeois state, Proudhon's blanket rejection of political power disarms the working class. As Lenin explained in The State and Revolution, the proletariat must smash the bourgeois state and establish its own revolutionary dictatorship to expropriate capital.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-6-8",
+    "targetText": "considered in its own significance and in its tendency, it is the mode by which collective activity manifests and exercises itself, the expression of social spontaneity, the emblem of democracy and equality, the most energetic instrument for the constitution of value, the support of association.",
+    "summary": "In his conclusion, Proudhon praises competition as the emblem of democracy, equality, and social spontaneity.",
+    "context": "Marx noted in The Poverty of Philosophy that Proudhon alternates between condemning competition's real-world misery and glorifying its abstract essence. In reality, capitalist competition is neither democratic nor equal, because the owners of capital dominate those who own only their labor-power.",
+    "topics": [
+      "Idealism",
+      "Political Economy",
+      "Anarchism"
+    ]
+  }
+]

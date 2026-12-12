@@ -1,0 +1,48 @@
+[
+  {
+    "id": "accum-2-1",
+    "targetText": "It is significant that in the history of economics we find only two attempts at an exact exposition of this problem: one by Quesney, the father of the Physiocrats, at its very inception; and in its final stage this attempt by Marx. In the interim, the problem was ever with bourgeois economics. Yet bourgeois economists have never been fully aware of this problem in its pure aspects, detached from related and intersecting minor problems: they have never been able to formulate it precisely, let alone solve it.",
+    "summary": "Luxemburg identifies Francois Quesnay and Karl Marx as the only economists to rigorously formulate the reproduction of total social capital, while bourgeois economics repeatedly confused it with market fluctuations.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "accum-2-2",
+    "targetText": "Quite apart from all technical conditions, reproduction here depends on purely social considerations: only those goods are produced which can with certainty he expected to sell, and not merely to sell, but to sell at the customary profit. Thus profit becomes an end in itself, the decisive factor which determines not only production but also reproduction.",
+    "summary": "Under capitalism, social need does not govern production. Commodities are produced and reproduced only when they can be sold at a profit, making the realization of surplus value the decisive condition for renewing production.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "accum-2-3",
+    "targetText": "The attempt to solve the problem of reproduction in terms of the periodical character of crises is fundamentally a device of vulgar economics, just like the attempt to solve the problem, of value in terms of fluctuations in demand and supply.",
+    "summary": "Methodologically, Luxemburg insists on analyzing the average equilibrium conditions of capitalist reproduction across an entire business cycle rather than reducing the problem to cyclical crises or supply and demand.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  },
+  {
+    "id": "accum-2-4",
+    "targetText": "Under the rule of competition, cheapness of commodities is the most important weapon of the individual capitalist in his struggle for a place in the market. Now all methods of reducing the cost of commodity production permanently amount in the end to an expansion of production; excepting those only which aim at a specific increase of the rate of surplus value by measures such as wage cutting or lengthening the hours of work.",
+    "summary": "Enlarged reproduction is not merely a personal desire of the capitalist, because market competition forces every firm to lower unit costs through scale and mechanization or face economic ruin.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "accum-2-5",
+    "targetText": "It is absolutely essential to the accumulation of capital that a sufficient quantity of commodities created by the new capital should win a place for itself on the market and be realised.",
+    "summary": "Luxemburg highlights the crucial hurdle of capital accumulation, namely that newly capitalized surplus value must find buyers on the market and be converted back into money before accumulation is actually completed.",
+    "topics": [
+      "Political Economy",
+      "Crises of Capitalism"
+    ]
+  }
+]

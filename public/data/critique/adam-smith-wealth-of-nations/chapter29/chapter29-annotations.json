@@ -1,0 +1,54 @@
+[
+  {
+    "id": "crit-smith-29-1",
+    "targetText": "When a nation binds itself by treaty either to permit the entry of certain goods from one foreign country which it prohibits from all others, or to exempt the goods of one country from duties to which it subjects those of all others, the country, or at least the merchants and manufacturers of the country, whose commerce is so favoured, must necessarily derive great advantage from the treaty. Those merchants and manufacturers enjoy a sort of monopoly in the country which is so indulgent to them.",
+    "summary": "Smith observes that preferential commercial treaties do not benefit entire nations uniformly, but specifically grant monopoly privileges to the merchants and manufacturers of the favored power.",
+    "context": "Smith's distinction between national interest and the class interest of merchants and manufacturers is a valuable materialist kernel. However, he treats bilateral trade treaties merely as misguided mercantilist policy rather than instruments of unequal exchange and geopolitical domination. As Lenin showed in Imperialism, the Highest Stage of Capitalism, commercial treaties and tariff blocs are weapons through which stronger capitalist states subordinate weaker economies and secure captive markets.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-29-2",
+    "targetText": "Such treaties, however, though they may be advantageous to the merchants and manufacturers of the favoured, are necessarily disadvantageous to those of the favouring country. A monopoly is thus granted against them to a foreign nation; and they must frequently buy the foreign goods they have occasion for dearer than if the free competition of other nations was admitted.",
+    "summary": "Smith argues that granting preferential market access to a foreign partner harms the granting country by subjecting its consumers and producers to a foreign monopoly.",
+    "context": "While Smith frames this in terms of consumer welfare and free competition, he ignores how free trade itself operates unequally between nations at different stages of industrial development. Friedrich Engels and later Marxist economists noted that when a technologically advanced capitalist power enforces free trade or reciprocal treaties upon a less developed agrarian nation, the resulting competition destroys native handicrafts and locks the weaker country into permanent economic dependency.",
+    "topics": [
+      "Political Economy",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "crit-smith-29-3",
+    "targetText": "Portugal receives annually from the Brazils a greater quantity of gold than can be employed in its domestic commerce, whether in the shape of coin or of plate. The surplus is too valuable to be allowed to lie idle and locked up in coffers, and as it can find no advantageous market at home, it must, notwithstanding any prohibition, be sent abroad, and exchanged for something for which there is a more advantageous market at home. A large share of it comes annually to England, in return either for English goods, or for those of other European nations that receive their returns through England.",
+    "summary": "Smith notes that Brazilian gold flows through Portugal to England in exchange for manufactured goods, treating the movement as a natural market adjustment.",
+    "context": "Smith presents the flow of Brazilian gold to Britain as a bloodless equilibrium of supply and demand, completely erasing the colonial violence that produced it. That gold was extracted by enslaved African and Indigenous laborers in Brazilian mines under Portuguese colonial rule, and then transferred to British merchant and industrial capital via the Methuen Treaty. In Capital, Volume I, Marx identified precisely this chain of colonial plunder and unequal trade as a vital source of British primitive accumulation.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-29-4",
+    "targetText": "A direct foreign trade of consumption is always more advantageous than a round-about one; and to bring the same value of foreign goods to the home market, requires a much smaller capital in the one way than in the other.",
+    "summary": "Smith contends that direct trade requires less capital turnover than indirect trade mediated through gold imports from Portugal.",
+    "context": "Smith evaluates trade solely through the capitalist criterion of economizing advanced capital and accelerating turnover. In Marx's analysis of circulation in Capital, Volume II, reducing circulation time and commercial capital indeed raises the annual rate of profit for industrial capital, but this efficiency does not alter the rate of exploitation at the point of production or eliminate the class contradictions embedded in international trade.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-29-5",
+    "targetText": "Had the king of Portugal submitted to those ignominious terms which his brother-in-law the king of Spain proposed to him, Britain would have been freed from a much greater inconveniency than the loss of the Portugal trade, the burden of supporting a very weak ally, so unprovided of everything for his own defence that the whole power of England, had it been directed to that single purpose, could scarce perhaps have defended him for another campaign.",
+    "summary": "Smith dismisses the military alliance with Portugal as a costly burden that Britain would have been better off shedding along with the Methuen Treaty.",
+    "context": "Smith treats British military backing for Portugal as an irrational expense rather than a structural feature of capitalist statecraft. In reality, Britain's naval and military protection secured Portugal as a semi-colonial commercial dependency, guaranteeing British woollen manufacturers an open market and channeling Brazilian gold into London's financial system. What Smith calls an inconvenience was the armed enforcement of commercial hegemony.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

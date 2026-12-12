@@ -1,0 +1,68 @@
+[
+  {
+    "id": "crit-kropotkin-1-1",
+    "targetText": "We see, first,\nthat hundreds of millions of men have succeeded in maintaining amongst\nthemselves, in their village communities, for many hundreds of years, one of\nthe main elements of Socialism : the common ownership of the chief\ninstrument of production, the land, and the apportionment of the same according\nto the labour capacities of the different families; and we learn that if the\ncommunal possession of the land has been destroyed in Western Europe, it was\nnot from within, but from without, by the governments which created a land\nmonopoly in favour of the nobility and the middle classes.",
+    "summary": "Kropotkin romanticizes pre-capitalist village communes and claims their dissolution came solely from external state violence rather than internal economic development.",
+    "context": "Historical materialism, as elaborated by Marx and Engels in The German Ideology and Capital Volume 1, demonstrates that primitive and feudal communes dissolved through internal class differentiation, expanding commodity exchange, and private accumulation. States codified and accelerated these class relations rather than inventing them out of thin air.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-1-2",
+    "targetText": "In France, the Fourierist Considérant issued his remarkable manifesto,\nwhich contains, beautifully developed, all the theoretical considerations upon\nthe growth of Capitalism, which are now described as \"Scientific\nSocialism.\" Proudhon worked out his idea of Anarchism and Mutualism,\nwithout State interference.",
+    "summary": "Kropotkin dismisses scientific socialism as a mere restatement of Fourierist utopianism, erasing the theoretical revolution achieved by Marx and Engels.",
+    "context": "In Socialism Utopian and Scientific, Engels explained that utopian socialists like Fourier and Considérant critiqued capitalism morally without discovering the materialist conception of history, the law of surplus-value, or the historic mission of the modern proletariat. Reducing Marxism to Considérant ignores the class-scientific foundation of revolutionary politics.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-1-3",
+    "targetText": "But while Germany\naccepted now from the hands of its German teachers, Marx and Engels, the\nSocialism of the French \"forty-eighters\" that is, the Socialism of\nConsidérant and Louis Blanc, and the Collectivism of Pecqueur, : \nFrance made a further step forward.",
+    "summary": "Kropotkin falsely lumps Marx and Engels together with state-reformist thinkers like Louis Blanc and Constantin Pecqueur while portraying French anarchism as more advanced.",
+    "context": "Marx and Engels fiercely opposed Louis Blanc's state-subsidized workshops and Lassallean state socialism, most notably in Critique of the Gotha Programme. Marxism insists on smashing the bourgeois state apparatus and establishing proletarian rule, which is the exact opposite of adapting socialism to the existing bourgeois state.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-1-4",
+    "targetText": "They understood that the free commune would be\nhenceforth the medium in which the ideas of modern Socialism may come to\nrealization. The free agro-industrial communes, of which so much was spoken in\nEngland and France before 1848, need not be small phalansteries, or small\ncommunities of 2000 persons. They must be vast agglomerations, like Paris, or,\nstill better, small territories. These communes would federate to constitute\nnations in some cases, even irrespectively of the present national frontiers\n(like the Cinque Ports, or the Hansa).",
+    "summary": "Kropotkin interprets the 1871 Paris Commune as a mandate for decentralized, autonomous local communes rather than centralized proletarian power.",
+    "context": "In The Civil War in France and Lenin's The State and Revolution, Marx and Lenin showed that the Paris Commune was the first historical form of the dictatorship of the proletariat. Its defeat proved that local autonomy without centralized military coordination, seizure of national finance, and decisive suppression of counterrevolution cannot survive against a unified bourgeois state.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-1-5",
+    "targetText": "State Socialism has certainly made considerable progress. State railways,\nState banking, and State trade in spirits have been introduced here and there.\nBut every step made in this direction, even though it resulted in the\ncheapening of a given commodity, was found to be a new obstacle in the struggle\nof the working-men for their emancipation. So that we find growing amongst the\nworking-men, especially in Western Europe, the idea that even the working of\nsuch a vast national property as a railway-net could be much better handled by\na Federated Union of railway employés, than by a State organization.",
+    "summary": "Kropotkin conflates bourgeois state capitalism with socialism and proposes syndicalist union control of national infrastructure as a superior alternative.",
+    "context": "Engels noted in Socialism Utopian and Scientific that capitalist nationalization of railways or banks merely makes the bourgeois state the collective capitalist without ending exploitation. Conversely, Engels's On Authority and Soviet planning experience show that vast interdependent networks like railways require unified national coordination under a workers' state rather than fragmented syndicalist ownership.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "Socialist Construction"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-1-6",
+    "targetText": "But we certainly must look at all these attempts\nas upon experiments : like those which Owen, Fourier, and Saint\nSimon tried in their colonies : experiments which prepare human thought\nto conceive some of the practical forms in which a communist society might find\nits expression.",
+    "summary": "Kropotkin treats cooperatives and partial municipal reforms within capitalism as experimental building blocks for communism.",
+    "context": "Scientific socialism rejects the utopian notion that small-scale cooperative experiments can peacefully outgrow capitalism. Without the revolutionary seizure of state power and the expropriation of the bourgeoisie, cooperatives remain subordinate to capitalist markets, credit monopolies, and bourgeois law.",
+    "topics": [
+      "Anarchism",
+      "Socialist Construction",
+      "Class Struggle"
+    ]
+  }
+]

@@ -58,6 +58,23 @@
       ]
     },
     {
+      "id": "accumulation-of-capital",
+      "title": "The Accumulation of Capital",
+      "author": "Rosa Luxemburg",
+      "year": "1913",
+      "difficulty": "Hard",
+      "readingTime": "13.8 hours",
+      "shortDescription": "Published in 1913, Rosa Luxemburg's The Accumulation of Capital examines Marx's reproduction schemes in Capital Volume 2 and argues that capitalism cannot realize surplus-value in a closed capitalist system, driving imperialist expansion into non-capitalist economies, colonial conquest, international loans, and militarism.",
+      "coverColor": "#4a154b",
+      "coverGradient": "linear-gradient(135deg, #4a154b 0%, #200122 100%)",
+      "subject": "Imperialism and Colonialism",
+      "tags": [
+        "Imperialism and Colonialism",
+        "Political Economy",
+        "Crises of Capitalism"
+      ]
+    },
+    {
       "id": "analysis-of-the-classes-in-chinese-society",
       "title": "Analysis of the Classes in Chinese Society",
       "author": "Mao Zedong",
@@ -74,6 +91,22 @@
         "Peasant Question",
         "Maoism",
         "Mao Zedong"
+      ]
+    },
+    {
+      "id": "anarchism-and-socialism-1901",
+      "title": "Anarchism and Socialism (1901)",
+      "author": "V.I. Lenin",
+      "year": "1901",
+      "difficulty": "Medium",
+      "readingTime": "3 mins",
+      "shortDescription": "Drafted by V.I. Lenin in 1901 as a concise set of theoretical theses and first published in 1936, this work summarizes the fundamental philosophical, economic, and political divide between scientific socialism and anarchism.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
       ]
     },
     {
@@ -592,6 +625,23 @@
       ]
     },
     {
+      "id": "imperialism-and-socialism-in-italy",
+      "title": "Imperialism and Socialism in Italy",
+      "author": "V.I. Lenin",
+      "year": "1915",
+      "difficulty": "Medium",
+      "readingTime": "14 mins",
+      "shortDescription": "Published in Kommunist No. 1-2 in August 1915 during World War I, this essay by V.I. Lenin examines how Italy transitioned from bourgeois-democratic national liberation under Garibaldi to imperialist plunder in Tripoli and the Balkans, exposing Italian social-chauvinism and Kautskyite opportunism.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Imperialism and Colonialism",
+      "tags": [
+        "Imperialism and Colonialism",
+        "Class Struggle",
+        "Reform and Revisionism"
+      ]
+    },
+    {
       "id": "imperialism-and-the-accumulation-of-capital",
       "title": "Imperialism and the Accumulation of Capital",
       "author": "Nikolai Bukharin",
@@ -623,6 +673,23 @@
       "tags": [
         "Theory",
         "Philosophy"
+      ]
+    },
+    {
+      "id": "junius-pamphlet",
+      "title": "The Junius Pamphlet",
+      "author": "Rosa Luxemburg",
+      "year": "1915",
+      "difficulty": "Medium",
+      "readingTime": "3.5 hours",
+      "shortDescription": "Written in prison in 1915 under the pseudonym Junius and published in 1916, Rosa Luxemburg's The Junius Pamphlet indicts the German Social-Democratic Party for voting war credits in August 1914 and analyzes World War I as a predatory imperialist conflict.",
+      "coverColor": "#4e1a3b",
+      "coverGradient": "linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)",
+      "subject": "Imperialism and Colonialism",
+      "tags": [
+        "Imperialism and Colonialism",
+        "Class Struggle",
+        "Reform and Revisionism"
       ]
     },
     {
@@ -677,6 +744,23 @@
         "Women's Emancipation",
         "Vanguard Party",
         "Clara Zetkin"
+      ]
+    },
+    {
+      "id": "ludwig-feuerbach",
+      "title": "Ludwig Feuerbach and the End of Classical German Philosophy",
+      "author": "Friedrich Engels",
+      "year": "1886",
+      "difficulty": "Medium",
+      "readingTime": "1.5 hours",
+      "shortDescription": "Written in 1886 and published as a book in 1888, Friedrich Engels explains how Marxism emerged from the dissolution of classical German philosophy, distinguishing Hegel's dialectical method from his idealist system and Feuerbach's contemplative materialism from historical materialism.",
+      "coverColor": "#8b0000",
+      "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+      "subject": "Dialectics and Philosophy",
+      "tags": [
+        "Dialectics and Philosophy",
+        "Historical Materialism",
+        "Idealism"
       ]
     },
     {
@@ -868,6 +952,22 @@
       ]
     },
     {
+      "id": "on-proudhon",
+      "title": "Letter to J B Schweizer \"On Proudhon\"",
+      "author": "Karl Marx and Friedrich Engels",
+      "year": "1865",
+      "difficulty": "Medium",
+      "readingTime": "15 mins",
+      "shortDescription": "Written by Karl Marx on January 24, 1865 to Johann Baptist von Schweizer shortly after Pierre-Joseph Proudhon's death and published in Der Social-Demokrat, this letter offers a retrospective Marxist assessment of Proudhon's major works, political economy, and class standpoint.",
+      "coverColor": "#1b263b",
+      "coverGradient": "linear-gradient(135deg, #1b263b 0%, #0d1b2a 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
       "id": "on-revolutionary-medicine",
       "title": "On Revolutionary Medicine",
       "author": "Che Guevara",
@@ -900,6 +1000,23 @@
         "People's Democratic Dictatorship",
         "Maoism",
         "Mao Zedong"
+      ]
+    },
+    {
+      "id": "on-the-jewish-question",
+      "title": "On the Jewish Question",
+      "author": "Karl Marx",
+      "year": "1844",
+      "difficulty": "Medium",
+      "readingTime": "62 mins",
+      "shortDescription": "Written in 1843 and published in the Deutsch-Franzosische Jahrbucher in 1844, On the Jewish Question is Karl Marx's foundational critique of Bruno Bauer and bourgeois political emancipation, showing that liberal rights protect isolated egoism in civil society rather than achieving genuine human emancipation.",
+      "coverColor": "#8b0000",
+      "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+      "subject": "The State and Dictatorship of the Proletariat",
+      "tags": [
+        "Theory and Philosophy",
+        "The State and Dictatorship of the Proletariat",
+        "Historical Materialism"
       ]
     },
     {
@@ -953,6 +1070,55 @@
       "tags": [
         "Theory",
         "Philosophy"
+      ]
+    },
+    {
+      "id": "plekhanov-anarchism-and-socialism",
+      "title": "Anarchism and Socialism",
+      "author": "Georgi Plekhanov",
+      "year": "1895",
+      "difficulty": "Medium",
+      "readingTime": "2.5 hours",
+      "shortDescription": "Written originally in French by Georgi Plekhanov and translated into English by Eleanor Marx Aveling in 1895, Anarchism and Socialism traces the philosophical lineage of anarchism from Utopian Socialism and subjective idealism through Max Stirner, Pierre-Joseph Proudhon, and Mikhail Bakunin. Plekhanov demonstrates how anarchist rejection of political struggle and the state stems from abstract notions of human nature rather than historical materialism.",
+      "coverColor": "#8b0000",
+      "coverGradient": "linear-gradient(135deg, #8b0000 0%, #3a0000 100%)",
+      "subject": "Anarchism",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "political-indifferentism",
+      "title": "Political Indifferentism",
+      "author": "Karl Marx",
+      "year": "1873",
+      "difficulty": "Medium",
+      "readingTime": "11 mins",
+      "shortDescription": "Written by Karl Marx in January 1873 for the Italian socialist almanac Almanacco Repubblicano, this polemic dismantles the anarchist and Proudhonist doctrine of abstaining from political parties, strikes, and state power in the name of abstract eternal principles.",
+      "coverColor": "#4e1a3b",
+      "coverGradient": "linear-gradient(135deg, #4e1a3b 0%, #2f0f23 100%)",
+      "subject": "Theory and Philosophy",
+      "tags": [
+        "Theory",
+        "Philosophy"
+      ]
+    },
+    {
+      "id": "poverty-of-philosophy",
+      "title": "The Poverty of Philosophy",
+      "author": "Karl Marx",
+      "year": "1847",
+      "difficulty": "Hard",
+      "readingTime": "4.4 hours",
+      "shortDescription": "Written in French in 1847 as a direct reply to Pierre-Joseph Proudhon's System of Economical Contradictions, or The Philosophy of Poverty, this book is Karl Marx's first published systematic exposition of historical materialism and scientific political economy. Marx dismantles Proudhon's idealist dialectics, his petty-bourgeois theory of constituted value, and his opposition to strikes and workers' combinations.",
+      "coverColor": "#4a154b",
+      "coverGradient": "linear-gradient(135deg, #4a154b 0%, #200122 100%)",
+      "subject": "Political Economy",
+      "tags": [
+        "Political Economy",
+        "Historical Materialism",
+        "Anarchism"
       ]
     },
     {
@@ -1523,6 +1689,23 @@
       ]
     },
     {
+      "id": "the-woman-question",
+      "title": "The Woman Question",
+      "author": "Edward Aveling and Eleanor Marx Aveling",
+      "year": "1886",
+      "difficulty": "Medium",
+      "readingTime": "37 mins",
+      "shortDescription": "Published in the Westminster Review in 1886 as a review of August Bebel's Woman and Socialism, The Woman Question by Eleanor Marx and Edward Aveling applies historical materialism to women's oppression, bourgeois marriage, prostitution, and double standards of morality under capitalism.",
+      "coverColor": "#6b2d5c",
+      "coverGradient": "linear-gradient(135deg, #6b2d5c 0%, #240b1f 100%)",
+      "subject": "Women's Liberation and Class Struggle",
+      "tags": [
+        "Class Struggle",
+        "Capitalist Exploitation",
+        "Historical Materialism"
+      ]
+    },
+    {
       "id": "theses-on-communist-morality",
       "title": "Theses on Communist Morality in the Sphere of Marital Relations",
       "author": "Alexandra Kollontai",
@@ -1684,6 +1867,23 @@
       ]
     },
     {
+      "id": "what-the-friends-of-the-people-are",
+      "title": "What the “Friends of the People” Are and How They Fight the Social-Democrats",
+      "author": "V.I. Lenin",
+      "year": "1894",
+      "difficulty": "Medium",
+      "readingTime": "6.6 hours",
+      "shortDescription": "Written in 1894 when V.I. Lenin was 24, What the Friends of the People Are and How They Fight the Social-Democrats is Lenin's foundational defense of Marxism against the liberal Narodniks (led by Mikhailovsky, Krivenko, and Yuzhakov). Lenin exposes how Narodism had degenerated from revolutionary populism into petty-bourgeois reformism.",
+      "coverColor": "#8c1c1c",
+      "coverGradient": "linear-gradient(135deg, #8c1c1c 0%, #3d0c0c 100%)",
+      "subject": "Historical Materialism",
+      "tags": [
+        "Historical Materialism",
+        "Class Struggle",
+        "Revolutionary Strategy and Party"
+      ]
+    },
+    {
       "id": "woman-and-socialism",
       "title": "Woman and Socialism",
       "author": "August Bebel",
@@ -1715,6 +1915,23 @@
         "Women's Suffrage",
         "Class Struggle",
         "Anti-Imperialism"
+      ]
+    },
+    {
+      "id": "zetkin-ecci-fascism-1923",
+      "title": "Report on Fascism (ECCI, June 1923)",
+      "author": "Clara Zetkin",
+      "year": "1923",
+      "difficulty": "Medium",
+      "readingTime": "19 mins",
+      "shortDescription": "Delivered on June 20, 1923 to the Enlarged Executive of the Communist International (ECCI) shortly after Mussolini's seizure of power in Italy, Clara Zetkin's report was the Comintern's first comprehensive Marxist-Leninist analysis of fascism as both a terrorist instrument of monopoly capital and a mass movement exploiting ruined petty-bourgeois and disillusioned layers.",
+      "coverColor": "#801336",
+      "coverGradient": "linear-gradient(135deg, #801336 0%, #2b0010 100%)",
+      "subject": "Class Struggle",
+      "tags": [
+        "Class Struggle",
+        "The State and Dictatorship of the Proletariat",
+        "Revolutionary Strategy and Party"
       ]
     },
     {

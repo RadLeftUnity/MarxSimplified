@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch12-1",
+    "targetText": "Tithes are a tax on the gross produce of the land, and, like\ntaxes on raw produce, fall wholly on the consumer.",
+    "explanation": "Ricardo opposes tithes because, unlike a tax on pure rent, they tax marginal land, drive up corn prices, and indirectly squeeze capitalist profits via higher subsistence wages. In Capital Vol. I, Marx notes how the bourgeois struggle against feudal tithes and church privileges was part of clearing the way for unencumbered capitalist agriculture.",
+    "topics": ["Political Economy", "Historical Materialism"]
+  },
+  {
+    "id": "ricardo-ppe-ch12-2",
+    "targetText": "Tithes are a tenth of the gross, and not of the\nnet produce of the land, and therefore as society improves in\nwealth, they must, though the same proportion of the gross\nproduce, become a larger and larger proportion of the net\nproduce.",
+    "explanation": "Ricardo highlights the growing burden of tithes on net revenue, which he identifies with rent and profit. Marx's analysis in Capital Vol. III clarifies that what Ricardo calls net produce is simply total surplus value, and the industrial bourgeoisie resented sharing that surplus with clerical parasites.",
+    "topics": ["Political Economy", "Class Struggle"]
+  }
+]

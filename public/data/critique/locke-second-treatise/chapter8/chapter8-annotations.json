@@ -1,0 +1,42 @@
+[
+  {
+    "id": "locke-st-ch8-1",
+    "targetText": "But the husband and wife, though they have but one common concern,\nyet having different understandings, will unavoidably sometimes have different\nwills too; it therefore being necessary that the last determination, i. e. the\nrule, should be placed somewhere; it naturally falls to the man's share, as the\nabler and the stronger. But this reaching but to the things of their common\ninterest and property, leaves the wife in the full and free possession of what\nby contract is her peculiar right, and gives the husband no more power over her\nlife than she has over his;",
+    "explanation": "Locke naturalizes patriarchal authority within the household by declaring the husband to be the abler and stronger partner in property decisions, even while framing marriage as a voluntary contract. Engels shows in The Origin of the Family, Private Property and the State that male supremacy in the monogamous family is not a biological necessity, but arose historically alongside private property and the need to secure patrilineal inheritance. Liberalism thus preserves domestic patriarchy while preaching contractual equality.",
+    "topics": [
+      "Historical Materialism",
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "locke-st-ch8-2",
+    "targetText": "Master and servant are names as old as history, but given to those\nof far different condition; for a freeman makes himself a servant to another,\nby selling him, for a certain time, the service he undertakes to do, in\nexchange for wages he is to receive: and though this commonly puts him into the\nfamily of his master, and under the ordinary discipline thereof; yet it gives\nthe master but a temporary power over him, and no greater than what is\ncontained in the contract between them.",
+    "explanation": "Locke portrays the wage-labor relation as a voluntary, symmetrical exchange in which a freeman sells temporary service for wages. As Marx proves in Capital and Wage Labour and Capital, this apparent equality in the sphere of exchange conceals the exploitation of surplus value in production. Because the worker owns no means of production, the wage contract is not a free choice between equals, but an economic compulsion that places the worker under the daily discipline of capital.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "locke-st-ch8-3",
+    "targetText": "But there is another sort of servants,\nwhich by a peculiar name we call slaves, who being captives taken in a just\nwar, are by the right of nature subjected to the absolute dominion and\narbitrary power of their masters. These men having, as I say, forfeited their\nlives, and with it their liberties, and lost their estates; and being in the\nstate of slavery, not capable of any property, cannot in that state be\nconsidered as any part of civil society; the chief end whereof is the\npreservation of property.",
+    "explanation": "Locke explicitly excludes enslaved people from civil society on the ground that they lack property and therefore have no stake in a commonwealth whose chief end is preserving property. This reveals the brutal class boundary of Lockean liberalism, which denies human standing and political rights to the propertyless and enslaved. Far from being a universal charter of human liberty, Locke's civil society is an exclusive association of proprietors.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "locke-st-ch8-4",
+    "targetText": "But because no political society can be,\nnor subsist, without having in itself the power to preserve the property, and\nin order thereunto, punish the offences of all those of that society; there,\nand there only is political society, where every one of the members hath\nquitted this natural power, resigned it up into the hands of the community in\nall cases that exclude him not from appealing for protection to the law\nestablished by it.",
+    "explanation": "Locke defines political society by the surrender of private judgment to a common law designed to preserve property and punish offenses. Lenin points out in The State and Revolution that the state is not a voluntary community created by universal resignation of power, but a specialized apparatus of armed force, prisons, and courts created by the ruling class to hold down the exploited. Calling this class apparatus an impartial community obscures whose property the law actually protects.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Idealism",
+      "Class Struggle"
+    ]
+  }
+]

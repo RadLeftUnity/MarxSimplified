@@ -1,0 +1,104 @@
+[
+  {
+    "id": "pop-7-1",
+    "targetText": "Economists explain how production takes place in the above-mentioned\nrelations, but what they do not explain is how\nthese relations themselves are produced, that is, the historical movement\nwhich gave them birth. M. Proudhon, taking these relations for principles,\ncategories, abstract thoughts, has merely to put into order these thoughts,\nwhich are to be found alphabetically arranged at the end of every treatise\non political economy. The economists' material is the active, energetic\nlife of man; M. Proudhon's material is the dogmas of the economists.",
+    "summary": "Bourgeois economists treat capitalist relations as eternal, while Proudhon merely rearranges their dogmas as abstract ideas.",
+    "explanation": "Classical economists describe how capitalism functions, but they fail to explain how capitalist relations came into existence historically. Proudhon goes even further backward by treating those economic categories as timeless thoughts in pure reason rather than studying real human productive activity.",
+    "context": "In his First Observation on method, Marx contrasts materialist political economy with Proudhon's attempt to apply quasi-Hegelian philosophy to economic categories.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-7-2",
+    "targetText": "Thus, for Hegel, all that has happened and is still happening is only just\nwhat is happening in his own mind. Thus the philosophy of history is nothing\nbut the history of philosophy, of his own philosophy. There is no longer\na \"history according to the order in time,\" there is only \"the sequence\nof ideas in the understanding.\" He thinks he is constructing the world\nby the movement of thought, whereas he is merely reconstructing systematically\nand classifying by the absolute method of thoughts which are in the minds\nof all.",
+    "summary": "Hegelian idealism inverts reality by mistaking the movement of abstract thought for the real movement of history.",
+    "explanation": "By stripping away all concrete material features from real objects and social movements, idealist philosophy ends up with pure logical categories and calls this the absolute method. Marx shows that Hegel and Proudhon mistake a systematic classification of existing ideas for the force that creates the real world.",
+    "context": "This critique lays the groundwork for Marx's later statement in Capital that his dialectical method is the direct opposite of Hegel's, standing Hegel right side up.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "pop-7-3",
+    "targetText": "Social relations are\nclosely bound up with productive forces. In acquiring new productive forces\nmen change their mode of production; and in changing their mode of production,\nin changing the way of earning their living, they change all their social\nrelations. The hand-mill gives you society with the feudal lord; the steam-mill,\nsociety with the industrial capitalist.",
+    "summary": "Changes in productive forces transform the mode of production and all corresponding social relations.",
+    "explanation": "In one of his most famous formulations of historical materialism, Marx explains that people do not organize society around eternal ideas. Instead, as humanity develops new tools, technologies, and ways of producing, the entire structure of class relations and ideas shifts accordingly.",
+    "context": "From Marx's Second Observation, directly refuting Proudhon's claim that economic categories slumber in an impersonal human reason.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-7-4",
+    "targetText": "In constructing the edifice of an ideological system by means\nof the categories of political economy, the limbs of the social system\nare dislocated. The different limbs of society are converted into so many\nseparate societies, following one upon the other. How, indeed, could the\nsingle logical formula of movement, of sequence, of time, explain the structure\nof society, in which all relations coexist simultaneously and support one\nanother?",
+    "summary": "A society's production relations form an interconnected whole that cannot be explained as a linear chain of abstract categories.",
+    "explanation": "Proudhon tries to deduce economic categories one after another in a logical sequence, as if value could exist before division of labour or competition. Marx points out that real social relations exist simultaneously as an organic whole, and separating them into sequential stages distorts how society actually works.",
+    "context": "In his Third Observation, Marx identifies a core methodological flaw in Proudhon's System of Economic Contradictions.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-7-5",
+    "targetText": "What constitutes\ndialectical movement is the coexistence of two contradictory sides, their\nconflict and their fusion into a new category. The very setting of the\nproblem of eliminating the bad side cuts short the dialectic movement.",
+    "summary": "Proudhon reduces dialectics to petty-bourgeois moralizing by trying to keep the good side of capitalism and discard the bad.",
+    "explanation": "Proudhon treats every economic category, even slavery, as having a good side to preserve and a bad side to remove. Marx explains that real dialectical movement arises from the clash of opposing material forces inside a system, not from a philosopher arbitrarily picking and choosing moral traits.",
+    "context": "In his Fourth Observation, Marx uses the concrete example of chattel slavery's role in cotton production and world trade to demolish Proudhon's moralistic method.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-7-6",
+    "targetText": "To get to the bottom of all these questions : what is this but to draw\nup the real, profane history of men in every century and to present these\nmen as both the authors and the actors of their own drama? But the moment\nyou present men as the actors and authors of their own history, you arrive\n: by detour : at the real starting point, because you have abandoned\nthose eternal principles of which you spoke at the outset.",
+    "summary": "Asking why an idea dominated a specific century forces us to study real human beings, their needs, and their productive forces.",
+    "explanation": "Even if someone tries to write history as a sequence of ruling principles like authority or individualism, explaining why a principle prevailed in the 11th or 18th century requires examining how real people lived and produced. Once people are recognized as the authors and actors of their own history, eternal principles collapse.",
+    "context": "In his Fifth Observation, Marx notes that Proudhon himself admitted his sequence of categories was merely a scaffolding of ideas.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "pop-7-7",
+    "targetText": "Thus, by successive transformations, landed property in\nScotland has resulted in the driving out of men by sheep. Now say that\nthe providential aim of the institution of landed property in Scotland\nwas to have men driven out by sheep, and you will have made providential\nhistory.",
+    "summary": "Invoking Providence or a social genius explains nothing about real historical transformations.",
+    "explanation": "Proudhon claims that humanity's social genius pursues a providential aim of equality through economic contradictions. Marx mocks this teleology using the Scottish Highland Clearances, where English wool demand caused landlords to evict peasants for sheep pastures, proving material interests rather than divine plans drive history.",
+    "context": "From Marx's Sixth Observation, critiquing Proudhon's notion of a mystical social genius guiding economic evolution.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-7-8",
+    "targetText": "Economists have a singular method of procedure. There are only two kinds\nof institutions for them, artificial and natural. The institutions of feudalism\nare artificial institutions, those of the bourgeoisie are natural institutions.",
+    "summary": "Bourgeois economists declare feudalism artificial and capitalism natural, pretending history has reached its final form.",
+    "explanation": "Just as theologians treat every rival religion as human invention and their own as divine, capitalist economists treat feudalism as historical and capitalism as an eternal law of nature. Marx shows that capitalism is just as transitory as feudalism, and that class struggle, the so-called bad side, is what drives history forward.",
+    "context": "In his Seventh and Last Observation, Marx explains how bourgeois ideology naturalizes capitalist exploitation.",
+    "topics": [
+      "Historical Materialism",
+      "Political Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "pop-7-9",
+    "targetText": "So long as they look for science and merely\nmake systems, so long as they are at the beginning of the struggle, they\nsee in poverty nothing but poverty, without seeing in it the revolutionary,\nsubversive side, which will overthrow the old society. From this moment,\nscience, which is a product of the historical movement, has associated\nitself consciously with it, has ceased to be doctrinaire and has become\nrevolutionary.",
+    "summary": "As the working class matures into a political force, socialist theory evolves from utopian system-building into revolutionary science.",
+    "explanation": "Marx distinguishes early utopian socialists, who invented ideal schemes in their heads and viewed workers merely as suffering victims, from scientific socialism. Once the proletariat organizes and its struggle takes political shape, theory becomes the conscious expression of the revolutionary class that will overthrow capitalism.",
+    "context": "At the close of Chapter 7, Marx situates Proudhon as a petty-bourgeois thinker caught between bourgeois political economy and proletarian communism.",
+    "topics": [
+      "Revolution",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  }
+]

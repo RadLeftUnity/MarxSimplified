@@ -1,0 +1,29 @@
+[
+  {
+    "id": "malthus-pop-ch10-1",
+    "targetText": "The constancy of the laws of nature and of effects and causes is the foundation of all human knowledge, though far be it from me to say that the same power which framed and executes the laws of nature may not change them all 'in a moment, in the twinkling of an eye.'",
+    "explanation": "Malthus invokes both Newtonian constancy and divine providence to portray existing social conditions as part of an unalterable natural order. Dialectical materialism distinguishes between genuine laws of nature and historically transient social laws of capitalism, showing that while human beings cannot abolish physical mortality, they can abolish class exploitation, preventable disease, and poverty.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch10-2",
+    "targetText": "In all these cases therefore, a careful distinction should be made, between an unlimited progress, and a progress where the limit is merely undefined.",
+    "explanation": "While mocking Condorcet's idealist notion of indefinite biological lifespan, Malthus uses that critique to dismiss every project of social emancipation as equally utopian. In Capital, Volume I, Marx demonstrates that bourgeois economists routinely conflate natural boundaries with capitalist property relations so that the abolition of poverty appears as absurd as abolishing death itself.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch10-3",
+    "targetText": "Could they be persuaded to sober themselves with a little severe and chastised thinking, they would see, that the cause of truth, and of sound philosophy, cannot but suffer by substituting wild flights and unsupported assertions for patient investigation, and well authenticated proofs.",
+    "explanation": "Malthus lectures French revolutionary thinkers on empirical restraint even though his own geometrical and arithmetical ratios were invented without serious historical or economic proof. Rosa Luxemburg notes in The Accumulation of Capital that bourgeois political economy disguises its defense of landlord and capitalist privilege behind pompous appeals to sober realism.",
+    "topics": [
+      "Political Economy",
+      "Idealism"
+    ]
+  }
+]

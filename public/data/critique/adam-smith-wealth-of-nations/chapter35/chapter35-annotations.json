@@ -1,0 +1,55 @@
+[
+  {
+    "id": "crit-smith-35-1",
+    "targetText": "The revenue which must defray, not only the expense of defending the society and of supporting the dignity of the chief magistrate, but all the other necessary expenses of government for which the constitution of the state has not provided any particular revenue, may be drawn either, first, from some fund which peculiarly belongs to the sovereign or commonwealth, and which is independent of the revenue of the people; or, secondly, from the revenue of the people.",
+    "summary": "Smith classifies state revenue into two sources, either public funds and property owned by the state itself or taxes drawn from private incomes.",
+    "context": "Smith treats taxation from \"the revenue of the people\" as the normal fiscal basis of a civilized state, naturalizing a system in which the state depends on private capital and landlords. In Marxist political economy, a bourgeois state that owns no productive property is structurally subordinated to the capitalist class through taxation and bond markets, whereas a socialist state socializes the commanding heights of production so that social surplus funds public needs directly.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-35-2",
+    "targetText": "The orderly, vigilant, and parsimonious administration of such aristocracies as those of Venice and Amsterdam is extremely proper, it appears from experience, for the management of a mercantile project of this kind. But whether such a government as that of England - which, whatever may be its virtues, has never been famous for good economy; which, in time of peace, has generally conducted itself with the slothful and negligent profusion that is perhaps natural to monarchies; and in time of war has constantly acted with all the thoughtless extravagance that democracies are apt to fall into - could be safely trusted with the management of such a project, must at least be good deal more doubtful.",
+    "summary": "Smith doubts that the British government could competently manage a public bank like the Bank of England, contrasting aristocratic merchant republics with monarchical extravagance.",
+    "context": "Smith's skepticism toward state banking serves to defend the private monopoly of the Bank of England, a joint-stock corporation of wealthy financiers that profited handsomely by issuing credit to the state. As Marx noted in Capital, Volume I, the Bank of England was from its birth in 1694 an instrument of high finance that fused public credit with private enrichment, not a neutral commercial institution.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-35-3",
+    "targetText": "No two characters seem more inconsistent than those of trader and sovereign. If the trading spirit of the English East India Company renders them very bad sovereigns, the spirit of sovereignty seems to have rendered them equally bad traders.",
+    "summary": "Smith criticizes the English East India Company as both a corrupt sovereign and an inefficient trader after it seized territorial rule in India.",
+    "context": "While Smith perceptively highlights the predatory corruption of the East India Company, he attributes its abuses to an abstract incompatibility between trading and governing. Marx's writings on British rule in India revealed the deeper reality that merchant capital used armed state sovereignty to loot Bengal, destroy native textile weavers, and extract tribute, laying the material foundations for British industrial supremacy.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-35-4",
+    "targetText": "But if the lands of Great Britain, in the present state of their cultivation, do not afford a rent of more than twenty millions a year, they could not well afford the half, most probably not the fourth part of that rent, if they all belonged to a single proprietor, and were put under the negligent, expensive, and oppressive management of his factors and agents.",
+    "summary": "Smith asserts without empirical proof that public ownership of land would cut agricultural rent by half or three-quarters due to bureaucratic negligence.",
+    "context": "This sweeping generalization became a standard bourgeois dogma against public and socialist property. Smith conflates the corrupt, feudal administration of British crown estates under aristocratic sinecures with all possible forms of public land ownership. Scientific socialism demonstrates that the problem was feudal-bureaucratic parasitism, not public ownership itself, and that planned socialized agriculture eliminates landlord rent altogether.",
+    "topics": [
+      "Idealism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-35-5",
+    "targetText": "The revenue which, in any civilised monarchy, the crown derives from the crown lands, though it appears to cost nothing to individuals, in reality costs more to the society than perhaps any other equal revenue which the crown enjoys. It would, in all cases, be for the interest of the society to replace this revenue to the crown by some other equal revenue, and to divide the lands among the people, which could not well be done better, perhaps, than by exposing them to public sale.",
+    "summary": "Smith urges European monarchies to privatize and auction off crown lands to private buyers to pay down public debts and expand taxable commercial output.",
+    "context": "In Capital, Volume I, Marx identified the fraudulent alienation and auctioning of crown lands, alongside the enclosures of common lands, as a major pillar of primitive accumulation in Britain. Calling a public auction \"dividing the lands among the people\" is classic bourgeois mystification, since only wealthy landlords and moneyed capitalists could afford to buy crown estates, further concentrating landed property and accelerating the expropriation of the rural poor.",
+    "topics": [
+      "Historical Materialism",
+      "Class Struggle",
+      "Capitalist Exploitation"
+    ]
+  }
+]

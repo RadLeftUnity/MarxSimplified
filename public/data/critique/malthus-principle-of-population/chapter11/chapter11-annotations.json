@@ -1,0 +1,42 @@
+[
+  {
+    "id": "malthus-pop-ch11-1",
+    "targetText": "The great error under which Mr Godwin labours throughout his whole work is the attributing almost all the vices and misery that are seen in civil society to human institutions. Political regulations and the established administration of property are with him the fruitful sources of all evil, the hotbeds of all the crimes that degrade mankind.",
+    "explanation": "While Godwin's utopian anarchism lacked a materialist grasp of class struggle and the state, Malthus attacks him from the far right by denying that property relations cause poverty at all. Historical materialism shows that private ownership of the means of production is indeed the material root of exploitation and destitution, even though it must be overthrown through proletarian revolution rather than moral persuasion alone.",
+    "topics": [
+      "Historical Materialism",
+      "Anarchism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch11-2",
+    "targetText": "Man cannot live in the midst of plenty. All cannot share alike the bounties of nature. Were there no established administration of property, every man would be obliged to guard with force his little store.",
+    "explanation": "Malthus asserts as an eternal axiom that scarcity forbids collective abundance and makes violent competition inevitable without private property. In Capital, Volume I, Marx proves that capitalist private property itself creates artificial scarcity for the producers by separating them from the land and tools of production, while socialized production under communism unlocks abundance for all.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch11-3",
+    "targetText": "All who were in want of food would be urged by imperious necessity to offer their labour in exchange for this article so absolutely essential to existence. The fund appropriated to the maintenance of labour would be the aggregate quantity of food possessed by the owners of land beyond their own consumption.",
+    "explanation": "Here Malthus candidly imagines wage labor arising naturally from population pressure, hiding the violent history of enclosures and expropriation that actually forced peasants onto the labor market. Marx's analysis of primitive accumulation in Capital demonstrates that workers sell their labor power not because of biological reproduction, but because the ruling class forcibly monopolized the land and means of subsistence.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch11-4",
+    "targetText": "And thus it appears, that a society constituted according to the most beautiful form that imagination can conceive, with benevolence for its moving principle, instead of self-love, and with every evil disposition in all its members corrected by reason and not force, would, from the inevitable laws of nature, and not from any original depravity of man, in a very short period degenerate into a society constructed upon a plan not essentially different from that which prevails in every known state at present; I mean, a society divided into a class of proprietors, and a class of labourers, and with self-love the main-spring of the great machine.",
+    "explanation": "This passage is the ideological climax of Malthus's polemic, claiming that any egalitarian society must inevitably degenerate back into a class society of proprietors and laborers. Rosa Luxemburg emphasizes in The Accumulation of Capital that Malthus's entire theoretical apparatus serves to sanctify bourgeois class division as a law of nature and preach futility to those who seek to overthrow capitalism.",
+    "topics": [
+      "Class Struggle",
+      "Idealism",
+      "Political Economy"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch7-1",
+    "targetText": "The whole value of\ntheir commodities is divided into two portions only: one\nconstitutes the profits of stock, the other the wages of labour.",
+    "explanation": "Ricardo's greatest scientific achievement in distribution theory is exposing the irreconcilable antagonism between wages and profits, shattering Adam Smith's harmonious view of added incomes. However, because he ignores constant capital and conflates surplus value with profit, he cannot distinguish the rate of surplus value from the rate of profit, a distinction Marx establishes in Capital Vol. I and Vol. III.",
+    "topics": ["Class Struggle", "Capitalist Exploitation", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch7-2",
+    "targetText": "Thus in every case, agricultural, as well as manufacturing\nprofits are lowered by a rise in the price of raw produce, if it\nbe accompanied by a rise of wages.",
+    "explanation": "Ricardo correctly sees that capitalists and workers contend over the division of newly created value, yet he treats the total value product as a fixed sum and attributes falling profits solely to agricultural diminishing returns. In Capital Vol. III, Marx proves that even with cheap food and rising productivity, the rate of profit tends to fall because capitalists replace living labor with constant capital, shrinking the proportion of variable capital that produces surplus value.",
+    "topics": ["Political Economy", "Crises of Capitalism", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch7-3",
+    "targetText": "On the\none hand, profits can never rise so high as to absorb so much of\nthis &pound;720 that enough will not be left to furnish the labourers\nwith absolute necessaries; on the other hand, wages can never\nrise so high as to leave no portion of this sum for profits.",
+    "explanation": "Ricardo treats the boundary between wages and profits as a purely mechanical equilibrium rather than an arena of open class struggle. In Capital Vol. I and Value, Price and Profit, Marx shows that the length of the working day, the intensity of labor, and the actual level of wages are contested through strikes, trade union organization, and state legislation.",
+    "topics": ["Class Struggle", "Wage Labor", "Capitalist Exploitation"]
+  }
+]

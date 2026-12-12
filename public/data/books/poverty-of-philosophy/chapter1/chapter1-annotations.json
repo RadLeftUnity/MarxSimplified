@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pop-1-1",
+    "targetText": "In France, he has the right to be a bad economist,\nbecause he is reputed to be a good German philosopher. In Germany, he has\nthe right to be a bad philosopher, because he is reputed to be one of the\nablest French economists.",
+    "summary": "Marx exposes the mutual misunderstanding that inflated Proudhon's reputation across national borders.",
+    "explanation": "Proudhon borrowed Hegelian jargon that impressed French readers unfamiliar with German philosophy, while his economic writings impressed German readers unfamiliar with classical English and French political economy. Marx dismantles both illusions by attacking Proudhon from both sides at once.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Political Economy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "pop-1-2",
+    "targetText": "often had to abandon our criticism of M. Proudhon in order to criticize\nGerman philosophy, and at the same time to give some observations on political\neconomy.",
+    "summary": "The book serves as both a polemic against Proudhon and an early formulation of historical materialism.",
+    "explanation": "Because Proudhon's errors combined Hegelian idealism with confused classical economics, Marx uses this reply to outline his own materialist method and scientific critique of capitalist production.",
+    "topics": [
+      "Historical Materialism",
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "pop-1-3",
+    "targetText": "M. Proudhon's work is not just a treatise on political economy, an ordinary\nbook; it is a bible. \"Mysteries\", \"Secrets Wrested from the Bosom of God\",\n\"Revelations\"",
+    "summary": "Marx mocks Proudhon's pretentious, pseudo-religious tone as a substitute for scientific analysis.",
+    "explanation": "Instead of investigating real material relations of production, Proudhon frames economic categories in mystical and theological language. Marx signals that he will strip away this prophetic style to examine the actual economic arguments underneath.",
+    "topics": [
+      "Theory and Philosophy",
+      "Anarchism"
+    ]
+  }
+]

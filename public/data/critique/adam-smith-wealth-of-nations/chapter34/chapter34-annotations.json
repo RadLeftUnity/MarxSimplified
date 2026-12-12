@@ -1,0 +1,53 @@
+[
+  {
+    "id": "crit-smith-34-1",
+    "targetText": "The first duty of the sovereign, that of protecting the society from the violence and invasion of other independent societies, can be performed only by means of a military force. But the expense both of preparing this military force in time of peace, and of employing it in time of war, is very different in the different states of society, in the different periods of improvement.",
+    "summary": "Smith defines external defense as the primary duty of the sovereign and links the cost and organization of military force to different historical stages of society.",
+    "context": "Smith's four-stage framework linking hunting, pastoral, agricultural, and commercial modes of subsistence to military organization contains a genuine materialist insight that Engels praised in Anti-Duhring. However, Smith naturalizes the state as an eternal institution above class antagonisms. In The Origin of the Family, Private Property and the State and The State and Revolution, Engels and Lenin proved that the state and its specialized armed detachments arise only when society splits into irreconcilable classes.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-34-2",
+    "targetText": "But the moment that an artificer, a smith, a carpenter, or a weaver, for example, quits his workhouse, the sole source of his revenue is completely dried up. Nature does nothing for him, he does all for himself. When he takes the field, therefore, in defence of the public, as he has no revenue to maintain himself, he must necessarily be maintained by the public.",
+    "summary": "Smith explains that unlike peasant cultivators, propertyless artisans and wage workers lose all income the instant they leave their workshops, forcing the state to pay standing soldiers.",
+    "context": "This passage captures a real material consequence of the separation of workers from the land under developing capitalism. Because artisans and wage laborers possess no independent means of subsistence, they cannot campaign at their own expense like feudal lords or yeomanry. Yet Smith treats state military pay as a neutral public necessity rather than analyzing how the bourgeois state recruits propertyless proletarians as cannon fodder to defend propertied interests.",
+    "topics": [
+      "Wage Labor",
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-34-3",
+    "targetText": "But in order to carry it to this degree of perfection, it is necessary that it should become the sole or principal occupation of a particular class of citizens, and the division of labour is as necessary for the improvement of this, as of every other art.",
+    "summary": "Smith applies the capitalist division of labor to warfare, arguing that military efficiency requires a specialized professional class of soldiers separate from productive workers.",
+    "context": "By extending the division of labor to coercive force, Smith rationalizes the separation of the armed apparatus from the general population. In The Civil War in France and The State and Revolution, Marx and Lenin identified precisely this standing army separated from the people as a defining pillar of bourgeois state power, contrasting it with the armed proletariat and popular militias of the Paris Commune and socialist revolution.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-34-4",
+    "targetText": "But where the sovereign is himself the general, and the principal nobility and gentry of the country the chief officers of the army, where the military force is placed under the command of those who have the greatest interest in the support of the civil authority, because they have themselves the greatest share of that authority, a standing army can never be dangerous to liberty. On the contrary, it may in some cases be favourable to liberty.",
+    "summary": "Smith argues that a standing army poses no threat to liberty so long as its officer corps is drawn from the nobility and landed gentry who hold the greatest stake in civil authority.",
+    "context": "Here Smith drops all pretense of class neutrality and openly defends the class dictatorship of property owners. A standing army officered by the ruling class is \"safe\" for liberty precisely because it will not overthrow the existing property order, and can instead be used to tolerate upper-class dissent while crushing lower-class uprisings. Marxism-Leninism exposes this as the classic formula of bourgeois rule, where the armed forces are commanded by the exploiting class to enforce its authority over the exploited majority.",
+    "topics": [
+      "Class Struggle",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-34-5",
+    "targetText": "In modern war the great expense of firearms gives an evident advantage to the nation which can best afford that expense, and consequently to an opulent and civilised over a poor and barbarous nation. In ancient times the opulent and civilised found it difficult to defend themselves against the poor and barbarous nations. In modern times the poor and barbarous find it difficult to defend themselves against the opulent and civilised.",
+    "summary": "Smith observes that expensive firearms and artillery invert ancient military dynamics, giving wealthy industrializing states decisive superiority over poorer societies.",
+    "context": "Smith recognizes how industrial wealth and military technology reinforce each other, a point Engels examined extensively in his writings on force theory in Anti-Duhring. However, Smith euphemistically frames this superiority as the triumph of \"civilization\" over \"barbarism,\" masking how European gunpowder monopolies enabled colonial conquest, forced treaties, and the subjugation of Asia, Africa, and the Americas.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  }
+]

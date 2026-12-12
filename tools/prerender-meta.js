@@ -587,6 +587,99 @@ function run() {
   }
   console.log(`✓ Pre-rendered ${books.length} books and ${chapterCount} chapters.`);
 
+  // 1b. Pre-render Critique and Reference Works
+  const critiqueManifestPath = path.join(distDir, 'data', 'critique-manifest.json');
+  const critiqueDistDir = path.join(distDir, 'data', 'critique');
+  const critiqueManifest = fs.existsSync(critiqueManifestPath)
+    ? JSON.parse(fs.readFileSync(critiqueManifestPath, 'utf8'))
+    : { books: [] };
+  const critiqueBooks = critiqueManifest.books || [];
+
+  const critiqueListHtml = critiqueBooks.length
+    ? `<ul>${critiqueBooks
+        .map(
+          (b) =>
+            `<li><a href="/critique/${escapeHtml(b.id)}">${escapeHtml(b.title)}</a> by ${escapeHtml(b.author || 'Unknown')}</li>`
+        )
+        .join('')}</ul>`
+    : '';
+
+  writePrerenderedFiles(baseTemplate, sitemapEntries, {
+    routePath: 'critique',
+    title: 'Critique and Reference Texts',
+    description:
+      'Examine non-Marxist, anarchist, revisionist, postmodernist, and bourgeois texts annotated from a Marxist-Leninist standpoint.',
+    priority: '0.8',
+    changefreq: 'weekly',
+    previewHtml: buildPreviewShell(
+      'Ideological Critique and Reference Archive',
+      `${critiqueBooks.length} Reference Works`,
+      [
+        'Study non-Marxist, anarchist, revisionist, and bourgeois texts alongside Marxist-Leninist annotations explaining class assumptions and historical refutations.',
+      ],
+      critiqueListHtml
+    ),
+  });
+
+  let critiqueChapterCount = 0;
+  for (const book of critiqueBooks) {
+    const bookDir = path.join(critiqueDistDir, book.id);
+    const summaryPath = path.join(bookDir, 'summary.json');
+    let summary = null;
+    if (fs.existsSync(summaryPath)) {
+      try {
+        summary = JSON.parse(fs.readFileSync(summaryPath, 'utf8'));
+      } catch {}
+    }
+    const title = summary?.title || book.title;
+    const author = summary?.author || book.author || 'Unknown';
+    const desc = summary?.context || book.shortDescription || `Critical Marxist-Leninist study of ${title} by ${author}.`;
+    const chapters = Array.isArray(summary?.chapters) ? summary.chapters : [];
+
+    writePrerenderedFiles(baseTemplate, sitemapEntries, {
+      routePath: `critique/${book.id}`,
+      title: `${title} by ${author} - Critique`,
+      description: desc,
+      ogType: 'book',
+      priority: '0.75',
+      changefreq: 'monthly',
+      previewHtml: buildPreviewShell(
+        title,
+        `By ${author} (Critique Archive)`,
+        [summary?.context, summary?.relatesToToday],
+        chapters.length
+          ? `<ol>${chapters
+              .map(
+                (ch) =>
+                  `<li><a href="/critique/${escapeHtml(book.id)}/${escapeHtml(ch.id)}">${escapeHtml(ch.title)}</a></li>`
+              )
+              .join('')}</ol>`
+          : ''
+      ),
+    });
+
+    for (const chapter of chapters) {
+      const details = readChapterDetails(bookDir, chapter);
+      const chapterPreview = details.metaPreview || desc;
+      writePrerenderedFiles(baseTemplate, sitemapEntries, {
+        routePath: `critique/${book.id}/${chapter.id}`,
+        title: `${chapter.title} - ${title} (Critique)`,
+        description: chapterPreview,
+        ogType: 'article',
+        priority: '0.65',
+        changefreq: 'monthly',
+        previewHtml: buildPreviewShell(
+          chapter.title,
+          `${title} by ${author}`,
+          [details.summaryText, details.excerptText],
+          `<p><a href="/critique/${escapeHtml(book.id)}">Back to ${escapeHtml(title)}</a></p>`
+        ),
+      });
+      critiqueChapterCount++;
+    }
+  }
+  console.log(`✓ Pre-rendered ${critiqueBooks.length} critique works and ${critiqueChapterCount} chapters.`);
+
   // 2. Pre-render History Country Pages
   if (fs.existsSync(historyDir)) {
     const files = fs.readdirSync(historyDir).filter((f) => f.endsWith('.ts') && !f.startsWith('_'));

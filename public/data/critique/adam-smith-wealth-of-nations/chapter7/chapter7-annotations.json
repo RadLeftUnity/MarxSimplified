@@ -1,0 +1,51 @@
+[
+  {
+    "id": "crit-smith-7-1",
+    "targetText": "In that early and rude state of society which precedes both the accumulation of stock and the appropriation of land, the proportion between the quantities of labour necessary for acquiring different objects seems to be the only circumstance which can afford any rule for exchanging them for one another.",
+    "summary": "Smith restricts the labor theory of value to a pre-capitalist society without private landownership or capital accumulation.",
+    "context": "In Theories of Surplus Value, Marx criticized this fateful retreat. Smith imagines that once capitalists and landlords appear, the law of value ceases to operate, whereas Marx proved in Capital, Volume 3 that socially necessary labor-time continues to govern capitalist production through the transformation of values into prices of production.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-7-2",
+    "targetText": "The value which the workmen add to the materials, therefore, resolves itself in this ease into two parts, of which the one pays their wages, the other the profits of their employer upon the whole stock of materials and wages which he advanced.",
+    "summary": "Smith recognizes that capitalist profit is a portion of the new value added by the workers' labor.",
+    "context": "Marx praised this passage in Theories of Surplus Value as an honest scientific moment where Smith grasps profit as unpaid surplus labor deducted from the worker's product, before abandoning that insight later in the chapter in favor of an adding-up theory of price.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-7-3",
+    "targetText": "As soon as the land of any country has all become private property, the landlords, like all other men, love to reap where they never sowed, and demand a rent even for its natural produce.",
+    "summary": "Smith candidly describes ground rent as an unearned exaction by private landlords who monopolize natural resources.",
+    "context": "While Smith accurately captures the parasitic character of private landownership, he treats rent as an independent addition to commodity price rather than as a portion of surplus value extracted from agricultural labor. Marx's theory of differential and absolute rent in Capital, Volume 3 resolves this by grounding rent in surplus profit.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-7-4",
+    "targetText": "In every society the price of every commodity finally resolves itself into some one or other, or all of those three parts; and in every improved society, all the three enter more or less, as component parts, into the price of the far greater part of commodities.",
+    "summary": "Smith formulates the adding-up theory, claiming commodity prices are composed of wages, profit, and rent.",
+    "context": "In Capital, Volume 2 and Volume 3, Marx dismantled what he called Smith's dogma. By treating wages, profit, and rent as the three original sources of exchangeable value, Smith inverts reality, because total new value is created solely by living labor and only afterward splits into wages and surplus value, which itself divides into profit, interest, and rent.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-7-5",
+    "targetText": "A fourth part, it may perhaps be thought, is necessary for replacing the stock of the farmer, or for compensating the wear and tear of his labouring cattle, and other instruments of husbandry. But it must be considered that the price of any instrument of husbandry, such as a labouring horse, is itself made up of the same three parts",
+    "summary": "Smith tries to dissolve constant capital into prior rounds of wages, profit, and rent so that only three revenue components remain.",
+    "context": "Marx refuted this infinite regress in Capital, Volume 2. Every production process requires existing means of production, constant capital, whose value is transferred to the new commodity and must be replaced both in value and in material form; reducing the entire annual product to pure revenue makes capitalist reproduction impossible to explain.",
+    "topics": [
+      "Political Economy"
+    ]
+  }
+]

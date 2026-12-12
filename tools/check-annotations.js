@@ -80,9 +80,16 @@ export function checkAnnotations() {
     process.exit(1);
   }
 
+  const critiqueDir = path.join(workspaceRoot, 'public', 'data', 'critique');
   const bookFolders = fs.readdirSync(booksDir, { withFileTypes: true })
     .filter(dirent => dirent.isDirectory())
-    .map(dirent => dirent.name);
+    .map(dirent => ({ dir: booksDir, name: dirent.name }));
+
+  if (fs.existsSync(critiqueDir)) {
+    fs.readdirSync(critiqueDir, { withFileTypes: true })
+      .filter(dirent => dirent.isDirectory())
+      .forEach(dirent => bookFolders.push({ dir: critiqueDir, name: dirent.name }));
+  }
 
   let totalBooks = 0;
   let totalChapters = 0;
@@ -91,8 +98,9 @@ export function checkAnnotations() {
   let totalWarnings = 0;
   const zeroAnnotationChapters = [];
 
-  for (const bookFolder of bookFolders) {
-    const bookPath = path.join(booksDir, bookFolder);
+  for (const folderEntry of bookFolders) {
+    const bookFolder = folderEntry.name;
+    const bookPath = path.join(folderEntry.dir, bookFolder);
     const summaryPath = path.join(bookPath, 'summary.json');
 
     if (!fs.existsSync(summaryPath)) {

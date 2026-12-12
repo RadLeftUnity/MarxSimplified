@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch1-1",
+    "targetText": "The produce of the earth : all that is derived from its\nsurface by the united application of labour, machinery, and\ncapital, is divided among three classes of the community; namely,\nthe proprietor of the land, the owner of the stock or capital\nnecessary for its cultivation, and the labourers by whose\nindustry it is cultivated.",
+    "explanation": "Ricardo correctly identifies the three major classes of bourgeois society, yet he presents their incomes as a natural division of the earth's produce rather than an antagonistic relation of exploitation. In Capital Vol. III, Marx shows that rent, profit, and wages do not simply spring from land, capital, and labor as independent technical factors; instead, the capitalist class extracts unpaid surplus labor from wage workers and then splits that surplus value with landlords.",
+    "topics": ["Political Economy", "Class Struggle", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch1-2",
+    "targetText": "To determine the laws which regulate this distribution, is\nthe principal problem in Political Economy: much as the science\nhas been improved by the writings of Turgot, Stuart, Smith, Say,\nSismondi, and others, they afford very little satisfactory\ninformation respecting the natural course of rent, profit, and\nwages.",
+    "explanation": "By calling the course of rent, profit, and wages a natural one, Ricardo treats capitalist relations of production as eternal laws of nature rather than a transient historical mode of production. Marx's historical materialism in Capital Vol. I demonstrates that distribution is always determined by the specific social relations of production, and that wage labor and capital are historical products born of primitive accumulation rather than timeless human conditions.",
+    "topics": ["Historical Materialism", "Political Economy"]
+  }
+]

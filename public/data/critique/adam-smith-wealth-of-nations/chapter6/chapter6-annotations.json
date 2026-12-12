@@ -1,0 +1,53 @@
+[
+  {
+    "id": "crit-smith-6-1",
+    "targetText": "The value of any commodity, therefore, to the person who possesses it, and who means not to use or consume it himself, but to exchange it for other commodities, is equal to the quantity of labour which it enables him to purchase or command. Labour, therefore, is the real measure of the exchangeable value of all commodities.",
+    "summary": "Smith defines the value of a commodity by the quantity of other people's labor it can command in exchange.",
+    "context": "In Theories of Surplus Value, Marx identified this shift from labor embodied in production to labor commanded in exchange as Smith's core theoretical error. Under capitalism, a commodity always commands more living labor than was spent to produce the worker's subsistence, and conflating the two obscures the origin of surplus value.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-6-2",
+    "targetText": "Labour was the first price, the original purchase-money that was paid for all things. It was not by gold or by silver, but by labour, that all the wealth of the world was originally purchased",
+    "summary": "Smith famously affirms human labor as the original source and real price of all social wealth.",
+    "context": "Marx praised this formulation as an expression of classical political economy's scientific peak, recognizing labor as the substance of value. Yet Smith immediately blurs this objective measure by sliding into subjective notions of individual toil and trouble rather than socially necessary labor-time.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-6-3",
+    "targetText": "Equal quantities of labour, at all times and places, may be said to be of equal value to the labourer. In his ordinary state of health, strength and spirits; in the ordinary degree of his skill and dexterity, he must always laydown the same portion of his ease, his liberty, and his happiness.",
+    "summary": "Smith treats labor as having an unchanging subjective value based on the worker's sacrifice of ease and liberty.",
+    "context": "In Capital, Volume 1, Marx refuted this confusion by proving that labor itself has no value, because labor is the substance and measure of value. What the worker sells to the capitalist is labor-power, whose value is objectively determined by the labor-time required to reproduce the worker's subsistence.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-smith-6-4",
+    "targetText": "Labour alone, therefore, never varying in its own value, is alone the ultimate and real standard by which the value of all commodities can at all times and places be estimated and compared.",
+    "summary": "Smith asserts that labor never varies in value and therefore serves as an eternal, invariable standard of measurement.",
+    "context": "Marx showed in Capital, Volume 1 and Theories of Surplus Value that there is no invariable measure of value because the value of labor-power itself changes whenever productivity in subsistence industries changes. Smith's search for an unchanging standard reflects his failure to distinguish concrete labor from abstract labor and labor from labor-power.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor"
+    ]
+  },
+  {
+    "id": "crit-smith-6-5",
+    "targetText": "Its real price may be said to consist in the quantity of the necessaries and conveniences of life which are given for it; its nominal price, in the quantity of money. The labourer is rich or poor, is well or ill rewarded, in proportion to the real, not to the nominal price of his labour.",
+    "summary": "Smith separates nominal money wages from real wages measured in the goods workers can purchase.",
+    "context": "While distinguishing nominal from real wages is a useful step, Marx showed in Wage Labour and Capital that it remains incomplete without the concept of relative wages. Even if real wages rise slightly, the working class grows relatively poorer whenever profits and surplus value expand faster than wages.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  }
+]

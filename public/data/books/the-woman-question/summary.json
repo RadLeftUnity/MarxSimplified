@@ -1,0 +1,32 @@
+{
+  "id": "the-woman-question",
+  "title": "The Woman Question",
+  "author": "Edward Aveling and Eleanor Marx Aveling",
+  "year": "1886",
+  "difficulty": "Medium",
+  "readingTime": "37 mins",
+  "coverGradient": "linear-gradient(135deg, #6b2d5c 0%, #240b1f 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/eleanor-marx/works/womanq.htm",
+  "subject": "Women's Liberation and Class Struggle",
+  "tags": [
+    "Class Struggle",
+    "Capitalist Exploitation",
+    "Historical Materialism"
+  ],
+  "context": "Published in the Westminster Review in 1886 as a review of August Bebel's Woman and Socialism, The Woman Question by Eleanor Marx and Edward Aveling applies historical materialism to women's oppression, bourgeois marriage, prostitution, and double standards of morality under capitalism.",
+  "relatesToToday": "Demonstrates why legal equality and bourgeois feminism alone cannot liberate working-class women while economic dependence, unpaid domestic labor, and capitalist exploitation remain intact.",
+  "keyTakeaways": [
+    "Women's subordination is rooted in private property and class society, not biological destiny.",
+    "Bourgeois marriage under capitalism frequently operates as an economic contract shaped by property and financial dependence.",
+    "True emancipation for women requires the abolition of capitalist exploitation and the socialized organization of domestic and productive labor."
+  ],
+  "chapters": [
+    {
+      "id": "the-woman-question",
+      "title": "The Woman Question (1886)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

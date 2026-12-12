@@ -1,0 +1,47 @@
+{
+  "id": "on-proudhon",
+  "title": "Letter to J B Schweizer \"On Proudhon\"",
+  "author": "Karl Marx and Friedrich Engels",
+  "year": "1865",
+  "difficulty": "Medium",
+  "readingTime": "15 mins",
+  "coverGradient": "linear-gradient(135deg, #1b263b 0%, #0d1b2a 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/marx/works/1865/letters/65_01_24.htm",
+  "context": "Written by Karl Marx on January 24, 1865 to Johann Baptist von Schweizer shortly after Pierre-Joseph Proudhon's death and published in Der Social-Demokrat, this letter offers a retrospective Marxist assessment of Proudhon's major works, political economy, and class standpoint.",
+  "relatesToToday": "Demonstrates why petty-bourgeois reform schemes centered on free credit, legalistic moralism, and oscillating compromises between labor and capital fail to overcome capitalist exploitation.",
+  "keyTakeaways": [
+    "Proudhon analyzed modern bourgeois property as a legal abstraction rather than as historical relations of production.",
+    "By treating economic categories as eternal ideas and seeking a magic formula for social harmony, Proudhon remained trapped within petty-bourgeois political economy.",
+    "Proudhon's theoretical eclecticism and sophistry reflected the vacillating class position of the petty bourgeoisie, leading ultimately to political accommodation with Bonapartism."
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "der-social-demokrat-no-16-february-1-1865",
+      "title": "Der Social-Demokrat, No. 16, February 1, 1865",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "der-social-demokrat-no-17-february-3-1865",
+      "title": "Der Social-Demokrat, No. 17, February 3, 1865",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "der-social-demokrat-no-18-february-5-1865",
+      "title": "Der Social-Demokrat, No. 18, February 5, 1865",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    }
+  ]
+}

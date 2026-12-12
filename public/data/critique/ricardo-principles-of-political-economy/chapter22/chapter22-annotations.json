@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch22-1",
+    "targetText": "M. Say has, however, most\nsatisfactorily shewn, that there is no amount of capital which\nmay not be employed in a country, because demand is only limited\nby production. No man produces, but with a view to consume or\nsell, and he never sells, but with an intention to purchase some\nother commodity, which may be immediately useful to him, or which\nmay contribute to future production.",
+    "explanation": "Ricardo embraces Say's Law, reducing capitalist commodity circulation to simple barter where every sale is automatically a purchase. In Capital Vol. I and Theories of Surplus-Value, Marx refutes this apologetic myth, proving that money splits exchange into two independent acts of sale and purchase, making general overproduction crises possible and inevitable.",
+    "topics": ["Crises of Capitalism", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch22-2",
+    "targetText": "Productions are always bought by productions, or by services;\nmoney is only the medium by which the exchange is effected. Too\nmuch of a particular commodity may be produced, of which there\nmay be such a glut in the market, as not to repay the capital\nexpended on it; but this cannot be the case with respect to all\ncommodities; the demand for corn is limited by the mouths which\nare to eat it, for shoes and coats by the persons who are to wear\nthem; but though a community, or a part of a community, may have\nas much corn, and as many hats and shoes, as it is able or may\nwish to consume, the same cannot be said of every commodity\nproduced by nature or by art.",
+    "explanation": "By treating human wants as boundless and money as a mere veil, Ricardo ignores that capitalist production is governed by effective monetary demand and profit realization, not human need. Rosa Luxemburg's The Accumulation of Capital and Marx's Capital Vol. II demonstrate that restricted proletarian consumption creates a chronic realization problem that drives capital toward crisis and imperialist expansion.",
+    "topics": ["Crises of Capitalism", "Imperialism and Colonialism", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch22-3",
+    "targetText": "FROM the account which has been. given of the profits of stock,\nit will appear, that no accumulation of capital will permanently\nlower profits, unless there be some permanent cause for the rise\nof wages.",
+    "explanation": "Ricardo rejects Adam Smith's view that competition lowers profits, insisting instead that only rising agricultural costs can depress the profit rate. Marx's Capital Vol. III proves both thinkers missed the true cause, namely that capital accumulation raises the organic composition of capital, reducing the proportion of living labor that generates surplus value.",
+    "topics": ["Political Economy", "Crises of Capitalism"]
+  }
+]

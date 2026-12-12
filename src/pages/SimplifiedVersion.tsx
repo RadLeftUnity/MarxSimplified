@@ -56,13 +56,14 @@ export const SimplifiedVersion: React.FC<SimplifiedVersionProps> = ({
       try {
         const resultMap: Record<string, ChapterAnnotations> = {};
 
+        const basePath = book.isCritique ? '/data/critique' : '/data/books';
         await Promise.all(
           book.chapters.map(async (ch) => {
-            const annotations = await fetchCachedAnnotations(book.id, ch.id, ch.annotationFile);
+            const annotations = await fetchCachedAnnotations(book.id, ch.id, ch.annotationFile, basePath);
             let chapterSummary = '';
             if (ch.summaryFile) {
               try {
-                chapterSummary = await fetchCachedText(`/data/books/${book.id}/${ch.summaryFile}`);
+                chapterSummary = await fetchCachedText(`${basePath}/${book.id}/${ch.summaryFile}`);
               } catch {
                 chapterSummary = '';
               }

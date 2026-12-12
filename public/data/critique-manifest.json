@@ -1,0 +1,274 @@
+{
+  "books": [
+    {
+      "id": "adam-smith-wealth-of-nations",
+      "title": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776",
+      "difficulty": "Hard",
+      "readingTime": "14.0 hours",
+      "shortDescription": "Published in 1776 at the dawn of the Industrial Revolution, Adam Smith's An Inquiry into the Nature and Causes of the Wealth of Nations is the foundational text of classical bourgeois political economy. Studied in the Critique archive from a Marxist-Leninist standpoint, it shows both Smith's scientific insights into labor and division of labor and the bourgeois contradictions that Karl Marx later resolved in Capital.",
+      "coverColor": "#1f3344",
+      "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+      "subject": "Bourgeois Political Economy",
+      "ideology": "Bourgeois Political Economy",
+      "tags": [
+        "Critique",
+        "Bourgeois Political Economy"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "ayn-rand-capitalism-the-unknown-ideal",
+      "title": "Capitalism: The Unknown Ideal (What Is Capitalism?)",
+      "author": "Ayn Rand",
+      "year": "1965",
+      "difficulty": "Medium",
+      "readingTime": "49 mins",
+      "shortDescription": "Originally published in The Objectivist Newsletter in 1965 and republished as the opening essay of Capitalism: The Unknown Ideal (1966), this text by Ayn Rand defends idealized laissez-faire capitalism as a purely rational, voluntary system created by individual genius. It is studied in the Critique archive from a Marxist-Leninist perspective to examine bourgeois and libertarian apologetics against historical materialism and the labor theory of value.",
+      "coverColor": "#1b263b",
+      "coverGradient": "linear-gradient(135deg, #1b263b 0%, #0d1b2a 100%)",
+      "subject": "Capitalist Ideology",
+      "ideology": "Capitalist Ideology",
+      "tags": [
+        "Critique",
+        "Capitalist Ideology"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "bakunin-god-and-the-state",
+      "title": "God and the State",
+      "author": "Mikhail Bakunin",
+      "year": "1871",
+      "difficulty": "Medium",
+      "readingTime": "2.3 hours",
+      "shortDescription": "Written in 1871 and published posthumously in 1882, Mikhail Bakunin unfinished treatise attacks religion and state authority from an anarchist standpoint, framing human history as a struggle between natural rebellion and institutional authority.",
+      "coverColor": "#3b2f2f",
+      "coverGradient": "linear-gradient(135deg, #3b2f2f 0%, #1f1717 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "bernstein-evolutionary-socialism",
+      "title": "Evolutionary Socialism",
+      "author": "Eduard Bernstein",
+      "year": "1899",
+      "difficulty": "Medium",
+      "readingTime": "10.5 hours",
+      "shortDescription": "Published in 1899 by German Social Democrat Eduard Bernstein, this foundational text of revisionism argues that capitalism has overcome its tendency toward crisis through credit, cartels, and social reforms, urging the workers movement to abandon revolution for gradual parliamentary reform.",
+      "coverColor": "#1f3344",
+      "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+      "subject": "Revisionist Marxism",
+      "ideology": "Revisionist Marxism",
+      "tags": [
+        "Critique",
+        "Revisionist Marxism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "kautsky-dictatorship-of-the-proletariat",
+      "title": "The Dictatorship of the Proletariat",
+      "author": "Karl Kautsky",
+      "year": "1918",
+      "difficulty": "Medium",
+      "readingTime": "3.6 hours",
+      "shortDescription": "Written in August 1918 by German Social Democratic theorist Karl Kautsky to attack the Bolshevik Revolution and Soviet power. Kautsky argues that socialism can only be achieved through bourgeois parliamentary democracy and condemns the dissolution of the Constituent Assembly as a violation of Marxism.",
+      "coverColor": "#1f3344",
+      "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+      "subject": "Revisionist Marxism",
+      "ideology": "Revisionist Marxism",
+      "tags": [
+        "Critique",
+        "Revisionist Marxism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "kropotkin-conquest-of-bread",
+      "title": "The Conquest of Bread",
+      "author": "Peter Kropotkin",
+      "year": "1892",
+      "difficulty": "Medium",
+      "readingTime": "6.2 hours",
+      "shortDescription": "Published in French in 1892 by Russian anarcho-communist theorist Peter Kropotkin, The Conquest of Bread outlines a vision of immediate stateless, moneyless communism achieved through spontaneous expropriation and free distribution. It is studied in the Critique archive from a Marxist-Leninist standpoint to compare anarcho-communism against scientific socialism.",
+      "coverColor": "#2b2d42",
+      "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "locke-second-treatise",
+      "title": "The Second Treatise of Civil Government",
+      "author": "John Locke",
+      "year": "1689",
+      "difficulty": "Medium",
+      "readingTime": "4.7 hours",
+      "shortDescription": "Published in 1689 to justify the English Glorious Revolution, John Locke treatise lays the philosophical foundation of bourgeois liberalism, deriving private property from individual labor in a mythical state of nature and defining government as a social contract to protect property.",
+      "coverColor": "#1f3344",
+      "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+      "subject": "Capitalist Ideology",
+      "ideology": "Capitalist Ideology",
+      "tags": [
+        "Critique",
+        "Capitalist Ideology"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "malthus-principle-of-population",
+      "title": "An Essay on the Principle of Population",
+      "author": "Thomas Malthus",
+      "year": "1798",
+      "difficulty": "Medium",
+      "readingTime": "5.5 hours",
+      "shortDescription": "Published anonymously in 1798 by English cleric and economist Thomas Malthus, this work claims that population grows geometrically while food supply grows only arithmetically, blaming poverty on the biological reproduction of the working class rather than private property.",
+      "coverColor": "#402a3c",
+      "coverGradient": "linear-gradient(135deg, #402a3c 0%, #221420 100%)",
+      "subject": "Bourgeois Political Economy",
+      "ideology": "Bourgeois Political Economy",
+      "tags": [
+        "Critique",
+        "Bourgeois Political Economy"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "mussolini-doctrine-of-fascism",
+      "title": "The Doctrine of Fascism",
+      "author": "Benito Mussolini",
+      "year": "1932",
+      "difficulty": "Medium",
+      "readingTime": "33 mins",
+      "shortDescription": "Published in 1932 in the Enciclopedia Italiana (with Part I drafted by idealist philosopher Giovanni Gentile and Part II by Benito Mussolini), The Doctrine of Fascism is the official ideological manifesto of Italian Fascism. Studied in the Critique archive from a Marxist-Leninist standpoint, it exposes how monopoly capitalism in crisis deploys state-worship, mysticism, corporatism, and imperialist war to crush independent working-class organization.",
+      "coverColor": "#3b2f2f",
+      "coverGradient": "linear-gradient(135deg, #3b2f2f 0%, #1f1717 100%)",
+      "subject": "Fascism",
+      "ideology": "Fascism",
+      "tags": [
+        "Critique",
+        "Fascism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "proudhon-circulation-of-capital",
+      "title": "Interest and Principal: The Circulation of Capital",
+      "author": "Pierre-Joseph Proudhon",
+      "year": "1849",
+      "difficulty": "Medium",
+      "readingTime": "10 mins",
+      "shortDescription": "Published in 1849 in La Voix du Peuple as part of Pierre-Joseph Proudhon's debate with bourgeois laissez-faire economist Frederic Bastiat, this text argues that interest on loans is robbery and proposes abolishing interest through gratuitous public credit and a single tax on capital. It is included in the Critique archive to examine petty-bourgeois mutualist economics alongside Marxist political economy.",
+      "coverColor": "#1f3344",
+      "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "proudhon-philosophy-of-poverty",
+      "title": "System of Economical Contradictions, or The Philosophy of Poverty",
+      "author": "Pierre-Joseph Proudhon",
+      "year": "1847",
+      "difficulty": "Hard",
+      "readingTime": "11.9 hours",
+      "shortDescription": "Published in 1846-1847 as Systeme des contradictions economiques, ou Philosophie de la misere, this major work by Pierre-Joseph Proudhon attempts to apply pseudo-Hegelian dialectics to bourgeois political economy. Proudhon treats economic categories like value, division of labor, machinery, competition, monopoly, and property as eternal ideas with good and bad sides, provoking Karl Marx's famous 1847 refutation, The Poverty of Philosophy.",
+      "coverColor": "#402a3c",
+      "coverGradient": "linear-gradient(135deg, #402a3c 0%, #221420 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "proudhon-what-is-government",
+      "title": "The Nature and Destination of Government",
+      "author": "Pierre-Joseph Proudhon",
+      "year": "1849",
+      "difficulty": "Medium",
+      "readingTime": "14 mins",
+      "shortDescription": "Written in 1849 as Chapter III of Confessions of a Revolutionary, this text by French mutualist theorist Pierre-Joseph Proudhon outlines his anti-statist philosophy following the 1848 French Revolution. It is included in the Critique archive to examine early anarchist theory alongside Marxist-Leninist refutations by Marx, Engels, and Lenin.",
+      "coverColor": "#2b2d42",
+      "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "proudhon-what-is-government-what-is-god",
+      "title": "What is Government? What is God?",
+      "author": "Pierre-Joseph Proudhon",
+      "year": "1849",
+      "difficulty": "Medium",
+      "readingTime": "13 mins",
+      "shortDescription": "Published in 1849 in La Voix du Peuple by French mutualist Pierre-Joseph Proudhon, this essay parallels religion and the state as twin illusions of the human mind. Proudhon applies a Kantian idealist lens to argue that both God and government are mere projections of human faculties that should be dissolved through mutualist credit and free contract rather than proletarian revolution.",
+      "coverColor": "#2b2d42",
+      "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "ricardo-principles-of-political-economy",
+      "title": "On The Principles of Political Economy and Taxation",
+      "author": "David Ricardo",
+      "year": "1817",
+      "difficulty": "Medium",
+      "readingTime": "10.6 hours",
+      "shortDescription": "Published in 1817, David Ricardo masterwork represents the peak of classical bourgeois political economy. Ricardo rigorously grounded commodity value in labor time and analyzed the distribution of income among wages, profit, and rent, yet treated capitalist production as natural and eternal.",
+      "coverColor": "#2b2d42",
+      "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+      "subject": "Bourgeois Political Economy",
+      "ideology": "Bourgeois Political Economy",
+      "tags": [
+        "Critique",
+        "Bourgeois Political Economy"
+      ],
+      "isCritique": true
+    },
+    {
+      "id": "stirner-ego-and-its-own",
+      "title": "The Ego and Its Own",
+      "author": "Max Stirner",
+      "year": "1844",
+      "difficulty": "Hard",
+      "readingTime": "11.2 hours",
+      "shortDescription": "Published in Leipzig in 1844 (dated 1845) by Young Hegelian philosopher Max Stirner (Johann Kaspar Schmidt), The Ego and Its Own is the foundational text of egoist individualism. Stirner rejects all social institutions, moral duties, states, and socialist movements as mental \"spooks\" enslaving the unique individual. Karl Marx and Friedrich Engels wrote the largest section of The German Ideology (\"Saint Max\") specifically to dismantle Stirner's idealist worldview.",
+      "coverColor": "#3b2f2f",
+      "coverGradient": "linear-gradient(135deg, #3b2f2f 0%, #1f1717 100%)",
+      "subject": "Anarchism",
+      "ideology": "Anarchism",
+      "tags": [
+        "Critique",
+        "Anarchism"
+      ],
+      "isCritique": true
+    }
+  ]
+}

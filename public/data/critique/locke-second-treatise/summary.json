@@ -1,0 +1,192 @@
+{
+  "id": "locke-second-treatise",
+  "title": "The Second Treatise of Civil Government",
+  "author": "John Locke",
+  "year": "1689",
+  "difficulty": "Medium",
+  "readingTime": "4.7 hours",
+  "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/subject/politics/locke/index.htm",
+  "isCritique": true,
+  "ideology": "Capitalist Ideology",
+  "subject": "Capitalist Ideology",
+  "tags": [
+    "Critique",
+    "Capitalist Ideology"
+  ],
+  "context": "Published in 1689 to justify the English Glorious Revolution, John Locke treatise lays the philosophical foundation of bourgeois liberalism, deriving private property from individual labor in a mythical state of nature and defining government as a social contract to protect property.",
+  "relatesToToday": "Remains the core ideological justification for liberal property rights, disguising capitalist appropriation of other people labor behind the myth of self-earned individual ownership.",
+  "keyTakeaways": [
+    "Locke begins by tying property to personal labor, then uses money to justify unlimited, unequal accumulation and wage labor.",
+    "His social contract presents the bourgeois state as a neutral protector of universal rights while enshrining property owners rule.",
+    "Marxism exposes how capitalist property actually rests on the historical expropriation of peasants and colonial peoples rather than peaceful lockean labor."
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "i-of-political-power",
+      "title": "I. Of Political Power",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "ii-of-the-state-of-nature",
+      "title": "II. Of the State of Nature.",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "iii-of-the-state-of-war",
+      "title": "III. Of the State of War.",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "iv-of-slavery",
+      "title": "IV. Of Slavery.",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "v-of-property",
+      "title": "V. Of Property.",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "vi-of-paternal-power",
+      "title": "VI. Of Paternal Power.",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "vii-of-political-or-civil-society",
+      "title": "VII. Of Political or Civil Society.",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "viii-of-the-beginning-of-political-societies",
+      "title": "VIII. Of the Beginning of Political Societies.",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "ix-of-the-ends-of-political-society-and-government",
+      "title": "IX. Of the Ends of Political Society and Government.",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "x-of-the-forms-of-a-common-wealth",
+      "title": "X. Of the Forms of a Common-wealth.",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    },
+    {
+      "id": "xi-of-the-extent-of-the-legislative-power",
+      "title": "XI. Of the Extent of the Legislative Power.",
+      "textFile": "chapter12/chapter12.txt",
+      "annotationFile": "chapter12/chapter12-annotations.json",
+      "summaryFile": "chapter12/chapter12-summary.txt"
+    },
+    {
+      "id": "xii-of-the-legislative-executive-and-federative-power-of-the-commonwealth",
+      "title": "XII. Of the Legislative, Executive, and Federative Power of the Commonwealth.",
+      "textFile": "chapter13/chapter13.txt",
+      "annotationFile": "chapter13/chapter13-annotations.json",
+      "summaryFile": "chapter13/chapter13-summary.txt"
+    },
+    {
+      "id": "xiii-of-the-subordination-of-the-powers-of-the-commonwealth",
+      "title": "XIII. Of the Subordination of the Powers of the Commonwealth.",
+      "textFile": "chapter14/chapter14.txt",
+      "annotationFile": "chapter14/chapter14-annotations.json",
+      "summaryFile": "chapter14/chapter14-summary.txt"
+    },
+    {
+      "id": "xiv-of-prerogative",
+      "title": "XIV. Of Prerogative.",
+      "textFile": "chapter15/chapter15.txt",
+      "annotationFile": "chapter15/chapter15-annotations.json",
+      "summaryFile": "chapter15/chapter15-summary.txt"
+    },
+    {
+      "id": "xv-of-paternal-political-and-despotical-power-considered-together",
+      "title": "XV. Of Paternal, Political, and Despotical Power, considered together.",
+      "textFile": "chapter16/chapter16.txt",
+      "annotationFile": "chapter16/chapter16-annotations.json",
+      "summaryFile": "chapter16/chapter16-summary.txt"
+    },
+    {
+      "id": "xvi-of-conquest",
+      "title": "XVI. Of Conquest.",
+      "textFile": "chapter17/chapter17.txt",
+      "annotationFile": "chapter17/chapter17-annotations.json",
+      "summaryFile": "chapter17/chapter17-summary.txt"
+    },
+    {
+      "id": "xvii-of-usurpation",
+      "title": "XVII. Of Usurpation.",
+      "textFile": "chapter18/chapter18.txt",
+      "annotationFile": "chapter18/chapter18-annotations.json",
+      "summaryFile": "chapter18/chapter18-summary.txt"
+    },
+    {
+      "id": "xviii-of-tyranny",
+      "title": "XVIII. Of Tyranny.",
+      "textFile": "chapter19/chapter19.txt",
+      "annotationFile": "chapter19/chapter19-annotations.json",
+      "summaryFile": "chapter19/chapter19-summary.txt"
+    },
+    {
+      "id": "xix-of-the-dissolution-of-government",
+      "title": "XIX. Of the Dissolution of Government.",
+      "textFile": "chapter20/chapter20.txt",
+      "annotationFile": "chapter20/chapter20-annotations.json",
+      "summaryFile": "chapter20/chapter20-summary.txt"
+    }
+  ],
+  "suggestedReads": [
+    {
+      "title": "On the Jewish Question",
+      "author": "Karl Marx",
+      "bookId": "on-the-jewish-question",
+      "chapterId": "part-1-political-emancipation",
+      "annotationId": "jq-1-1",
+      "reason": "Dissects liberal rights of man, showing how bourgeois liberty amounts to the right of isolated property owners."
+    },
+    {
+      "title": "The Origin of the Family, Private Property and the State",
+      "author": "Friedrich Engels",
+      "bookId": "origin-family",
+      "chapterId": "preface-to-the-first-edition",
+      "annotationId": "origin-family-ch1-1",
+      "reason": "Replaces Locke mythical state of nature with a materialist history of how private property and the state actually emerged."
+    },
+    {
+      "title": "The State and Revolution",
+      "author": "V.I. Lenin",
+      "bookId": "the-state-and-revolution",
+      "chapterId": "class-society-and-the-state",
+      "annotationId": "staterev-ch2-1",
+      "reason": "Refutes the liberal myth of a neutral social-contract state, proving the state is an organ of class rule."
+    }
+  ]
+}

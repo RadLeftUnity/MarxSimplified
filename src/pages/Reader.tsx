@@ -97,7 +97,8 @@ export const Reader: React.FC<ReaderProps> = ({
         }
 
         // Fetch bundle (uses cache if available)
-        const bundle = await fetchChapterBundle(book.id, chapter);
+        const basePath = book.isCritique ? '/data/critique' : '/data/books';
+        const bundle = await fetchChapterBundle(book.id, chapter, basePath);
 
         setText(bundle.text);
         setAnnotations(bundle.annotations);
@@ -107,7 +108,7 @@ export const Reader: React.FC<ReaderProps> = ({
         const params = new URLSearchParams(window.location.search);
         const pathParts = window.location.pathname.split('/').filter(Boolean);
         let urlAnn = params.get('ann');
-        if (!urlAnn && pathParts.length >= 4 && pathParts[0] === 'books') {
+        if (!urlAnn && pathParts.length >= 4 && (pathParts[0] === 'books' || pathParts[0] === 'critique')) {
           urlAnn = pathParts[3];
         }
 

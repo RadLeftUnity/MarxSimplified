@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch9-1",
+    "targetText": "Taxes are a portion of the produce of the land and labour of\na country, placed at the disposal of the government; and are\nalways ultimately paid, either from the capital, or from the\nrevenue of the country.",
+    "explanation": "Ricardo treats taxation purely as an accounting deduction from capital or revenue, abstracting from the class character of the state. As Marx shows in Capital Vol. I and The Class Struggles in France, the state is an instrument of class rule whose taxes extract surplus value from the public to fund standing armies, state debt, and bourgeois infrastructure.",
+    "topics": ["The State and Dictatorship of the Proletariat", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch9-2",
+    "targetText": "All taxes must either fall on capital or revenue. If\nthey encroach on capital, they must proportionably diminish that\nfund by whose extent the extent of the productive industry of the\ncountry must always be regulated; and if they fall on revenue,\nthey must either lessen accumulation, or force the contributors\nto save the amount of the tax, by making a corresponding\ndiminution of their former unproductive consumption of the\nnecessaries and luxuries of life.",
+    "explanation": "Ricardo assumes that capital accumulation is the sole engine of social welfare and warns that taxes on capital shrink the fund maintaining labor. Marx exposes this bourgeois ideology in Capital Vol. I, proving that capitalist accumulation primarily enriches the owners of the means of production while reproducing the relative surplus population of unemployed workers.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  }
+]

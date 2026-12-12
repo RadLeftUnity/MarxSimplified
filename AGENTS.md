@@ -69,3 +69,19 @@ When creating, editing, or expanding country history data files in `src/data/his
 - **Natural English Prose**: Write all timeline phase details, overview texts, contradictions, and summaries in fluid, engaging, natural English paragraphs. Avoid raw markdown bullet points (`- ...`, `* ...`) or numbered lists (`1. ...`, `2. ...`) inside timeline card details to ensure clean, un-truncated rendering in the UI.
 - **Strict Zero Ampersand Rule**: Avoid `&` symbols in timeline event titles, period labels, section headers, metadata summaries, and prose details. Always spell out `and` or use concise rephrasing (e.g., `Industrialization and Collectivization` instead of `Industrialization & Collectivization`).
 - **Use Marxists Sources where Possible** - Ideally use sources from marxists.org or any Marxist authors who have documentated certain events. Avoid sources from anti-Marxists and western academics who promote capitalism, postmodernism or right wing ideologies.
+
+## Critique and Reference Texts
+
+The **Critique** section houses non-Marxist, anti-communist, anarchist, revisionist Marxist, neo-Marxist, and postmodernist reference texts so readers can study them alongside Marxist-Leninist annotations explaining their class standpoint, theoretical errors, and historical refutations.
+
+- **Separate Storage and Manifest**: Always store Critique reference texts under `public/data/critique/<book-id>/` and never under `public/data/books/`. Critique metadata is synced to `public/data/critique-manifest.json` and `public/data/critique-search-index.json`, keeping `manifest.json` and `search-index.json` strictly for the main Marxist Library.
+- **Dedicated Import Tool**: Always import Critique reference works using:
+
+  ```
+  node tools/import-critique.js <book-id> <marxists-org-url> "<ideology>"
+  ```
+
+  Do not use `tools/import-book.js` for Critique reference works.
+- **Marxist-Leninist Annotation Framing**: Annotations on Critique texts must analyze the passage from a Marxist-Leninist perspective, explaining where the author misinterprets capitalism, the state, or Marxism, and citing classical Marxist critiques (such as Marx, Engels, Lenin, Stalin, or Mao) where applicable.
+- **Topics and Search Isolation**: Never index Critique books or annotations into `public/data/topics-index.json` (`tools/build-topic-index.js` must only read `public/data/books/`). In `Search`, Critique works are excluded by default and only searched when the user explicitly enables the Critique opt-in filter.
+- **Authors Data Structure**: Critique authors may be added to `src/data/authorsData.ts` (including portrait images via `imageUrl`) for reference metadata, but must set `hiddenOnAuthorsPage: true` so they remain excluded from the public Authors page.

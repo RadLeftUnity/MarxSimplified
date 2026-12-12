@@ -1,0 +1,83 @@
+[
+  {
+    "id": "lf-3-1",
+    "targetText": "The great basic question of all philosophy, especially of more recent philosophy, is that concerning the relation of thinking and being.",
+    "summary": "Engels states the foundational divide of all philosophy, namely whether consciousness and thought or matter and nature is primary.",
+    "context": "This formulation became a cornerstone of Marxist dialectical materialism, clarifying philosophical debates by anchoring them in ontology and epistemology.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-2",
+    "targetText": "Those who asserted the primacy of spirit to nature and, therefore, in the last instance, assumed world creation in some form or other : and among the philosophers, Hegel, for example, this creation often becomes still more intricate and impossible than in Christianity : comprised the camp of idealism. The others, who regarded nature as primary, belong to the various schools of materialism.",
+    "summary": "Engels divides all philosophical schools into two fundamental camps based on their answer to what is primary, placing spirit-first philosophies in idealism and nature-first philosophies in materialism.",
+    "context": "By stripping away academic jargon, Engels shows that idealist systems like Hegel's ultimately echo religious creationism by treating ideas as existing before the material world.",
+    "topics": [
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-3",
+    "targetText": "The most telling refutation of this as of all other philosophical crotchets is practice : namely, experiment and industry. If we are able to prove the correctness of our conception of a natural process by making it ourselves, bringing it into being out of its conditions and making it serve our own purposes into the bargain, then there is an end to the Kantian ungraspable \"thing-in-itself\".",
+    "summary": "Engels refutes Kantian and Humean skepticism about knowing reality by pointing to human practice, showing that when industry and science reproduce natural processes, the unknowable thing-in-itself becomes a known thing for us.",
+    "context": "Engels cites synthetic alizarin dye and the mathematical prediction of Neptune in 1846 as decisive practical proofs of human cognition.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-4",
+    "targetText": "Matter is not a product of mind, but mind itself is merely the highest product of matter. This is, of course, pure materialism.",
+    "summary": "Engels summarizes Feuerbach's materialist breakthrough against Hegel, affirming that consciousness and thought are products of the physical human brain rather than an independent spirit.",
+    "context": "Despite reaching this materialist conclusion in nature, Feuerbach hesitated to adopt the name materialism because he conflated it with crude 18th-century mechanical doctrines.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-5",
+    "targetText": "The materialism of the last century was predominantly mechanical, because at that time, of all natural sciences, only mechanics, and indeed only the mechanics of solid bodies : celestial and terrestrial : in short, the mechanics of gravity, had come to any definite close. Chemistry at that time existed only in its infantile, phlogistic form [A]. Biology still lay in swaddling clothes; vegetable and animal organisms had been only roughly examined and were explained by purely mechanical causes.",
+    "summary": "Engels explains the first limitation of 18th-century French materialism, showing that the underdeveloped state of chemistry and biology led thinkers to reduce living organisms and human beings to mere machines.",
+    "context": "Dialectical materialism overcomes this mechanical reductionism by recognizing higher laws of motion in chemistry, biology, and human society.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-6",
+    "targetText": "The second specific limitation of this materialism lay in its inability to comprehend the universe as a process, as matter undergoing uninterrupted historical development. This was in accordance with the level of the natural science of that time, and with the metaphysical, that is, anti-dialectical manner of philosophizing connected with it.",
+    "summary": "Engels identifies the second flaw of old materialism as its metaphysical, unhistorical view of nature as a static, eternally repeating cycle rather than an evolving process.",
+    "context": "Later breakthroughs in geology, cell theory, thermodynamics, and Darwinian evolution shattered this static picture and laid the empirical basis for dialectics in nature.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-7",
+    "targetText": "Secondly, Feuerbach is quite correct in asserting that exclusively natural-scientific materialism is indeed \"the foundation of the edifice of human knowledge, but not the edifice itself\". For we live not only in nature but also in human society, and this also no less than nature has its history of development and its science.",
+    "summary": "Engels points out that materialist natural science alone is insufficient because human society also has its own material laws of development, a domain where Feuerbach remained trapped in idealism.",
+    "context": "Extending materialism from nature to human society and history was the decisive achievement of Marx and Engels's historical materialism.",
+    "topics": [
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-3-8",
+    "targetText": "The influences of the external world upon man express themselves in his brain, are reflected therein as feelings, impulses, volitions : in short, as \"ideal tendencies\", and in this form become \"ideal powers\". If, then, a man is to be deemed an idealist because he follows \"ideal tendencies\" and admits that \"ideal powers\" have an influence over him, then every person who is at all normally developed is a born idealist and how, in that case, can there still be any materialists?",
+    "summary": "Engels dismantles Starcke's claim that Feuerbach is an idealist for believing in human progress and moral aims, explaining that materialists recognize ideal motives as reflections of external reality in the human brain.",
+    "context": "Engels also criticizes the bourgeois philistine caricature that equates materialism with selfish vice and idealism with moral virtue.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Theory and Philosophy"
+    ]
+  }
+]

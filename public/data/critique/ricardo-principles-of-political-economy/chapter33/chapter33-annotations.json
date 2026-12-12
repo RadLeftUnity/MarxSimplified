@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch33-1",
+    "targetText": "I have already expressed my opinion on this subject in\ntreating of rent, and have now only further to add, that rent is\na creation of value, as I understand that word, but not a\ncreation of wealth.",
+    "explanation": "Ricardo sharpens the distinction between material wealth and exchange value to demolish Malthus's claim that landlords enrich society. In Theories of Surplus-Value, Marx commends Ricardo's attack on Malthusian landlord apologetics while pointing out that rent is not a new creation of value at all, but a portion of surplus value transferred from agricultural capital to landed property.",
+    "topics": ["Political Economy", "Capitalist Exploitation"]
+  },
+  {
+    "id": "ricardo-ppe-ch33-2",
+    "targetText": "Rent then is a creation\nof value, but not a creation of wealth; it adds nothing to the\nresources of a country, it does not enable it to maintain fleets\nand armies; for the country would have a greater disposable fund\nif its land were of a better quality, and it could employ the\nsame capital without generating a rent.",
+    "explanation": "Ricardo treats rising rent as a purely negative burden caused by declining soil fertility. Marx shows in Capital Vol. III that under capitalism, landlords capture surplus value created by workers regardless of whether soil fertility rises or falls, and that only the abolition of private landownership can return agricultural surplus to social use.",
+    "topics": ["Class Struggle", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch33-3",
+    "targetText": "Rent, it must be remembered, is not in proportion to\nthe absolute fertility of the land in cultivation, but in\nproportion to its relative fertility.",
+    "explanation": "Ricardo reiterates his differential rent formula against Malthus's confusion of absolute and relative fertility. While technically accurate for differential rent, this formulation still omits absolute rent, which Marx proved in Capital Vol. III enables landlords to extract tribute even from the least fertile cultivated land.",
+    "topics": ["Political Economy"]
+  }
+]

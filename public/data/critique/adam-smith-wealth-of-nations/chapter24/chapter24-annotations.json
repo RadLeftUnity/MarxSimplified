@@ -1,0 +1,55 @@
+[
+  {
+    "id": "crit-smith-24-1",
+    "targetText": "That wealth consists in money, or and silver, is a popular notion which naturally arises from the double function of money, as the instrument of commerce and as the measure of value.",
+    "summary": "Smith attributes mercantilist bullionism to a popular confusion between money and real consumable wealth.",
+    "context": "In Capital Volume I, Marx goes beyond Smith's commonsense dismissal of money as a mere utensil. Marx shows that money is not an arbitrary convention or simple confusion, but the necessary universal equivalent that emerges from commodity production and value fetishism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-24-2",
+    "targetText": "The inland or home trade, the most important of all, the trade in which an equal capital affords the greatest revenue, and creates the greatest employment to the people of the country, was considered as subsidiary only to foreign trade.",
+    "summary": "Smith criticizes mercantilist policy for prioritizing foreign commerce over the domestic market.",
+    "context": "In Capital Volume III, Marx explains that mercantilism was the authentic ideological expression of the era of merchant capital and primitive accumulation. State policy favored foreign trade monopolies because commercial plunder and unequal exchange were the primary levers for concentrating early bourgeois wealth.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-24-3",
+    "targetText": "This bullion, as it circulates among different commercial countries in the same manner as the national coin circulates in every particular country, may be considered as the money of the great mercantile republic.",
+    "summary": "Smith describes international bullion flows as the currency of a great mercantile republic used to settle trade and finance foreign wars.",
+    "context": "In Capital Volume I, Marx analyzes world money, where national currencies drop their local form and revert to bullion as the universal means of payment. Smith's account of war finance also inadvertently reveals how public debt and state war contracts accelerated capitalist accumulation.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-24-4",
+    "targetText": "In the midst of the most destructive foreign war, therefore, the greater part of manufactures may frequently flourish greatly; and, on the contrary, they may decline on the return of the peace. They may flourish amidst the ruin of their country, and begin to decay upon the return of its prosperity.",
+    "summary": "Smith notes that capitalist manufacturing often booms during destructive wars and slumps when peace returns.",
+    "context": "Smith observes a contradiction without grasping its systemic roots. Lenin's theory of imperialism demonstrates that militarism, arms spending, and war destruction become structural outlets for surplus capital and sources of super-profit under capitalism, directly opposing the interests of the working class.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Imperialism and Colonialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-24-5",
+    "targetText": "A new set of exchanges, therefore, began to take place which had never been thought of before, and which should naturally have proved as advantageous to the new, as it certainly did to the old continent. The savage injustice of the Europeans rendered an event, which ought to have been beneficial to all, ruinous and destructive to several of those unfortunate countries.",
+    "summary": "Smith treats the colonial devastation of the Americas as an unfortunate moral aberration from naturally beneficial free trade.",
+    "context": "In Capital Volume I, Chapter 31, Marx refutes this liberal myth by showing that colonial conquest, the extirpation of Indigenous peoples, and the enslavement of Africa were not accidental excesses of European injustice. They were the violent, essential mechanisms of primitive accumulation that financed European capitalism.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism",
+      "Idealism"
+    ]
+  }
+]

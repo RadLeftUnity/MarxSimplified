@@ -1,0 +1,55 @@
+[
+  {
+    "id": "crit-smith-25-1",
+    "targetText": "The general industry of the society never can exceed what the capital of the society can employ.",
+    "summary": "Smith assumes that social production is strictly bounded by private capital and that capital naturally employs labor in proportion to its volume.",
+    "context": "In Capital Volume I, Marx refutes this dogma by analyzing the rising organic composition of capital. As capitalism develops, a growing share of capital goes into machinery and raw materials rather than wages, systematically generating a relative surplus population of unemployed workers.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-25-2",
+    "targetText": "By preferring the support of domestic to that of foreign industry, he intends only his own security; and by directing that industry in such a manner as its produce may be of the greatest value, he intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.",
+    "summary": "Smith invokes the invisible hand to argue that private capitalist greed automatically produces the greatest public good without social planning.",
+    "context": "Marx and Engels in The Communist Manifesto and Capital expose the invisible hand as bourgeois apologetics for the anarchy of social production. Blind profit-seeking does not create harmony; it generates overproduction crises, mass unemployment, ecological destruction, and extreme class polarization.",
+    "topics": [
+      "Idealism",
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-25-3",
+    "targetText": "As defence, however it is of much more importance than opulence, the Act of Navigation is, perhaps, the wisest of all the commercial regulations of England.",
+    "summary": "Smith abandons free-trade principles to praise the Act of Navigation for crushing Dutch maritime power and securing British naval dominance.",
+    "context": "This concession reveals the class hypocrisy of bourgeois free trade. British capitalism relied on state naval coercion, commercial exclusions, and colonial monopolies to defeat its European rivals before preaching universal free trade once British industrial supremacy was secure.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-smith-25-4",
+    "targetText": "Let the same natural liberty of exercising what species of industry they please, be restored to all his Majesty's subjects, in the same manner as to soldiers and seamen; that is, break down the exclusive privileges of corporations, and repeal the Statute of Apprenticeship, both which are real encroachments upon natural liberty, and add to these the repeal of the Law of Settlements, so that a poor workman, when thrown out of employment either in one trade or in one place, may seek for it in another trade or in another place without the fear either of a prosecution or of a removal",
+    "summary": "Smith demands the repeal of guild apprenticeships and settlement laws in the name of the worker's natural liberty.",
+    "context": "Marx in Capital Volume I shows that dismantling feudal and guild barriers created the free wage laborer in a strictly double sense. Workers gained legal mobility to sell their labor power to any employer, while being stripped of all property and forced to submit to capitalist exploitation.",
+    "topics": [
+      "Wage Labor",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-25-5",
+    "targetText": "This monopoly has so much increased the number of some particular tribes of them that, like an overgrown standing army, they have become formidable to the government, and upon many occasions intimidate the legislature.",
+    "summary": "Smith exposes how organized manufacturers intimidate Parliament to protect their monopolies, yet treats this as an avoidable political abuse.",
+    "context": "While Smith candidly documents bourgeois lobbying and legislative capture, he imagines the state could stand above class pressure. As Marx and Engels state in The Communist Manifesto, the modern state executive is fundamentally a committee for managing the common affairs of the whole bourgeoisie.",
+    "topics": [
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  }
+]

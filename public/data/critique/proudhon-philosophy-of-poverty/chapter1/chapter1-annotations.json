@@ -1,0 +1,88 @@
+[
+  {
+    "id": "crit-proudhon-phil-1-1",
+    "targetText": "Before entering upon the subject-matter of these new memoirs, I must explain an hypothesis which will undoubtedly seem strange, but in the absence of which it is impossible for me to proceed intelligibly: I mean the hypothesis of a God.",
+    "summary": "Proudhon opens a work on political economy by declaring the hypothesis of God indispensable, grounding economic science in theological speculation.",
+    "context": "In The Poverty of Philosophy (1847), Marx showed that Proudhon imports speculative metaphysics into political economy instead of analyzing concrete relations of production. Historical materialism begins with real human beings producing their means of subsistence, not with a divine hypothesis.",
+    "topics": [
+      "Idealism",
+      "Anarchism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-2",
+    "targetText": "society is governed by impulses which, at first blush, exhibit no deliberation and design, but which gradually seem to be directed by a superior power, existing outside of society, and pushing it with irresistible might toward an unknown goal.",
+    "summary": "Proudhon mystifies historical development as an external \"superior power\" driving society toward an unknown destiny, echoing Hegelian providence.",
+    "context": "Marx and Engels refuted this teleological view in The German Ideology and The Poverty of Philosophy. Monarchies, republics, and legal institutions are not manifestations of an external mystical impulse, but instruments forged by ruling classes to secure specific modes of production.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-3",
+    "targetText": "universal reason, which exists, reasons, labors, in a separate sphere and as a reality distinct from pure reason, just as the planetary system, though created according to the laws of mathematics, is a reality distinct from mathematics, whose existence could not have been deduced from mathematics alone: it follows, I say, that universal reason is, in modern languages, exactly what the ancients called God.",
+    "summary": "Proudhon reifies \"universal reason\" as an independent force that thinks and labors in its own sphere outside real human beings.",
+    "context": "Marx's The Poverty of Philosophy exposes this as a clumsy imitation of Hegel's Absolute Idea. Ideas and reason do not labor in a separate realm; they are ideological reflections of material social relations and class interests.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-4",
+    "targetText": "God, Nature, and man are three aspects of one and the same being; man is God himself arriving at self- consciousness through a thousand evolutions.",
+    "summary": "Proudhon adopts speculative Young Hegelian humanism, portraying history as an abstract \"man\" achieving divine self-consciousness.",
+    "context": "In Theses on Feuerbach and The German Ideology, Marx dismantled this cult of abstract \"man\" and \"humanity.\" Real history is not the self-realization of a unified human essence, but the history of class struggles between exploiters and exploited.",
+    "topics": [
+      "Idealism",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-5",
+    "targetText": "we are compelled, in short, to commence, like Descartes and the human race, with the me; that is, with spirit.",
+    "summary": "Proudhon explicitly declares his philosophical starting point to be spirit and the individual ego rather than objective material reality.",
+    "context": "Engels in Anti-Dühring and Lenin in Materialism and Empirio-criticism identified the primacy of spirit over matter as the defining mark of philosophical idealism. By starting from the subjective \"me,\" Proudhon cannot grasp the objective laws of capitalist production.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-6",
+    "targetText": "Now, the first judgment of the reason, the preamble of every political constitution seeking a sanction and a principle, is necessarily this: There is a God; which means that society is governed with design, premeditation, intelligence.",
+    "summary": "Proudhon insists that social science and political constitutions require a teleological assumption of intelligent design.",
+    "context": "In Capital, Marx demonstrated that capitalist society is governed by blind, anarchic economic laws of commodity production and crisis, not by cosmic premeditation. Social science uncovers those material laws without needing theological assumptions.",
+    "topics": [
+      "Idealism",
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-7",
+    "targetText": "The nineteenth century has, in fact, but one idea, : equality and reform.",
+    "summary": "Proudhon reduces the nineteenth-century class struggle to a single moralizing idea of equality and reform.",
+    "context": "Engels explained in Anti-Dühring that the demand for \"equality\" is not an eternal truth, but a historical product of bourgeois opposition to feudal privilege. For the proletariat, real emancipation requires abolishing classes altogether, not merely reforming distribution.",
+    "topics": [
+      "Reform and Revisionism",
+      "Class Struggle",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-1-8",
+    "targetText": "How persuade the rich that the difference of conditions arises from an error in the accounts; and how can the poor, in their beggary, conceive that the proprietor possesses in good faith?",
+    "summary": "Proudhon portrays class inequality as a mere bookkeeping error and assumes the capitalist proprietor holds wealth in good faith.",
+    "context": "This passage reveals Proudhon's petty-bourgeois illusions. In Capital, Marx proved that surplus-value extraction is not an accounting mistake or bad faith, but the structural mechanism of wage-labor under capitalism, which cannot be cured by persuading the rich.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Reform and Revisionism",
+      "Political Economy"
+    ]
+  }
+]

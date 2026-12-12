@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch32-1",
+    "targetText": "My mistake arose from the supposition, that whenever the net\nincome of a society increased, its gross income would also\nincrease; I now, however, see reason to be satisfied that the one\nfund, from which landlords and capitalists derive their revenue,\nmay increase, while the other, that upon which the labouring\nclass mainly depend, may diminish, and therefore it follows, if I\nam right, that the same cause which may increase the net revenue\nof the country, may at the same time render the population\nredundant, and deteriorate the condition of the labourer.",
+    "explanation": "Marx praised Ricardo's scientific integrity in Capital Vol. I for openly admitting that capitalist mechanization harms the proletariat. Yet Ricardo still imagines the harm only occurs when gross produce falls, whereas Marx proves that even when total output grows, converting variable capital into constant capital (machinery) creates technological unemployment and swells the industrial reserve army.",
+    "topics": ["Wage Labor", "Capitalist Exploitation", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch32-2",
+    "targetText": "All I wish to prove, is, that the discovery and use of\nmachinery may be attended with a diminution of gross produce; and\nwhenever that is the case, it will be injurious to the labouring\nclass, as some of their number will be thrown out of employment,\nand population will become redundant, compared with the funds\nwhich are to employ it.",
+    "explanation": "Ricardo frames technological unemployment as a matter of shrinking circulating wage funds. In Capital Vol. I, Marx demonstrates that machinery itself becomes capital's weapon in the class struggle, deskilling artisans, intensifying labor, drawing in women and children at lower wages, and breaking workers' resistance.",
+    "topics": ["Class Struggle", "Wage Labor", "Crises of Capitalism"]
+  },
+  {
+    "id": "ricardo-ppe-ch32-3",
+    "targetText": "3dly. That the opinion entertained by the labouring class,\nthat the employment of machinery is frequently detrimental to\ntheir interests, is not founded on prejudice and error, but is\nconformable to the correct principles of political economy.",
+    "explanation": "Ricardo vindicates the workers' hostility toward capitalist mechanization against bourgeois apologists who called it mere ignorance. Marx clarifies in Capital Vol. I that the workers' struggle should target not the physical machines themselves, which lighten human toil in a socialist society, but the capitalist social form that turns machinery into an instrument of exploitation.",
+    "topics": ["Class Struggle", "Historical Materialism", "Revolution"]
+  }
+]

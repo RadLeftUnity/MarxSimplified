@@ -4,23 +4,39 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const workspaceRoot = path.join(__dirname, '..');
-const booksDir = path.join(workspaceRoot, 'public', 'data', 'books');
-const searchIndexPath = path.join(workspaceRoot, 'public', 'data', 'search-index.json');
+const defaultBooksDir = path.join(workspaceRoot, 'public', 'data', 'books');
+const defaultSearchIndexPath = path.join(workspaceRoot, 'public', 'data', 'search-index.json');
+const critiqueDir = path.join(workspaceRoot, 'public', 'data', 'critique');
+const critiqueSearchIndexPath = path.join(workspaceRoot, 'public', 'data', 'critique-search-index.json');
 
-export function buildSearchIndex() {
-  console.log('=== Building Search Index from public/data/books/ ===');
+export function buildSearchIndex(options = {}) {
+  const sourceDir = options.sourceDir || defaultBooksDir;
+  const outputPath = options.outputPath || defaultSearchIndexPath;
+  const isCritique = Boolean(options.isCritique);
+  const label = isCritique ? 'public/data/critique/' : 'public/data/books/';
 
-  if (!fs.existsSync(booksDir)) {
-    console.error(`Books directory not found at: ${booksDir}`);
+  console.log(`=== Building Search Index from ${label} ===`);
+
+  if (!fs.existsSync(sourceDir)) {
+    if (isCritique) {
+      fs.writeFileSync(
+        outputPath,
+        JSON.stringify({ updatedAt: new Date().toISOString(), totalChapters: 0, chapters: [] }),
+        'utf8'
+      );
+      console.log('✓ Built empty critique search index (no critique books yet).\n');
+      return;
+    }
+    console.error(`Books directory not found at: ${sourceDir}`);
     process.exit(1);
   }
 
-  const bookDirs = fs.readdirSync(booksDir, { withFileTypes: true });
+  const bookDirs = fs.readdirSync(sourceDir, { withFileTypes: true });
   const indexChapters = [];
 
   for (const bDir of bookDirs) {
     if (!bDir.isDirectory()) continue;
-    const bookFolderPath = path.join(booksDir, bDir.name);
+    const bookFolderPath = path.join(sourceDir, bDir.name);
     const summaryPath = path.join(bookFolderPath, 'summary.json');
 
     if (!fs.existsSync(summaryPath)) continue;
@@ -75,6 +91,7 @@ export function buildSearchIndex() {
           author,
           subject,
           tags,
+          ...(isCritique ? { isCritique: true } : {}),
           chapterId,
           chapterTitle,
           summaryText,
@@ -93,8 +110,16 @@ export function buildSearchIndex() {
     chapters: indexChapters,
   };
 
-  fs.writeFileSync(searchIndexPath, JSON.stringify(output), 'utf8');
-  console.log(`✓ Built search index with ${indexChapters.length} chapter(s) across catalog.\n`);
+  fs.writeFileSync(outputPath, JSON.stringify(output), 'utf8');
+  console.log(`✓ Built ${isCritique ? 'critique ' : ''}search index with ${indexChapters.length} chapter(s) across catalog.\n`);
+}
+
+export function buildCritiqueSearchIndex() {
+  return buildSearchIndex({
+    sourceDir: critiqueDir,
+    outputPath: critiqueSearchIndexPath,
+    isCritique: true,
+  });
 }
 
 // Run directly if executed as standalone script

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "crit-proudhon-phil-2-1",
+    "targetText": "economic science is to me the objective form and realization of metaphysics; it is metaphysics in action, metaphysics projected on the vanishing plane of time; and whoever studies the laws of labor and exchange is truly and specially a metaphysician.",
+    "summary": "Proudhon reduces political economy to applied metaphysics, treating economic laws as projections of abstract philosophical ideas.",
+    "context": "In The Poverty of Philosophy (1847), Marx ridiculed this formulation as a caricature of Hegelian idealism. Economic categories such as value, division of labor, and capital are theoretical expressions of concrete, historically transitory relations of production, not timeless metaphysics projected onto time.",
+    "topics": [
+      "Idealism",
+      "Dialectics and Philosophy",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-2",
+    "targetText": "Political economy is, therefore, the natural history of the most apparent and most universally accredited customs, traditions, practices, and methods of humanity in all that concerns the production and distribution of wealth.",
+    "summary": "Proudhon accepts the bourgeois economists' claim that their discipline describes the universal, natural customs of humanity.",
+    "context": "Marx demonstrated in Capital and The Poverty of Philosophy that bourgeois political economy mistakes the laws of capitalist commodity production for eternal laws of nature. By adopting this ahistorical premise, Proudhon blinds himself to how capitalism emerged historically and how it must be overthrown.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-3",
+    "targetText": "Political economy tends toward the glorification of selfishness; socialism favors the exaltation of communism.",
+    "summary": "Proudhon constructs a false moral symmetry between bourgeois economics and socialism, dismissing both as one-sided extremes.",
+    "context": "This petty-bourgeois posture stands above the real battle between bourgeoisie and proletariat only in words. As Marx and Engels showed in The Communist Manifesto, scientific socialism does not preach abstract moral \"exaltation,\" but expresses the real movement of the working class to abolish private property in the means of production.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-4",
+    "targetText": "Now, modern civilization has demonstrated that in a conflict of this nature the truth is found, not in the exclusion of one of the opposites, but wholly and solely in the reconciliation of the two; it is, I say, a fact of science that every antagonism, whether in Nature or in ideas, is resolvable in a more general fact or in a complex formula, which harmonizes the opposing factors by absorbing them, so to speak, in each other.",
+    "summary": "Proudhon presents a pseudo-Hegelian rule that every social antagonism is resolved by reconciling and harmonizing both sides in a higher formula.",
+    "context": "In The Poverty of Philosophy, Marx exposed this as mechanical eclecticism masquerading as dialectics. Real dialectical contradictions, like the antagonism between capital and wage-labor, are not resolved by harmonizing exploiter and exploited, but through revolutionary struggle that destroys the capitalist relation.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-5",
+    "targetText": "As for us, guided by the idea that we have formed of social science, we shall affirm, against the socialists and against the economists, not that labor must he organized, nor that it is organized but that it is being organized.",
+    "summary": "Proudhon evades the revolutionary reorganization of production by claiming labor is already eternally \"being organized\" across history.",
+    "context": "This gradualist evasion blurs the decisive break between anarchic capitalist production for profit and planned socialist production for human need. As Engels explained in Anti-Dühring, socialized production requires the proletariat to seize political power and replace private appropriation with collective planning.",
+    "topics": [
+      "Reform and Revisionism",
+      "Political Economy",
+      "Anarchism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-6",
+    "targetText": "it is to generalize further, and discover a third principle, a fact, a superior law, which shall explain the fiction of capital and the myth of property, and reconcile them with the theory which makes labor the origin of all wealth.",
+    "summary": "Proudhon seeks a theoretical formula to reconcile capital and private property with the labor theory of value.",
+    "context": "Marx proved in Capital and Value, Price and Profit that capital and labor cannot be reconciled because capital is accumulated unpaid surplus-value extracted from wage-laborers. Trying to preserve property while honoring labor is the hallmark of petty-bourgeois utopianism.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Political Economy",
+      "Reform and Revisionism"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-7",
+    "targetText": "Considering producer and consumer as a single individual, whose recompense is naturally equal to his product; then dividing this product into two parts, one which rewards the producer for his outlay, another which represents his profit, according to the axiom that all labor should leave an excess, -we have to determine the relation of one of these parts to the other.",
+    "summary": "Proudhon collapses producer and consumer into a single abstract individual to model wages and profit as a division within one person's output.",
+    "context": "By erasing the class divide between the capitalist owner of the means of production and the propertyless wage-worker, Proudhon projects the petty-bourgeois artisan onto industrial capitalism. Marx showed in Capital that profit comes from surplus-value produced by exploited wage-labor, not from a solitary producer dividing an excess.",
+    "topics": [
+      "Wage Labor",
+      "Capitalist Exploitation",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-proudhon-phil-2-8",
+    "targetText": "We are forced, then, to resume the examination of political economy, since it alone contains, at least in part, the materials of social science; and to ascertain whether its theories do not conceal some error, the correction of which would reconcile fact and right, reveal the organic law of humanity, and give the positive conception of order.",
+    "summary": "Proudhon assumes that social misery stems from a hidden theoretical error in political economy, whose correction will harmonize society.",
+    "context": "Historical materialism teaches that poverty and exploitation are rooted in material class relations and private ownership of the means of production, not in intellectual mistakes. Correcting bourgeois economic formulas without expropriating capital leaves capitalist exploitation intact.",
+    "topics": [
+      "Idealism",
+      "Reform and Revisionism",
+      "Historical Materialism"
+    ]
+  }
+]

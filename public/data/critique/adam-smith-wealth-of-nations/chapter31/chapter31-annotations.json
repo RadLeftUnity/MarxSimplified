@@ -1,0 +1,57 @@
+[
+  {
+    "id": "crit-smith-31-1",
+    "targetText": "They are as intent to keep down the wages of their own weavers as the earnings of the poor spinners, and it is by no means for the benefit of the workman that they endeavour either to raise the price of the complete work or to lower that of the rude materials. It is the industry which is carried on for the benefit of the rich and the powerful that is principally encouraged by our mercantile system. That which is carried on for the benefit of the poor and the indigent is too often either neglected or oppressed.",
+    "summary": "Smith exposes the class hypocrisy of British manufacturers, who use state policy to depress the wages of weavers and rural female spinners while inflating the prices of finished goods.",
+    "context": "Smith's observation confirms that manufacturers' patriotic rhetoric about encouraging national industry is a cover for maximizing profit at the expense of direct producers. In Capital, Volume I, Marx built on this insight by showing that even under free trade without mercantilist tariffs, capital systematically strives to drive down the value of labor power and lengthen surplus labor time, because profit originates in unpaid labor rather than trade monopolies alone.",
+    "topics": [
+      "Class Struggle",
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-31-2",
+    "targetText": "But the cruellest of our revenue laws, I will venture to affirm, are mild and gentle in comparison of some of those which the clamour of our merchants and manufacturers has extorted from the legislature for the support of their own absurd and oppressive monopolies. Like the laws of Draco, these laws may be said to be all written in blood.",
+    "summary": "Smith condemns the brutal statutory penalties, including mutilation and death, enacted at the demand of merchants and manufacturers to protect their monopolies.",
+    "context": "Smith's phrase \"written in blood\" anticipates Marx's famous characterization of primitive accumulation in Capital, Volume I, where bloody legislation against vagabondage, enclosures, and artisan mobility forged the modern proletariat. Where Smith blames these Draconian statutes on the \"absurd\" monopolies of mercantilism, Marxism demonstrates that state violence was not an aberration but the midwife of the capitalist mode of production itself.",
+    "topics": [
+      "Historical Materialism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-31-3",
+    "targetText": "When such heavy penalties were imposed upon the exportation of the dead instruments of trade, it could not well be expected that the living instrument, the artificer, should be allowed to go free. Accordingly, by the 5th George I, c. 27, the person who shall be convicted of enticing any artificer of, or in any of the manufactures of Great Britain, to go into any foreign parts in order to practise or teach his trade, is liable for the first offence to be fined in any sum not exceeding one hundred pounds, and to three months' imprisonment, and until the fine shall be paid",
+    "summary": "Smith documents laws prohibiting skilled artisans from emigrating abroad to practice or teach their trades, treating workers as living instruments owned by national capital.",
+    "context": "This passage reveals that before industrial capital felt secure enough to champion \"free labor,\" the British bourgeois state legally restricted workers' freedom of movement to prevent rival nations from acquiring industrial techniques. Marx cited these exact laws in Capital, Volume I to show that the bourgeoisie treats the worker as an appendage of the workshop, granting formal mobility only when capitalist property relations and machinery have already rendered the worker dependent on capital.",
+    "topics": [
+      "Wage Labor",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-31-4",
+    "targetText": "Consumption is the sole end and purpose of all production; and the interest of the producer ought to be attended to only so far as it may be necessary for promoting that of the consumer. The maxim is so perfectly self evident that it would be absurd to attempt to prove it. But in the mercantile system the interest of the consumer is almost constantly sacrificed to that of the producer; and it seems to consider production, and not consumption, as the ultimate end and object of all industry and commerce.",
+    "summary": "Smith declares as a self-evident maxim that consumption is the sole end of all production, faulting mercantilism for prioritizing producers over consumers.",
+    "context": "From a Marxist-Leninist perspective, this maxim is a fundamental bourgeois illusion. Under capitalism, production is never organized for human consumption; it is organized for the production and accumulation of surplus value. As Marx showed in Capital, Volume II and III, production for production's sake, or accumulation for accumulation's sake, is the immanent law of capital, regardless of whether mercantilism or free trade prevails. Only under socialism and communism is production consciously planned to satisfy social consumption and human needs.",
+    "topics": [
+      "Political Economy",
+      "Idealism",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-31-5",
+    "targetText": "A great empire has been established for the sole purpose of raising up a nation of customers who should be obliged to buy from the shops of our different producers all the goods with which these could supply them. For the sake of that little enhancement of price which this monopoly might afford our producers, the home consumers have been burdened with the whole expense of maintaining and defending that empire. For this purpose, and for this purpose only, in the two last wars, more than two hundred millions have been spent, and a new debt of more than a hundred and seventy millions has been contracted over and above all that had been expended for the same purpose in former wars.",
+    "summary": "Smith calculates that Britain spent over two hundred million pounds and contracted massive war debts to maintain a colonial empire for the monopoly profit of its merchants and manufacturers.",
+    "context": "Smith's indictment exposes a core contradiction of bourgeois empire. While the profits of colonial monopolies accrued privately to merchants, planters, and manufacturers, the immense military costs and public debt were socialized onto taxpayers and the working class. Later, under monopoly capitalism, Lenin showed in Imperialism, the Highest Stage of Capitalism that this dynamic did not disappear with free trade; rather, finance capital continued to use state war machines and public debt to conquer and defend imperialist spheres of influence.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  }
+]

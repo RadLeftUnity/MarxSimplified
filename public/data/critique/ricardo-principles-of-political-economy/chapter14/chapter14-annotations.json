@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch14-1",
+    "targetText": "The demand for money is\nregulated entirely by its value, and its value by its quantity.",
+    "explanation": "Here Ricardo contradicts his own labor theory of value by slipping into the quantity theory of money, treating money's value as a mere function of its circulating volume. In Capital Vol. I, Chapter 3, Marx refutes this fallacy, proving that the quantity of gold in circulation is determined by commodity prices and velocity, while gold's own value is determined by the labor time needed to mine it.",
+    "topics": ["Political Economy", "Dialectics and Philosophy"]
+  },
+  {
+    "id": "ricardo-ppe-ch14-2",
+    "targetText": "The metal gold,\nlike all other commodities, has its value in the market\nultimately regulated by the comparative facility or difficulty of\nproducing it; and although from its durable nature, and from the\ndifficulty of reducing its quantity, it does not readily bend to\nvariations in its market value, yet that difficulty is much\nincreased from the circumstance of its being used as money.",
+    "explanation": "Ricardo correctly returns to production cost as the ultimate regulator of gold's value, noting its durability as a physical stock. Marx builds on this in Capital Vol. I by showing how hoards of gold act as a reservoir that absorbs or releases money into circulation as commodity trade expands or contracts.",
+    "topics": ["Political Economy"]
+  }
+]

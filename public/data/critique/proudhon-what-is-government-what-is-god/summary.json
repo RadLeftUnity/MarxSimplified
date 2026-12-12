@@ -1,0 +1,75 @@
+{
+  "id": "proudhon-what-is-government-what-is-god",
+  "title": "What is Government? What is God?",
+  "author": "Pierre-Joseph Proudhon",
+  "year": "1849",
+  "difficulty": "Medium",
+  "readingTime": "13 mins",
+  "coverGradient": "linear-gradient(135deg, #2b2d42 0%, #1d1a39 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/reference/subject/economics/proudhon/1849/what-is-government-what-is-god.html",
+  "isCritique": true,
+  "ideology": "Anarchism",
+  "subject": "Anarchism",
+  "tags": [
+    "Critique",
+    "Anarchism"
+  ],
+  "context": "Published in 1849 in La Voix du Peuple by French mutualist Pierre-Joseph Proudhon, this essay parallels religion and the state as twin illusions of the human mind. Proudhon applies a Kantian idealist lens to argue that both God and government are mere projections of human faculties that should be dissolved through mutualist credit and free contract rather than proletarian revolution.",
+  "relatesToToday": "Demonstrates how idealist anarchism reduces state power and religion to mental errors rather than material products of class society, leading to reformist schemes like mutual credit instead of working-class revolution.",
+  "keyTakeaways": [
+    "Proudhon treats the state and religion as parallel products of abstract human faith rather than superstructures rooted in class-divided production.",
+    "He substitutes Kantian reflection and mutualist credit schemes for the materialist analysis of property relations and class struggle.",
+    "Despite revolutionary rhetoric, Proudhon ends by advocating universal suffrage, reciprocal credit notes, and free contract within bourgeois society."
+  ],
+  "suggestedReads": [
+    {
+      "title": "The State and Revolution (Class Society and the State)",
+      "author": "V.I. Lenin",
+      "bookId": "the-state-and-revolution",
+      "chapterId": "class-society-and-the-state",
+      "annotationId": "staterev-ch2-1",
+      "reason": "Explains the Marxist theory of the state as an instrument of class rule rather than an abstract mental fiction."
+    },
+    {
+      "title": "Socialism and Religion",
+      "author": "V.I. Lenin",
+      "bookId": "socialism-and-religion",
+      "chapterId": "socialism-and-religion",
+      "annotationId": "socialism-and-religion-ch1-ann-1",
+      "reason": "Contrasts the materialist Marxist understanding of religion as a product of capitalist oppression against idealist critiques."
+    },
+    {
+      "title": "Letter to J.B. von Schweitzer (On Proudhon)",
+      "author": "Karl Marx",
+      "bookId": "on-proudhon",
+      "chapterId": "der-social-demokrat-no-16-february-1-1865",
+      "annotationId": "on-proudhon-2-1",
+      "reason": "Marx directly critiques Proudhon's petty-bourgeois idealism and his illusion that credit reform can abolish capitalist exploitation."
+    },
+    {
+      "title": "On Authority",
+      "author": "Friedrich Engels",
+      "bookId": "on-authority",
+      "chapterId": "on-authority",
+      "annotationId": "on-authority-ch1-ann-1",
+      "reason": "Refutes anarchist anti-authoritarianism by showing why large-scale industry and revolutionary defense require coordinated authority."
+    },
+    {
+      "title": "The Eighteenth Brumaire of Louis Bonaparte (Chapter VII)",
+      "author": "Karl Marx",
+      "bookId": "eighteenth-brumaire",
+      "chapterId": "chapter-vii",
+      "annotationId": "ann-eb-ch9-sack-of-potatoes",
+      "reason": "Analyzes the 1848 French class struggles and Louis Bonaparte's coup from a historical materialist perspective."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "what-is-government-what-is-god-by-pierre-joseph-proudhon",
+      "title": "What is Government? What is God?",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

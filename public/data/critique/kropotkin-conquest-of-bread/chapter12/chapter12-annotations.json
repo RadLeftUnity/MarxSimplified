@@ -1,0 +1,68 @@
+[
+  {
+    "id": "crit-kropotkin-12-1",
+    "targetText": "Accustomed as we are by heredity prejudices and our unsound education and\ntraining to represent ourselves the beneficial hand of Government, legislation\nand magistracy everywhere, we have come to believe that man would tear his\nfellow-man to pieces like a wild beast the day the police took his eye off him;\nthat absolute chaos would come about if authority were overthrown during a\nrevolution. And with our eyes shut we pass by thousands and thousands of human\ngroupings which form themselves freely, without any intervention of the law,\nand attain results infinitely superior to those achieved under governmental\ntutelage.",
+    "summary": "Kropotkin reduces the Marxist theory of the state to a mere psychological prejudice about human nature needing police restraint, ignoring the material class basis of state power.",
+    "context": "In The State and Revolution (1917), Lenin clarified that Marxism does not advocate the state out of cynicism toward human nature. The state is an organ of class rule arising from irreconcilable class antagonisms. After a revolution, the working class needs its own state not because people are wild beasts, but to suppress the armed resistance of the overthrown bourgeoisie and coordinate nationalized production until classes disappear.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-12-2",
+    "targetText": "All this was done by free agreement, by exchange of letters and proposals,\nand by congresses at which delegates met to discuss well specified special\npoints, and to come to an agreement about them, but not to make laws. After the\ncongress was over, the delegates returned to their respective companies, not\nwith a law, but with the draft of a contract to be accepted or rejected.\n\nOf course difficulties were met in the way. There were obstinate men who\nwould not be convinced. But a common interest compelled them to agree in the\nend, without invoking the help of armies against the refractory members.",
+    "summary": "Kropotkin idealizes commercial contracts between capitalist railway monopolies as a model of anarchist free agreement.",
+    "context": "Railway company contracts were enforceable precisely because bourgeois state courts, police, and property law stood behind every contract, and because giant shareholders crushed weaker competitors through economic coercion. Moreover, as Engels argued in On Authority (1872), operating a railway itself requires absolute, binding authority over schedules, signals, and switches where disobedience means fatal crashes.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-12-3",
+    "targetText": "If companies owning railways have been able to\nagree, why should railway workers, who would take possession of railways, not\nagree likewise? And if the Petersburg-Warsaw Company and that of Paris-Belfort\ncan act in harmony, without giving themselves the luxury of a common commander,\nwhy, in the midst of our societies, consisting of groups of free workers,\nshould we need a Government?",
+    "summary": "Kropotkin assumes that expropriated railway crews can run continental transport solely through local agreements, without a central planning authority or unified command.",
+    "context": "In The Immediate Tasks of the Soviet Government (1918), Lenin pointed out that large-scale machine industry and railways demand strict unity of will, subordinating thousands of workers to a single coordinated plan. Without a central transport authority, local railway groups could prioritize regional interests, fail to allocate coal and rolling stock to food-deficit areas, and paralyze national defense during civil war.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-12-4",
+    "targetText": "The Dutch settled matters in a more practical way, long\nago, by founding guilds, or syndicates of boatmen. These were free associations\nsprung from the very needs of navigation. The right of way for the boats was\nadjusted by the order of inscription in a navigation register; they had to\nfollow one another in turn. Nobody was allowed to get ahead of the others under\npain of being excluded from the guild. None could station more than a certain\nnumber of days along the quay; and if the owner found no goods to carry during\nthat time, so much the worse for him; he had to depart with his empty barge to\nleave room for newcomers.",
+    "summary": "Kropotkin presents Dutch boatmen's guilds as stateless voluntaryism, even though the guild enforced strict turn-taking rules, time limits, and coercive economic exclusion.",
+    "context": "This example refutes Kropotkin's own anti-authoritarian premise. The guild operated through binding regulations and sanctions against violators, backed by commercial property rights and municipal harbor laws. Organized proletarian planning likewise relies on enforceable collective rules rather than leaving vital logistics to individual caprice.",
+    "topics": [
+      "Anarchism",
+      "Planned Economy",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-12-5",
+    "targetText": "The work is wholly conducted by volunteers organizing in committees and\nlocal groups; by mutual aid and agreement! : Oh, Anarchists! Moreover,\nthey ask nothing of the ratepayers, and in a year they may receive 40,000\npounds in spontaneous subscriptions.",
+    "summary": "Kropotkin celebrates the English Lifeboat Association, a Victorian charity funded by wealthy donors, as an example of anarcho-communism in action.",
+    "context": "Relying on private philanthropy from rich merchants and aristocratic patrons to rescue shipwrecked sailors is a hallmark of bourgeois charity, not communism. A workers' state guarantees coastal rescue, lighthouses, and maritime safety as universal public services funded by the social surplus product rather than the fluctuating generosity of millionaires.",
+    "topics": [
+      "Anarchism",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-kropotkin-12-6",
+    "targetText": "Everywhere the State is abdicating and abandoning its holy functions to\nprivate individuals. Everywhere free organization trespasses on its domain. And\nyet, the facts we have quoted give us only a glimpse of what free government\nhas in store for us in the future when there will be no more State.",
+    "summary": "Kropotkin mistakes the delegation of public functions to private bourgeois associations, charities, and cartels for the gradual disappearance of the state.",
+    "context": "In Imperialism, the Highest Stage of Capitalism (1916) and The State and Revolution (1917), Lenin showed that bourgeois states frequently outsource services to private monopolies and voluntary patriotic leagues (like the German Kriegerbund Kropotkin himself cites) while strengthening their armed apparatus, police, and imperialist armies. Privatizing public functions under capitalism does not weaken class rule; only proletarian revolution can smash the bourgeois state and build socialism.",
+    "topics": [
+      "Anarchism",
+      "The State and Dictatorship of the Proletariat",
+      "Revolution"
+    ]
+  }
+]

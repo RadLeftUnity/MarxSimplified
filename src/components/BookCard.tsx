@@ -11,6 +11,8 @@ export interface Book {
   shortDescription: string;
   coverGradient: string;
   subject?: string;
+  ideology?: string;
+  isCritique?: boolean;
 }
 
 interface BookCardProps {

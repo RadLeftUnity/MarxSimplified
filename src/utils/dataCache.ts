@@ -75,20 +75,25 @@ export async function fetchCachedJSON<T = any>(url: string): Promise<T> {
   return fetchPromise;
 }
 
+export function getBookBasePath(isCritique?: boolean): string {
+  return isCritique ? '/data/critique' : '/data/books';
+}
+
 /**
  * Fetch and normalize annotations with caching.
  */
 export async function fetchCachedAnnotations(
   bookId: string,
   chapterId: string,
-  annotationFile: string
+  annotationFile: string,
+  basePath: string = '/data/books'
 ): Promise<Annotation[]> {
-  const cacheKey = `${bookId}/${chapterId}/${annotationFile}`;
+  const cacheKey = `${basePath}/${bookId}/${chapterId}/${annotationFile}`;
   if (normalizedAnnotationsCache.has(cacheKey)) {
     return normalizedAnnotationsCache.get(cacheKey)!;
   }
 
-  const annotationPath = `/data/books/${bookId}/${annotationFile}`;
+  const annotationPath = `${basePath}/${bookId}/${annotationFile}`;
   const rawData = await fetchCachedJSON<any[]>(annotationPath);
 
   const normalized: Annotation[] = (Array.isArray(rawData) ? rawData : []).map(
@@ -119,14 +124,15 @@ export interface ChapterBundle {
  */
 export async function fetchChapterBundle(
   bookId: string,
-  chapter: { id: string; textFile: string; annotationFile: string; summaryFile?: string }
+  chapter: { id: string; textFile: string; annotationFile: string; summaryFile?: string },
+  basePath: string = '/data/books'
 ): Promise<ChapterBundle> {
-  const textPath = `/data/books/${bookId}/${chapter.textFile}`;
+  const textPath = `${basePath}/${bookId}/${chapter.textFile}`;
   
   const textPromise = fetchCachedText(textPath);
-  const annotationsPromise = fetchCachedAnnotations(bookId, chapter.id, chapter.annotationFile);
+  const annotationsPromise = fetchCachedAnnotations(bookId, chapter.id, chapter.annotationFile, basePath);
   const summaryPromise = chapter.summaryFile
-    ? fetchCachedText(`/data/books/${bookId}/${chapter.summaryFile}`).catch(() => '')
+    ? fetchCachedText(`${basePath}/${bookId}/${chapter.summaryFile}`).catch(() => '')
     : Promise.resolve('');
 
   const [text, annotations, chapterSummary] = await Promise.all([
@@ -142,6 +148,7 @@ export async function fetchChapterBundle(
  * Background pre-fetcher for adjacent chapters (Next and Previous).
  */
 export function prefetchAdjacentChapters(book: BookDetail, currentIndex: number): void {
+  const basePath = getBookBasePath(book.isCritique);
   const chaptersToPrefetch = [];
   if (currentIndex < book.chapters.length - 1) {
     chaptersToPrefetch.push(book.chapters[currentIndex + 1]);
@@ -151,7 +158,7 @@ export function prefetchAdjacentChapters(book: BookDetail, currentIndex: number)
   }
 
   chaptersToPrefetch.forEach((ch) => {
-    fetchChapterBundle(book.id, ch).catch(() => {
+    fetchChapterBundle(book.id, ch, basePath).catch(() => {
       // Ignore background prefetch errors
     });
   });
@@ -251,6 +258,10 @@ export interface SearchIndexData {
 
 export async function fetchSearchIndex(): Promise<SearchIndexData> {
   return fetchCachedJSON<SearchIndexData>('/data/search-index.json');
+}
+
+export async function fetchCritiqueSearchIndex(): Promise<SearchIndexData> {
+  return fetchCachedJSON<SearchIndexData>('/data/critique-search-index.json');
 }
 
 

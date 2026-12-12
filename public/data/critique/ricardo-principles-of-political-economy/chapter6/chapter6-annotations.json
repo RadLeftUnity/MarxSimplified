@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ricardo-ppe-ch6-1",
+    "targetText": "Labour, like all other things which are purchased and sold,\nand which may be increased or diminished in quantity, has its\nnatural and its market price. The natural price of labour is that\nprice which is necessary to enable the labourers, one with\nanother, to subsist and to perpetuate their race, without either\nincrease or diminution.",
+    "explanation": "This passage reveals Ricardo's central theoretical error, treating labor itself as a commodity that is bought and sold. As Marx proves in Capital Vol. I, labor is the substance and measure of value and therefore cannot have a value of its own; what the worker sells to the capitalist is labor-power, whose value equals the socially necessary labor time required to reproduce the worker's capacity to work.",
+    "topics": ["Wage Labor", "Capitalist Exploitation", "Political Economy"]
+  },
+  {
+    "id": "ricardo-ppe-ch6-2",
+    "targetText": "When, however,\nby the encouragement which high wages give to the increase of\npopulation, the number of labourers is increased, wages again\nfall to their natural price, and indeed from a re-action\nsometimes fall below it.",
+    "explanation": "Ricardo borrows Malthusian population theory to argue that rising wages automatically trigger faster population growth, pushing wages back down to subsistence. In Capital Vol. I, Chapter 25, Marx demolishes this biological excuse for poverty by showing that capitalism regulates wages through the industrial reserve army, as mechanization and periodic crises continually throw workers into unemployment regardless of birth rates.",
+    "topics": ["Wage Labor", "Crises of Capitalism", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch6-3",
+    "targetText": "Capital is that part of the wealth of a country which is\nemployed in production, and consists of food, clothing, tools,\nraw materials, machinery, &c. necessary to give effect to labour.",
+    "explanation": "By defining capital as physical objects such as tools, food, and machinery, Ricardo naturalizes a historically specific social relation. In Capital Vol. I, Marx explains that a spinning jenny or pile of raw cotton is only capital when it serves as a means of exploiting wage labor; outside bourgeois property relations, tools are simply instruments of human production.",
+    "topics": ["Historical Materialism", "Political Economy"]
+  }
+]

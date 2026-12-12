@@ -1,0 +1,136 @@
+{
+  "id": "kautsky-dictatorship-of-the-proletariat",
+  "title": "The Dictatorship of the Proletariat",
+  "author": "Karl Kautsky",
+  "year": "1918",
+  "difficulty": "Medium",
+  "readingTime": "3.6 hours",
+  "coverGradient": "linear-gradient(135deg, #1f3344 0%, #0d1a26 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/kautsky/1918/dictprole/index.htm",
+  "isCritique": true,
+  "ideology": "Revisionist Marxism",
+  "subject": "Revisionist Marxism",
+  "tags": [
+    "Critique",
+    "Revisionist Marxism"
+  ],
+  "context": "Written in August 1918 by German Social Democratic theorist Karl Kautsky to attack the Bolshevik Revolution and Soviet power. Kautsky argues that socialism can only be achieved through bourgeois parliamentary democracy and condemns the dissolution of the Constituent Assembly as a violation of Marxism.",
+  "relatesToToday": "Directly mirrors modern social-democratic and liberal critiques of revolutionary socialist states, where bourgeois parliamentary procedures are treated as eternal universal democracy while working-class state power is dismissed as authoritarian.",
+  "keyTakeaways": [
+    "Kautsky reduces Marx and Engels concept of the dictatorship of the proletariat to a mere parliamentary majority within the existing capitalist state.",
+    "He divorces democracy from its class content, treating bourgeois parliamentarism as neutral and classless rather than an instrument of capitalist rule.",
+    "Lenin refutes this work line by line in The Proletarian Revolution and the Renegade Kautsky, demonstrating how Soviet democracy represents a higher form of democracy for the working majority."
+  ],
+  "chapters": [
+    {
+      "id": "i-the-problem",
+      "title": "I. The Problem",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    },
+    {
+      "id": "ii-democracy-and-the-conquest-of-political-power",
+      "title": "II. Democracy and the Conquest of Political Power",
+      "textFile": "chapter2/chapter2.txt",
+      "annotationFile": "chapter2/chapter2-annotations.json",
+      "summaryFile": "chapter2/chapter2-summary.txt"
+    },
+    {
+      "id": "iii-democracy-and-the-ripening-of-the-proletariat",
+      "title": "III. Democracy and the Ripening of the Proletariat",
+      "textFile": "chapter3/chapter3.txt",
+      "annotationFile": "chapter3/chapter3-annotations.json",
+      "summaryFile": "chapter3/chapter3-summary.txt"
+    },
+    {
+      "id": "iv-the-effects-of-democracy",
+      "title": "IV. The Effects of Democracy",
+      "textFile": "chapter4/chapter4.txt",
+      "annotationFile": "chapter4/chapter4-annotations.json",
+      "summaryFile": "chapter4/chapter4-summary.txt"
+    },
+    {
+      "id": "v-dictatorship",
+      "title": "V. Dictatorship",
+      "textFile": "chapter5/chapter5.txt",
+      "annotationFile": "chapter5/chapter5-annotations.json",
+      "summaryFile": "chapter5/chapter5-summary.txt"
+    },
+    {
+      "id": "vi-constituent-assembly-and-soviet",
+      "title": "VI. Constituent Assembly and Soviet",
+      "textFile": "chapter6/chapter6.txt",
+      "annotationFile": "chapter6/chapter6-annotations.json",
+      "summaryFile": "chapter6/chapter6-summary.txt"
+    },
+    {
+      "id": "vii-the-soviet-republic",
+      "title": "VII. The Soviet Republic",
+      "textFile": "chapter7/chapter7.txt",
+      "annotationFile": "chapter7/chapter7-annotations.json",
+      "summaryFile": "chapter7/chapter7-summary.txt"
+    },
+    {
+      "id": "viii-the-object-lesson",
+      "title": "VIII. The Object Lesson",
+      "textFile": "chapter8/chapter8.txt",
+      "annotationFile": "chapter8/chapter8-annotations.json",
+      "summaryFile": "chapter8/chapter8-summary.txt"
+    },
+    {
+      "id": "ix-the-legacy-of-the-dictatorship",
+      "title": "IX. The Legacy of the Dictatorship:",
+      "textFile": "chapter9/chapter9.txt",
+      "annotationFile": "chapter9/chapter9-annotations.json",
+      "summaryFile": "chapter9/chapter9-summary.txt"
+    },
+    {
+      "id": "a-agriculture",
+      "title": "(a) Agriculture",
+      "textFile": "chapter10/chapter10.txt",
+      "annotationFile": "chapter10/chapter10-annotations.json",
+      "summaryFile": "chapter10/chapter10-summary.txt"
+    },
+    {
+      "id": "b-industry",
+      "title": "(b) Industry",
+      "textFile": "chapter11/chapter11.txt",
+      "annotationFile": "chapter11/chapter11-annotations.json",
+      "summaryFile": "chapter11/chapter11-summary.txt"
+    },
+    {
+      "id": "x-the-new-theory",
+      "title": "X. The New Theory",
+      "textFile": "chapter12/chapter12.txt",
+      "annotationFile": "chapter12/chapter12-annotations.json",
+      "summaryFile": "chapter12/chapter12-summary.txt"
+    }
+  ],
+  "suggestedReads": [
+    {
+      "title": "The Proletarian Revolution and the Renegade Kautsky",
+      "author": "V.I. Lenin",
+      "bookId": "renegade-kautsky",
+      "chapterId": "how-kautsky-turned-marx-into-a-common-liberal",
+      "annotationId": "rk-2-1",
+      "reason": "Lenin directly answers Kautsky pamphlet chapter by chapter, exposing how Kautsky stripped Marxism of its revolutionary theory of the state."
+    },
+    {
+      "title": "The State and Revolution (Class Society and the State)",
+      "author": "V.I. Lenin",
+      "bookId": "the-state-and-revolution",
+      "chapterId": "class-society-and-the-state",
+      "annotationId": "staterev-ch2-1",
+      "reason": "Establishes the Marxist-Leninist thesis that the bourgeois state machinery cannot simply be taken over by parliament but must be smashed and replaced by proletarian power."
+    },
+    {
+      "title": "Critique of the Gotha Programme",
+      "author": "Karl Marx",
+      "bookId": "gotha-programme",
+      "chapterId": "part-i-critique-of-section-i-labor-distribution-phases-of-communist-society",
+      "annotationId": "gotha-programme-chapter2-birthmarks",
+      "reason": "Contains Marx explicit formulation that the transition from capitalism to communism requires a revolutionary dictatorship of the proletariat."
+    }
+  ]
+}

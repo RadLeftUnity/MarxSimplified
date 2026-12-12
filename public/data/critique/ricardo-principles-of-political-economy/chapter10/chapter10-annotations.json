@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch10-1",
+    "targetText": "A tax on raw produce would not be paid by the landlord; it\nwould not be paid by the farmer; but it would be paid, in an\nincreased price, by the consumer.",
+    "explanation": "Ricardo uses his differential rent theory to show that taxes on agricultural output are shifted onto consumers through higher food prices, protecting the landlord's money rent. In Capital Vol. III, Marx notes that this mechanism demonstrates how landed property shields itself at the expense of both the working class and industrial capital.",
+    "topics": ["Political Economy", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch10-2",
+    "targetText": "Wages\nwould inevitably and necessarily rise; and in proportion as they\nrose, profits would fall.",
+    "explanation": "Ricardo assumes that wages automatically rise to cover taxed food prices because workers already live at bare physical subsistence. Marx shows in Capital Vol. I that the value of labor-power contains a historical and moral element, meaning capitalists routinely use food taxes and inflation to drive down real wages rather than passively accepting lower profits.",
+    "topics": ["Wage Labor", "Class Struggle", "Capitalist Exploitation"]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "id": "zetkin-ecci-fascism-1923",
+  "title": "Report on Fascism (ECCI, June 1923)",
+  "author": "Clara Zetkin",
+  "year": "1923",
+  "difficulty": "Medium",
+  "readingTime": "19 mins",
+  "coverGradient": "linear-gradient(135deg, #801336 0%, #2b0010 100%)",
+  "marxistsOrgUrl": "https://www.marxists.org/archive/zetkin/1923/06/ecci-fascism.htm",
+  "subject": "Class Struggle",
+  "tags": [
+    "Class Struggle",
+    "The State and Dictatorship of the Proletariat",
+    "Revolutionary Strategy and Party"
+  ],
+  "context": "Delivered on June 20, 1923 to the Enlarged Executive of the Communist International (ECCI) shortly after Mussolini's seizure of power in Italy, Clara Zetkin's report was the Comintern's first comprehensive Marxist-Leninist analysis of fascism as both a terrorist instrument of monopoly capital and a mass movement exploiting ruined petty-bourgeois and disillusioned layers.",
+  "relatesToToday": "Directly refutes Mussolini's Doctrine of Fascism by exposing how Italian Fascism promised a classless revolution while abolishing the eight-hour day, slashing wages, banning factory councils, and serving heavy industrialists.",
+  "keyTakeaways": [
+    "Fascism is not mere feudal White Terror; it combines brutal capitalist violence with pseudo-revolutionary demagogy to recruit ruined petty-bourgeois and disillusioned workers.",
+    "Once in power, Mussolini betrayed every social promise, cutting wages by 20 to 60 percent, destroying independent unions, and handing tax breaks to big capital.",
+    "Defeating fascism requires both ideological struggle to win back misled masses and an organized proletarian united front with workers' self-defense."
+  ],
+  "chapters": [
+    {
+      "id": "ecci-report-on-fascism-1923",
+      "title": "Report on Fascism (20 June 1923)",
+      "textFile": "chapter1/chapter1.txt",
+      "annotationFile": "chapter1/chapter1-annotations.json",
+      "summaryFile": "chapter1/chapter1-summary.txt"
+    }
+  ]
+}

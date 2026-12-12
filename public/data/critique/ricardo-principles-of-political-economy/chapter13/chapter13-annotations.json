@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ricardo-ppe-ch13-1",
+    "targetText": "A land-tax, levied in proportion to the rent of land, and\nvarying with every variation of rent, is in effect a tax on rent;\nand as such a tax will not apply to that land which yields no\nrent, nor to the produce of that capital which is employed on the\nland with a view to profit merely, and which never pays rent, it\nwill not in any way affect the price of raw produce, but will\nfall wholly on the landlords.",
+    "explanation": "Ricardo distinguishes between a tax on differential rent and a tax on agricultural output, sharpening the bourgeois critique of landed property. Yet as Marx shows in Theories of Surplus-Value, Ricardo's assumption that marginal land pays zero rent overlooks absolute rent, which allows landlords to shift part of even a rent tax when monopoly conditions prevail.",
+    "topics": ["Political Economy", "Class Struggle"]
+  },
+  {
+    "id": "ricardo-ppe-ch13-2",
+    "targetText": "Every new tax becomes a new charge on production, and\nraises natural price. A portion of the labour of the country\nwhich was before at the disposal of the contributor to the tax,\nis placed at the disposal of the State, and cannot therefore be\nemployed productively.",
+    "explanation": "Ricardo echoes Adam Smith's distinction between productive and unproductive labor, viewing all state expenditure as a pure drain on capital accumulation. In Capital Vol. I and Theories of Surplus-Value, Marx explains that under capitalism, productive labor is specifically labor that produces surplus value for capital, and that state spending often subsidizes capitalist expansion and repression.",
+    "topics": ["Political Economy", "The State and Dictatorship of the Proletariat"]
+  }
+]

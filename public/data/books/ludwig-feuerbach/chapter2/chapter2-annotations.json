@@ -1,0 +1,83 @@
+[
+  {
+    "id": "lf-2-1",
+    "targetText": "Just as in France in the 18th century, so in Germany in the 19th, a philosophical revolution ushered in the political collapse. But how different the two looked! The French were in open combat against all official science, against the church and often also against the state; their writings were printed across the frontier, in Holland or England, while they themselves were often in jeopardy of imprisonment in the Bastille.",
+    "summary": "Engels contrasts the openly militant French Enlightenment of the 18th century with 19th-century German philosophy, noting that both served as intellectual preludes to political revolution.",
+    "context": "Whereas French materialists wrote in exile and clashed directly with absolutism, German idealists developed subversive ideas within state-approved universities.",
+    "topics": [
+      "Revolution",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-2-2",
+    "targetText": "No philosophical proposition has earned more gratitude from narrow-minded governments and wrath from equally narrow-minded liberals than Hegel's famous statement: \"All that is real is rational; and all that is rational is real.\" That was tangibly a sanctification of things that be, a philosophical benediction bestowed upon despotism, police government, Star Chamber proceedings and censorship.",
+    "summary": "Engels notes that both Prussian conservatives and liberal critics misread Hegel's famous dictum on the real and the rational as a blanket endorsement of the existing police state.",
+    "context": "Hegel introduced this proposition in the preface to his 1821 Philosophy of Right, which reactionaries initially used to defend the Prussian monarchy.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "lf-2-3",
+    "targetText": "In accordance with all the rules of the Hegelian method of thought, the proposition of the rationality of everything which is real resolves itself into the other proposition: All that exists deserves to perish.",
+    "summary": "Engels demonstrates that under Hegel's own dialectical logic, whatever exists loses its historical necessity over time, turning the conservative-sounding dictum into a revolutionary principle of constant change.",
+    "context": "Because Hegel equated reality with historical necessity rather than mere existence, an outdated social order like the French monarchy of 1789 becomes unreal and must fall.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "lf-2-4",
+    "targetText": "For it [dialectical philosophy], nothing is final, absolute, sacred. It reveals the transitory character of everything and in everything; nothing can endure before it except the uninterrupted process of becoming and of passing away, of endless ascendancy from the lower to the higher. And dialectical philosophy itself is nothing more than the mere reflection of this process in the thinking brain.",
+    "summary": "Engels defines the revolutionary core of dialectics as the recognition that no institution or truth is eternal, because all reality is an unbroken process of development and dissolution.",
+    "context": "This passage captures how Marxism preserves Hegel's dynamic view of history while stripping away its idealist claim that thought creates reality.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Revolution"
+    ]
+  },
+  {
+    "id": "lf-2-5",
+    "targetText": "In this way, however, the whole dogmatic content of the Hegelian system is declared to be absolute truth, in contradiction to his dialectical method, which dissolves all dogmatism. Thus the revolutionary side is smothered beneath the overgrowth of the conservative side.",
+    "summary": "Engels identifies the central contradiction in Hegel, namely that constructing a closed philosophical system forced him to declare his own philosophy the absolute end of history, suffocating his open-ended dialectical method.",
+    "context": "Politically, this systemic closure led Hegel to endorse a moderate constitutional monarchy in Prussia as the culmination of historical reason.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "lf-2-6",
+    "targetText": "With all philosophers it is precisely the \"system\" which is perishable; and for the simple reason that it springs from an imperishable desire of the human mind : the desire to overcome all contradictions. But if all contradictions are once and for all disposed of, we shall have arrived at so-called absolute truth : world history will be at an end.",
+    "summary": "Engels argues that closed philosophical systems always become obsolete because they claim to resolve every contradiction once and for all, whereas real history and scientific knowledge advance without end.",
+    "context": "Marxism replaces system-building with the ongoing study of positive sciences and historical practice, recognizing all truth as historically conditioned.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-2-7",
+    "targetText": "Towards the end of the thirties, the cleavage in the school became more and more apparent. The Left wing, the so-called Young Hegelians, in their fight with the pietist orthodox and the feudal reactionaries, abandoned bit by bit that philosophical-genteel reserve in regard to the burning questions of the day which up to that time had secured state toleration and even protection for their teachings.",
+    "summary": "Engels traces the split of Hegel's followers into conservative Old Hegelians and radical Young Hegelians, who increasingly turned Hegelian dialectics into a weapon against Prussian orthodoxy and feudal reaction.",
+    "context": "Both Marx and Engels began their intellectual and political activity in this Young Hegelian movement around 1840.",
+    "topics": [
+      "Class Struggle",
+      "Theory and Philosophy"
+    ]
+  },
+  {
+    "id": "lf-2-8",
+    "targetText": "Then came Feuerbach's Essence of Christianity[D]. With one blow, it pulverized the contradiction, in that without circumlocutions it placed materialism on the throne again. Nature exists independently of all philosophy.",
+    "summary": "Engels credits Feuerbach's 1841 book with shattering Hegelian idealism by asserting that nature exists independently of thought and that religious ideas are human projections.",
+    "context": "While Marx and Engels enthusiastically welcomed Feuerbach's materialist breakthrough, they later criticized him for discarding Hegel's dialectics rather than transforming it.",
+    "topics": [
+      "Dialectics and Philosophy",
+      "Idealism",
+      "Theory and Philosophy"
+    ]
+  }
+]

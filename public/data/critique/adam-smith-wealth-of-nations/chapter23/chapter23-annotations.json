@@ -1,0 +1,23 @@
+[
+  {
+    "id": "crit-smith-23-1",
+    "targetText": "Political economy, considered as a branch of the science of a statesman or legislator, proposes two distinct objects: first, to provide a plentiful revenue or subsistence for the people, or more properly to enable them to provide such a revenue or subsistence for themselves; and secondly, to supply the state or commonwealth with a revenue sufficient for the public services. It proposes to enrich both the people and the sovereign.",
+    "summary": "Smith defines political economy as a neutral policy science designed to enrich both the people and the state.",
+    "context": "In Capital and Theories of Surplus Value, Marx critiques bourgeois political economy for treating society as an undifferentiated nation with shared interests. In reality, wealth accumulation under capitalism enriches the bourgeoisie through the exploitation of wage labor, while the state acts as the executive committee of the ruling class rather than a neutral commonwealth.",
+    "topics": [
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-23-2",
+    "targetText": "The different progress of opulence in different ages and nations has given occasion to two different systems of political economy with regard to enriching the people. The one may be called the system of commerce, the other that of agriculture.",
+    "summary": "Smith reduces political economy to a choice between mercantilism and physiocracy, positioning his own free-trade doctrine as the final truth.",
+    "context": "Both the mercantile system and physiocracy, as well as Smith's own liberal political economy, remained confined within the horizon of bourgeois property relations. None of them grasped that capitalism is a historically transient mode of production destined to be replaced by socialism.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  }
+]

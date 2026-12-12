@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lenin-anarch-1-1",
+    "targetText": "1. Anarchism, in the course of the 35 to 40 years (Bakunin and the International, 1866–) of its existence (and with Stirner included, in the course of many more years) has produced nothing but general platitudes against exploitation.\n\nThese phrases have been current for more than 2,000 years. What is missing is (alpha) an understanding of the causes of exploitation; (beta) an understanding of the development of society, which leads to socialism; (gamma) an understanding of the class struggle as the creative force for the realisation of socialism.",
+    "summary": "Anarchism condemns exploitation in moral terms but lacks a scientific understanding of its causes, historical development, and the role of class struggle.",
+    "explanation": "Lenin opens by noting that moral outrage against oppression has existed for millennia and does not by itself constitute revolutionary theory. Scientific socialism distinguishes itself by identifying the economic origins of exploitation, the historical laws driving capitalism toward socialism, and the organized class struggle as the engine of social transformation.",
+    "context": "Drafted in 1901 as concise notes comparing Marxism with the anarchist currents active in the European and Russian labor movements since the First International.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "lenin-anarch-1-2",
+    "targetText": "2. An understanding of the causes of exploitation. Private property as the basis of commodity economy. Social property in the means of production. In anarchism–nil.\n\nAnarchism is bourgeois individualism in reverse. Individualism as the basis of the entire anarchist world outlook.",
+    "summary": "Anarchism ignores the economic foundation of exploitation in private property and instead builds its worldview on inverted bourgeois individualism.",
+    "explanation": "While Marxism traces exploitation to private ownership of the means of production within a commodity economy and proposes social ownership as the remedy, anarchism offers no coherent economic analysis. Its defense of petty property and rejection of collective majority decisions reflect the same individualist premise as liberalism, merely inverted into rebellion against authority.",
+    "context": "Refers to the petty-bourgeois and individualist tendencies in nineteenth-century anarchism, from Max Stirner's egoism to Proudhon's defense of small-scale property.",
+    "topics": [
+      "Anarchism",
+      "Political Economy",
+      "Idealism"
+    ]
+  },
+  {
+    "id": "lenin-anarch-1-3",
+    "targetText": "3. Failure to understand the development of society–the role of large-scale production–the development of capitalism into socialism.\n\n(Anarchism is a product of despair. The psychology of the unsettled intellectual or the vagabond and not of the proletarian.)",
+    "summary": "Anarchism fails to see how large-scale capitalist production creates the material preconditions for socialism and instead reflects petty-bourgeois despair.",
+    "explanation": "Marxism recognizes that large-scale industry socializes labor and builds the productive capacity needed for a planned socialist economy. Anarchism, unable to grasp this historical dialectic, expresses the frustration of displaced intellectuals and marginal strata who want to smash modern society rather than organize the industrial working class.",
+    "context": "Written at a time when Russian Social Democrats were countering Narodnik and anarchist-terrorist appeals among students and artisans.",
+    "topics": [
+      "Anarchism",
+      "Historical Materialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "lenin-anarch-1-4",
+    "targetText": "4. Failure to understand the class struggle of the proletariat.\n\nAbsurd negation of politics in bourgeois society.\n\nFailure to understand the role of the organisation and the education of the workers.\n\nPanaceas consisting of one-sided, disconnected means.",
+    "summary": "By rejecting political struggle and party organization, anarchism deprives the working class of its essential weapons against the bourgeoisie.",
+    "explanation": "Lenin argues that refusing to engage in politics under capitalism does not abolish the state; it simply leaves political power uncontested in bourgeois hands. Rather than patient organization and political education of the proletariat, anarchists rely on isolated tactics and cure-all formulas that cannot overthrow capitalist rule.",
+    "context": "Echoes Marx and Engels's debates against Bakunin's abstentionist wing in the First International during the 1860s and 1870s.",
+    "topics": [
+      "Anarchism",
+      "Revolutionary Strategy and Party",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "lenin-anarch-1-5",
+    "targetText": "5. What has anarchism, at one time dominant in the Romance countries, contributed in recent European history?\n\n– No doctrine, revolutionary teaching, or theory.\n\n– Fragmentation of the working-class movement.\n\n– Complete fiasco in the experiments of the revolutionary movement (Proudhonism, 1871; Bakuninism, 1873).\n\n– Subordination of the working class to bourgeois politics in the guise of negation of politics.",
+    "summary": "Historically, anarchism fragmented the labor movement, failed in revolutionary tests, and left workers subordinated to bourgeois politics.",
+    "explanation": "Pointing to the Paris Commune of 1871 and the Spanish cantonalist uprisings of 1873, Lenin concludes that anarchist experiments collapsed because they lacked coherent theory and centralized revolutionary leadership. In practice, preaching political abstentionism leaves workers without an independent party, tying them to bourgeois factions.",
+    "context": "Refers to the role of Proudhonists during the 1871 Paris Commune and Bakuninist federalists during the 1873 Spanish Revolution.",
+    "topics": [
+      "Anarchism",
+      "Revolution",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "crit-smith-26-1",
+    "targetText": "The principles which I have been examining in the foregoing chapter took their origin from private interest and the spirit of monopoly; those which I am going to examine in this, from national prejudice and animosity.",
+    "summary": "Smith attributes Anglo-French tariff wars and trade prohibitions to irrational national prejudice and animosity.",
+    "context": "Historical materialism locates the source of commercial wars not in psychological prejudice, but in the material competition between rival national bourgeoisies for markets, raw materials, and colonial supremacy. State tariffs and blockades were weapons of capitalist class rivalry.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-26-2",
+    "targetText": "The ordinary state of debt and credit between any two places is not always entirely regulated by the ordinary course of their dealings with one another; but is often influenced by that of the dealings of either with many other places.",
+    "summary": "Smith shows that bilateral trade balances cannot measure international debt because merchants settle accounts multilaterally across financial centers.",
+    "context": "In Capital Volume III, Marx builds upon the analysis of international bills of exchange and multilateral clearing, demonstrating how the capitalist credit system integrates national markets into a single world market where financial crises rapidly transmit across borders.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-26-3",
+    "targetText": "But the value of the current coin of every country, compared with that of any other country, is in proportion not to the quantity of pure silver which it ought to contain, but to that which it actually does contain.",
+    "summary": "Smith explains that international exchange rates depend on the actual metallic content of worn coins rather than their nominal mint standard.",
+    "context": "In A Contribution to the Critique of Political Economy and Capital Volume I, Marx analyzes how coins worn in domestic circulation continue to function as tokens of value at home, whereas on the world market money must shed its national uniform and return to its real bullion weight.",
+    "topics": [
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-26-4",
+    "targetText": "Each new set of burgomasters visits the treasure, compares it with the books, receives it upon oath, and delivers it over, with the same awful solemnity, to the set which succeeds; and in that sober and religious country oaths are not yet disregarded.",
+    "summary": "Smith expresses naive confidence that religious oaths and burgomaster oversight guaranteed 100 percent bullion backing at the Bank of Amsterdam.",
+    "context": "Historical reality soon shattered Smith's faith in bourgeois honesty. Within two decades of The Wealth of Nations, the Bank of Amsterdam collapsed when it was revealed that the burgomasters had secretly lent millions of guilders from its vaults to the Dutch East India Company and the municipality.",
+    "topics": [
+      "Idealism",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

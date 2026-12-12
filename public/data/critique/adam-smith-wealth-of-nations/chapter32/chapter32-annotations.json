@@ -1,0 +1,65 @@
+[
+  {
+    "id": "crit-smith-32-1",
+    "targetText": "The different orders of people who have ever been supposed to\n contribute in any respect towards the annual produce of the land\n and labour of the country, they divide into three classes. The\n first is the class of the proprietors of land. The second is the\n class of the cultivators, of farmers and country labourers, whom\n they honour with the peculiar appellation of the productive\n class. The third is the class of artificers, manufacturers, and\n merchants, whom they endeavour to degrade by the humiliating\n appellation of the barren or unproductive class.",
+    "summary": "Smith outlines the Physiocratic division of society into landowners, productive agricultural cultivators, and the \"barren\" class of artisans, manufacturers, and merchants.",
+    "context": "In Theories of Surplus Value, Marx praised the Physiocrats for analyzing society through objective economic classes rather than isolated individuals. Their error lay in treating agricultural rent as the sole form of surplus value and therefore labeling industrial workers unproductive. Yet this very error reflected the historical conditions of eighteenth-century France, where capitalism was emerging inside a predominantly agrarian feudal order.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-32-2",
+    "targetText": "The rent which properly belongs to the landlord is no\n more than the net produce which remains after paying in the\n completest manner all the necessary expenses which must be\n previously laid out in order to raise the gross or the whole\n produce. It is because the labour of the cultivators, over and\n above paying completely all those necessary expenses, affords a\n net produce of this kind that this class of people are in this\n system peculiarly distinguished by the honourable appellation of\n the productive class.",
+    "summary": "Smith explains the Physiocratic concept of net produce, the surplus remaining after deducting cultivation costs that goes to the landlord as rent.",
+    "context": "Marx recognized the Physiocratic \"produit net\" as the earliest theoretical grasp of surplus value, because it located surplus in production rather than in buying cheap and selling dear. However, the Physiocrats mistook this surplus value for a natural gift of soil fertility rather than unpaid surplus labor performed by agricultural wage workers, and Smith himself repeats elements of this confusion by oscillating between labor-time and rent-yielding natural forces.",
+    "topics": [
+      "Political Economy",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-32-3",
+    "targetText": "is represented by Mr. Quesnai, the very\n ingenious and profound author of this system, in some\n arithmetical formularies. The first of these formularies, which\n by way of eminence he peculiarly distinguishes by the name of\n the Economical Table, represents the manner in which he supposes\n the distribution takes place in a state of the most perfect\n liberty and therefore of the highest prosperity- in a state\n where the annual produce is such as to afford the greatest\n possible net produce, and where each class enjoys its proper\n share of the whole annual produce.",
+    "summary": "Smith describes Francois Quesnay's Economical Table as a mathematical model of annual social reproduction under free competition.",
+    "context": "Smith treats the Tableau Economique somewhat lightly as a physician's rigid regimen for the body politic, missing its profound scientific achievement. In Capital, Volume II and Theories of Surplus Value, Marx hailed Quesnay's Table as an stroke of genius that first mapped how total social capital and annual product circulate and reproduce across classes, a breakthrough Marx later transformed into his own reproduction schemas showing the conditions and crisis tendencies of capitalist accumulation.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-32-4",
+    "targetText": "The labour, on the contrary, of artificers,\n manufacturers, and merchants naturally does fix and realize\n itself in some such vendible commodity. It is upon this account\n that, in the chapter in which I treat of productive and\n unproductive labour, I have classed artificers, manufacturers,\n and merchants among the productive labourers, and menial\n servants among the barren or unproductive.",
+    "summary": "Smith refutes the Physiocrats by arguing that manufacturing labor is productive because it fixes itself in tangible, vendible commodities.",
+    "context": "Smith's breakthrough here is recognizing that value is created by human labor in industry as well as agriculture, reflecting Britain's more advanced industrial capitalism. However, as Marx showed in Theories of Surplus Value, Smith confused two definitions of productive labor, defining it both as labor that produces material commodities and as labor that exchanges directly against capital to produce surplus value. In capitalist society, only the latter is productive for capital, regardless of whether the output is a physical good or a service.",
+    "topics": [
+      "Political Economy",
+      "Wage Labor",
+      "Capitalist Exploitation"
+    ]
+  },
+  {
+    "id": "crit-smith-32-5",
+    "targetText": "A small quantity of manufactured\n produce purchases a great quantity of rude produce. A trading\n and manufacturing country, therefore, naturally purchases with a\n small part of its manufactured produce a great part of the rude\n produce of other countries; while, on the contrary, a country\n without trade and manufactures is generally obliged to purchase,\n at the expense of a great part of its rude produce, a very small\n part of the manufactured produce of other countries.",
+    "summary": "Smith notes that industrial nations exchange small quantities of manufactured goods for large quantities of raw produce from agrarian countries.",
+    "context": "Without realizing it, Smith here describes the mechanism of unequal exchange in the capitalist world market. Because industrial nations possess higher labor productivity and higher organic composition of capital, they capture superprofits when trading with agricultural and colonized regions, draining raw materials and food while locking non-industrial nations into subordinate primary-commodity production.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Political Economy"
+    ]
+  },
+  {
+    "id": "crit-smith-32-6",
+    "targetText": "All systems either of preference or of restraint, therefore,\n being thus completely taken away, the obvious and simple system\n of natural liberty establishes itself of its own accord. Every\n man, as long as he does not violate the laws of justice, is left\n perfectly free to pursue his own interest his own way, and to\n bring both his industry and capital into competition with those\n of any other man, or order of men.",
+    "summary": "Smith concludes Book IV by advocating the \"system of natural liberty,\" where every individual freely competes with industry and capital under minimal state duties.",
+    "context": "This celebrated manifesto of laissez-faire is the ideological expression of the rising industrial bourgeoisie. Calling capitalist competition \"natural liberty\" universalizes a historically specific, exploitative mode of production as eternal human nature. In reality, free competition between propertyless wage workers and capital owners is formal equality masking substantive class domination, and it inevitably gives way to capital concentration, monopolies, and imperialism.",
+    "topics": [
+      "Idealism",
+      "Political Economy",
+      "The State and Dictatorship of the Proletariat"
+    ]
+  }
+]

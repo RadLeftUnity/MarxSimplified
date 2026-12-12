@@ -1,0 +1,56 @@
+[
+  {
+    "id": "crit-smith-22-1",
+    "targetText": "Merchants are commonly ambitious of becoming country gentlemen, and when they do, they are generally the best of all improvers.",
+    "summary": "Smith credits the personal habits of merchants for transforming agriculture into a profitable enterprise.",
+    "context": "What Smith attributes to individual mercantile psychology is actually the penetration of bourgeois capital into the countryside. As Marx explains in Capital Volume III, capitalist landownership subordinates agriculture to profit maximization and ground-rent, replacing feudal custom with wage labor.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-22-2",
+    "targetText": "Before the extension of commerce and manufacture in Europe, the hospitality of the rich, and the great, from the sovereign down to the smallest baron, exceeded everything which in the present times we can easily form a notion of.",
+    "summary": "Smith describes how feudal lords consumed agricultural surplus directly by maintaining large bodies of armed retainers.",
+    "context": "In Capital Volume I, Marx cites the dissolution of feudal retainers as a major source of the early proletariat. When lords dismissed their retinues to convert surplus produce into money, thousands of dependent people were thrown onto the labor market without means of subsistence.",
+    "topics": [
+      "Historical Materialism",
+      "Wage Labor",
+      "Class Struggle"
+    ]
+  },
+  {
+    "id": "crit-smith-22-3",
+    "targetText": "All for ourselves and nothing for other people, seems, in every age of the world, to have been the vile maxim of the masters of mankind.",
+    "summary": "Smith satirizes ruling-class selfishness while reducing the fall of feudalism to the personal vanity of aristocrats buying luxury trinkets.",
+    "context": "Although Smith sharply exposes the parasitism of ruling classes, he explains the collapse of feudal power through moral folly rather than material contradictions. Historical materialism shows that expanding commodity production and merchant wealth undermined the economic basis of feudal military power.",
+    "topics": [
+      "Idealism",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-22-4",
+    "targetText": "Farms were enlarged, and the occupiers of land, notwithstanding the complaints of depopulation, reduced to the number necessary for cultivating it, according to the imperfect state of cultivation and improvement in those times.",
+    "summary": "Smith treats the mass eviction of peasant tenants and rural depopulation as a rational economic adjustment.",
+    "context": "In Capital Volume I, Marx documents how the consolidation of farms and clearing of estates violently uprooted the rural population. Far from being a harmless efficiency gain, this process constituted primitive accumulation, forcing dispossessed peasants into factories and workhouses.",
+    "topics": [
+      "Capitalist Exploitation",
+      "Class Struggle",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-22-5",
+    "targetText": "A revolution of the greatest importance to the public happiness was in this manner brought about by two different orders of people who had not the least intention to serve the public.",
+    "summary": "Smith claims that the unintended interaction of aristocratic vanity and merchant greed produced general public happiness.",
+    "context": "Marxism agrees that historical transformations result from conflicting class actions rather than conscious blueprints, but rejects Smith's apologetic conclusion. The transition from feudalism to capitalism did not establish universal public happiness; it replaced feudal bondage with capitalist wage slavery.",
+    "topics": [
+      "Idealism",
+      "Class Struggle",
+      "Political Economy"
+    ]
+  }
+]

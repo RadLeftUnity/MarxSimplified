@@ -1,0 +1,42 @@
+[
+  {
+    "id": "crit-smith-4-1",
+    "targetText": "As it is the power of exchanging that gives occasion to the division of labour, so the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+    "summary": "Smith subordinates the development of production and the division of labor to the size of the market.",
+    "context": "In A Contribution to the Critique of Political Economy and Capital, Marx demonstrated that production, not exchange, is the decisive moment in social development. While expanding markets react back upon production, the division of labor and productive forces must first develop to create the surplus and commodities that make markets possible.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-4-2",
+    "targetText": "In our North American colonies the plantations have constantly followed either the sea-coast or the banks of the navigable rivers, and have scarce anywhere extended themselves to any considerable distance from both.",
+    "summary": "Smith treats colonial plantations in North America as a neutral geographical illustration of water-borne market access.",
+    "context": "By describing colonial settlement purely in terms of shipping convenience, Smith erases the violent class and racial realities of primitive accumulation. In Capital, Volume 1, Marx showed that colonial plantations rested on the genocide and expropriation of indigenous peoples, forced labor, and the African slave trade.",
+    "topics": [
+      "Imperialism and Colonialism",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "crit-smith-4-3",
+    "targetText": "It is remarkable that neither the ancient Egyptians, nor the Indians, nor the Chinese, encouraged foreign commerce, but seem all to have derived their great opulence from this inland navigation.",
+    "summary": "Smith attributes the wealth of ancient Egypt, India, and China primarily to river navigation while claiming they neglected foreign trade.",
+    "context": "Beyond being historically inaccurate regarding Asian and African maritime trade, Smith's geographical determinism overlooks the specific class structures and modes of production of these civilizations. Marx's analysis of pre-capitalist formations emphasized agrarian property relations, irrigation infrastructure, and state tribute rather than river commerce alone.",
+    "topics": [
+      "Historical Materialism",
+      "Imperialism and Colonialism"
+    ]
+  },
+  {
+    "id": "crit-smith-4-4",
+    "targetText": "There are in Africa none of those great inlets, such as the Baltic and Adriatic seas in Europe, the Mediterranean and Euxine seas in both Europe and Asia, and the gulfs of Arabia, Persia, India, Bengal, and Siam, in Asia, to carry maritime commerce into the interior parts of that great continent",
+    "summary": "Smith explains uneven historical development across Africa and Asia through a Eurocentric geographical determinism centered on maritime commerce.",
+    "context": "Historical materialism rejects reducing complex social formations to coastline geometry. Smith ignores flourishing African kingdoms, overland trade networks, and the devastating impact of the European slave trade, which actively underdeveloped Africa to fuel European capital accumulation.",
+    "topics": [
+      "Historical Materialism",
+      "Imperialism and Colonialism"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "malthus-pop-ch2-1",
+    "targetText": "Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio.",
+    "explanation": "These two famous ratios are not empirical laws of nature but arbitrary mathematical assertions invented to naturalize capitalist poverty. In Capital, Volume I, Marx demonstrates that every historic mode of production has its own specific law of population, and that under capitalism it is the accumulation of capital itself that produces a relative surplus population. By ignoring technology, agricultural science, and social organization, Malthus turns a historically specific class contradiction into a fixed biological fate.",
+    "topics": [
+      "Political Economy",
+      "Historical Materialism",
+      "Dialectics and Philosophy"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch2-2",
+    "targetText": "Among plants and animals its effects are waste of seed, sickness, and premature death. Among mankind, misery and vice.",
+    "explanation": "Equating human society with the blind struggle of plants and animals is a hallmark of bourgeois naturalism that strips away labor, class relations, and conscious social planning. Engels and Marx repeatedly criticized this reduction of human history to zoology because it absolves the ruling class of responsibility for starvation and unemployment. What Malthus calls natural misery is in reality the consequence of capitalist exploitation and the private monopoly over land and machinery.",
+    "topics": [
+      "Idealism",
+      "Capitalist Exploitation",
+      "Historical Materialism"
+    ]
+  },
+  {
+    "id": "malthus-pop-ch2-3",
+    "targetText": "No fancied equality, no agrarian regulations in their utmost extent, could remove the pressure of it even for a single century. And it appears, therefore, to be decisive against the possible existence of a society, all the members of which should live in ease, happiness, and comparative leisure; and feel no anxiety about providing the means of subsistence for themselves and families.",
+    "explanation": "Here Malthus reveals the true political target of his essay, which is the defense of private property against any project of social equality or land reform. As Rosa Luxemburg emphasizes in The Accumulation of Capital, Malthus wrote directly to serve the reactionary interests of the English landed aristocracy and bourgeoisie against the ideas of the French Revolution. His argument insists that expropriating the landlords or capitalists would be futile, thereby preaching resignation to the exploited classes.",
+    "topics": [
+      "Class Struggle",
+      "Revolution",
+      "Political Economy"
+    ]
+  }
+]
